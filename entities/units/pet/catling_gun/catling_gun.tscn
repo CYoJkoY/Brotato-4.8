@@ -141,7 +141,6 @@ visible = false
 [node name="AnimationPlayer" parent="." index="3" unique_id=1385912510]
 next/idle_attack = &"idle_attack"
 next/enter_in_mad_mode = &"idle_attack"
-blend_times = [&"idle_attack", &"idle", 0.1, &"idle_attack", &"idle_pet", 0.15, &"idle_attack", &"move", 0.15, &"idle_pet", &"idle_attack", 0.2, &"idle_pet", &"move", 0.12, &"move", &"idle_attack", 0.15, &"move", &"idle_pet", 0.2]
 
 [node name="MovementBehavior" parent="." index="5" unique_id=1463225823]
 script = ExtResource("4")

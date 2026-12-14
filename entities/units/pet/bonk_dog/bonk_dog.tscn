@@ -92,7 +92,6 @@ visible = false
 visible = false
 
 [node name="AnimationPlayer" parent="." index="3" unique_id=1385912510]
-blend_times = [&"attack", &"idle_dog", 0.05, &"attack", &"move", 0.05, &"idle_dog", &"attack", 0.05, &"idle_dog", &"move", 0.15, &"move", &"attack", 0.05, &"move", &"idle_dog", 0.15]
 
 [node name="MovementBehavior" parent="." index="5" unique_id=1463225823]
 stop_close_to_target = true

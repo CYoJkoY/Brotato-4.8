@@ -130,7 +130,6 @@ position = Vector2(0, -19)
 shape = SubResource("3")
 
 [node name="AnimationPlayer" parent="." index="3" unique_id=1385912510]
-blend_times = [&"idle_pet", &"RESET", 0.1, &"idle_pet", &"move", 0.1, &"move", &"idle_pet", 0.2]
 
 [node name="MovementBehavior" parent="." index="5" unique_id=1463225823]
 stop_close_to_target = true

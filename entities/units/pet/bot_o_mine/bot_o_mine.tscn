@@ -126,7 +126,6 @@ visible = false
 next/idle_pet = &"idle_pet"
 next/move = &"idle_pet"
 next/pet = &"idle_pet"
-blend_times = [&"idle_pet", &"idle", 0.2, &"idle_pet", &"idle_pet", 0.2, &"idle_pet", &"move", 0.2, &"move", &"idle_pet", 0.2]
 
 [node name="MovementBehavior" parent="." index="5" unique_id=1463225823]
 stop_close_to_target = true

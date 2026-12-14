@@ -127,7 +127,6 @@ next/dead = &"rising"
 next/move = &"move"
 next/pet = &"move"
 next/rising = &"rising"
-blend_times = [&"dead", &"dead", 0.2, &"dead", &"idle", 0.2, &"dead", &"move", 0.2, &"dead", &"rising", 0.2, &"move", &"dead", 0.2, &"move", &"idle", 0.2, &"rising", &"dead", 0.2, &"rising", &"death", 0.2, &"rising", &"idle", 0.2, &"rising", &"move", 0.2, &"rising", &"rising", 0.2]
 
 [node name="MovementBehavior" parent="." index="5" unique_id=1463225823]
 script = ExtResource("3")
