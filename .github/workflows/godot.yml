@@ -16,7 +16,7 @@ jobs:
     env:
       VERSION: 4.8-stable
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - name: Install Godot
@@ -30,6 +30,8 @@ jobs:
           unzip -q "$editor.zip"
           mv "$editor" godot
           echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+      - name: Import cursor and sprite atlases before loading autoload scenes
+        run: bash tools/import_bootstrap.sh
       - name: Import, load all resources and launch game
         run: |
           set -eo pipefail
@@ -64,13 +66,13 @@ jobs:
           if grep -q 'ERROR:' "$RUNNER_TEMP/export.log"; then exit 1; fi
           test -s "$RUNNER_TEMP/build/Brotato.exe"
           test -s "$RUNNER_TEMP/build/Brotato.pck"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: startsWith(github.ref, 'refs/tags/v')
         with:
           name: Brotato-${{ github.ref_name }}-windows-x64
           path: ${{ runner.temp }}/build/
           if-no-files-found: error
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: failure()
         with:
           name: diagnostics
