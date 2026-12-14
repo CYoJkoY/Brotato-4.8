@@ -2135,6 +2135,9 @@ func add_entity(instance: Entity) -> void :
 
 func _exit_tree() -> void :
 	InputService.set_gamepad_echo_processing(true)
+	if _ambient_player != null:
+		_ambient_player.stop()
+		_ambient_player.stream = null
 	if _pool != null:
 		for key in _pool.keys():
 			var pool = _pool[key]

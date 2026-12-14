@@ -18,6 +18,11 @@ func _ready() -> void :
 	var _error = player.connect("finished", Callable(self, "on_track_finished"))
 
 
+func _exit_tree() -> void :
+	player.stop()
+	player.stream = null
+
+
 func on_track_finished() -> void :
 	play()
 

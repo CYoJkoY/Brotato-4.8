@@ -30,6 +30,13 @@ func clear_queue() -> void :
 	sounds_to_play.clear()
 
 
+func _exit_tree() -> void :
+	sounds_to_play.clear()
+	for player in players_available:
+		player.stop()
+		player.stream = null
+
+
 func instance_player() -> Node:
 	return AudioStreamPlayer.new()
 
