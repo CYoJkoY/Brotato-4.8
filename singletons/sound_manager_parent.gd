@@ -32,9 +32,10 @@ func clear_queue() -> void :
 
 func _exit_tree() -> void :
 	sounds_to_play.clear()
-	for player in players_available:
-		player.stop()
-		player.stream = null
+	for player in get_children():
+		if player is AudioStreamPlayer or player is AudioStreamPlayer2D:
+			player.stop()
+			player.stream = null
 
 
 func instance_player() -> Node:
