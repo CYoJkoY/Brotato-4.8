@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="MeleeWeaponStats" format=3 uid="uid://br5p1ftfwpeeo"]
+
+[ext_resource type="Script" uid="uid://demjjfnbhyj1j" path="res://weapons/weapon_stats/melee_weapon_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+cooldown = 20
+damage = 10
+crit_chance = 0.01
+crit_damage = 2.0
+knockback = 15

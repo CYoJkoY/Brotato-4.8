@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="EffectWithSubEffects" format=3 uid="uid://qfwopkcvpama"]
+
+[ext_resource type="Script" uid="uid://ha7ixhjnloig" path="res://effects/items/effect_with_sub_effects.gd" id="1"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/characters/builder/effects/builder_effect_1c.tres" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/characters/builder/effects/builder_effect_1b.tres" id="3"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="4"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("4")
+arg_index = 6
+arg_sign = 0
+
+[sub_resource type="Resource" id="2"]
+script = ExtResource("4")
+arg_index = 7
+arg_sign = 2
+
+[resource]
+script = ExtResource("1")
+sub_effects = Array[Resource]([ExtResource("3"), ExtResource("2")])
+key = "convert_bonus_gold"
+text_key = "EFFECT_CONVERT_BONUS_GOLD_TWO"
+value = 5
+custom_args = Array[Resource]([SubResource("1"), SubResource("2")])

@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="FocusEmulatorBaseData" format=3 uid="uid://c518fyq4fjxlt"]
+
+[ext_resource type="Script" uid="uid://cx7yo8tx8grt2" path="res://ui/menus/global/focus_emulator_base_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+path = NodePath("../MarginContainer/VBoxContainer/HBoxContainer2/PanelContainer/VBoxContainer/ProgressMarginContainer")
+apply_player_color = true

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dofhge1yhpvvf"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://dqewlm8tgmnr" path="res://items/all/00_base_game/cute_monkey/cute_monkey_appearance_1.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/cute_monkey/cute_monkey_effect_1.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/cute_monkey/cute_monkey_effect_2.tres" id="4"]
+[ext_resource type="Resource" uid="uid://c045dgqh82kie" path="res://items/all/00_base_game/cute_monkey/cute_monkey_appearance_2.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://cu7wvyw2bl2q0" path="res://items/all/00_base_game/cute_monkey/cute_monkey_icon.png" id="6"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 13
+item_appearances = Array[Resource]([ExtResource("2"), ExtResource("5")])
+tags = Array[String](["pickup"])
+my_id = "item_cute_monkey"
+unlocked_by_default = true
+icon = ExtResource("6")
+name = "ITEM_CUTE_MONKEY"
+value = 25
+effects = Array[Resource]([ExtResource("3"), ExtResource("4")])
+tracking_text = "HEALTH_RECOVERED"

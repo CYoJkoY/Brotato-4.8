@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bfbffhb4vxkbm"]
+
+[ext_resource type="Texture2D" uid="uid://ujqq53wxvcsx" path="res://items/all/00_base_game/alien_eyes/alien_eyes_icon.png" id="1"]
+[ext_resource type="Resource" uid="uid://dsgbplu5fxgj5" path="res://items/all/00_base_game/alien_eyes/alien_eyes_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/alien_eyes/alien_eyes_effect_1.tres" id="3"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="4"]
+
+[resource]
+script = ExtResource("4")
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_max_hp"])
+my_id = "item_alien_eyes"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_ALIEN_EYES"
+tier = 1
+value = 50
+effects = Array[Resource]([ExtResource("3")])
+tracking_text = "DAMAGE_DEALT"

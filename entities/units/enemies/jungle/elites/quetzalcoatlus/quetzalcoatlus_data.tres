@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://cx3bul6dr3t1"]
+
+[ext_resource type="Script" uid="uid://dt18kj81ahbrc" path="res://entities/units/enemies/enemy_data.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cw5bo5cs4ud0n" path="res://entities/units/enemies/jungle/elites/quetzalcoatlus/quetzalcoatlus.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+my_id = "elite_quetzacoatlus_mutant"
+scene = ExtResource("2")

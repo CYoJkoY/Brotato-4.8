@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://cwhm3nl5hcxof"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://b6xcnd72ownv4" path="res://weapons/ranged/fireball/Fire 5 (DPS).mp3" id="2"]
+[ext_resource type="PackedScene" uid="uid://r88hcbw8m4wv" path="res://projectiles/molotov/molotov_projectile.tscn" id="3"]
+
+[resource]
+script = ExtResource("1")
+can_bounce = false
+projectile_speed = 1200
+projectile_scene = ExtResource("3")
+cooldown = 75
+damage = 12
+accuracy = 0.9
+max_range = 375
+scaling_stats = Array[Array]([["stat_elemental_damage", 0.8]])
+shooting_sounds = Array[Resource]([ExtResource("2")])
+sound_db_mod = 0

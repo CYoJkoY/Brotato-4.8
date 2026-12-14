@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://cmrb7soj7yuhh"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dy1dt0k0mhrps" path="res://entities/units/enemies/jungle/basic/giant_dragonfly/giant_dragonfly_icon.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/giant_dragonfly/giant_dragonfly_stats.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://btgk1qm8whcdd" path="res://entities/units/enemies/jungle/basic/giant_dragonfly/giant_dragonfly_screen.png" id="4"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("3")
+behaviour_description = "GIANT_DRAGONFLY_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("4")
+my_id = "giant_dragonfly"
+icon = ExtResource("2")
+name = "GIANT_DRAGONFLY_NAME"

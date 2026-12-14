@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://4ey54uoidc7w"]
+
+[ext_resource type="Resource" uid="uid://bc4vn54ney0di" path="res://items/all/00_base_game/bloody_hand/bloody_hand_effect_2.tres" id="1"]
+[ext_resource type="Resource" uid="uid://clet7ertgiknw" path="res://items/all/00_base_game/bloody_hand/bloody_hand_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/bloody_hand/bloody_hand_effect_3.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/bloody_hand/bloody_hand_effect_1.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://fxkto1lelb2k" path="res://items/all/00_base_game/bloody_hand/bloody_hand_icon.png" id="5"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="6"]
+
+[resource]
+script = ExtResource("6")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_lifesteal"])
+my_id = "item_bloody_hand"
+unlocked_by_default = true
+icon = ExtResource("5")
+name = "ITEM_BLOODY_HAND"
+tier = 3
+value = 110
+effects = Array[Resource]([ExtResource("4"), ExtResource("1"), ExtResource("3")])

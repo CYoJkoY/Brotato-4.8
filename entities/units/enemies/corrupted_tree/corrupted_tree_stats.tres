@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://dqoncva70er5t"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b3n4bg1ti7o44" path="res://entities/units/enemies/corrupted_tree/corrupted_tree_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 15
+health_increase_each_wave = 13.0
+speed = 0
+damage_increase_each_wave = 1.1
+value = 0
+knockback_resistance = 0.95
+can_drop_consumables = false
+base_drop_chance = 0.0
+item_drop_chance = 0.0

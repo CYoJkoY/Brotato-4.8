@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="EffectBehaviorData" format=3 uid="uid://dv256nrtp51y3"]
+
+[ext_resource type="PackedScene" uid="uid://bsayi71scd1ma" path="res://effect_behaviors/player/knockback_aura_effect_behavior.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cjxy7xurxdd1w" path="res://items/global/effect_behavior_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+scene = ExtResource("1")

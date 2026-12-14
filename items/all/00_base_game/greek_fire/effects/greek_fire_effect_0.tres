@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DoubleValueEffect" format=3 uid="uid://pm3rd0hdff0a"]
+
+[ext_resource type="Script" uid="uid://1dgon1a0l5uf" path="res://effects/items/double_value_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value2 = 1
+key = "burning_enemy_hp_percent_damage"
+text_key = "effect_burning_enemy_hp_percent_damage"
+value = 10

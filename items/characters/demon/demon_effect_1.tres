@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ConvertStatEffect" format=3 uid="uid://bctf26wjnoucp"]
+
+[ext_resource type="Script" uid="uid://8vnt02jwqb5e" path="res://effects/items/convert_stat_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+pct_converted = 50.0
+key = "materials"
+text_key = "effect_convert_stat_end_of_wave"
+value = 13
+custom_key = "convert_stats_end_of_wave"
+storage_method = 1

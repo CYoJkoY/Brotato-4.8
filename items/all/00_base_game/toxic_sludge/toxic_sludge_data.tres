@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bj7wnq3xftd70"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/toxic_sludge/toxic_sludge_effect_2.tres" id="2"]
+[ext_resource type="Resource" uid="uid://bdrv1umn2d2xb" path="res://items/all/00_base_game/toxic_sludge/toxic_sludge_appearance.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/toxic_sludge/toxic_sludge_effect_1.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://bomt2hamcscjf" path="res://items/all/00_base_game/toxic_sludge/toxic_sludge_icon.png" id="5"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_elemental_damage"])
+my_id = "item_toxic_sludge"
+unlocked_by_default = true
+icon = ExtResource("5")
+name = "ITEM_TOXIC_SLUDGE"
+value = 20
+effects = Array[Resource]([ExtResource("4"), ExtResource("2")])

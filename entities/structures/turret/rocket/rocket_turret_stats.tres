@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://rp8xysgbojqg"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://6lt2akvxmb3i" path="res://projectiles/rocket/rocket_projectile.tscn" id="2"]
+[ext_resource type="AudioStream" uid="uid://c7as8ic15p8q" path="res://weapons/ranged/rocket_launcher/gun_silenced_pistol2_shot_01.wav" id="3"]
+
+[resource]
+script = ExtResource("1")
+projectile_speed = 2000
+projectile_scene = ExtResource("2")
+cooldown = 40
+damage = 25
+accuracy = 0.6
+crit_chance = 0.0
+crit_damage = 2.0
+max_range = 500
+scaling_stats = Array[Array]([["stat_engineering", 1.5]])
+shooting_sounds = Array[Resource]([ExtResource("3")])
+sound_db_mod = -10

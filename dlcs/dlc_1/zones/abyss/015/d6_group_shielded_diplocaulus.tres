@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="WaveGroupData" format=3 uid="uid://dn2almqgf4yeu"]
+
+[ext_resource type="Script" uid="uid://bqcw4jrsw3ww8" path="res://zones/wave_group_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+spawn_timing = 8
+repeating = 2
+repeating_interval = 16
+reduce_repeating_interval = 1
+min_repeating_interval = 0
+spawn_edge_of_map = true
+wave_units_data = Array[Resource]([null])
+min_difficulty = 6

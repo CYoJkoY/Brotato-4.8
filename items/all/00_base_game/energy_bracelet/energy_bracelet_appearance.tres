@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemAppearanceData" format=3 uid="uid://dye7exspxe2gi"]
+
+[ext_resource type="Script" uid="uid://uud3k6ym61f1" path="res://items/global/item_appearance_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dj68ti5tolsxj" path="res://items/all/00_base_game/energy_bracelet/energy_bracelet.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+sprite = ExtResource("2")
+position = 10
+display_priority = 2
+depth = 450.0

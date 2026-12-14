@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://ddmls5v1lg3m7"]
+
+[ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://mcfiu2xr4ga4" path="res://entities/units/enemies/jungle/basic/iguanodon/iguanodon.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/iguanodon/iguanodon_stats.tres" id="3"]
+[ext_resource type="Script" uid="uid://cja4gq6bpdanb" path="res://entities/units/movement_behaviors/go_towards_border_opposite_movement_behavior.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://driy1gwts1xvo" path="res://entities/units/enemies/jungle/basic/iguanodon/iguanodon_meca.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://csw4txnewlmkt" path="res://entities/units/enemies/jungle/basic/iguanodon/iguanodon_mutant.png" id="6"]
+[ext_resource type="Shader" uid="uid://bwibfb5clqjev" path="res://resources/shaders/outline.gdshader" id="7"]
+[ext_resource type="Script" uid="uid://by1k4nj6focec" path="res://entities/units/enemies/jungle/basic/oviraptor/oviraptor.gd" id="8"]
+
+[sub_resource type="PhysicsMaterial" id="6"]
+friction = 0.0
+
+[sub_resource type="ShaderMaterial" id="7"]
+shader = ExtResource("7")
+shader_parameter/width = 3.0
+shader_parameter/alpha = 1.0
+shader_parameter/desaturation = 0.0
+shader_parameter/texture_size = Vector2(0, 0)
+shader_parameter/outline_color_0 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_1 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_2 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_3 = Color(0, 0, 0, 0)
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 35.0
+
+[node name="Enemy3" unique_id=1079960545 instance=ExtResource("1")]
+collision_mask = 0
+physics_material_override = SubResource("6")
+script = ExtResource("8")
+enemy_id = "iguanodon"
+to_be_removed_in_priority = true
+evolution_meca = ExtResource("5")
+evolution_mutant = ExtResource("6")
+stats = ExtResource("3")
+should_collide_with_borders = false
+outline_material = SubResource("7")
+
+[node name="Animation" parent="." index="0" unique_id=13954443]
+unique_name_in_owner = true
+
+[node name="Sprite2D" parent="Animation" index="0" unique_id=2072580014]
+unique_name_in_owner = true
+position = Vector2(-10, 3.8748)
+texture = ExtResource("2")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+unique_name_in_owner = true
+position = Vector2(0, 10)
+shape = SubResource("2")
+one_way_collision = true
+
+[node name="Collision" parent="Hurtbox" index="0"]
+position = Vector2(0, 20)
+
+[node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(37693228) index="0"]
+position = Vector2(0, 10)
+
+[node name="MovementBehavior" parent="." index="6" unique_id=1369972738]
+script = ExtResource("4")
+max_Y_diff = 3.0
+warning_time = 1.5
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

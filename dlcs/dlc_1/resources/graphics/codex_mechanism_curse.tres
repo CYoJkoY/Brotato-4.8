@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://elll7rdqpr2d"]
+
+[ext_resource type="Texture2D" uid="uid://wwaq81fbm3rh" path="res://dlcs/dlc_1/resources/graphics/curse_icon.png" id="1"]
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://n71hjq1xl46f" path="res://dlcs/dlc_1/resources/graphics/curse_screen_1.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://jjmgclhfdw2y" path="res://dlcs/dlc_1/resources/graphics/curse_screen_2.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://yeklp0lsypdg" path="res://dlcs/dlc_1/resources/graphics/curse_screen_0.png" id="5"]
+
+[resource]
+script = ExtResource("2")
+icon = ExtResource("1")
+name = "STAT_CURSE"
+subtitle = "PRIMARY"
+all_texts = Array[String](["MECHANISM_STAT_CURSE_DESC0", "MECHANISM_STAT_CURSE_DESC1", "MECHANISM_STAT_CURSE_DESC2", "MECHANISM_STAT_CURSE_DESC3"])
+all_images = Array[Texture2D]([ExtResource("3"), ExtResource("5"), ExtResource("4")])

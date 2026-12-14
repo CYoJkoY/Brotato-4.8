@@ -1,0 +1,137 @@
+[gd_scene format=3 uid="uid://b16fhpol2nrtk"]
+
+[ext_resource type="Texture2D" uid="uid://b4s1flhtj3a8l" path="res://ui/menus/shop/shop_background.png" id="1"]
+[ext_resource type="PackedScene" uid="uid://b0g6mh1iun803" path="res://ui/menus/shop/coop_join_instructions.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://d0idwvuh5lp3s" path="res://ui/hud/ui_progress_bar.tscn" id="3"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="4"]
+[ext_resource type="PackedScene" uid="uid://cjdxoa2hdyhir" path="res://ui/menus/ingame/coop_player_label.tscn" id="5"]
+[ext_resource type="Script" uid="uid://jf8x3roub56i" path="res://ui/menus/shop/player_gear_container.gd" id="6"]
+[ext_resource type="Script" uid="uid://b2c1nnwmaejux" path="res://ui/menus/run/gold_icon.gd" id="7"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_40_outline_thick.tres" id="8"]
+[ext_resource type="Script" uid="uid://cc2yjtjvc4wit" path="res://ui/menus/run/gold_label.gd" id="9"]
+[ext_resource type="Script" uid="uid://c5g0saehihbr6" path="res://ui/menus/shop/coop_resume.gd" id="10"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/inventory_container.tscn" id="11"]
+[ext_resource type="Texture2D" uid="uid://cq1jusosxiu4" path="res://items/materials/material_ui.png" id="13"]
+
+[node name="CoopResume" type="Control" unique_id=1432695428]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("4")
+script = ExtResource("10")
+
+[node name="Background" type="TextureRect" parent="." unique_id=510438929]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("1")
+expand_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1191644563]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_top = 200
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=314957059]
+layout_mode = 2
+theme_override_constants/separation = 35
+
+[node name="CoopPlayerLabel" parent="MarginContainer/VBoxContainer" unique_id=1464362215 instance=ExtResource("5")]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("8")
+horizontal_alignment = 1
+
+[node name="CoopJoinInstructions" parent="MarginContainer/VBoxContainer" unique_id=1103933217 instance=ExtResource("2")]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer" unique_id=2047879212]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 380
+theme_override_constants/margin_right = 380
+theme_override_constants/margin_bottom = 220
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/MarginContainer" unique_id=1320185181]
+layout_mode = 2
+theme_override_constants/separation = 35
+
+[node name="UIProgressBar" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=811152643 instance=ExtResource("3")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+max_value = 1.0
+step = 0.001
+value = 1.0
+nine_patch_stretch = true
+stretch_margin_left = 10
+stretch_margin_top = 10
+stretch_margin_right = 10
+stretch_margin_bottom = 10
+
+[node name="PlayerInfoContainer" type="PanelContainer" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=1982565540]
+unique_name_in_owner = true
+self_modulate = Color(1, 1, 1, 0.235294)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PlayerInfoContainer" unique_id=849575004]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PlayerInfoContainer/MarginContainer" unique_id=1602203534]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 20
+
+[node name="PlayerGearContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PlayerInfoContainer/MarginContainer/VBoxContainer" unique_id=1960012748]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+script = ExtResource("6")
+
+[node name="ItemsContainer" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PlayerInfoContainer/MarginContainer/VBoxContainer/PlayerGearContainer" unique_id=407769812 instance=ExtResource("11")]
+layout_mode = 2
+reserve_column_count = 7
+
+[node name="EmptySpace" type="ColorRect" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PlayerInfoContainer/MarginContainer/VBoxContainer/PlayerGearContainer" unique_id=1620949364]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="WeaponsContainer" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PlayerInfoContainer/MarginContainer/VBoxContainer/PlayerGearContainer" unique_id=216343911 instance=ExtResource("11")]
+custom_minimum_size = Vector2(318, 0)
+layout_mode = 2
+reserve_column_count = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PlayerInfoContainer/MarginContainer/VBoxContainer" unique_id=1706671326]
+layout_mode = 2
+
+[node name="GoldUI" type="HBoxContainer" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PlayerInfoContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1722024627]
+layout_mode = 2
+size_flags_vertical = 4
+alignment = 1
+
+[node name="GoldIcon" type="TextureRect" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PlayerInfoContainer/MarginContainer/VBoxContainer/HBoxContainer/GoldUI" unique_id=1819722130]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("13")
+expand_mode = 1
+script = ExtResource("7")
+
+[node name="GoldLabel" type="Label" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PlayerInfoContainer/MarginContainer/VBoxContainer/HBoxContainer/GoldUI" unique_id=1441219818]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("8")
+text = "0"
+script = ExtResource("9")

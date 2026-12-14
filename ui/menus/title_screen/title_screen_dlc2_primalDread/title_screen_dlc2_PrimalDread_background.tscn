@@ -1,0 +1,1175 @@
+[gd_scene format=3 uid="uid://dta7qlbxfri8i"]
+
+[ext_resource type="Texture2D" uid="uid://booavl47qx2j0" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_dino_mutant.PNG" id="1"]
+[ext_resource type="Texture2D" uid="uid://cfprae6xh2mb0" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_dino_mecha.PNG" id="2"]
+[ext_resource type="Texture2D" uid="uid://daif4g6s3js7b" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_storm.PNG" id="3"]
+[ext_resource type="Texture2D" uid="uid://o2pcygj5rn7g" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_fx_laser.PNG" id="4"]
+[ext_resource type="Texture2D" uid="uid://btbh5sqnkhv2u" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_sky.PNG" id="5"]
+[ext_resource type="Texture2D" uid="uid://dufp6ylelap8q" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_grass.PNG" id="6"]
+[ext_resource type="Texture2D" uid="uid://kvc5k72qmo0k" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_leafs_right_back.PNG" id="7"]
+[ext_resource type="Texture2D" uid="uid://65drkf6wetmr" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_leafs_left.PNG" id="8"]
+[ext_resource type="Texture2D" uid="uid://tac3rexgnxn2" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_leafs_right.PNG" id="9"]
+[ext_resource type="Texture2D" uid="uid://b45bgfdewjv3j" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_bandana_up.PNG" id="10"]
+[ext_resource type="Texture2D" uid="uid://dteww23pauimf" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_jungle_back.PNG" id="11"]
+[ext_resource type="Texture2D" uid="uid://t0wpkb7pvsbm" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_bandana_leggs.PNG" id="12"]
+[ext_resource type="Shader" path="res://visual_effects/shader_noise_displacement.tres" id="13"]
+[ext_resource type="Texture2D" uid="uid://c0qxawoqqdkbp" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_bandana_ammo.PNG" id="14"]
+[ext_resource type="Texture2D" uid="uid://bhs5gd8g7tudi" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_OL.PNG" id="15"]
+[ext_resource type="Texture2D" uid="uid://dh4kmhge4i32o" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_bandana_down.PNG" id="16"]
+[ext_resource type="Texture2D" uid="uid://cadpwic4jdt0y" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_lianas_left.PNG" id="17"]
+[ext_resource type="Texture2D" uid="uid://bafjlo6w1wm2q" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_ground.PNG" id="18"]
+[ext_resource type="Texture2D" uid="uid://duefdtgpy2nov" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_middle.PNG" id="19"]
+[ext_resource type="Texture2D" uid="uid://cpuxj02dr4bvk" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_bandana_brotato.PNG" id="20"]
+[ext_resource type="Texture2D" uid="uid://d4b0dm8bnk6ob" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_leafs_back_left.PNG" id="21"]
+[ext_resource type="Texture2D" uid="uid://bmuentd47xnyl" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_grass_right.PNG" id="22"]
+[ext_resource type="Texture2D" uid="uid://bnybcse6ix83g" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_wood.PNG" id="23"]
+[ext_resource type="Texture2D" uid="uid://k38t1605u64r" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_bandana_weapon.PNG" id="24"]
+[ext_resource type="Texture2D" uid="uid://cpp7skuprtkr" path="res://particles/sprites/particle_11.png" id="25"]
+
+[sub_resource type="CanvasItemMaterial" id="22"]
+blend_mode = 1
+
+[sub_resource type="Animation" id="33"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("TextureRect:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="34"]
+resource_name = "storm"
+length = 3.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:modulate")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4, 0.8, 1.1, 1.8, 2.4, 3),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0.0), Color(1, 1, 1, 1), Color(1, 1, 1, 0.0), Color(1, 1, 1, 1), Color(1, 1, 1, 0.0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_jj7d3"]
+_data = {
+&"RESET": SubResource("33"),
+&"storm": SubResource("34")
+}
+
+[sub_resource type="Animation" id="35"]
+resource_name = "New Anim"
+length = 4.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.1, 4.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.046, 0.984), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="36"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fbssh"]
+_data = {
+&"New Anim": SubResource("35"),
+&"RESET": SubResource("36")
+}
+
+[sub_resource type="Animation" id="37"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("FX_laser/TextureRect:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("FX_laser/TextureRect:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("FX_laser/TextureRect:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-86, -492)]
+}
+
+[sub_resource type="Animation" id="38"]
+resource_name = "laser"
+length = 0.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("FX_laser/TextureRect:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 0.966), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("FX_laser/TextureRect:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, -0.03316125578789226, 0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("FX_laser/TextureRect:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-86, -492), Vector2(-86, -478.109), Vector2(-86, -492)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_58xg8"]
+_data = {
+&"RESET": SubResource("37"),
+&"laser": SubResource("38")
+}
+
+[sub_resource type="Animation" id="39"]
+resource_name = "New Anim"
+length = 3.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.7, 3.6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.041, 0.98), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="40"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_tdfqj"]
+_data = {
+&"New Anim": SubResource("39"),
+&"RESET": SubResource("40")
+}
+
+[sub_resource type="ShaderMaterial" id="23"]
+shader = ExtResource("13")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[sub_resource type="ShaderMaterial" id="24"]
+shader = ExtResource("13")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[sub_resource type="Animation" id="48"]
+resource_name = "New Anim"
+length = 6.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [-0.029670597283903602, 0.04014257279586957, -0.029670597283903602]
+}
+
+[sub_resource type="Animation" id="49"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fl1dp"]
+_data = {
+&"New Anim": SubResource("48"),
+&"RESET": SubResource("49")
+}
+
+[sub_resource type="ShaderMaterial" id="25"]
+shader = ExtResource("13")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[sub_resource type="ShaderMaterial" id="26"]
+shader = ExtResource("13")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[sub_resource type="ShaderMaterial" id="27"]
+shader = ExtResource("13")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[sub_resource type="Animation" id="50"]
+resource_name = "5.5"
+length = 5.5
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3, 5.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.11344640137963143, 0.0]
+}
+
+[sub_resource type="Animation" id="51"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ebfpn"]
+_data = {
+&"5.5": SubResource("50"),
+&"RESET": SubResource("51")
+}
+
+[sub_resource type="ShaderMaterial" id="28"]
+shader = ExtResource("13")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[sub_resource type="ShaderMaterial" id="29"]
+shader = ExtResource("13")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[sub_resource type="ShaderMaterial" id="30"]
+shader = ExtResource("13")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[sub_resource type="Animation" id="52"]
+resource_name = "New Anim"
+length = 5.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.5, 5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0715584993317675, 0.0]
+}
+
+[sub_resource type="Animation" id="53"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3me7v"]
+_data = {
+&"New Anim": SubResource("52"),
+&"RESET": SubResource("53")
+}
+
+[sub_resource type="CanvasItemMaterial" id="14"]
+blend_mode = 1
+
+[sub_resource type="Gradient" id="15"]
+offsets = PackedFloat32Array(0, 0.412037, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="Gradient" id="16"]
+offsets = PackedFloat32Array(0, 0.993056)
+colors = PackedColorArray(0.655762, 1, 0.53125, 1, 0.115417, 0.476563, 0.205704, 1)
+
+[sub_resource type="Animation" id="41"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Bandana_down:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Bandana_down:size")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(298, 220)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Bandana_down:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="42"]
+resource_name = "bandana"
+length = 2.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Bandana_down:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.2, 2.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.16755160819145562, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Bandana_down:scale")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.2, 2.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.768, 1), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_cgdxu"]
+_data = {
+&"RESET": SubResource("41"),
+&"bandana": SubResource("42")
+}
+
+[sub_resource type="Animation" id="43"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Bandana_top:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Bandana_top:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="44"]
+resource_name = "bandana"
+length = 3.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Bandana_top:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.8, 3.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, -0.21293016874330817, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Bandana_top:scale")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.8, 3.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.918, 1), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hcy4x"]
+_data = {
+&"RESET": SubResource("43"),
+&"bandana": SubResource("44")
+}
+
+[sub_resource type="Animation" id="45"]
+resource_name = "New Anim"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.055, 0.971), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("leggs/Weapon:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 1, 1.2, 1.4, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-595, -73.6042), Vector2(-595, -76), Vector2(-595, -73.6042), Vector2(-595, -54.4378), Vector2(-595, -52.042), Vector2(-595, -54.4378), Vector2(-595, -73.6042)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("leggs/Weapon:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 1, 1.2, 1.4, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+}
+
+[sub_resource type="Animation" id="46"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("leggs/Weapon:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-595, -76)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("leggs/Weapon:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gmu4a"]
+_data = {
+&"New Anim": SubResource("45"),
+&"RESET": SubResource("46")
+}
+
+[sub_resource type="ShaderMaterial" id="47"]
+shader = ExtResource("13")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[sub_resource type="Animation" id="31"]
+resource_name = "New Anim"
+length = 6.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SKY:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0.0, 0.0), Vector2(0.0, 0.0), Vector2(0.0, 0.0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Layer_0:position")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0.0, 0.0), Vector2(-9, 0.0), Vector2(0.0, 0.0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Layer_1:position")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 3, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0.0, 0.0), Vector2(-9, 0.0), Vector2(0.0, 0.0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Layer_2:position")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 3, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0.0, 768), Vector2(-25, 768), Vector2(0.0, 768)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Layer_3:position")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 3, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0.0, 0.0), Vector2(-49, 0.0), Vector2(0.0, 0.0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Brotato:position")
+tracks/5/interp = 2
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 3, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1545, 1018), Vector2(1439, 1018), Vector2(1545, 1018)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Layer_4:position")
+tracks/6/interp = 2
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 3, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0.0, 0.0), Vector2(-189, 0.0), Vector2(0.0, 0.0)]
+}
+
+[sub_resource type="Animation" id="32"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SKY:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.0, 0.0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Layer_0:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.0, 0.0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Layer_1:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.0, 0.0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Layer_2:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.0, 768)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Layer_3:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.0, 0.0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Brotato:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1545, 1018)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Layer_4:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.0, 0.0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_oy860"]
+_data = {
+&"New Anim": SubResource("31"),
+&"RESET": SubResource("32")
+}
+
+[node name="BaseTitleScreenBackground" type="Control" unique_id=1109008153]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="SKY" type="Control" parent="." unique_id=1711731262]
+anchors_preset = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+
+[node name="TextureRect" type="TextureRect" parent="SKY" unique_id=1841543888]
+layout_mode = 0
+offset_left = -55.0
+offset_top = -50.0
+offset_right = 1969.0
+offset_bottom = 1126.0
+texture = ExtResource("5")
+
+[node name="storm" type="Control" parent="SKY" unique_id=2090105851]
+anchors_preset = 0
+offset_left = 443.0
+offset_top = -229.0
+offset_right = 483.0
+offset_bottom = -189.0
+pivot_offset = Vector2(197, 258)
+
+[node name="TextureRect" type="TextureRect" parent="SKY/storm" unique_id=2104514006]
+material = SubResource("22")
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("3")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="SKY/storm" unique_id=1932627501]
+libraries/ = SubResource("AnimationLibrary_jj7d3")
+autoplay = &"storm"
+
+[node name="Layer_0" type="Control" parent="." unique_id=1163738988]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="dino_mutant" type="Control" parent="Layer_0" unique_id=379041128]
+anchors_preset = 0
+offset_left = 1011.0
+offset_top = 104.0
+offset_right = 1051.0
+offset_bottom = 144.0
+pivot_offset = Vector2(312, 747)
+
+[node name="TextureRect" type="TextureRect" parent="Layer_0/dino_mutant" unique_id=1143649766]
+layout_mode = 0
+offset_right = 858.0
+offset_bottom = 835.0
+pivot_offset = Vector2(390.718, 803)
+texture = ExtResource("1")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Layer_0/dino_mutant" unique_id=943810471]
+libraries/ = SubResource("AnimationLibrary_fbssh")
+autoplay = &"New Anim"
+
+[node name="dino_mecha" type="Control" parent="Layer_0" unique_id=29725016]
+anchors_preset = 0
+offset_left = 245.0
+offset_top = 54.0
+offset_right = 285.0
+offset_bottom = 94.0
+pivot_offset = Vector2(642, 817)
+
+[node name="TextureRect" type="TextureRect" parent="Layer_0/dino_mecha" unique_id=1882976828]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2")
+
+[node name="FX_laser" type="Control" parent="Layer_0/dino_mecha" unique_id=759309690]
+anchors_preset = 0
+offset_left = 616.0
+offset_top = 186.0
+offset_right = 656.0
+offset_bottom = 226.0
+
+[node name="TextureRect" type="TextureRect" parent="Layer_0/dino_mecha/FX_laser" unique_id=2032459563]
+material = SubResource("22")
+layout_mode = 0
+offset_left = -86.0
+offset_top = -492.0
+offset_right = 910.0
+offset_bottom = 80.0
+texture = ExtResource("4")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Layer_0/dino_mecha/FX_laser" unique_id=21055727]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_58xg8")
+autoplay = &"laser"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Layer_0/dino_mecha" unique_id=879312593]
+libraries/ = SubResource("AnimationLibrary_tdfqj")
+autoplay = &"New Anim"
+
+[node name="Layer_1" type="Control" parent="." unique_id=1660422481]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Jungle_back" type="TextureRect" parent="Layer_1" unique_id=2011944025]
+layout_mode = 0
+offset_left = -97.0
+offset_top = -91.0
+offset_right = 2053.0
+offset_bottom = 1197.0
+pivot_offset = Vector2(1079, 1086)
+texture = ExtResource("11")
+
+[node name="Layer_2" type="Control" parent="." unique_id=1897876819]
+anchors_preset = 0
+offset_top = 768.0
+offset_right = 40.0
+offset_bottom = 808.0
+
+[node name="Ground" type="TextureRect" parent="Layer_2" unique_id=339116217]
+layout_mode = 0
+offset_left = -88.0
+offset_right = 2016.0
+offset_bottom = 532.0
+texture = ExtResource("18")
+
+[node name="Middle" type="TextureRect" parent="Layer_2" unique_id=1160420098]
+material = SubResource("23")
+layout_mode = 0
+offset_left = -108.0
+offset_top = -732.0
+offset_right = 2006.0
+offset_bottom = 242.0
+texture = ExtResource("19")
+
+[node name="Layer_3" type="Control" parent="." unique_id=1236216963]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="grass" type="TextureRect" parent="Layer_3" unique_id=369650672]
+material = SubResource("24")
+layout_mode = 0
+offset_left = 287.0
+offset_top = 748.0
+offset_right = 1838.0
+offset_bottom = 1203.0
+pivot_offset = Vector2(804, 666)
+texture = ExtResource("6")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Layer_3/grass" unique_id=25727095]
+libraries/ = SubResource("AnimationLibrary_fl1dp")
+autoplay = &"New Anim"
+
+[node name="leafs_right_back" type="TextureRect" parent="Layer_3" unique_id=1898009977]
+material = SubResource("25")
+layout_mode = 0
+offset_left = -132.0
+offset_top = -150.0
+offset_right = 651.0
+offset_bottom = 618.0
+pivot_offset = Vector2(-99, 195)
+texture = ExtResource("7")
+
+[node name="lianas_left" type="TextureRect" parent="Layer_3" unique_id=1677727918]
+material = SubResource("26")
+layout_mode = 0
+offset_left = 1168.0
+offset_top = -276.0
+offset_right = 1951.0
+offset_bottom = 492.0
+pivot_offset = Vector2(290, -140)
+texture = ExtResource("17")
+
+[node name="leafs_back_left" type="TextureRect" parent="Layer_3" unique_id=2039272348]
+material = SubResource("27")
+layout_mode = 0
+offset_left = 1523.0
+offset_top = -251.0
+offset_right = 2306.0
+offset_bottom = 517.0
+pivot_offset = Vector2(725, -148)
+texture = ExtResource("21")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Layer_3/leafs_back_left" unique_id=1738901605]
+libraries/ = SubResource("AnimationLibrary_ebfpn")
+autoplay = &"5.5"
+
+[node name="leafs_left" type="TextureRect" parent="Layer_3" unique_id=1447948841]
+material = SubResource("28")
+layout_mode = 0
+offset_left = 1101.0
+offset_top = 142.0
+offset_right = 2244.0
+offset_bottom = 1271.0
+pivot_offset = Vector2(1362, 1336)
+texture = ExtResource("8")
+
+[node name="grass_right" type="TextureRect" parent="Layer_3" unique_id=411482343]
+material = SubResource("29")
+layout_mode = 0
+offset_left = -159.0
+offset_top = 433.0
+offset_right = 804.0
+offset_bottom = 1227.0
+pivot_offset = Vector2(363, 849)
+texture = ExtResource("22")
+
+[node name="leafs_right" type="TextureRect" parent="Layer_3" unique_id=1191125302]
+material = SubResource("30")
+layout_mode = 0
+offset_left = -98.0
+offset_top = 276.0
+offset_right = 540.0
+offset_bottom = 875.0
+pivot_offset = Vector2(-67, 379)
+texture = ExtResource("9")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Layer_3/leafs_right" unique_id=164918908]
+libraries/ = SubResource("AnimationLibrary_3me7v")
+autoplay = &"New Anim"
+
+[node name="wood" type="TextureRect" parent="Layer_3" unique_id=59666148]
+layout_mode = 0
+offset_left = -253.0
+offset_top = -234.0
+offset_right = 1228.0
+offset_bottom = 426.0
+pivot_offset = Vector2(-399, 488)
+texture = ExtResource("23")
+
+[node name="CPUParticles2D2" type="CPUParticles2D" parent="Layer_3" unique_id=1882149810]
+material = SubResource("14")
+position = Vector2(835.521, 507.895)
+scale = Vector2(0.988591, 1.00612)
+amount = 26
+texture = ExtResource("25")
+lifetime = 12.0
+preprocess = 25.0
+randomness = 0.17
+lifetime_randomness = 0.32
+emission_shape = 2
+emission_sphere_radius = 1.0
+spread = 180.0
+gravity = Vector2(0, 10)
+color = Color(1, 1, 1, 0.537255)
+color_ramp = SubResource("15")
+color_initial_ramp = SubResource("16")
+
+[node name="Brotato" type="Control" parent="." unique_id=518158830]
+anchors_preset = 0
+offset_left = 1545.0
+offset_top = 1018.0
+offset_right = 1585.0
+offset_bottom = 1058.0
+
+[node name="ammos" type="TextureRect" parent="Brotato" unique_id=1799710760]
+layout_mode = 0
+offset_left = 97.0
+offset_top = -102.0
+offset_right = 447.0
+offset_bottom = 129.0
+pivot_offset = Vector2(33, 122)
+texture = ExtResource("14")
+
+[node name="leggs" type="TextureRect" parent="Brotato" unique_id=158165348]
+layout_mode = 0
+offset_left = -144.0
+offset_top = -248.0
+offset_right = 207.0
+offset_bottom = -21.0
+pivot_offset = Vector2(162, 190)
+texture = ExtResource("12")
+
+[node name="Brotato" type="TextureRect" parent="Brotato/leggs" unique_id=1943747498]
+layout_mode = 0
+offset_left = -23.0
+offset_top = -294.0
+offset_right = 354.0
+offset_bottom = 133.0
+pivot_offset = Vector2(186, 384)
+texture = ExtResource("20")
+
+[node name="Bandana_down" type="TextureRect" parent="Brotato/leggs/Brotato" unique_id=840078848]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 192.0
+offset_top = 128.0
+offset_right = 490.0
+offset_bottom = 348.0
+pivot_offset = Vector2(43, 29)
+texture = ExtResource("16")
+
+[node name="Bandana_top" type="TextureRect" parent="Brotato/leggs/Brotato" unique_id=657635938]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 209.0
+offset_top = 113.0
+offset_right = 559.0
+offset_bottom = 314.0
+pivot_offset = Vector2(43, 29)
+texture = ExtResource("10")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Brotato/leggs/Brotato" unique_id=1770177926]
+libraries/ = SubResource("AnimationLibrary_cgdxu")
+autoplay = &"bandana"
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="Brotato/leggs/Brotato" unique_id=1162646629]
+libraries/ = SubResource("AnimationLibrary_hcy4x")
+autoplay = &"bandana"
+
+[node name="Weapon" type="TextureRect" parent="Brotato/leggs" unique_id=1243481371]
+layout_mode = 0
+offset_left = -595.0
+offset_top = -76.0
+offset_right = 498.0
+offset_bottom = 427.0
+pivot_offset = Vector2(861, 160)
+texture = ExtResource("24")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Brotato" unique_id=996623919]
+libraries/ = SubResource("AnimationLibrary_gmu4a")
+autoplay = &"New Anim"
+
+[node name="Layer_4" type="Control" parent="." unique_id=6296716]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="OL" type="TextureRect" parent="Layer_4" unique_id=187188075]
+material = SubResource("47")
+layout_mode = 0
+offset_left = 1411.0
+offset_top = 246.0
+offset_right = 2232.0
+offset_bottom = 1265.0
+texture = ExtResource("15")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=513733507]
+libraries/ = SubResource("AnimationLibrary_oy860")
+autoplay = &"New Anim"

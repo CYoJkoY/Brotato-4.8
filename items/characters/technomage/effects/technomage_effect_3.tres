@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StatGainsModificationEffect" format=3 uid="uid://ds4ct7oe6ksxh"]
+
+[ext_resource type="Script" uid="uid://b7tdfum6c8wrr" path="res://effects/items/stat_gains_modification_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+stat_displayed = "stat_melee_damage"
+stats_modified = Array[String](["stat_melee_damage"])
+key = "effect_reduce_stat_gains"
+value = -100

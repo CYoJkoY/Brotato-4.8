@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TitleScreenBackgroundData" format=3 uid="uid://uh6aa68e0djl"]
+
+[ext_resource type="PackedScene" uid="uid://dta7qlbxfri8i" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/title_screen_dlc2_PrimalDread_background.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://cwkhw1l5wow8a" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_logo.tscn" id="2"]
+[ext_resource type="Script" uid="uid://bhumuti31dao" path="res://ui/menus/title_screen/title_screen_background/title_screen_background_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+my_id = "KEYART_DLC2"
+index_priority = 34
+scene = ExtResource("1")
+logo_scene = ExtResource("2")
+last_update = true
+start_date = {
+"day": 1,
+"month": 1,
+"year": 2023
+}
+end_date = {
+"day": 1,
+"month": 1,
+"year": 9999
+}

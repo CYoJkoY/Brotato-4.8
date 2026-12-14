@@ -1,0 +1,1135 @@
+[gd_scene format=3 uid="uid://djnj4w5v6smv2"]
+
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="2"]
+[ext_resource type="Script" uid="uid://qd10go7vr1g8" path="res://ui/hud/ui_better_tab_container.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://dojcij2okqbv6" path="res://items/all/00_base_game/plant/plant_icon.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://dah72oxii4byf" path="res://items/all/00_base_game/insanity/insanity_icon.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://cawpomtibvkpc" path="res://weapons/melee/vorpal_sword/vorpal_sword_icon.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://dqc6ysibp4wby" path="res://items/all/00_base_game/weird_ghost/weird_ghost_icon.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://88dtsdq2fa75" path="res://weapons/melee/scythe/scythe_icon.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://184yf0tnc1an" path="res://ui/icons/misc/weapon_icon.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://tv4xteqrkj1h" path="res://ui/icons/misc/item_icon.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://dvqo4q8iuy2sp" path="res://ui/menus/global/arrow_right.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://bbq3ht1rixpsx" path="res://ui/icons/misc/enemy_icon.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://mit5tvq66n8i" path="res://items/materials/material_0010.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://duwkl4n5236s2" path="res://items/consumables/item_box/item_box.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://brxc7l5e6f7qw" path="res://weapons/melee/hand/hand_icon.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://cm5468d0r7i2t" path="res://items/stats/luck.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://bfl60l8kedchj" path="res://items/all/00_base_game/focus/focus_icon.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://dbhe8c2anfr2a" path="res://items/all/02_new_dawn/hourglass/hourglass_icon.png" id="18"]
+[ext_resource type="Script" uid="uid://crquvj6va858j" path="res://ui/menus/debug/debug_menu.gd" id="19"]
+[ext_resource type="Texture2D" uid="uid://bq51rwlckrfh1" path="res://ui/menus/global/cross_icon..png" id="20"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/inventory_container.tscn" id="21"]
+[ext_resource type="Texture2D" uid="uid://bolwvwtj3w867" path="res://ui/menus/global/plus_icon..png" id="22"]
+[ext_resource type="Texture2D" uid="uid://cihrvyej5f8f3" path="res://ui/menus/pages/menu_profil/profil_delete_icon.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://xnjuwiyatnas" path="res://ui/icons/misc/elite_icon.png" id="24"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_26_outline.tres" id="25"]
+[ext_resource type="Theme" uid="uid://cc5bllhkg7ysn" path="res://resources/themes/panel_button_theme.tres" id="26"]
+[ext_resource type="Texture2D" uid="uid://cp7h7xaigbu4m" path="res://ui/menus/global/reset_icon.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://buviixebrlll8" path="res://items/global/locked_icon.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://dx3kufy4c13k0" path="res://ui/icons/misc/dlc_abyssal_terrors_icon.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://buoxm6xqgo8p1" path="res://ui/icons/misc/challenge_icon.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://cnhagbptwl08j" path="res://items/characters/king/king_icon.png" id="31"]
+[ext_resource type="Theme" uid="uid://v6mk2yf5i8sf" path="res://resources/themes/inventory_element_small_theme.tres" id="32"]
+[ext_resource type="Texture2D" uid="uid://d24yec6i4mxkf" path="res://ui/menus/global/triangle_right_icon.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://cg4t0liwvwra8" path="res://items/all/00_base_game/coupon/coupon_icon.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://c3b87i78riawu" path="res://ui/menus/global/triangle_up_icon.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://cvx7cocr6c1y4" path="res://ui/icons/misc/entity_icon.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://qnqprvne3k1c" path="res://items/all/00_base_game/charcoal/charcoal_icon.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://ceekipwmcu1gc" path="res://ui/menus/run/difficulty_selection/difficulty_icons/4.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://bdhh4s3s04e4l" path="res://items/stats/attack_speed.png" id="39"]
+[ext_resource type="PackedScene" path="res://ui/menus/global/popup_manager.tscn" id="40"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/item_popup.tscn" id="41"]
+
+[sub_resource type="StyleBoxFlat" id="1"]
+bg_color = Color(0.215686, 0.215686, 0.215686, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.215686, 0.215686, 0.215686, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="2"]
+bg_color = Color(0.113725, 0.113725, 0.113725, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.113725, 0.113725, 0.113725, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="3"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="Animation" id="Animation_g6njq"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_vqd77"]
+resource_name = "idle"
+length = 1.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.6, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.902, 1.258), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_v1way"]
+_data = {
+&"RESET": SubResource("Animation_g6njq"),
+&"idle": SubResource("Animation_vqd77")
+}
+
+[node name="debug_menu" type="PanelContainer" unique_id=1202393264]
+process_mode = 3
+modulate = Color(1, 1, 1, 0.823529)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1395.0
+theme = ExtResource("1")
+theme_override_styles/panel = SubResource("1")
+script = ExtResource("19")
+enemies_directories = Array[String](["res://entities/units/enemies", "res://dlcs/dlc_1/enemies"])
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2078223703]
+layout_mode = 2
+theme_override_constants/separation = 23
+script = ExtResource("3")
+buttons_tab_np = Array[NodePath]([NodePath("HBoxContainer/tab_but_player"), NodePath("HBoxContainer/tab_but_entities"), NodePath("HBoxContainer/tab_but_waves")])
+tab_container_np = NodePath("TabContainer")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=602876713]
+layout_mode = 2
+
+[node name="tab_but_player" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=1196380415]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2")
+text = "Player"
+
+[node name="tab_but_entities" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=287487833]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2")
+text = "Enemies"
+
+[node name="tab_but_waves" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=436357106]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2")
+text = "Waves"
+
+[node name="TabContainer" type="TabContainer" parent="VBoxContainer" unique_id=1533043003]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("2")
+current_tab = 0
+tabs_visible = false
+
+[node name="Players_cont" type="ScrollContainer" parent="VBoxContainer/TabContainer" unique_id=1067766086]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+metadata/_tab_index = 0
+
+[node name="Players_cont" type="VBoxContainer" parent="VBoxContainer/TabContainer/Players_cont" unique_id=1139108720]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="givemeitems_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=1742517887]
+modulate = Color(0.278431, 1, 0.427451, 1)
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2")
+text = " Give/Remove items"
+icon = ExtResource("10")
+expand_icon = true
+
+[node name="givemeweapons_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=1316300673]
+modulate = Color(0.278431, 1, 0.427451, 1)
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2")
+text = " Give/Remove weapons"
+icon = ExtResource("9")
+expand_icon = true
+
+[node name="givemeupgrades_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=684416369]
+modulate = Color(0.278431, 1, 0.427451, 1)
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2")
+text = " Give/Remove upgrades"
+icon = ExtResource("35")
+expand_icon = true
+
+[node name="givemestats_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=1191641474]
+modulate = Color(0.278431, 1, 0.427451, 1)
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2")
+text = " Give/Remove stats"
+icon = ExtResource("39")
+expand_icon = true
+
+[node name="gold_cont" type="HBoxContainer" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=1466729348]
+layout_mode = 2
+
+[node name="gold_spinbox" type="SpinBox" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/gold_cont" unique_id=1105193172]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+max_value = 1000.0
+allow_greater = true
+suffix = "materials"
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/gold_cont" unique_id=1160874510]
+modulate = Color(0, 1, 0, 1)
+custom_minimum_size = Vector2(54, 0)
+layout_mode = 2
+texture = ExtResource("13")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="randomize_equipment" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=57895083]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2")
+text = " Randomize Equipment"
+icon = ExtResource("16")
+expand_icon = true
+
+[node name="invulnerable_but" type="CheckButton" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=2094610818]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("2")
+text = "Invulnerable"
+icon = ExtResource("5")
+expand_icon = true
+
+[node name="invisible_but" type="CheckButton" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=2035959188]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("2")
+text = "Invisible"
+icon = ExtResource("7")
+expand_icon = true
+
+[node name="oneshotenemies_but" type="CheckButton" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=232945297]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("2")
+text = "OneShot Enemies"
+icon = ExtResource("6")
+expand_icon = true
+
+[node name="slowmotion_but" type="CheckButton" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=645851471]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("2")
+text = "Slow Motion"
+icon = ExtResource("39")
+expand_icon = true
+
+[node name="removestartingweapons_but" type="CheckButton" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=628198485]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("2")
+text = "Remove Starting Weapons"
+icon = ExtResource("15")
+expand_icon = true
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=1905958434]
+layout_mode = 2
+theme_override_constants/separation = 13
+
+[node name="Progression_label" type="Label" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=1548299173]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2")
+text = "PROGRESSION :"
+horizontal_alignment = 1
+
+[node name="All" type="HBoxContainer" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=2003013261]
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+
+[node name="unlockAll_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/All" unique_id=577926963]
+unique_name_in_owner = true
+modulate = Color(0.556863, 1, 0.627451, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("32")
+theme_override_fonts/font = ExtResource("2")
+text = "Unlock all"
+expand_icon = true
+
+[node name="lockAll_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/All" unique_id=2122282355]
+unique_name_in_owner = true
+modulate = Color(1, 0.482353, 0.482353, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("32")
+theme_override_fonts/font = ExtResource("2")
+text = "Lock all"
+icon = ExtResource("28")
+expand_icon = true
+
+[node name="Characters_cont" type="HBoxContainer" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=363077510]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Characters_cont" unique_id=1674097336]
+custom_minimum_size = Vector2(35, 0)
+layout_mode = 2
+texture = ExtResource("31")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Characters_cont" unique_id=1514491911]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2")
+text = " Characters"
+
+[node name="unlockAllCharacters_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Characters_cont" unique_id=303405323]
+unique_name_in_owner = true
+modulate = Color(0.556863, 1, 0.627451, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("32")
+theme_override_fonts/font = ExtResource("2")
+text = "Unlock all"
+expand_icon = true
+
+[node name="lockAllCharacters_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Characters_cont" unique_id=1944522780]
+unique_name_in_owner = true
+modulate = Color(1, 0.482353, 0.482353, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("32")
+theme_override_fonts/font = ExtResource("2")
+text = "Lock all"
+icon = ExtResource("28")
+expand_icon = true
+
+[node name="Difficulties_cont" type="HBoxContainer" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=1998029798]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Difficulties_cont" unique_id=1039012874]
+custom_minimum_size = Vector2(35, 0)
+layout_mode = 2
+texture = ExtResource("24")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Difficulties_cont" unique_id=243710996]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2")
+text = " Difficulties"
+
+[node name="unlockAllDifficulties_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Difficulties_cont" unique_id=542006683]
+unique_name_in_owner = true
+modulate = Color(0.556863, 1, 0.627451, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("32")
+theme_override_fonts/font = ExtResource("2")
+text = "Unlock all"
+expand_icon = true
+
+[node name="lockAllDifficulties_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Difficulties_cont" unique_id=1135165969]
+unique_name_in_owner = true
+modulate = Color(1, 0.482353, 0.482353, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("32")
+theme_override_fonts/font = ExtResource("2")
+text = "Lock all"
+icon = ExtResource("28")
+expand_icon = true
+
+[node name="Challenges_cont" type="HBoxContainer" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=313169893]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Challenges_cont" unique_id=1492550401]
+custom_minimum_size = Vector2(35, 0)
+layout_mode = 2
+texture = ExtResource("30")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Challenges_cont" unique_id=2118416699]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2")
+text = " Challenges"
+
+[node name="unlockAllChallenges_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Challenges_cont" unique_id=2132174331]
+unique_name_in_owner = true
+modulate = Color(0.556863, 1, 0.627451, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("32")
+theme_override_fonts/font = ExtResource("2")
+text = "Unlock all"
+expand_icon = true
+
+[node name="lockAllChallenges_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Challenges_cont" unique_id=1244501324]
+unique_name_in_owner = true
+modulate = Color(1, 0.482353, 0.482353, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("32")
+theme_override_fonts/font = ExtResource("2")
+text = "Lock all"
+icon = ExtResource("28")
+expand_icon = true
+
+[node name="Items_cont" type="HBoxContainer" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=1575083925]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Items_cont" unique_id=1117336721]
+custom_minimum_size = Vector2(35, 0)
+layout_mode = 2
+texture = ExtResource("10")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Items_cont" unique_id=1872155273]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2")
+text = " Items"
+
+[node name="unlockAllItems_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Items_cont" unique_id=1229444800]
+unique_name_in_owner = true
+modulate = Color(0.556863, 1, 0.627451, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("32")
+theme_override_fonts/font = ExtResource("2")
+text = "Unlock all"
+expand_icon = true
+
+[node name="lockAllItems_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Items_cont" unique_id=1152599856]
+unique_name_in_owner = true
+modulate = Color(1, 0.482353, 0.482353, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("32")
+theme_override_fonts/font = ExtResource("2")
+text = "Lock all"
+icon = ExtResource("28")
+expand_icon = true
+
+[node name="Weapons_cont" type="HBoxContainer" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=89546018]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Weapons_cont" unique_id=1668978847]
+custom_minimum_size = Vector2(35, 0)
+layout_mode = 2
+texture = ExtResource("9")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Weapons_cont" unique_id=667254547]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2")
+text = " Weapons"
+
+[node name="unlockAllWeapons_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Weapons_cont" unique_id=1568949070]
+unique_name_in_owner = true
+modulate = Color(0.556863, 1, 0.627451, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("32")
+theme_override_fonts/font = ExtResource("2")
+text = "Unlock all"
+expand_icon = true
+
+[node name="lockAllWeapons_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Weapons_cont" unique_id=1504938811]
+unique_name_in_owner = true
+modulate = Color(1, 0.482353, 0.482353, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("32")
+theme_override_fonts/font = ExtResource("2")
+text = "Lock all"
+icon = ExtResource("28")
+expand_icon = true
+
+[node name="Enemies_cont" type="HBoxContainer" parent="VBoxContainer/TabContainer/Players_cont/Players_cont" unique_id=1704963600]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Enemies_cont" unique_id=1311358802]
+custom_minimum_size = Vector2(35, 0)
+layout_mode = 2
+texture = ExtResource("12")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Enemies_cont" unique_id=304621942]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2")
+text = " Enemies"
+
+[node name="unlockAllEnemies_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Enemies_cont" unique_id=2136222139]
+unique_name_in_owner = true
+modulate = Color(0.556863, 1, 0.627451, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("32")
+theme_override_fonts/font = ExtResource("2")
+text = "Unlock all"
+expand_icon = true
+
+[node name="lockAllEnemies_but" type="Button" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/Enemies_cont" unique_id=102601761]
+unique_name_in_owner = true
+modulate = Color(1, 0.482353, 0.482353, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("32")
+theme_override_fonts/font = ExtResource("2")
+text = "Lock all"
+icon = ExtResource("28")
+expand_icon = true
+
+[node name="Entities_cont" type="ScrollContainer" parent="VBoxContainer/TabContainer" unique_id=1964419038]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+metadata/_tab_index = 1
+
+[node name="Entities_cont" type="VBoxContainer" parent="VBoxContainer/TabContainer/Entities_cont" unique_id=819175127]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="spawnEntities_but" type="Button" parent="VBoxContainer/TabContainer/Entities_cont/Entities_cont" unique_id=112301980]
+unique_name_in_owner = true
+modulate = Color(0.278431, 1, 0.427451, 1)
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2")
+text = " Spawn Entities"
+icon = ExtResource("36")
+expand_icon = true
+
+[node name="killall_but" type="Button" parent="VBoxContainer/TabContainer/Entities_cont/Entities_cont" unique_id=406500680]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2")
+text = " Kill All"
+icon = ExtResource("8")
+expand_icon = true
+
+[node name="NoSpawningEnemies_but" type="CheckButton" parent="VBoxContainer/TabContainer/Entities_cont/Entities_cont" unique_id=1748626680]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("2")
+text = "No spawning enemies"
+icon = ExtResource("4")
+expand_icon = true
+
+[node name="NoSpawningEntities_but" type="CheckButton" parent="VBoxContainer/TabContainer/Entities_cont/Entities_cont" unique_id=813006816]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("2")
+text = "No spawning entities"
+icon = ExtResource("37")
+expand_icon = true
+
+[node name="OnlycursedMob_but" type="CheckButton" parent="VBoxContainer/TabContainer/Entities_cont/Entities_cont" unique_id=1201221912]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("2")
+text = " Spawn only cursed mobs"
+icon = ExtResource("29")
+expand_icon = true
+
+[node name="Waves_cont" type="ScrollContainer" parent="VBoxContainer/TabContainer" unique_id=134112344]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+metadata/_tab_index = 2
+
+[node name="Waves_cont" type="VBoxContainer" parent="VBoxContainer/TabContainer/Waves_cont" unique_id=1043018954]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 9
+
+[node name="GoToWave" type="HBoxContainer" parent="VBoxContainer/TabContainer/Waves_cont/Waves_cont" unique_id=1458111774]
+layout_mode = 2
+
+[node name="GotoWave_but" type="Button" parent="VBoxContainer/TabContainer/Waves_cont/Waves_cont/GoToWave" unique_id=1663664074]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2")
+text = "Go to"
+icon = ExtResource("11")
+icon_alignment = 2
+expand_icon = true
+
+[node name="GotoWave_spinbox" type="SpinBox" parent="VBoxContainer/TabContainer/Waves_cont/Waves_cont/GoToWave" unique_id=1855554058]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+allow_greater = true
+prefix = "wave"
+
+[node name="CustomWaveDuration" type="HBoxContainer" parent="VBoxContainer/TabContainer/Waves_cont/Waves_cont" unique_id=11289131]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Waves_cont/Waves_cont/CustomWaveDuration" unique_id=1099750429]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2")
+text = "Custom wave duration"
+
+[node name="CustomWaveDuration_SpinBox" type="SpinBox" parent="VBoxContainer/TabContainer/Waves_cont/Waves_cont/CustomWaveDuration" unique_id=1897806861]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = -1.0
+max_value = 999999.0
+suffix = "sec"
+
+[node name="StartingAtWave" type="HBoxContainer" parent="VBoxContainer/TabContainer/Waves_cont/Waves_cont" unique_id=1275866433]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Waves_cont/Waves_cont/StartingAtWave" unique_id=518274003]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2")
+text = "Starting run at"
+
+[node name="StartingAtWave_SpinBox" type="SpinBox" parent="VBoxContainer/TabContainer/Waves_cont/Waves_cont/StartingAtWave" unique_id=1649071367]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+allow_greater = true
+prefix = "wave"
+
+[node name="instantwave_but" type="CheckButton" parent="VBoxContainer/TabContainer/Waves_cont/Waves_cont" unique_id=337544539]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("2")
+text = " Instant Waves"
+icon = ExtResource("17")
+expand_icon = true
+
+[node name="AlwaysDropCrates_but" type="CheckButton" parent="VBoxContainer/TabContainer/Waves_cont/Waves_cont" unique_id=723551236]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("2")
+text = "Trees Always Drop Crates"
+icon = ExtResource("14")
+expand_icon = true
+
+[node name="HideTimer_but" type="CheckButton" parent="VBoxContainer/TabContainer/Waves_cont/Waves_cont" unique_id=1835038195]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("2")
+text = " Hide Timer"
+icon = ExtResource("18")
+expand_icon = true
+
+[node name="HideHUD_but" type="CheckButton" parent="VBoxContainer/TabContainer/Waves_cont/Waves_cont" unique_id=1243429123]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("2")
+text = " Hide HUD"
+icon = ExtResource("34")
+expand_icon = true
+
+[node name="HideFloatingText_but" type="CheckButton" parent="VBoxContainer/TabContainer/Waves_cont/Waves_cont" unique_id=882750777]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("2")
+text = " Hide Floating Text"
+icon = ExtResource("38")
+expand_icon = true
+
+[node name="reload_wave_but" type="Button" parent="VBoxContainer" unique_id=828985833]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Reload wave"
+icon = ExtResource("27")
+expand_icon = true
+
+[node name="container_others" type="Control" parent="." unique_id=1472528968]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="hide_button" type="Button" parent="container_others" unique_id=488192540]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 90.0
+offset_right = 154.0
+offset_bottom = 65.0
+pivot_offset = Vector2(150, 136)
+icon = ExtResource("33")
+expand_icon = true
+
+[node name="cross_button" type="Button" parent="container_others" unique_id=66435986]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 13.0
+offset_right = 77.0
+offset_bottom = 65.0
+pivot_offset = Vector2(150, 136)
+icon = ExtResource("20")
+
+[node name="inventory_container" type="TabContainer" parent="container_others" unique_id=843762333]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 539.0
+offset_top = 92.0
+offset_right = 1871.0
+offset_bottom = 1013.0
+theme_override_styles/panel = SubResource("3")
+current_tab = 0
+tabs_visible = false
+
+[node name="Inventory_items" parent="container_others/inventory_container" unique_id=391135486 instance=ExtResource("21")]
+unique_name_in_owner = true
+layout_mode = 2
+authorize_sorting = true
+reserve_column_count = 12
+metadata/_tab_index = 0
+
+[node name="HBoxContainer" parent="container_others/inventory_container/Inventory_items" index="0"]
+layout_mode = 2
+
+[node name="Label" parent="container_others/inventory_container/Inventory_items/HBoxContainer" index="0"]
+layout_mode = 2
+text = "items"
+
+[node name="HSeparator" parent="container_others/inventory_container/Inventory_items/HBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="Sort_Inventory_button" parent="container_others/inventory_container/Inventory_items/HBoxContainer" index="2"]
+layout_mode = 2
+selected = -1
+sort_by_when_got_it = false
+
+[node name="button_reverse_order" parent="container_others/inventory_container/Inventory_items/HBoxContainer" index="3"]
+layout_mode = 2
+
+[node name="ScrollSizeContainer" parent="container_others/inventory_container/Inventory_items" index="1"]
+layout_mode = 2
+
+[node name="ScrollContainer" parent="container_others/inventory_container/Inventory_items/ScrollSizeContainer" index="0"]
+layout_mode = 0
+anchor_bottom = 1.0
+
+[node name="Elements" parent="container_others/inventory_container/Inventory_items/ScrollSizeContainer/ScrollContainer" index="0"]
+layout_mode = 2
+
+[node name="inventory_tool_container" type="HBoxContainer" parent="container_others/inventory_container/Inventory_items" unique_id=1473935614]
+layout_mode = 2
+
+[node name="add_items_but" type="Button" parent="container_others/inventory_container/Inventory_items/inventory_tool_container" unique_id=1686969683]
+modulate = Color(0.560784, 1, 0.545098, 1)
+custom_minimum_size = Vector2(65, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("26")
+toggle_mode = true
+icon = ExtResource("22")
+icon_alignment = 1
+expand_icon = true
+
+[node name="remove_items_but" type="Button" parent="container_others/inventory_container/Inventory_items/inventory_tool_container" unique_id=520375281]
+modulate = Color(1, 0.545098, 0.545098, 1)
+custom_minimum_size = Vector2(65, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("26")
+toggle_mode = true
+icon = ExtResource("23")
+icon_alignment = 1
+expand_icon = true
+
+[node name="cursed_items_checkbut" type="CheckButton" parent="container_others/inventory_container/Inventory_items/inventory_tool_container" unique_id=1390965597]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.881875, 0.671875, 1, 1)
+theme_override_fonts/font = ExtResource("25")
+text = "cursed items"
+icon_alignment = 1
+expand_icon = true
+
+[node name="forced_items_checkbut2" type="CheckButton" parent="container_others/inventory_container/Inventory_items/inventory_tool_container" unique_id=1107937788]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.881875, 0.671875, 1, 1)
+theme_override_fonts/font = ExtResource("25")
+text = "forced shop  item"
+icon_alignment = 1
+expand_icon = true
+
+[node name="Inventory_weapons" parent="container_others/inventory_container" unique_id=126978832 instance=ExtResource("21")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+authorize_sorting = true
+reserve_column_count = 12
+metadata/_tab_index = 1
+
+[node name="HBoxContainer" parent="container_others/inventory_container/Inventory_weapons" index="0"]
+layout_mode = 2
+
+[node name="Label" parent="container_others/inventory_container/Inventory_weapons/HBoxContainer" index="0"]
+layout_mode = 2
+text = "Weapons"
+
+[node name="HSeparator" parent="container_others/inventory_container/Inventory_weapons/HBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="Sort_Inventory_button" parent="container_others/inventory_container/Inventory_weapons/HBoxContainer" index="2"]
+layout_mode = 2
+selected = -1
+sort_by_category = true
+sort_by_when_got_it = false
+sort_by_weapon_damage = true
+sort_by_weapon_reload_time = true
+sort_by_weapon_range = true
+
+[node name="button_reverse_order" parent="container_others/inventory_container/Inventory_weapons/HBoxContainer" index="3"]
+layout_mode = 2
+
+[node name="ScrollSizeContainer" parent="container_others/inventory_container/Inventory_weapons" index="1"]
+layout_mode = 2
+
+[node name="ScrollContainer" parent="container_others/inventory_container/Inventory_weapons/ScrollSizeContainer" index="0"]
+layout_mode = 0
+anchor_bottom = 1.0
+
+[node name="Elements" parent="container_others/inventory_container/Inventory_weapons/ScrollSizeContainer/ScrollContainer" index="0"]
+layout_mode = 2
+
+[node name="inventory_tool_container" type="HBoxContainer" parent="container_others/inventory_container/Inventory_weapons" unique_id=479524571]
+layout_mode = 2
+
+[node name="add_weapons_but" type="Button" parent="container_others/inventory_container/Inventory_weapons/inventory_tool_container" unique_id=1486018110]
+modulate = Color(0.560784, 1, 0.545098, 1)
+custom_minimum_size = Vector2(65, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("26")
+toggle_mode = true
+icon = ExtResource("22")
+icon_alignment = 1
+expand_icon = true
+
+[node name="remove_weapons_but" type="Button" parent="container_others/inventory_container/Inventory_weapons/inventory_tool_container" unique_id=1826363637]
+modulate = Color(1, 0.545098, 0.545098, 1)
+custom_minimum_size = Vector2(65, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("26")
+toggle_mode = true
+icon = ExtResource("23")
+icon_alignment = 1
+expand_icon = true
+
+[node name="cursed_weapons_checkbut" type="CheckButton" parent="container_others/inventory_container/Inventory_weapons/inventory_tool_container" unique_id=678807123]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.881875, 0.671875, 1, 1)
+theme_override_fonts/font = ExtResource("25")
+text = "cursed items"
+icon_alignment = 1
+expand_icon = true
+
+[node name="Inventory_enemies" parent="container_others/inventory_container" unique_id=1910953986 instance=ExtResource("21")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+authorize_sorting = true
+reserve_column_count = 12
+metadata/_tab_index = 2
+
+[node name="HBoxContainer" parent="container_others/inventory_container/Inventory_enemies" index="0"]
+layout_mode = 2
+
+[node name="Label" parent="container_others/inventory_container/Inventory_enemies/HBoxContainer" index="0"]
+layout_mode = 2
+text = "Enemies"
+
+[node name="HSeparator" parent="container_others/inventory_container/Inventory_enemies/HBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="Sort_Inventory_button" parent="container_others/inventory_container/Inventory_enemies/HBoxContainer" index="2"]
+layout_mode = 2
+selected = -1
+sort_by_category = true
+sort_by_when_got_it = false
+sort_by_weapon_damage = true
+sort_by_weapon_reload_time = true
+sort_by_weapon_range = true
+
+[node name="button_reverse_order" parent="container_others/inventory_container/Inventory_enemies/HBoxContainer" index="3"]
+layout_mode = 2
+
+[node name="ScrollSizeContainer" parent="container_others/inventory_container/Inventory_enemies" index="1"]
+layout_mode = 2
+
+[node name="ScrollContainer" parent="container_others/inventory_container/Inventory_enemies/ScrollSizeContainer" index="0"]
+layout_mode = 0
+anchor_bottom = 1.0
+
+[node name="Elements" parent="container_others/inventory_container/Inventory_enemies/ScrollSizeContainer/ScrollContainer" index="0"]
+layout_mode = 2
+
+[node name="inventory_tool_container" type="HBoxContainer" parent="container_others/inventory_container/Inventory_enemies" unique_id=205114039]
+layout_mode = 2
+alignment = 2
+
+[node name="cursed_enemies_checkbut" type="CheckButton" parent="container_others/inventory_container/Inventory_enemies/inventory_tool_container" unique_id=870232138]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.881875, 0.671875, 1, 1)
+theme_override_fonts/font = ExtResource("25")
+text = "cursed enemies"
+icon_alignment = 1
+expand_icon = true
+
+[node name="Inventory_upgrades" parent="container_others/inventory_container" unique_id=793008457 instance=ExtResource("21")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+authorize_sorting = true
+reserve_column_count = 12
+metadata/_tab_index = 3
+
+[node name="HBoxContainer" parent="container_others/inventory_container/Inventory_upgrades" index="0"]
+layout_mode = 2
+
+[node name="Label" parent="container_others/inventory_container/Inventory_upgrades/HBoxContainer" index="0"]
+layout_mode = 2
+text = "Upgrades"
+
+[node name="HSeparator" parent="container_others/inventory_container/Inventory_upgrades/HBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="Sort_Inventory_button" parent="container_others/inventory_container/Inventory_upgrades/HBoxContainer" index="2"]
+layout_mode = 2
+selected = -1
+by_default = 0
+sort_by_when_got_it = false
+
+[node name="button_reverse_order" parent="container_others/inventory_container/Inventory_upgrades/HBoxContainer" index="3"]
+layout_mode = 2
+
+[node name="ScrollSizeContainer" parent="container_others/inventory_container/Inventory_upgrades" index="1"]
+layout_mode = 2
+
+[node name="ScrollContainer" parent="container_others/inventory_container/Inventory_upgrades/ScrollSizeContainer" index="0"]
+layout_mode = 0
+anchor_bottom = 1.0
+
+[node name="Elements" parent="container_others/inventory_container/Inventory_upgrades/ScrollSizeContainer/ScrollContainer" index="0"]
+layout_mode = 2
+
+[node name="inventory_tool_container" type="HBoxContainer" parent="container_others/inventory_container/Inventory_upgrades" unique_id=1554971726]
+layout_mode = 2
+
+[node name="add_items_but" type="Button" parent="container_others/inventory_container/Inventory_upgrades/inventory_tool_container" unique_id=1681378246]
+modulate = Color(0.560784, 1, 0.545098, 1)
+custom_minimum_size = Vector2(65, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("26")
+toggle_mode = true
+icon = ExtResource("22")
+icon_alignment = 1
+expand_icon = true
+
+[node name="remove_items_but" type="Button" parent="container_others/inventory_container/Inventory_upgrades/inventory_tool_container" unique_id=1868578110]
+modulate = Color(1, 0.545098, 0.545098, 1)
+custom_minimum_size = Vector2(65, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("26")
+toggle_mode = true
+icon = ExtResource("23")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Stats_cont" type="VBoxContainer" parent="container_others/inventory_container" unique_id=1980672885]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+metadata/_tab_index = 4
+
+[node name="Label" type="Label" parent="container_others/inventory_container/Stats_cont" unique_id=1679043867]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("25")
+text = "Stats"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="container_others/inventory_container/Stats_cont" unique_id=2133612031]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="stats_list" type="VBoxContainer" parent="container_others/inventory_container/Stats_cont/ScrollContainer" unique_id=1299312095]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PopupManager" parent="container_others" unique_id=554382002 instance=ExtResource("40")]
+unique_name_in_owner = true
+
+[node name="ItemPopup" parent="container_others" unique_id=45188386 instance=ExtResource("41")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+
+[node name="ItemPanelUI" parent="container_others/ItemPopup" index="0"]
+layout_mode = 2
+
+[node name="MarginContainer" parent="container_others/ItemPopup/ItemPanelUI" index="0"]
+layout_mode = 2
+
+[node name="VBoxContainer" parent="container_others/ItemPopup/ItemPanelUI/MarginContainer" index="0"]
+layout_mode = 2
+
+[node name="ItemDescription" parent="container_others/ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer" index="0"]
+layout_mode = 2
+allow_scroll_when_crowded = false
+
+[node name="EmptySpace" parent="container_others/ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="CombineButton" parent="container_others/ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer" index="2"]
+layout_mode = 2
+
+[node name="UpgradeButton" parent="container_others/ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer" index="3"]
+layout_mode = 2
+
+[node name="MecaUpgradeValueDisplay" parent="container_others/ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer/UpgradeButton" index="0"]
+layout_mode = 0
+
+[node name="DiscardButton" parent="container_others/ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer" index="4"]
+layout_mode = 2
+
+[node name="RecycleProgress" parent="container_others/ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer/DiscardButton" index="0"]
+layout_mode = 0
+
+[node name="RecycleValueDisplay" parent="container_others/ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer/DiscardButton" index="1"]
+layout_mode = 0
+
+[node name="EffectChoiceContainer" parent="container_others/ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer" index="5"]
+layout_mode = 2
+
+[node name="EffectButton0" parent="container_others/ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer" index="0"]
+layout_mode = 2
+
+[node name="EffectButton1" parent="container_others/ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer" index="1"]
+layout_mode = 2
+
+[node name="CancelButton" parent="container_others/ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer" index="6"]
+layout_mode = 2
+
+[node name="Checkmark" parent="container_others/ItemPopup/ItemPanelUI" index="1"]
+layout_mode = 2
+
+[node name="random_icon_container" parent="container_others/ItemPopup/ItemPanelUI" index="2"]
+layout_mode = 2
+
+[node name="random_icon" parent="container_others/ItemPopup/ItemPanelUI/random_icon_container" index="0"]
+layout_mode = 0
+
+[node name="AnimationPlayer" parent="container_others/ItemPopup/ItemPanelUI/random_icon_container/random_icon" index="0"]
+libraries/ = SubResource("AnimationLibrary_v1way")
+autoplay = &"idle"
+
+[node name="frame" parent="container_others/ItemPopup/ItemPanelUI" index="3"]
+layout_mode = 2
+
+[node name="VBoxContainer" parent="container_others/ItemPopup" index="1"]
+layout_mode = 2
+
+[node name="SynergyContainer" parent="container_others/ItemPopup/VBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="TagsContainer" parent="container_others/ItemPopup/VBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="LastWaveInfoContainer" parent="container_others/ItemPopup/VBoxContainer" index="2"]
+layout_mode = 2
+
+[connection signal="pressed" from="VBoxContainer/TabContainer/Players_cont/Players_cont/givemeitems_but" to="." method="_on_giveitems_but_pressed"]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Players_cont/Players_cont/givemeweapons_but" to="." method="_on_giveweapons_but_pressed"]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Players_cont/Players_cont/givemeupgrades_but" to="." method="_on_givemeupgrades_but_pressed"]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Players_cont/Players_cont/givemestats_but" to="." method="_on_givemestats_but_pressed"]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Players_cont/Players_cont/randomize_equipment" to="." method="_on_randomize_equipment_pressed"]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Waves_cont/Waves_cont/GoToWave/GotoWave_but" to="." method="_on_goToWaveBut_pressed"]
+[connection signal="pressed" from="container_others/hide_button" to="." method="_on_hide_button_pressed"]
+[connection signal="pressed" from="container_others/cross_button" to="." method="_on_cross_button_pressed"]
+[connection signal="pressed" from="container_others/inventory_container/Inventory_items/inventory_tool_container/add_items_but" to="." method="_on_add_items_but_pressed"]
+[connection signal="pressed" from="container_others/inventory_container/Inventory_items/inventory_tool_container/remove_items_but" to="." method="_on_remove_items_but_pressed"]
+[connection signal="toggled" from="container_others/inventory_container/Inventory_items/inventory_tool_container/cursed_items_checkbut" to="." method="_on_cursed_items_checkbut_toggled"]
+[connection signal="toggled" from="container_others/inventory_container/Inventory_items/inventory_tool_container/forced_items_checkbut2" to="." method="_on_item_next_shop_checkbut_toggled"]
+[connection signal="pressed" from="container_others/inventory_container/Inventory_weapons/inventory_tool_container/add_weapons_but" to="." method="_on_add_weapons_but_pressed"]
+[connection signal="pressed" from="container_others/inventory_container/Inventory_weapons/inventory_tool_container/remove_weapons_but" to="." method="_on_remove_weapons_but_pressed"]
+[connection signal="toggled" from="container_others/inventory_container/Inventory_weapons/inventory_tool_container/cursed_weapons_checkbut" to="." method="_on_cursed_weapons_checkbut_toggled"]
+[connection signal="toggled" from="container_others/inventory_container/Inventory_enemies/inventory_tool_container/cursed_enemies_checkbut" to="." method="_on_cursed_enemies_checkbut_toggled"]
+[connection signal="pressed" from="container_others/inventory_container/Inventory_upgrades/inventory_tool_container/add_items_but" to="." method="_on_add_items_but_pressed"]
+[connection signal="pressed" from="container_others/inventory_container/Inventory_upgrades/inventory_tool_container/remove_items_but" to="." method="_on_remove_items_but_pressed"]
+
+[editable path="container_others/inventory_container/Inventory_items"]
+[editable path="container_others/inventory_container/Inventory_weapons"]
+[editable path="container_others/inventory_container/Inventory_enemies"]
+[editable path="container_others/inventory_container/Inventory_upgrades"]
+[editable path="container_others/ItemPopup"]
+[editable path="container_others/ItemPopup/ItemPanelUI"]

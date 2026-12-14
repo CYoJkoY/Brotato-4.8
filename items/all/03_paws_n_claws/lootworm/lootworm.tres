@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bipnjv3hrnkcd"]
+
+[ext_resource type="Resource" uid="uid://d1doh3ccxpyvu" path="res://items/all/03_paws_n_claws/lootworm/lootworm_effect_0.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://c27x3nspv4xvc" path="res://items/all/03_paws_n_claws/lootworm/egg_lootworm_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+max_nb = 1
+tags = Array[String](["economy", "pickup", "pet"])
+my_id = "item_lootworm"
+icon = ExtResource("2")
+name = "ITEM_LOOTWORM"
+value = 30
+effects = Array[Resource]([ExtResource("1")])
+tracking_text = "MATERIALS_GAINED"

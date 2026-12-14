@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://duoo7pphs13of"]
+
+[ext_resource type="Texture2D" uid="uid://chyf0rhangcsj" path="res://weapons/melee/claw/claw_icon.png" id="1"]
+[ext_resource type="PackedScene" uid="uid://cib77qtf76bxg" path="res://weapons/melee/claw/claw.tscn" id="2"]
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="3"]
+[ext_resource type="Resource" path="res://weapons/melee/claw/4/claw_4_stats.tres" id="4"]
+[ext_resource type="Resource" uid="uid://b1vac4dj6j7vi" path="res://items/sets/precise/precise_set_data.tres" id="5"]
+[ext_resource type="Resource" uid="uid://dk1xgyeflyy58" path="res://items/sets/unarmed/unarmed_set_data.tres" id="6"]
+
+[resource]
+script = ExtResource("3")
+weapon_id = "weapon_claw"
+sets = Array[Resource]([ExtResource("6"), ExtResource("5")])
+scene = ExtResource("2")
+stats = ExtResource("4")
+my_id = "weapon_claw_4"
+icon = ExtResource("1")
+name = "WEAPON_CLAW"
+tier = 3
+value = 110

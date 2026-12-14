@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemAppearanceData" format=3 uid="uid://y0gssf8k67u8"]
+
+[ext_resource type="Texture2D" uid="uid://cjnfetkex48hp" path="res://items/all/00_base_game/spicy_sauce/spicy_sauce.png" id="1"]
+[ext_resource type="Script" uid="uid://uud3k6ym61f1" path="res://items/global/item_appearance_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+sprite = ExtResource("1")
+position = 2
+depth = 500.0

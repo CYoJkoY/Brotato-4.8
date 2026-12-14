@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="TitleScreenBackgroundData" format=3 uid="uid://b8883g2er2i33"]
+
+[ext_resource type="PackedScene" uid="uid://dy2o8oyvuqjfv" path="res://ui/menus/title_screen/title_screen_u32_pawsAndClaws/keyart_u32_logo.tscn" id="1"]
+[ext_resource type="Script" uid="uid://bhumuti31dao" path="res://ui/menus/title_screen/title_screen_background/title_screen_background_data.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://brkptgvyv1vme" path="res://ui/menus/title_screen/title_screen_u32_pawsAndClaws/title_screen_u32_pawsAndClaws.tscn" id="3"]
+
+[resource]
+script = ExtResource("2")
+my_id = "KEYART_U32"
+index_priority = 32
+scene = ExtResource("3")
+logo_scene = ExtResource("1")
+start_date = {
+"day": 1,
+"month": 2,
+"year": 2026
+}
+end_date = {
+"day": 25,
+"month": 2,
+"year": 2026
+}

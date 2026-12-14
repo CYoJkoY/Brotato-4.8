@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://cfhpclg88xufw"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "max_ranged_weapons"
+text_key = "[EMPTY]"
+value = 3
+storage_method = 2
+effect_sign = 1

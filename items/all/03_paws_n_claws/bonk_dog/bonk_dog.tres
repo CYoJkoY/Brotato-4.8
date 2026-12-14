@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c5p6ogvbggqbo"]
+
+[ext_resource type="Resource" uid="uid://du7858qi1n10m" path="res://items/all/03_paws_n_claws/bonk_dog/bonk_dog_effect_0.tres" id="1"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://cwkiwfdgthdt4" path="res://items/all/03_paws_n_claws/bonk_dog/meleedog_bowl_icon.png" id="3"]
+
+[resource]
+script = ExtResource("2")
+tags = Array[String](["stat_melee_damage", "explosive", "pet"])
+my_id = "item_bonk_dog"
+icon = ExtResource("3")
+name = "ITEM_BONK_DOG"
+tier = 1
+value = 40
+effects = Array[Resource]([ExtResource("1")])
+tracking_text = "EXPLOSION_DAMAGE_DEALT"

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c4vxkcyuueb8d"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/defective_steroids/defective_steroids_effect_2.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/defective_steroids/defective_steroids_effect_1.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/defective_steroids/defective_steroids_effect_3.tres" id="4"]
+[ext_resource type="Resource" uid="uid://dhivff0irwj6v" path="res://items/all/00_base_game/defective_steroids/defective_steroids_appearance.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://bnv1sw72waer1" path="res://items/all/00_base_game/defective_steroids/defective_steroids_icon.png" id="6"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("5")])
+tags = Array[String](["stat_max_hp", "stat_melee_damage"])
+my_id = "item_defective_steroids"
+unlocked_by_default = true
+icon = ExtResource("6")
+name = "ITEM_DEFECTIVE_STEROIDS"
+value = 20
+effects = Array[Resource]([ExtResource("4"), ExtResource("3"), ExtResource("2")])

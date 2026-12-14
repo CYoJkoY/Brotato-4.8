@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dejq7s05dplie"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://t8a8ieilk35a" path="res://items/all/04_primal_dread/raptor_eye/raptor_eye_icon.png" id="2"]
+[ext_resource type="Resource" uid="uid://cmtodpncbeidu" path="res://items/all/04_primal_dread/raptor_eye/raptor_eye_effect_0.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/raptor_eye/raptor_eye_effect_1.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/raptor_eye/raptor_eye_appearance.tres" id="5"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("5")])
+tags = Array[String](["stat_crit_chance"])
+my_id = "item_raptor_eye"
+icon = ExtResource("2")
+name = "ITEM_RAPTOR_EYE"
+tier = 3
+value = 100
+effects = Array[Resource]([ExtResource("3"), ExtResource("4")])

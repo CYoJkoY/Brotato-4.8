@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://v16tb8fpywbg"]
+
+[ext_resource type="Texture2D" uid="uid://doybbqhxlglxn" path="res://items/all/02_new_dawn/ghost_outfit/ghost_outfit_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/ghost_outfit/ghost_outfit_data.tres" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_STAT_DESC"
+reward = ExtResource("2")
+stat = "stat_dodge"
+my_id = "chal_ghost_outfit"
+icon = ExtResource("1")
+name = "CHAL_GHOST_OUTFIT"
+value = 70
+unlock_codex_descr_after_get_it = 100

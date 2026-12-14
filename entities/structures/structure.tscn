@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://djcpy773gvrhp"]
+
+[ext_resource type="PackedScene" uid="uid://cjxtqs3dy05hp" path="res://entities/entity.tscn" id="1"]
+[ext_resource type="Script" uid="uid://y3nunhvprwa3" path="res://entities/structures/structure.gd" id="2"]
+[ext_resource type="PackedScene" path="res://particles/curse/curse_particles.tscn" id="3"]
+
+[node name="Structure" unique_id=640256593 instance=ExtResource("1")]
+collision_layer = 2048
+collision_mask = 2176
+script = ExtResource("2")
+curse_particles = ExtResource("3")
+to_be_removed_in_priority = false
+
+[node name="Muzzle" type="Marker2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="1" unique_id=1276350911]

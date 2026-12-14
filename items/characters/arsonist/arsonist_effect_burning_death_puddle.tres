@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="FirePuddleOnBurningDeathEffect" format=3 uid="uid://7nmccofxm2u5"]
+
+[ext_resource type="Script" uid="uid://ck6ckotk4pasf" path="res://effects/items/fire_puddle_on_burning_death_effect.gd" id="1"]
+[ext_resource type="Resource" path="res://items/characters/arsonist/arsonist_explosion_burning_data.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+burning_data = ExtResource("2")
+key = "fire_puddle_on_burning_death"
+text_key = "EFFECT_FIRE_PUDDLE_ON_BURNING_DEATH"
+value = 1

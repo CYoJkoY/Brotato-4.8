@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="BurningEffect" format=3 uid="uid://80bd787jm75f"]
+
+[ext_resource type="Script" uid="uid://b0dww221bbv47" path="res://effects/weapons/burning_effect.gd" id="1"]
+[ext_resource type="Resource" uid="uid://cvc5xgii1fw5b" path="res://items/all/00_base_game/turret_flame/turret_flame_burning_data.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+burning_data = ExtResource("2")
+key = "effect_burning"
+effect_sign = 0

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://cqf4702u4iolx"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://csw1d8v7ym1io" path="res://dlcs/dlc_1/weapons/melee/anchor/anchor_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/melee/anchor/4/anchor_4_stats.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://dj85o3ya6wtyl" path="res://dlcs/dlc_1/weapons/melee/anchor/anchor.tscn" id="4"]
+[ext_resource type="Resource" path="res://items/sets/heavy/heavy_set_data.tres" id="5"]
+[ext_resource type="Resource" path="res://items/sets/naval/naval_set_data.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_anchor"
+sets = Array[Resource]([ExtResource("6"), ExtResource("5")])
+scene = ExtResource("4")
+stats = ExtResource("3")
+my_id = "weapon_anchor_4"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "WEAPON_ANCHOR"
+tier = 3
+value = 175
+required_dlc_stat = "curse"

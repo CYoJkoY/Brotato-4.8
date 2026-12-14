@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b14x14xa5vuoo"]
+
+[ext_resource type="Texture2D" uid="uid://o1fo76hplr0g" path="res://items/all/00_base_game/explosive_shells/explosive_shells_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/explosive_shells/explosive_shells_effect_1.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/explosive_shells/explosive_shells_effect_1b.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/explosive_shells/explosive_shells_effect_2.tres" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+
+[resource]
+script = ExtResource("5")
+tags = Array[String](["explosive"])
+my_id = "item_explosive_shells"
+icon = ExtResource("1")
+name = "ITEM_EXPLOSIVE_SHELLS"
+tier = 3
+value = 100
+effects = Array[Resource]([ExtResource("2"), ExtResource("3"), ExtResource("4")])

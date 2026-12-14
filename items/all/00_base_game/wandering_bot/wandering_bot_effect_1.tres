@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="TurretEffect" format=3 uid="uid://dq23dhu2uwk2s"]
+
+[ext_resource type="Resource" uid="uid://bkkk84oo5ve6b" path="res://entities/structures/turret/wandering_bot/wandering_bot_stats.tres" id="1"]
+[ext_resource type="Script" uid="uid://dyyj04i50r8xv" path="res://effects/items/turret_effect.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://bi02eg8vpit7j" path="res://entities/structures/turret/wandering_bot/wandering_bot.tscn" id="3"]
+
+[resource]
+script = ExtResource("2")
+scene = ExtResource("3")
+stats = ExtResource("1")
+spawn_around_player = 200
+is_pet = true
+key = "wandering_bot"
+text_key = "effect_wandering_bot"
+value = 1

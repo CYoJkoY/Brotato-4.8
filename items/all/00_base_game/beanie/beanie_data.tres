@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://2evxiiap0b1t"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://od4b0c7p2aq1" path="res://items/all/00_base_game/beanie/beanie_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/beanie/beanie_effect_1.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/beanie/beanie_effect_2.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://d06j2tiuyetdo" path="res://items/all/00_base_game/beanie/beanie_icon.png" id="5"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_speed"])
+my_id = "item_beanie"
+unlocked_by_default = true
+icon = ExtResource("5")
+name = "ITEM_BEANIE"
+value = 20
+effects = Array[Resource]([ExtResource("3"), ExtResource("4")])

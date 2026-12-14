@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CarbonBowStatEffect" format=3 uid="uid://b65tti6so0ff0"]
+
+[ext_resource type="Script" uid="uid://boeadkjin7pug" path="res://effects/weapons/carbon_bow_stat_effect.gd" id="1"]
+[ext_resource type="Resource" uid="uid://cen7qc7e5udta" path="res://weapons/melee/torch/2/torch_2_burning_data.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+stat_name = "stat_elemental_damage"
+burning_data = ExtResource("2")
+text_key = "EFFECT_BURNING"
+effect_sign = 0

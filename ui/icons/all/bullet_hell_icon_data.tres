@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="IconData" format=3 uid="uid://cc4brhiwi631m"]
+
+[ext_resource type="Script" uid="uid://dkqdyio8ve73l" path="res://ui/icons/misc/icon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cc4mumi1xiiqu" path="res://projectiles/bullet_hells/bullet_hell_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+my_id = "icon_bullet_hell"
+icon = ExtResource("2")

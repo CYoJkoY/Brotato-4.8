@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://btq2erwqp1uc6"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bevxswylmvbwb" path="res://entities/units/enemies/abyss/basic/hermit/hermit_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 5
+health_increase_each_wave = 5.0
+damage_increase_each_wave = 0.85
+value = 2
+knockback_resistance = 0.5
+base_drop_chance = 0.03
+item_drop_chance = 0.03
+armor = 1
+armor_increase_each_wave = 0.25

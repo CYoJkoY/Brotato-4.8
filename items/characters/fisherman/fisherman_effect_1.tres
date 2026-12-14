@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://dpnskojnhdvyb"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+arg_sign = 0
+arg_value = 2
+
+[resource]
+script = ExtResource("1")
+key = "item_bait"
+text_key = "effect_guaranteed_shop_item"
+value = 1
+custom_key = "guaranteed_shop_items"
+storage_method = 1
+effect_sign = 0
+custom_args = Array[Resource]([SubResource("1")])

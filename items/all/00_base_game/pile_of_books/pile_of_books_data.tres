@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cyaur8stp7pv0"]
+
+[ext_resource type="Texture2D" uid="uid://cuq070t6f2vbi" path="res://items/all/00_base_game/pile_of_books/pile_of_books_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/pile_of_books/appearances/pile_of_books_app_0.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/pile_of_books/effects/pile_of_books_effect_1.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/pile_of_books/effects/pile_of_books_effect_2.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/pile_of_books/effects/pile_of_books_effect_0.tres" id="5"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="6"]
+
+[resource]
+script = ExtResource("6")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_crit_chance", "stat_engineering"])
+my_id = "item_pile_of_books"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_PILE_OF_BOOKS"
+tier = 1
+value = 60
+effects = Array[Resource]([ExtResource("5"), ExtResource("3"), ExtResource("4")])

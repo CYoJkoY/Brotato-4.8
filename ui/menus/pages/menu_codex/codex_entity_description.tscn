@@ -1,0 +1,922 @@
+[gd_scene format=3 uid="uid://cslt3apeito5b"]
+
+[ext_resource type="Script" uid="uid://camk1cu67ff" path="res://ui/menus/shop/entity_description.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b4evva2xyqx0n" path="res://resources/themes/separator/separator_horizontal_white.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://b37wuh8qqjlvy" path="res://resources/themes/panel/outline_panel_simple.png" id="3"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_60_outline.tres" id="4"]
+[ext_resource type="FontFile" uid="uid://c1qjbvueubpuj" path="res://resources/fonts/raw/NotoSansTC-Medium.otf" id="5"]
+[ext_resource type="FontFile" uid="uid://d3amx4vj2ocw7" path="res://resources/fonts/raw/Anybody-Medium.ttf" id="6"]
+[ext_resource type="FontFile" uid="uid://b66hsgpiruadx" path="res://resources/fonts/raw/NotoSansKR-Medium.otf" id="7"]
+[ext_resource type="FontFile" uid="uid://nb182flga0ay" path="res://resources/fonts/raw/NotoSansSC-Medium.otf" id="8"]
+[ext_resource type="FontFile" uid="uid://dqlb2dlr0jbtc" path="res://resources/fonts/raw/NotoSansJP-Medium.otf" id="9"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="10"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="11"]
+[ext_resource type="Texture2D" uid="uid://bp85hfhdfa28p" path="res://entities/units/enemies/crash_zone/basic/baby_alien/baby_alien_icon.png" id="12"]
+[ext_resource type="PackedScene" path="res://ui/menus/pages/menu_codex/wave_graph.tscn" id="13"]
+[ext_resource type="Texture2D" uid="uid://c8xm51pnknyev" path="res://items/stats/percent_damage.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://rg6l4tw575dw" path="res://items/stats/armor.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://dw5as4iwbkm54" path="res://items/stats/speed.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://bbkmkp7kwhjyl" path="res://items/materials/harvesting_icon.png" id="17"]
+[ext_resource type="StyleBox" path="res://resources/themes/button_styles/button_invisible.tres" id="18"]
+
+[sub_resource type="StyleBoxTexture" id="3"]
+texture = ExtResource("3")
+region_rect = Rect2(0, 0, 128, 128)
+modulate_color = Color(0.290196, 0.290196, 0.290196, 1)
+
+[sub_resource type="FontFile" id="10"]
+fallbacks = Array[Font]([ExtResource("6"), ExtResource("9"), ExtResource("7"), ExtResource("8"), ExtResource("5")])
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+
+[sub_resource type="StyleBoxTexture" id="6"]
+texture = ExtResource("2")
+region_rect = Rect2(0, 0, 128, 14)
+modulate_color = Color(0, 0, 0, 0.239216)
+
+[sub_resource type="StyleBoxFlat" id="9"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 2
+border_width_right = 2
+border_color = Color(0, 0, 0, 0.419608)
+
+[sub_resource type="StyleBoxFlat" id="8"]
+bg_color = Color(0, 0, 0, 0.423529)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0, 0, 0, 1)
+
+[sub_resource type="FontFile" id="5"]
+fallbacks = Array[Font]([ExtResource("6"), ExtResource("9"), ExtResource("7"), ExtResource("8"), ExtResource("5")])
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+
+[node name="codex_entity_description" type="VBoxContainer" unique_id=1940897942]
+offset_right = 997.0
+offset_bottom = 1080.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("10")
+theme_override_constants/separation = 34
+script = ExtResource("1")
+show_player_stats = true
+hide_description_if_locked_in_codex = true
+silhouette_locked_items = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=258035407]
+layout_mode = 2
+
+[node name="IconPanel" type="Panel" parent="HBoxContainer" unique_id=604730157]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(170, 170)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_styles/panel = SubResource("3")
+
+[node name="Icon" type="TextureRect" parent="HBoxContainer/IconPanel" unique_id=1141927532]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 18.0
+offset_top = 18.0
+offset_right = -19.0
+offset_bottom = -18.0
+texture = ExtResource("12")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=2146375570]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Name" type="Label" parent="HBoxContainer/VBoxContainer" unique_id=932470381]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("4")
+text = "ENTITY_NAME"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Category" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=979628337]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.917647, 0.886275, 0.690196, 1)
+theme_override_colors/font_focus_color = Color(0.980392, 0.956863, 0.8, 1)
+theme_override_colors/font_pressed_color = Color(0.980392, 0.956863, 0.8, 1)
+theme_override_colors/font_hover_color = Color(0.980392, 0.956863, 0.8, 1)
+theme_override_colors/font_disabled_color = Color(0.980392, 0.956863, 0.8, 1)
+theme_override_fonts/font = SubResource("10")
+theme_override_styles/normal = ExtResource("18")
+theme_override_styles/pressed = ExtResource("18")
+theme_override_styles/hover = ExtResource("18")
+theme_override_styles/disabled = ExtResource("18")
+theme_override_styles/focus = ExtResource("18")
+text = "ITEM_CATEGORY"
+flat = true
+clip_text = true
+
+[node name="Control" type="MarginContainer" parent="." unique_id=1901600108]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=12227712]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="PlayerStatsDescr" type="MarginContainer" parent="Control/VBoxContainer" unique_id=541933763]
+layout_mode = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_right = 40
+
+[node name="PlayerStatsDescr_left" type="RichTextLabel" parent="Control/VBoxContainer/PlayerStatsDescr" unique_id=1001812148]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_fonts/normal_font = ExtResource("11")
+bbcode_enabled = true
+text = "Killed :
+Killed you :"
+scroll_active = false
+
+[node name="PlayerStatsDescr_right" type="RichTextLabel" parent="Control/VBoxContainer/PlayerStatsDescr" unique_id=1381186922]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_fonts/normal_font = ExtResource("11")
+bbcode_enabled = true
+text = "%s
+%s"
+scroll_active = false
+
+[node name="HSeparator2" type="HSeparator" parent="Control/VBoxContainer" unique_id=169927030]
+layout_mode = 2
+theme_override_constants/separation = 29
+theme_override_styles/separator = SubResource("6")
+
+[node name="info_stats_container" type="MarginContainer" parent="Control/VBoxContainer" unique_id=1822066361]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_right = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/VBoxContainer/info_stats_container" unique_id=2095351109]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="graph_hp" parent="Control/VBoxContainer/info_stats_container/VBoxContainer" unique_id=207478980 instance=ExtResource("13")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="left_column" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp" index="0"]
+layout_mode = 2
+
+[node name="HBoxContainer" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/left_column" index="0"]
+layout_mode = 2
+
+[node name="base_stat_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/left_column/HBoxContainer" index="0"]
+layout_mode = 2
+text = "CODEX_ENEMY_HEALTH"
+vertical_alignment = 1
+
+[node name="base_stat_label_number" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/left_column/HBoxContainer" index="1"]
+layout_mode = 2
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="base_stat_texture" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/left_column/HBoxContainer" index="2"]
+layout_mode = 2
+expand_mode = 1
+
+[node name="HBoxContainer2" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/left_column" index="1"]
+layout_mode = 2
+
+[node name="adding_stat_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/left_column/HBoxContainer2" index="0"]
+layout_mode = 2
+text = "CODEX_ENEMY_HEALTH_GAIN_PER_WAVE"
+vertical_alignment = 1
+
+[node name="adding_stat_label_number" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/left_column/HBoxContainer2" index="1"]
+layout_mode = 2
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="adding_stat_texture" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/left_column/HBoxContainer2" index="2"]
+layout_mode = 2
+expand_mode = 1
+
+[node name="VSeparator" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp" index="1"]
+layout_mode = 2
+
+[node name="right_graph" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp" index="2"]
+layout_mode = 2
+
+[node name="top_left" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/right_graph" index="0"]
+layout_mode = 2
+
+[node name="wave_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/right_graph/top_left" index="0"]
+layout_mode = 0
+
+[node name="top_container" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/right_graph" index="1"]
+layout_mode = 2
+
+[node name="wave_05_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/right_graph/top_container" index="0"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="wave_10_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/right_graph/top_container" index="1"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="wave_15_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/right_graph/top_container" index="2"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="wave_20_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/right_graph/top_container" index="3"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="left_container" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/right_graph" index="2"]
+layout_mode = 2
+
+[node name="scale_3" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/right_graph/left_container" index="0"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="scale_2" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/right_graph/left_container" index="1"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="scale_1" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/right_graph/left_container" index="2"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="scale_0" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/right_graph/left_container" index="3"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="GraphContainer" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/right_graph" index="3"]
+layout_mode = 2
+
+[node name="grid_texture" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/right_graph/GraphContainer" index="1"]
+layout_mode = 2
+expand_mode = 1
+
+[node name="graph_dammage" parent="Control/VBoxContainer/info_stats_container/VBoxContainer" unique_id=1359776844 instance=ExtResource("13")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="left_column" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage" index="0"]
+layout_mode = 2
+
+[node name="HBoxContainer" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/left_column" index="0"]
+layout_mode = 2
+
+[node name="base_stat_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/left_column/HBoxContainer" index="0"]
+layout_mode = 2
+text = "CODEX_ENEMY_DAMMAGE"
+vertical_alignment = 1
+
+[node name="base_stat_label_number" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/left_column/HBoxContainer" index="1"]
+layout_mode = 2
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="base_stat_texture" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/left_column/HBoxContainer" index="2"]
+layout_mode = 2
+texture = ExtResource("14")
+expand_mode = 1
+
+[node name="HBoxContainer2" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/left_column" index="1"]
+layout_mode = 2
+
+[node name="adding_stat_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/left_column/HBoxContainer2" index="0"]
+layout_mode = 2
+text = "CODEX_ENEMY_DAMMAGE_GAIN_PER_WAVE"
+vertical_alignment = 1
+
+[node name="adding_stat_label_number" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/left_column/HBoxContainer2" index="1"]
+layout_mode = 2
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="adding_stat_texture" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/left_column/HBoxContainer2" index="2"]
+layout_mode = 2
+texture = ExtResource("14")
+expand_mode = 1
+
+[node name="VSeparator" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage" index="1"]
+layout_mode = 2
+
+[node name="right_graph" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage" index="2"]
+layout_mode = 2
+
+[node name="top_left" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/right_graph" index="0"]
+layout_mode = 2
+
+[node name="wave_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/right_graph/top_left" index="0"]
+layout_mode = 0
+
+[node name="top_container" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/right_graph" index="1"]
+layout_mode = 2
+
+[node name="wave_05_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/right_graph/top_container" index="0"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="wave_10_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/right_graph/top_container" index="1"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="wave_15_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/right_graph/top_container" index="2"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="wave_20_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/right_graph/top_container" index="3"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="left_container" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/right_graph" index="2"]
+layout_mode = 2
+
+[node name="scale_3" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/right_graph/left_container" index="0"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="scale_2" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/right_graph/left_container" index="1"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="scale_1" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/right_graph/left_container" index="2"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="scale_0" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/right_graph/left_container" index="3"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="GraphContainer" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/right_graph" index="3"]
+layout_mode = 2
+
+[node name="polygon" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/right_graph/GraphContainer" index="0"]
+color = Color(0.823529, 0.203922, 0.203922, 0.54902)
+
+[node name="grid_texture" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/right_graph/GraphContainer" index="1"]
+layout_mode = 2
+expand_mode = 1
+
+[node name="graph_armor" parent="Control/VBoxContainer/info_stats_container/VBoxContainer" unique_id=1735153757 instance=ExtResource("13")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="left_column" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor" index="0"]
+layout_mode = 2
+
+[node name="HBoxContainer" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/left_column" index="0"]
+layout_mode = 2
+
+[node name="base_stat_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/left_column/HBoxContainer" index="0"]
+layout_mode = 2
+text = "CODEX_ENEMY_ARMOR"
+vertical_alignment = 1
+
+[node name="base_stat_label_number" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/left_column/HBoxContainer" index="1"]
+layout_mode = 2
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="base_stat_texture" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/left_column/HBoxContainer" index="2"]
+layout_mode = 2
+texture = ExtResource("15")
+expand_mode = 1
+
+[node name="HBoxContainer2" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/left_column" index="1"]
+layout_mode = 2
+
+[node name="adding_stat_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/left_column/HBoxContainer2" index="0"]
+layout_mode = 2
+text = "CODEX_ENEMY_ARMOR_GAIN_PER_WAVE"
+vertical_alignment = 1
+
+[node name="adding_stat_label_number" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/left_column/HBoxContainer2" index="1"]
+layout_mode = 2
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="adding_stat_texture" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/left_column/HBoxContainer2" index="2"]
+layout_mode = 2
+texture = ExtResource("15")
+expand_mode = 1
+
+[node name="VSeparator" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor" index="1"]
+layout_mode = 2
+
+[node name="right_graph" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor" index="2"]
+layout_mode = 2
+
+[node name="top_left" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/right_graph" index="0"]
+layout_mode = 2
+
+[node name="wave_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/right_graph/top_left" index="0"]
+layout_mode = 0
+
+[node name="top_container" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/right_graph" index="1"]
+layout_mode = 2
+
+[node name="wave_05_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/right_graph/top_container" index="0"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="wave_10_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/right_graph/top_container" index="1"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="wave_15_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/right_graph/top_container" index="2"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="wave_20_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/right_graph/top_container" index="3"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="left_container" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/right_graph" index="2"]
+layout_mode = 2
+
+[node name="scale_3" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/right_graph/left_container" index="0"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="scale_2" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/right_graph/left_container" index="1"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="scale_1" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/right_graph/left_container" index="2"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="scale_0" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/right_graph/left_container" index="3"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="GraphContainer" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/right_graph" index="3"]
+layout_mode = 2
+
+[node name="polygon" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/right_graph/GraphContainer" index="0"]
+color = Color(1, 0.886275, 0, 0.494118)
+
+[node name="grid_texture" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/right_graph/GraphContainer" index="1"]
+layout_mode = 2
+expand_mode = 1
+
+[node name="speed_container" type="HBoxContainer" parent="Control/VBoxContainer/info_stats_container/VBoxContainer" unique_id=324617658]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container" unique_id=117437708]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 7
+theme_override_fonts/font = ExtResource("11")
+text = "CODEX_ENEMY_SPEED"
+vertical_alignment = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container" unique_id=1145519051]
+layout_mode = 2
+
+[node name="legend" type="HBoxContainer" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container/VBoxContainer" unique_id=1302125089]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container/VBoxContainer/legend" unique_id=810268652]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("11")
+text = "0"
+
+[node name="Label3" type="Label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container/VBoxContainer/legend" unique_id=668510796]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("11")
+text = "500"
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container/VBoxContainer/legend" unique_id=919882288]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("11")
+text = "1000"
+horizontal_alignment = 2
+
+[node name="speed_progress_bar" type="ProgressBar" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container/VBoxContainer" unique_id=1008755038]
+unique_name_in_owner = true
+self_modulate = Color(0.894118, 0.894118, 0.894118, 1)
+custom_minimum_size = Vector2(380, 32)
+layout_mode = 2
+size_flags_vertical = 8
+max_value = 1000.0
+step = 1.0
+value = 250.0
+
+[node name="grid" type="HBoxContainer" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container/VBoxContainer/speed_progress_bar" unique_id=366518175]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="empty_space" type="Control" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container/VBoxContainer/speed_progress_bar/grid" unique_id=1160132921]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VSeparator" type="VSeparator" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container/VBoxContainer/speed_progress_bar/grid" unique_id=462164022]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/separator = SubResource("9")
+
+[node name="empty_space2" type="Control" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container/VBoxContainer/speed_progress_bar/grid" unique_id=1205186831]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VSeparator2" type="VSeparator" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container/VBoxContainer/speed_progress_bar/grid" unique_id=82824445]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/separator = SubResource("9")
+
+[node name="empty_space3" type="Control" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container/VBoxContainer/speed_progress_bar/grid" unique_id=27534491]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VSeparator3" type="VSeparator" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container/VBoxContainer/speed_progress_bar/grid" unique_id=1289352740]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/separator = SubResource("9")
+
+[node name="empty_space4" type="Control" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container/VBoxContainer/speed_progress_bar/grid" unique_id=1235471052]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="speed_label" type="Label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container" unique_id=1836451264]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(75, 0)
+layout_mode = 2
+size_flags_vertical = 7
+theme_override_fonts/font = ExtResource("11")
+text = "275"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container" unique_id=1959739747]
+layout_mode = 2
+alignment = 2
+
+[node name="Control" type="Control" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container/VBoxContainer2" unique_id=581793214]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="base_stat_texture" type="TextureRect" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container/VBoxContainer2" unique_id=1850157953]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_vertical = 8
+texture = ExtResource("16")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="knoback_resistance_container" type="HBoxContainer" parent="Control/VBoxContainer/info_stats_container/VBoxContainer" unique_id=947374040]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/knoback_resistance_container" unique_id=2017578433]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 7
+theme_override_fonts/font = ExtResource("11")
+text = "CODEX_ENEMY_KNOCKBACK_RESISTANCE"
+vertical_alignment = 2
+
+[node name="knoback_resistance_progressbar" type="ProgressBar" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/knoback_resistance_container" unique_id=429194390]
+unique_name_in_owner = true
+self_modulate = Color(1, 0.878981, 0, 1)
+custom_minimum_size = Vector2(380, 32)
+layout_mode = 2
+size_flags_vertical = 8
+step = 1.0
+value = 70.0
+
+[node name="grid" type="HBoxContainer" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/knoback_resistance_container/knoback_resistance_progressbar" unique_id=1598299476]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="empty_space" type="Control" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/knoback_resistance_container/knoback_resistance_progressbar/grid" unique_id=1885890602]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VSeparator" type="VSeparator" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/knoback_resistance_container/knoback_resistance_progressbar/grid" unique_id=924069333]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/separator = SubResource("9")
+
+[node name="empty_space2" type="Control" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/knoback_resistance_container/knoback_resistance_progressbar/grid" unique_id=621368419]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VSeparator2" type="VSeparator" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/knoback_resistance_container/knoback_resistance_progressbar/grid" unique_id=1763910697]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/separator = SubResource("9")
+
+[node name="empty_space3" type="Control" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/knoback_resistance_container/knoback_resistance_progressbar/grid" unique_id=401587041]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VSeparator3" type="VSeparator" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/knoback_resistance_container/knoback_resistance_progressbar/grid" unique_id=1494362950]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/separator = SubResource("9")
+
+[node name="empty_space4" type="Control" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/knoback_resistance_container/knoback_resistance_progressbar/grid" unique_id=1184061402]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="knoback_resistance_label" type="Label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/knoback_resistance_container" unique_id=75184983]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(75, 0)
+layout_mode = 2
+size_flags_vertical = 7
+theme_override_fonts/font = ExtResource("11")
+text = "70%"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="base_stat_texture" type="TextureRect" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/knoback_resistance_container" unique_id=1651563623]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_vertical = 8
+texture = ExtResource("15")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="material_dropped_container" type="HBoxContainer" parent="Control/VBoxContainer/info_stats_container/VBoxContainer" unique_id=1835494093]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container" unique_id=1115168591]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 7
+theme_override_fonts/font = ExtResource("11")
+text = "CODEX_ENEMY_COIN_DROPPED"
+vertical_alignment = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container" unique_id=194280152]
+custom_minimum_size = Vector2(380, 32)
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_styles/panel = SubResource("8")
+
+[node name="material_text_container" type="HBoxContainer" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container/PanelContainer" unique_id=1420034714]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="mat_1" type="TextureRect" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container/PanelContainer/material_text_container" unique_id=1263034023]
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_vertical = 11
+texture = ExtResource("17")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="mat_2" type="TextureRect" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container/PanelContainer/material_text_container" unique_id=733084630]
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_vertical = 11
+texture = ExtResource("17")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="mat_3" type="TextureRect" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container/PanelContainer/material_text_container" unique_id=634722208]
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_vertical = 11
+texture = ExtResource("17")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="mat_4" type="TextureRect" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container/PanelContainer/material_text_container" unique_id=903471626]
+visible = false
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_vertical = 11
+texture = ExtResource("17")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="mat_5" type="TextureRect" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container/PanelContainer/material_text_container" unique_id=660172167]
+visible = false
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_vertical = 11
+texture = ExtResource("17")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="mat_6" type="TextureRect" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container/PanelContainer/material_text_container" unique_id=396129033]
+visible = false
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_vertical = 11
+texture = ExtResource("17")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="mat_7" type="TextureRect" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container/PanelContainer/material_text_container" unique_id=497632634]
+visible = false
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_vertical = 11
+texture = ExtResource("17")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="mat_8" type="TextureRect" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container/PanelContainer/material_text_container" unique_id=855050866]
+visible = false
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_vertical = 11
+texture = ExtResource("17")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="mat_9" type="TextureRect" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container/PanelContainer/material_text_container" unique_id=1972145019]
+visible = false
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_vertical = 11
+texture = ExtResource("17")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="mat_10" type="TextureRect" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container/PanelContainer/material_text_container" unique_id=33274006]
+visible = false
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_vertical = 11
+texture = ExtResource("17")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="mat_11" type="TextureRect" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container/PanelContainer/material_text_container" unique_id=34883667]
+visible = false
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_vertical = 11
+texture = ExtResource("17")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="mat_12" type="TextureRect" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container/PanelContainer/material_text_container" unique_id=967142722]
+visible = false
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_vertical = 11
+texture = ExtResource("17")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="mat_13" type="TextureRect" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container/PanelContainer/material_text_container" unique_id=372472571]
+visible = false
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_vertical = 11
+texture = ExtResource("17")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="material_label" type="Label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container" unique_id=1514306678]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(75, 0)
+layout_mode = 2
+size_flags_vertical = 7
+theme_override_fonts/font = ExtResource("11")
+text = "3"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="base_stat_texture" type="TextureRect" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container" unique_id=258052409]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_vertical = 8
+texture = ExtResource("17")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="HSeparator" type="HSeparator" parent="Control/VBoxContainer/info_stats_container/VBoxContainer" unique_id=1347908466]
+layout_mode = 2
+theme_override_constants/separation = 29
+theme_override_styles/separator = SubResource("6")
+
+[node name="MarginContainer" type="MarginContainer" parent="Control/VBoxContainer" unique_id=1529375065]
+layout_mode = 2
+
+[node name="BehaviourDesc" type="Label" parent="Control/VBoxContainer/MarginContainer" unique_id=305644376]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = SubResource("5")
+text = "TEST_BEHAVIOUR
+"
+
+[node name="screen_texture" type="TextureRect" parent="Control/VBoxContainer" unique_id=1475873828]
+unique_name_in_owner = true
+layout_mode = 2
+stretch_mode = 6
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Control" unique_id=1340428963]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 265)
+layout_mode = 2
+size_flags_vertical = 3
+follow_focus = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/ScrollContainer" unique_id=31103120]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="PlayerStatsDescr_scrolled" type="MarginContainer" parent="Control/ScrollContainer/VBoxContainer" unique_id=474070057]
+layout_mode = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_right = 40
+
+[node name="PlayerStatsDescr_scrolled_left" type="RichTextLabel" parent="Control/ScrollContainer/VBoxContainer/PlayerStatsDescr_scrolled" unique_id=1729046102]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/normal_font = ExtResource("11")
+bbcode_enabled = true
+text = "Killed :
+Killed you :"
+scroll_active = false
+
+[node name="PlayerStatsDescr_scrolled_right" type="RichTextLabel" parent="Control/ScrollContainer/VBoxContainer/PlayerStatsDescr_scrolled" unique_id=1603955793]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/normal_font = ExtResource("11")
+bbcode_enabled = true
+text = "%s
+%s"
+scroll_active = false
+
+[node name="HSeparator" type="HSeparator" parent="Control/ScrollContainer/VBoxContainer" unique_id=1916214523]
+layout_mode = 2
+theme_override_constants/separation = 29
+theme_override_styles/separator = SubResource("6")
+
+[node name="MarginContainer" type="MarginContainer" parent="Control/ScrollContainer/VBoxContainer" unique_id=2009164419]
+layout_mode = 2
+
+[node name="BehaviourDesc_scrolled" type="Label" parent="Control/ScrollContainer/VBoxContainer/MarginContainer" unique_id=240685501]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("11")
+text = "TEST_BEHAVIOUR
+"
+
+[node name="empty_space" type="Control" parent="." unique_id=935930012]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+
+[editable path="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp"]
+[editable path="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage"]
+[editable path="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor"]

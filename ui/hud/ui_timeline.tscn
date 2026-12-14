@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dimhgqessddpa"]
+
+[ext_resource type="Texture2D" uid="uid://5glba7dt1pk8" path="res://items/characters/well_rounded/well_rounded_icon.png" id="1"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="2"]
+[ext_resource type="Script" uid="uid://dtikbu6atk5h2" path="res://ui/hud/ui_timeline.gd" id="3"]
+[ext_resource type="Shader" uid="uid://bwibfb5clqjev" path="res://resources/shaders/outline.gdshader" id="4"]
+[ext_resource type="PackedScene" path="res://ui/hud/ui_timeline_slot.tscn" id="5"]
+
+[sub_resource type="ShaderMaterial" id="1"]
+shader = ExtResource("4")
+shader_parameter/width = 3.0
+shader_parameter/alpha = 1.0
+shader_parameter/desaturation = 0.0
+shader_parameter/texture_size = Vector2(64, 64)
+shader_parameter/outline_color_0 = Color(1, 1, 0, 1)
+shader_parameter/outline_color_1 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_2 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_3 = Color(0, 0, 0, 0)
+
+[node name="ui_timeline" type="PanelContainer" unique_id=1324185600]
+custom_minimum_size = Vector2(0, 100)
+offset_right = 42.0
+offset_bottom = 79.0
+theme = ExtResource("2")
+script = ExtResource("3")
+ui_timeline_slot = ExtResource("5")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1739045145]
+layout_mode = 2
+
+[node name="timeline_slot_container" type="HBoxContainer" parent="MarginContainer" unique_id=1823859913]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="current_position" type="Control" parent="MarginContainer" unique_id=226364241]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="icon_current" type="TextureRect" parent="MarginContainer/current_position" unique_id=2078224270]
+unique_name_in_owner = true
+material = SubResource("1")
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 0
+offset_left = -40.0
+offset_top = 3.0
+offset_right = 24.0
+offset_bottom = 67.0
+pivot_offset = Vector2(32, 32)
+texture = ExtResource("1")
+expand_mode = 1
+stretch_mode = 6

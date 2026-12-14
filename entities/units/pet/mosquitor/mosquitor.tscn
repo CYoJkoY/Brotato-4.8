@@ -1,0 +1,170 @@
+[gd_scene format=3 uid="uid://rax856xiq8ys"]
+
+[ext_resource type="PackedScene" uid="uid://cq76xj2fjfx68" path="res://entities/units/pet/pet.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dacptnlojnosb" path="res://entities/units/pet/mosquitor/mosquitor.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://b6h5enoywroku" path="res://entities/units/pet/mosquitor/mosquitor_body_top.png" id="3"]
+[ext_resource type="Script" uid="uid://clhowrxqulugw" path="res://entities/units/target_behavior/closest_non_debuffed_enemy_target_behavior.gd" id="4"]
+[ext_resource type="Resource" path="res://entities/units/pet/mosquitor/mosquitor_stats.tres" id="5"]
+[ext_resource type="Script" uid="uid://bbpm4n0lor0a8" path="res://entities/units/movement_behaviors/orbit_owner_movement_behavior.gd" id="6"]
+[ext_resource type="Texture2D" uid="uid://bwkmpgd6yjrth" path="res://entities/units/pet/mosquitor/mosquitor_body_back.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://bt4xfvr7qk2xh" path="res://entities/units/pet/mosquitor/mosquitor_shadow.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://67ke077g78" path="res://entities/units/pet/mosquitor/mosquitor_wing_r_0.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://b18ooxqrljaq4" path="res://entities/units/pet/mosquitor/mosquitor_paws.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://mvqqudsyiabc" path="res://entities/units/pet/mosquitor/mosquitor_head_0.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://cceiu4gkj5056" path="res://entities/units/pet/hand_pet.png" id="12"]
+[ext_resource type="Resource" path="res://entities/units/pet/mosquitor/mosquitor_damage_taken_effect.tres" id="13"]
+[ext_resource type="Texture2D" uid="uid://c4q8710fee5hs" path="res://entities/units/pet/mosquitor/mosquitor_wing_l_0.png" id="14"]
+
+[sub_resource type="ViewportTexture" id="7"]
+viewport_path = NodePath("Animation/SubViewport")
+
+[sub_resource type="CircleShape2D" id="10"]
+radius = 20.0
+
+[sub_resource type="CircleShape2D" id="11"]
+radius = 22.0
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 400.0
+
+[sub_resource type="Animation" id="8"]
+length = 0.001
+
+[sub_resource type="Animation" id="9"]
+resource_name = "blink_animation"
+length = 1.666
+loop_mode = 1
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_tjtm6"]
+_data = {
+&"RESET": SubResource("8"),
+&"blink_animation": SubResource("9")
+}
+
+[node name="Mosquitor" unique_id=1506051702 instance=ExtResource("1")]
+collision_mask = 512
+script = ExtResource("2")
+projectile_effects = Array[Resource]([ExtResource("13")])
+damage_tracking_id = "item_mosquitor"
+arrival_distance = 80.0
+shoot_projectiles = true
+stats = ExtResource("5")
+
+[node name="Animation" parent="." index="0" unique_id=13954443]
+position = Vector2(0, -21.2582)
+
+[node name="shadow" type="Sprite2D" parent="Animation" index="0" unique_id=793381343]
+position = Vector2(0, -21.778)
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("8")
+
+[node name="SubViewport" type="SubViewport" parent="Animation" index="1" unique_id=651214173]
+disable_3d = true
+transparent_bg = true
+size = Vector2i(200, 200)
+render_target_update_mode = 3
+
+[node name="offset" type="Node2D" parent="Animation/SubViewport" index="0" unique_id=375374589]
+position = Vector2(100, 100)
+scale = Vector2(0.75, 0.75)
+
+[node name="Node2D" type="Node2D" parent="Animation/SubViewport/offset" index="0" unique_id=945878134]
+position = Vector2(-10, -35.436)
+
+[node name="body_top" type="Sprite2D" parent="Animation/SubViewport/offset/Node2D" index="0" unique_id=920454634]
+position = Vector2(-1, 0.706)
+texture = ExtResource("3")
+offset = Vector2(11, 4.222)
+
+[node name="body_wing_l" type="Sprite2D" parent="Animation/SubViewport/offset/Node2D/body_top" index="0" unique_id=1396145817]
+modulate = Color(1, 1, 1, 0.819608)
+show_behind_parent = true
+position = Vector2(7, -16)
+rotation = 0.471239
+texture = ExtResource("14")
+offset = Vector2(4, 20.222)
+
+[node name="body_wing_r" type="Sprite2D" parent="Animation/SubViewport/offset/Node2D/body_top" index="1" unique_id=1035742216]
+modulate = Color(1, 1, 1, 0.819608)
+position = Vector2(11, -15)
+rotation = -0.0715585
+texture = ExtResource("9")
+offset = Vector2(0, 19.222)
+
+[node name="body_back" type="Sprite2D" parent="Animation/SubViewport/offset/Node2D/body_top" index="2" unique_id=2135887334]
+show_behind_parent = true
+position = Vector2(14, -3)
+rotation = 0.0359403
+texture = ExtResource("7")
+offset = Vector2(-3, 7.222)
+
+[node name="body_paws" type="Sprite2D" parent="Animation/SubViewport/offset/Node2D/body_top/body_back" index="0" unique_id=1993611416]
+show_behind_parent = true
+position = Vector2(13, 14)
+scale = Vector2(0.917913, 1.26581)
+texture = ExtResource("10")
+offset = Vector2(-16, -6.778)
+
+[node name="body_head" type="Sprite2D" parent="Animation/SubViewport/offset/Node2D/body_top" index="3" unique_id=2033841570]
+position = Vector2(-9, -2.60239)
+rotation = 0.279927
+texture = ExtResource("11")
+offset = Vector2(20, -1.778)
+
+[node name="Sprite2D" parent="Animation" index="2" unique_id=2072580014]
+texture = SubResource("7")
+offset = Vector2(-1, -39.046)
+
+[node name="hand_pet" type="Sprite2D" parent="Animation" index="3" unique_id=933379628]
+visible = false
+position = Vector2(37.7673, -47.6303)
+rotation = 0.39619
+texture = ExtResource("12")
+offset = Vector2(-14.2688, 31.621)
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+visible = false
+position = Vector2(0, -63)
+shape = SubResource("10")
+
+[node name="Hurtbox" parent="." index="2"]
+visible = false
+position = Vector2(0, -5)
+
+[node name="Collision" parent="Hurtbox" index="0"]
+position = Vector2(0, -58)
+shape = SubResource("11")
+
+[node name="AnimationPlayer" parent="." index="3" unique_id=1385912510]
+
+[node name="MovementBehavior" parent="." index="5" unique_id=1463225823]
+script = ExtResource("6")
+radius = 150.0
+radius_randomization = 25.0
+angular_speed = 0.6
+anchor_follow_speed = 2.5
+wobble_amplitude = 16.0
+wobble_speed = 2.4
+
+[node name="TargetBehavior" parent="." index="6" unique_id=311572106]
+visible = false
+script = ExtResource("4")
+target_player_if_no_target = false
+pet_id = "mosquitor"
+debuff_source_id = "item_mosquitor"
+
+[node name="Range" type="Area2D" parent="TargetBehavior" index="0" unique_id=504538239]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TargetBehavior/Range" index="0" unique_id=1016607352]
+shape = SubResource("1")
+
+[node name="blink_animation" type="AnimationPlayer" parent="." index="10" unique_id=1442065721]
+libraries/ = SubResource("AnimationLibrary_tjtm6")
+autoplay = &"blink_animation"
+
+[connection signal="body_entered" from="TargetBehavior/Range" to="TargetBehavior" method="_on_Range_body_entered"]
+[connection signal="body_exited" from="TargetBehavior/Range" to="TargetBehavior" method="_on_Range_body_exited"]
+
+[editable path="Hurtbox"]

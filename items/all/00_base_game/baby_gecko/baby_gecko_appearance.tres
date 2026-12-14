@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemAppearanceData" format=3 uid="uid://cp8mkbkshshw8"]
+
+[ext_resource type="Texture2D" uid="uid://ch7on33pu6mpw" path="res://items/all/00_base_game/baby_gecko/baby_gecko.png" id="1"]
+[ext_resource type="Script" uid="uid://uud3k6ym61f1" path="res://items/global/item_appearance_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+sprite = ExtResource("1")
+position = 15
+depth = -1010.0

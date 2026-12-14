@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://rlv5vepglk0e"]
+
+[ext_resource type="Texture2D" uid="uid://beiwlhdm8w4qw" path="res://zones/zone_3_jungle/structures/ferns/ferns_00.png" id="1"]
+[ext_resource type="Resource" uid="uid://dvp6t5on56q13" path="res://zones/zone_3_jungle/structures/ferns/ferns_sprites.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://b35u352by80ny" path="res://zones/zone_3_jungle/structures/ferns/ferns_flattened_00.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://da286kk8xxnxj" path="res://zones/zone_3_jungle/structures/ferns/ferns_flattened_01.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://o666duk5rvdb" path="res://zones/zone_3_jungle/structures/ferns/ferns_flattened_02.png" id="6"]
+[ext_resource type="Script" uid="uid://chyfjd37ctew3" path="res://zones/generation_elements/sprite_destructible.gd" id="7"]
+[ext_resource type="Shader" path="res://visual_effects/shader_noise_displacement.tres" id="8"]
+
+[sub_resource type="ShaderMaterial" id="2"]
+shader = ExtResource("8")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 19.0263
+
+[node name="fern" type="Sprite2D" unique_id=309954246]
+material = SubResource("2")
+texture = ExtResource("1")
+offset = Vector2(0, -12)
+script = ExtResource("7")
+basic_sprites = ExtResource("2")
+all_sprites_destroyed = [ExtResource("3"), ExtResource("5"), ExtResource("6")]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=903726506]
+collision_layer = 0
+collision_mask = 2694
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1924676382]
+position = Vector2(0, -4)
+shape = SubResource("1")

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://dmsoalt171s5n"]
+
+[ext_resource type="Texture2D" uid="uid://cjh058ok71hin" path="res://items/upgrades/ranged_damage/ranged_dmg.png" id="1"]
+[ext_resource type="Script" uid="uid://d2sk03v7y7qib" path="res://items/upgrades/upgrade_data.gd" id="2"]
+[ext_resource type="Resource" path="res://items/upgrades/ranged_damage/1/ranged_damage_effect.tres" id="3"]
+
+[resource]
+script = ExtResource("2")
+upgrade_id = "upgrade_ranged_damage"
+my_id = "upgrade_ranged_damage_1"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "UPGRADE_RANGED_DAMAGE"
+effects = Array[Resource]([ExtResource("3")])

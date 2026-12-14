@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://c8s8300upp8g4"]
+
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://rg6l4tw575dw" path="res://items/stats/armor.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://b0ym6f3lc5x81" path="res://items/upgrades/armor/armor_screen.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+name = "STAT_ARMOR"
+subtitle = "PRIMARY"
+all_texts = Array[String](["MECHANISM_STAT_ARMOR_DESC0"])
+all_images = Array[Texture2D]([ExtResource("3")])

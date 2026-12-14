@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cbrsqo81ch7e"]
+
+[ext_resource type="Texture2D" uid="uid://daiqwoqwt2d7j" path="res://items/all/00_base_game/banner/banner_icon.png" id="1"]
+[ext_resource type="Resource" uid="uid://dby750c4xk6p7" path="res://items/all/00_base_game/banner/banner_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/banner/banner_effect_1.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/banner/banner_effect_3.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/banner/banner_effect_2.tres" id="5"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="6"]
+
+[resource]
+script = ExtResource("6")
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_range", "stat_attack_speed"])
+my_id = "item_banner"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_BANNER"
+tier = 1
+value = 55
+effects = Array[Resource]([ExtResource("3"), ExtResource("5"), ExtResource("4")])

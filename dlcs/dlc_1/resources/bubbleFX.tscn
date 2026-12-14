@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://c4c2rmmvfoe28"]
+
+[ext_resource type="Texture2D" uid="uid://bbbqj1qkogsma" path="res://particles/sprites/particle_32.png" id="1"]
+
+[sub_resource type="Curve" id="14"]
+_data = [Vector2(0, 0.456818), 0.0, 0.785809, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="15"]
+offsets = PackedFloat32Array(0, 0.0571429, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="Gradient" id="16"]
+colors = PackedColorArray(0.78653, 0.911819, 0.945312, 1, 0.475159, 0.4924, 0.675781, 1)
+
+[node name="bubbleFX" type="CPUParticles2D" unique_id=1673774176]
+amount = 4
+texture = ExtResource("1")
+randomness = 0.69
+gravity = Vector2(0, -200)
+scale_amount_curve = SubResource("14")
+color_ramp = SubResource("15")
+color_initial_ramp = SubResource("16")

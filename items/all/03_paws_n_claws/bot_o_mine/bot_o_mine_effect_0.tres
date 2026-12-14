@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="BotOMineEffect" format=3 uid="uid://dvygr2watbj8b"]
+
+[ext_resource type="PackedScene" uid="uid://gge4xajt348q" path="res://entities/units/pet/bot_o_mine/bot_o_mine.tscn" id="1"]
+[ext_resource type="Resource" uid="uid://b5c8s82f8eqmw" path="res://entities/units/pet/bot_o_mine/bot_o_mine_weapon_stats.tres" id="2"]
+[ext_resource type="Resource" uid="uid://ca6l0ywu25ksg" path="res://entities/units/pet/bot_o_mine/bot_o_mine_landmines_effect.tres" id="3"]
+[ext_resource type="Script" uid="uid://beemxcr07piue" path="res://effects/items/bot_o_mine_effect.gd" id="4"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="5"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("5")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("4")
+weapon_stats = ExtResource("2")
+landmine_effect_stat = ExtResource("3")
+scene = ExtResource("1")
+is_structure = true
+text_key = "EFFECT_PET_BOT_O_MINE"
+value = 1
+custom_args = Array[Resource]([SubResource("1")])

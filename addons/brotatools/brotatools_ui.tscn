@@ -1,0 +1,116 @@
+[gd_scene format=3 uid="uid://bnvgd35glnork"]
+
+[ext_resource type="Script" uid="uid://cdb2dom0lb18i" path="res://addons/brotatools/brotatools_ui.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://w1mdotxoofxm" path="res://items/all/00_base_game/baby_with_a_beard/baby_with_a_beard_icon.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bxly7gd2fylou" path="res://items/all/00_base_game/alien_tongue/alien_tongue_icon.png" id="3"]
+
+[node name="BrotatoolsUI" type="MarginContainer" unique_id=1115762724]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+script = ExtResource("1")
+sprites_dir_path = "E:/86189/Desktop/assets/art/brotato/brotato_presskit"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=868626272]
+layout_mode = 2
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="HBoxContainer" unique_id=1886896239]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer4" unique_id=801449825]
+layout_mode = 2
+text = "New content"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/VBoxContainer4" unique_id=273133166]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/VBoxContainer4/HBoxContainer" unique_id=1098788]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ContentTypeButton" type="OptionButton" parent="HBoxContainer/VBoxContainer4/HBoxContainer/VBoxContainer" unique_id=1647075825]
+unique_name_in_owner = true
+layout_mode = 2
+selected = 0
+item_count = 5
+popup/item_0/text = "character"
+popup/item_0/id = 0
+popup/item_1/text = "item"
+popup/item_1/id = 1
+popup/item_2/text = "melee_weapon"
+popup/item_2/id = 2
+popup/item_3/text = "ranged_weapon"
+popup/item_3/id = 3
+popup/item_4/text = "set"
+popup/item_4/id = 4
+
+[node name="ContentName" type="LineEdit" parent="HBoxContainer/VBoxContainer4/HBoxContainer/VBoxContainer" unique_id=868050207]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "name (e.g. alien_eyes)"
+
+[node name="BasedOn" type="LineEdit" parent="HBoxContainer/VBoxContainer4/HBoxContainer/VBoxContainer" unique_id=382214140]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+placeholder_text = "based_on (optional)"
+
+[node name="HSeparator" type="VSeparator" parent="HBoxContainer/VBoxContainer4/HBoxContainer" unique_id=1532993472]
+layout_mode = 2
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="HBoxContainer/VBoxContainer4/HBoxContainer" unique_id=2093450752]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="GenerateButton" type="Button" parent="HBoxContainer/VBoxContainer4/HBoxContainer/VBoxContainer3" unique_id=1307732328]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Generate"
+icon = ExtResource("2")
+expand_icon = true
+
+[node name="LinkButton" type="Button" parent="HBoxContainer/VBoxContainer4/HBoxContainer/VBoxContainer3" unique_id=1335546320]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Link"
+icon = ExtResource("3")
+expand_icon = true
+
+[node name="Instructions" type="Label" parent="HBoxContainer/VBoxContainer4" unique_id=254753359]
+layout_mode = 2
+text = "Click 'Generate' to create skeleton data for the selected content type. For characters and items, placeholder effects will also be created that can then be edited. For weapons, placeholder stats will be created.
+
+Click 'Link' to automatically assign resources to commonly set properties. For all content types, this includes the icon image. For characters and items it includes appearances and effects."
+
+[node name="Control" type="Control" parent="HBoxContainer" unique_id=479633649]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="HBoxContainer" unique_id=1757309499]
+layout_mode = 2
+
+[node name="Console" type="TextEdit" parent="HBoxContainer/VBoxContainer2" unique_id=342376863]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(900, 300)
+layout_mode = 2
+
+[node name="ClearConsoleButton" type="Button" parent="HBoxContainer/VBoxContainer2" unique_id=1557345264]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Clear Console"
+
+[node name="Timer" type="Timer" parent="." unique_id=713915939]
+wait_time = 0.25
+one_shot = true
+
+[connection signal="item_selected" from="HBoxContainer/VBoxContainer4/HBoxContainer/VBoxContainer/ContentTypeButton" to="." method="_on_ContentTypeButton_item_selected"]

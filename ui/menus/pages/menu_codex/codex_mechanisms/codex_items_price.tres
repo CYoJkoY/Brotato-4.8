@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://c5ed6cotyx0ue"]
+
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://clojty2457ggj" path="res://items/stats/empty.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bso4j8lr6ndqw" path="res://ui/menus/pages/menu_codex/codex_mechanisms/items_price_screen.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+name = "ITEMS_PRICE"
+subtitle = "SECONDARY"
+all_texts = Array[String](["MECHANISM_STAT_ITEM_PRICE_DESC0"])
+all_images = Array[Texture2D]([ExtResource("3")])

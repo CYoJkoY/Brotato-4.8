@@ -1,0 +1,693 @@
+[gd_scene format=3 uid="uid://d4bwfx0l57ys3"]
+
+[ext_resource type="Texture2D" uid="uid://ce64r04mx30h7" path="res://items/all/00_base_game/coil/coil_icon.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dfwawf1gvqxvn" path="res://dlcs/dlc_1/items/lantern/lantern_icon.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cyeqqxcowkft5" path="res://dlcs/dlc_1/characters/creature/creature_icon.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://l3hgc3r1hoql" path="res://dlcs/dlc_1/characters/diver/diver_icon.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://d3ec4bp1lub1u" path="res://dlcs/dlc_1/items/mirror/mirror_icon.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://bc4ns7l0ygt2c" path="res://dlcs/dlc_1/items/saltwater/saltwater_icon.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://cwjjpx2klhq54" path="res://dlcs/dlc_1/items/whistle/whistle_icon.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://dyr02pgmqw00u" path="res://items/all/00_base_game/honey/honey_icon.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://b3cicgy07rng" path="res://dlcs/dlc_1/items/treasure_map/treasure_map_icon.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://c85wcj5ybbw2u" path="res://dlcs/dlc_1/items/fish_hook/fish_hook_icon.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://b5w4its8lwd5e" path="res://entities/units/enemies/abyss/basic/stargazer/stargazer.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://cwawst82lkvu2" path="res://dlcs/dlc_1/items/small_fish/small_fish_icon.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://ckivobq1vicss" path="res://dlcs/dlc_1/items/starfish/starfish_icon.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://dk7t8px2bodrn" path="res://dlcs/dlc_1/items/baby_squid/baby_squid_icon.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://cdhv1imcffjsw" path="res://items/all/00_base_game/celery_tea/celery_tea_icon.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://clvguysscp3hb" path="res://dlcs/dlc_1/items/sunken_bell/sunken_bell_icon.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://dl18064qnmh5w" path="res://dlcs/dlc_1/items/crystal/crystal_icon.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://wdfdurbs6c2c" path="res://dlcs/dlc_1/items/corrupted_shard/corrupted_shard_icon.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://d0nsg03k77cf" path="res://dlcs/dlc_1/items/seashell/seashell_icon.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://bed6w822byr37" path="res://dlcs/dlc_1/items/barnacle/barnacle_icon.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://eiunp1gml6p" path="res://dlcs/dlc_1/items/axolotl/axolotl_icon.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://smebq1i8tbnf" path="res://dlcs/dlc_1/items/cauldron/cauldron_icon.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://87s5fsd35wbj" path="res://dlcs/dlc_1/items/coral/coral_icon.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://bukqn57c67sdw" path="res://items/characters/baby/baby_icon.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://ihn54ftnbyw8" path="res://dlcs/dlc_1/items/black_flag/black_flag_icon.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://cks7aajgwhx6s" path="res://dlcs/dlc_1/items/ashes/ashes_icon.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://bu8moscm0ha68" path="res://entities/units/enemies/abyss/basic/stonefish/stonefish.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://d25uu2r8njb2f" path="res://dlcs/dlc_1/weapons/melee/brick/brick_icon.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://bhrpvmmaqicjp" path="res://dlcs/dlc_1/items/jerky/jerky_icon.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://dp57j1tg77kv5" path="res://dlcs/dlc_1/items/goblet/goblet_icon.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://blg10pfk12e7w" path="res://dlcs/dlc_1/weapons/melee/mace/mace.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://ckda3bhe3ej3o" path="res://dlcs/dlc_1/weapons/melee/lute/lute_icon.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://c4tv8b61jhyit" path="res://dlcs/dlc_1/weapons/ranged/javelin/javelin.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://cvkr3lsjc767m" path="res://dlcs/dlc_1/weapons/melee/mace/mace_icon.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://eh7v4raljt28" path="res://dlcs/dlc_1/weapons/melee/lute/lute.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://bpvp808ifgyb0" path="res://dlcs/dlc_1/items/lighthouse/lighthouse_icon.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://bwl0ns284xgae" path="res://dlcs/dlc_1/weapons/melee/captains_sword/captains_sword.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://bjs8yi6dmtbbg" path="res://dlcs/dlc_1/weapons/melee/chainsaw/chainsaw_icon.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://cpqle4ejay6nj" path="res://dlcs/dlc_1/weapons/melee/chainsaw/chainsaw.png" id="39"]
+[ext_resource type="Texture2D" uid="uid://burxa80u0k41u" path="res://dlcs/dlc_1/weapons/melee/hiking_stick/hiking_stick_icon.png" id="40"]
+[ext_resource type="Texture2D" uid="uid://bll1k01jx4ns7" path="res://dlcs/dlc_1/weapons/ranged/blunderbuss/blunderbuss_icon.png" id="41"]
+[ext_resource type="Texture2D" uid="uid://offxta3ygukk" path="res://dlcs/dlc_1/items/eyepatch/eyepatch_icon.png" id="42"]
+[ext_resource type="Texture2D" uid="uid://cyl74jsmqfap8" path="res://dlcs/dlc_1/items/krakens_eye/krakens_eye_icon.png" id="43"]
+[ext_resource type="Texture2D" uid="uid://eeyq2btwgtng" path="res://dlcs/dlc_1/weapons/ranged/blunderbuss/blunderbuss.png" id="44"]
+[ext_resource type="Texture2D" uid="uid://wibnxndgjpdn" path="res://items/all/00_base_game/fried_rice/fried_rice_icon.png" id="45"]
+[ext_resource type="Texture2D" uid="uid://csw1d8v7ym1io" path="res://dlcs/dlc_1/weapons/melee/anchor/anchor_icon.png" id="46"]
+[ext_resource type="Texture2D" uid="uid://45o1ww7dyuem" path="res://dlcs/dlc_1/weapons/melee/anchor/anchor.png" id="47"]
+[ext_resource type="Texture2D" uid="uid://cudvnfu0wpvx8" path="res://dlcs/dlc_1/weapons/melee/sickle/sickle_icon.png" id="48"]
+[ext_resource type="Texture2D" uid="uid://doj1iyyrfa5id" path="res://dlcs/dlc_1/weapons/ranged/javelin/javelin_icon.png" id="49"]
+[ext_resource type="Texture2D" uid="uid://ci3ebbqn4flo8" path="res://dlcs/dlc_1/weapons/melee/brick/brick.png" id="50"]
+[ext_resource type="Texture2D" uid="uid://cu8rqsbo15ey" path="res://weapons/melee/sharp_tooth/sharp_tooth_icon.png" id="51"]
+[ext_resource type="Texture2D" uid="uid://ucrubp5214u1" path="res://dlcs/dlc_1/weapons/melee/sickle/sickle.png" id="52"]
+[ext_resource type="Texture2D" uid="uid://dojbhtvhhgiah" path="res://weapons/melee/sharp_tooth/sharp_tooth.png" id="53"]
+[ext_resource type="Texture2D" uid="uid://cq2ew8qsot6eg" path="res://dlcs/dlc_1/items/penguin/penguin_icon.png" id="54"]
+[ext_resource type="Texture2D" uid="uid://btjgj7syo8j0u" path="res://items/all/00_base_game/jelly/jelly_icon.png" id="55"]
+[ext_resource type="Texture2D" uid="uid://d1metfjj3ty0s" path="res://dlcs/dlc_1/items/knot/knot_icon.png" id="56"]
+[ext_resource type="Texture2D" uid="uid://5v3y8twatt" path="res://dlcs/dlc_1/weapons/melee/hiking_stick/hiking_stick.png" id="57"]
+[ext_resource type="Texture2D" uid="uid://ce42402v5al6t" path="res://dlcs/dlc_1/weapons/melee/captains_sword/captains_sword_icon.png" id="58"]
+[ext_resource type="Texture2D" uid="uid://cnve3k1mwxe6p" path="res://dlcs/dlc_1/items/pearl/pearl_icon.png" id="59"]
+[ext_resource type="Texture2D" uid="uid://bfeg5x1urn16n" path="res://dlcs/dlc_1/weapons/ranged/flute/flute_icon.png" id="60"]
+[ext_resource type="Texture2D" uid="uid://pp3fmdv2lq81" path="res://dlcs/dlc_1/items/feather/feather_icon.png" id="61"]
+[ext_resource type="Texture2D" uid="uid://hf0habnff3o7" path="res://dlcs/dlc_1/weapons/ranged/flute/flute.png" id="62"]
+[ext_resource type="Texture2D" uid="uid://r5iq2wk6lpbp" path="res://dlcs/dlc_1/weapons/melee/spoon/spoon_icon.png" id="63"]
+[ext_resource type="Texture2D" uid="uid://8862kdsu7qbo" path="res://dlcs/dlc_1/weapons/melee/spoon/spoon.png" id="64"]
+[ext_resource type="Texture2D" uid="uid://dck2gsg72ipvv" path="res://dlcs/dlc_1/weapons/melee/war_hammer/war_hammer.png" id="65"]
+[ext_resource type="Texture2D" uid="uid://bjkqxrqfs1otp" path="res://dlcs/dlc_1/characters/captain/captain_icon.png" id="66"]
+[ext_resource type="Texture2D" uid="uid://b3x6rfy4k2rqv" path="res://dlcs/dlc_1/weapons/melee/trident/trident.png" id="67"]
+[ext_resource type="Texture2D" uid="uid://dd7yyd8bt03fp" path="res://dlcs/dlc_1/characters/gangster/gangster_icon.png" id="68"]
+[ext_resource type="Texture2D" uid="uid://b566tx4oqt3kg" path="res://dlcs/dlc_1/weapons/ranged/grenade_launcher/grenade_launcher_icon.png" id="69"]
+[ext_resource type="Texture2D" uid="uid://dpw5xy1g6d10x" path="res://weapons/ranged/particle_accelerator/particle_accelerator_icon.png" id="70"]
+[ext_resource type="Texture2D" uid="uid://de858pn06k0ti" path="res://dlcs/dlc_1/weapons/melee/trident/trident_icon.png" id="71"]
+[ext_resource type="Texture2D" uid="uid://bprxp11px3hje" path="res://dlcs/dlc_1/items/scarf/scarf_icon.png" id="72"]
+[ext_resource type="Texture2D" uid="uid://c5bgakhmp8i8j" path="res://weapons/ranged/particle_accelerator/particle_accelerator.png" id="73"]
+[ext_resource type="Texture2D" uid="uid://d3155825aguk4" path="res://dlcs/dlc_1/characters/builder/builder_icon.png" id="74"]
+[ext_resource type="Texture2D" uid="uid://678wmq3ehka" path="res://dlcs/dlc_1/characters/curious/curious_icon.png" id="75"]
+[ext_resource type="Texture2D" uid="uid://8itgveduiudj" path="res://dlcs/dlc_1/weapons/ranged/harpoon_gun/harpoon_gun.png" id="76"]
+[ext_resource type="Texture2D" uid="uid://d2i62d77w00lw" path="res://dlcs/dlc_1/characters/dwarf/dwarf_icon.png" id="77"]
+[ext_resource type="Texture2D" uid="uid://djdujcyit8rrv" path="res://dlcs/dlc_1/weapons/ranged/grenade_launcher/grenade_launcher.png" id="78"]
+[ext_resource type="Texture2D" uid="uid://6b64eh7qsswt" path="res://items/characters/technomage/technomage_icon.png" id="79"]
+[ext_resource type="Texture2D" uid="uid://hskft8odjmxj" path="res://dlcs/dlc_1/characters/sailor/sailor_icon.png" id="80"]
+[ext_resource type="Texture2D" uid="uid://ouh3uos5qkpt" path="res://dlcs/dlc_1/characters/buccaneer/buccaneer_icon.png" id="81"]
+[ext_resource type="Texture2D" uid="uid://0badbkqrbv6u" path="res://dlcs/dlc_1/characters/chef/chef_icon.png" id="82"]
+[ext_resource type="Texture2D" uid="uid://0fb1k8nls4t4" path="res://dlcs/dlc_1/weapons/ranged/harpoon_gun/harpoon_gun_icon.png" id="83"]
+[ext_resource type="Texture2D" uid="uid://bo7xk28adcpn6" path="res://items/characters/vampire/vampire_icon.png" id="84"]
+[ext_resource type="Texture2D" uid="uid://1y41da6j8f3g" path="res://dlcs/dlc_1/characters/druid/druid_icon.png" id="85"]
+[ext_resource type="Texture2D" uid="uid://b2h1vc4no7q2v" path="res://dlcs/dlc_1/weapons/melee/war_hammer/war_hammer_icon.png" id="86"]
+[ext_resource type="Texture2D" uid="uid://n2fjhy8v0f63" path="res://dlcs/dlc_1/characters/ogre/ogre_icon.png" id="87"]
+[ext_resource type="Texture2D" uid="uid://d0owndl0la7uw" path="res://dlcs/dlc_1/characters/romantic/romantic_icon.png" id="88"]
+[ext_resource type="Texture2D" uid="uid://xjt587uk1bvj" path="res://dlcs/dlc_1/characters/hiker/hiker_icon.png" id="89"]
+[ext_resource type="Texture2D" uid="uid://bqq0lb1vesbvc" path="res://entities/units/enemies/crash_zone/basic/helmet_alien/helmet_alien.png" id="90"]
+[ext_resource type="Texture2D" uid="uid://e7jn5esxf0je" path="res://entities/units/enemies/crash_zone/elites/gargoyle/gargoyle.png" id="91"]
+[ext_resource type="Texture2D" uid="uid://dtomg6002sdt5" path="res://entities/units/enemies/crash_zone/basic/lamprey/lamprey.png" id="92"]
+[ext_resource type="Texture2D" uid="uid://dqymyuucasyjl" path="res://entities/units/enemies/crash_zone/bosses/invoker/invoker.png" id="93"]
+[ext_resource type="Texture2D" uid="uid://cvy3bk7gcf1m2" path="res://entities/units/enemies/crash_zone/bosses/predator/predator.png" id="94"]
+[ext_resource type="Texture2D" uid="uid://c5ev5ygnr2kix" path="res://entities/units/enemies/abyss/basic/diplocaulus/diplocaulus.png" id="95"]
+[ext_resource type="Texture2D" uid="uid://5v22xg843qy2" path="res://entities/units/enemies/abyss/bosses/eel/eel.png" id="96"]
+[ext_resource type="Texture2D" uid="uid://dbkouiqdxwso4" path="res://entities/units/enemies/abyss/basic/blobfish/blobfish.png" id="97"]
+[ext_resource type="Texture2D" uid="uid://b6yyx373mnjtn" path="res://entities/units/enemies/abyss/basic/looting_pig/looting_pig.png" id="98"]
+[ext_resource type="Texture2D" uid="uid://bjgva2hyqbt6a" path="res://entities/units/enemies/abyss/basic/plankton/plankton.png" id="99"]
+[ext_resource type="Texture2D" uid="uid://b7hsexim6xy0s" path="res://entities/units/enemies/abyss/basic/narwhal/narwhal.png" id="100"]
+[ext_resource type="Texture2D" uid="uid://fts6i8qqr2w7" path="res://entities/units/enemies/abyss/elites/megalodon/megalodon.png" id="101"]
+[ext_resource type="Texture2D" uid="uid://cwvdqitcs647q" path="res://entities/units/enemies/abyss/basic/lobster/lobster.png" id="102"]
+[ext_resource type="Texture2D" uid="uid://dpivkcvnksm7l" path="res://entities/units/enemies/abyss/basic/hermit/hermit.png" id="103"]
+[ext_resource type="Texture2D" uid="uid://btod67abnn5oi" path="res://entities/units/enemies/abyss/basic/goblin_shark/goblin_shark.png" id="104"]
+[ext_resource type="Texture2D" uid="uid://cb1iiex6d4rby" path="res://entities/units/enemies/abyss/basic/dragonfish/dragonfish.png" id="105"]
+[ext_resource type="Texture2D" uid="uid://c2gdvajlahumn" path="res://entities/units/enemies/abyss/basic/colossal_squid/colossal_squid.png" id="106"]
+[ext_resource type="Texture2D" uid="uid://ctvh8l4d1to0q" path="res://entities/units/enemies/abyss/basic/pufferfish/pufferfish.png" id="107"]
+[ext_resource type="Texture2D" uid="uid://bu5kvunuf2cgn" path="res://entities/units/enemies/abyss/bosses/dead_whale/dead_whale.png" id="108"]
+[ext_resource type="Texture2D" uid="uid://exqtnx6lxicw" path="res://entities/units/enemies/abyss/basic/clam/clam.png" id="109"]
+[ext_resource type="Texture2D" uid="uid://chllrqsjc8d7v" path="res://entities/units/enemies/abyss/basic/anglerfish/anglerfish.png" id="110"]
+[ext_resource type="Texture2D" uid="uid://b3x38iaixck8n" path="res://entities/units/enemies/abyss/basic/viperfish/viperfish.png" id="111"]
+[ext_resource type="Texture2D" uid="uid://cy361g3k2yltx" path="res://entities/units/enemies/abyss/elites/spider_crab/spider_crab.png" id="112"]
+[ext_resource type="Texture2D" uid="uid://cmb2tfl018l6r" path="res://entities/units/enemies/abyss/elites/jellyfish/jellyfish.png" id="113"]
+[ext_resource type="Texture2D" uid="uid://bk87ynf7w3njc" path="res://entities/units/enemies/abyss/elites/giant_isopod/giant_isopod.png" id="114"]
+[ext_resource type="Texture2D" uid="uid://ckvtb0wuylf16" path="res://entities/units/enemies/abyss/basic/walrus/walrus.png" id="115"]
+[ext_resource type="Texture2D" uid="uid://cocpj4cf56eff" path="res://entities/units/enemies/abyss/basic/anemone/anemone.png" id="116"]
+[ext_resource type="Texture2D" uid="uid://dvd5e1q6fax75" path="res://entities/units/enemies/abyss/basic/shrimp/shrimp.png" id="117"]
+[ext_resource type="Texture2D" uid="uid://cco6i8uklyriu" path="res://entities/units/enemies/abyss/elites/turtle/turtle.png" id="118"]
+[ext_resource type="Texture2D" uid="uid://kxedpd13lgjs" path="res://entities/units/enemies/abyss/basic/crab/crab.png" id="119"]
+[ext_resource type="Texture2D" uid="uid://bejaytivmbfb1" path="res://entities/units/enemies/abyss/basic/sea_pig/sea_pig.png" id="120"]
+[ext_resource type="Texture2D" uid="uid://cxlhnqogdgkhh" path="res://entities/units/enemies/abyss/basic/vampire_squid/vampire_squid.png" id="121"]
+[ext_resource type="Texture2D" uid="uid://d2f3re3ylgxvv" path="res://entities/units/enemies/abyss/elites/prisoner/prisoner.png" id="122"]
+[ext_resource type="Texture2D" uid="uid://bnmkl1tffp76i" path="res://entities/units/enemies/abyss/elites/giant/giant.png" id="123"]
+[ext_resource type="Texture2D" uid="uid://cod0a3sa8evkr" path="res://entities/units/enemies/abyss/elites/impaled_worm/impaled_worm.png" id="124"]
+[ext_resource type="Texture2D" uid="uid://bevgsvpppuuwe" path="res://entities/units/enemies/abyss/elites/bat/bat.png" id="125"]
+[ext_resource type="Texture2D" uid="uid://wvfrkwbtcldc" path="res://entities/units/enemies/crash_zone/basic/slasher/slasher.png" id="126"]
+[ext_resource type="Texture2D" uid="uid://jl7mukm4qfx1" path="res://items/all/00_base_game/reinforced_steel/reinforced_steel_icon.png" id="127"]
+[ext_resource type="Texture2D" uid="uid://bhrr3cob0oj2o" path="res://items/all/00_base_game/nail/nail_icon.png" id="128"]
+[ext_resource type="Texture2D" uid="uid://pfrr8db72dyk" path="res://weapons/ranged/icicle/icicle.png" id="129"]
+[ext_resource type="Texture2D" uid="uid://dkgx8thbub60g" path="res://weapons/ranged/icicle/icicle_icon.png" id="130"]
+[ext_resource type="Texture2D" uid="uid://bti4emxhqrbok" path="res://items/all/00_base_game/greek_fire/greek_fire_icon.png" id="131"]
+[ext_resource type="Texture2D" uid="uid://dfvmag5f18kv2" path="res://items/all/00_base_game/frozen_heart/frozen_heart_icon.png" id="132"]
+[ext_resource type="Texture2D" uid="uid://bfoatvwkndtoh" path="res://items/all/00_base_game/decomposing_flesh/decomposing_flesh_icon.png" id="133"]
+[ext_resource type="Texture2D" uid="uid://ba860dm7kbpgp" path="res://weapons/ranged/fireball/fireball.png" id="134"]
+[ext_resource type="Texture2D" uid="uid://dt2haaevyhn88" path="res://weapons/ranged/fireball/fireball_icon.png" id="135"]
+[ext_resource type="Texture2D" uid="uid://d17q5ufdcm8ru" path="res://items/all/00_base_game/ball_and_chain/ball_and_chain_icon.png" id="136"]
+
+[node name="DLCTest" type="Node2D" unique_id=1702701324]
+
+[node name="AshesIcon" type="Sprite2D" parent="." unique_id=2033988415]
+position = Vector2(-500, 543)
+texture = ExtResource("26")
+
+[node name="AxolotlIcon" type="Sprite2D" parent="." unique_id=521563779]
+position = Vector2(165, 60)
+texture = ExtResource("21")
+
+[node name="BabySquidIcon" type="Sprite2D" parent="." unique_id=1413271031]
+position = Vector2(277, 130)
+texture = ExtResource("14")
+
+[node name="BarnacleIcon" type="Sprite2D" parent="." unique_id=553831550]
+position = Vector2(-240, 527)
+texture = ExtResource("20")
+
+[node name="BlackFlagIcon" type="Sprite2D" parent="." unique_id=280530668]
+position = Vector2(67, 149)
+texture = ExtResource("25")
+
+[node name="CauldronIcon" type="Sprite2D" parent="." unique_id=38158717]
+position = Vector2(-485, 87)
+texture = ExtResource("22")
+
+[node name="CeleryTeaIcon" type="Sprite2D" parent="." unique_id=788510740]
+position = Vector2(270, 1408)
+texture = ExtResource("15")
+
+[node name="CoilIcon" type="Sprite2D" parent="." unique_id=835072813]
+position = Vector2(166, 1402)
+texture = ExtResource("1")
+
+[node name="CoralIcon" type="Sprite2D" parent="." unique_id=678792208]
+position = Vector2(64, 232)
+texture = ExtResource("23")
+
+[node name="CrystalIcon" type="Sprite2D" parent="." unique_id=1555227987]
+position = Vector2(158, 233)
+texture = ExtResource("17")
+
+[node name="EyepatchIcon" type="Sprite2D" parent="." unique_id=2041775356]
+position = Vector2(260, 231)
+texture = ExtResource("42")
+
+[node name="FeatherIcon" type="Sprite2D" parent="." unique_id=116710003]
+position = Vector2(361, 246)
+texture = ExtResource("61")
+
+[node name="FishHookIcon" type="Sprite2D" parent="." unique_id=1329094510]
+position = Vector2(445, 66)
+texture = ExtResource("10")
+
+[node name="FriedRiceIcon" type="Sprite2D" parent="." unique_id=2838609]
+position = Vector2(-76, 1416)
+texture = ExtResource("45")
+
+[node name="GlassShardIcon" type="Sprite2D" parent="." unique_id=459288177]
+position = Vector2(634, 69)
+texture = ExtResource("18")
+
+[node name="GobletIcon" type="Sprite2D" parent="." unique_id=1303135999]
+position = Vector2(733, 69)
+texture = ExtResource("30")
+
+[node name="HoneyIcon" type="Sprite2D" parent="." unique_id=491653148]
+position = Vector2(51, 1414)
+texture = ExtResource("8")
+
+[node name="JellyIcon" type="Sprite2D" parent="." unique_id=255436447]
+position = Vector2(-382, 1358)
+texture = ExtResource("55")
+
+[node name="JerkyIcon" type="Sprite2D" parent="." unique_id=156034835]
+position = Vector2(629, 153)
+texture = ExtResource("29")
+
+[node name="KnotIcon" type="Sprite2D" parent="." unique_id=1058201807]
+position = Vector2(721, 152)
+texture = ExtResource("56")
+
+[node name="KrakensEyeIcon" type="Sprite2D" parent="." unique_id=402805771]
+position = Vector2(449, 244)
+texture = ExtResource("43")
+
+[node name="LanternIcon" type="Sprite2D" parent="." unique_id=1253440239]
+position = Vector2(534, 245)
+texture = ExtResource("2")
+
+[node name="LighthouseIcon" type="Sprite2D" parent="." unique_id=826605274]
+position = Vector2(-213, 203)
+texture = ExtResource("36")
+
+[node name="MirrorIcon" type="Sprite2D" parent="." unique_id=1627230947]
+position = Vector2(703, 246)
+texture = ExtResource("5")
+
+[node name="PearlIcon" type="Sprite2D" parent="." unique_id=1731692043]
+position = Vector2(-251, 631)
+texture = ExtResource("59")
+
+[node name="PenguinIcon" type="Sprite2D" parent="." unique_id=1068794672]
+position = Vector2(161, 323)
+texture = ExtResource("54")
+
+[node name="SaltwaterIcon" type="Sprite2D" parent="." unique_id=2122733888]
+position = Vector2(255, 323)
+texture = ExtResource("6")
+
+[node name="ScarfIcon" type="Sprite2D" parent="." unique_id=99328195]
+position = Vector2(-510, 432)
+texture = ExtResource("72")
+
+[node name="SeashellIcon" type="Sprite2D" parent="." unique_id=479658348]
+position = Vector2(443, 329)
+texture = ExtResource("19")
+
+[node name="SmallFishIcon" type="Sprite2D" parent="." unique_id=1342694268]
+position = Vector2(537, 326)
+texture = ExtResource("12")
+
+[node name="StarfishIcon" type="Sprite2D" parent="." unique_id=573434180]
+position = Vector2(625, 335)
+texture = ExtResource("13")
+
+[node name="SunkenBellIcon" type="Sprite2D" parent="." unique_id=583479146]
+position = Vector2(719, 342)
+texture = ExtResource("16")
+
+[node name="TreasureMapIcon" type="Sprite2D" parent="." unique_id=1684084631]
+position = Vector2(-237, 96)
+texture = ExtResource("9")
+
+[node name="WhistleIcon" type="Sprite2D" parent="." unique_id=566594596]
+position = Vector2(211, 413)
+texture = ExtResource("7")
+
+[node name="BrickIcon" type="Sprite2D" parent="." unique_id=1679458674]
+position = Vector2(196, 530)
+texture = ExtResource("28")
+
+[node name="CaptainsSwordIcon" type="Sprite2D" parent="." unique_id=1751538994]
+position = Vector2(-234, 418)
+texture = ExtResource("58")
+
+[node name="ChainsawIcon" type="Sprite2D" parent="." unique_id=1493922638]
+position = Vector2(370, 530)
+texture = ExtResource("38")
+
+[node name="HikingStickIcon" type="Sprite2D" parent="." unique_id=2101386234]
+position = Vector2(461, 530)
+texture = ExtResource("40")
+
+[node name="LuteIcon" type="Sprite2D" parent="." unique_id=2011974618]
+position = Vector2(549, 531)
+texture = ExtResource("32")
+
+[node name="MaceIcon" type="Sprite2D" parent="." unique_id=1146388297]
+position = Vector2(-505, 646)
+texture = ExtResource("34")
+
+[node name="SharpToothIcon" type="Sprite2D" parent="." unique_id=2078692211]
+position = Vector2(-184, 1421)
+texture = ExtResource("51")
+
+[node name="SickleIcon" type="Sprite2D" parent="." unique_id=1603202178]
+position = Vector2(89, 633)
+texture = ExtResource("48")
+
+[node name="SpoonIcon" type="Sprite2D" parent="." unique_id=286444764]
+position = Vector2(-235, 311)
+texture = ExtResource("63")
+
+[node name="TridentIcon" type="Sprite2D" parent="." unique_id=1421732162]
+position = Vector2(-226, 742)
+texture = ExtResource("71")
+
+[node name="WarhammerIcon" type="Sprite2D" parent="." unique_id=2961269]
+position = Vector2(-483, 195)
+texture = ExtResource("86")
+
+[node name="BlunderbussIcon" type="Sprite2D" parent="." unique_id=1885288065]
+position = Vector2(470, 643)
+texture = ExtResource("41")
+
+[node name="FluteIcon" type="Sprite2D" parent="." unique_id=195459764]
+position = Vector2(-518, 748)
+texture = ExtResource("60")
+
+[node name="GrenadeLauncherIcon" type="Sprite2D" parent="." unique_id=1173850974]
+position = Vector2(-502, 300)
+texture = ExtResource("69")
+
+[node name="HarpoonIcon" type="Sprite2D" parent="." unique_id=583477415]
+position = Vector2(771, 651)
+texture = ExtResource("83")
+
+[node name="JavelinIcon" type="Sprite2D" parent="." unique_id=2088792838]
+position = Vector2(82, 742)
+texture = ExtResource("49")
+
+[node name="ParticleAcceleratorIcon" type="Sprite2D" parent="." unique_id=1708203892]
+position = Vector2(-383, 1480)
+texture = ExtResource("70")
+
+[node name="Javelin" type="Sprite2D" parent="." unique_id=953870036]
+position = Vector2(1018, 567)
+texture = ExtResource("33")
+
+[node name="Harpoon" type="Sprite2D" parent="." unique_id=1920527001]
+position = Vector2(993, 606)
+texture = ExtResource("76")
+
+[node name="GrenadeLauncher" type="Sprite2D" parent="." unique_id=2126242015]
+position = Vector2(997, 660)
+texture = ExtResource("78")
+
+[node name="Flute" type="Sprite2D" parent="." unique_id=1089586345]
+position = Vector2(992, 710)
+texture = ExtResource("62")
+
+[node name="Blunderbuss" type="Sprite2D" parent="." unique_id=1928962590]
+position = Vector2(990, 454)
+texture = ExtResource("44")
+
+[node name="ParticleAccelerator" type="Sprite2D" parent="." unique_id=54145975]
+position = Vector2(486, 1458)
+texture = ExtResource("73")
+
+[node name="Warhammer" type="Sprite2D" parent="." unique_id=1443470020]
+position = Vector2(1122, 711)
+texture = ExtResource("65")
+
+[node name="Spoon" type="Sprite2D" parent="." unique_id=467559709]
+position = Vector2(1130, 620)
+texture = ExtResource("64")
+
+[node name="Trident" type="Sprite2D" parent="." unique_id=275923814]
+position = Vector2(1149, 665)
+texture = ExtResource("67")
+
+[node name="SharpTooth" type="Sprite2D" parent="." unique_id=1624025003]
+position = Vector2(493, 1372)
+texture = ExtResource("53")
+
+[node name="Sickle" type="Sprite2D" parent="." unique_id=742595757]
+position = Vector2(1138, 572)
+texture = ExtResource("52")
+
+[node name="Mace" type="Sprite2D" parent="." unique_id=677939763]
+position = Vector2(1143, 485)
+texture = ExtResource("31")
+
+[node name="Lute" type="Sprite2D" parent="." unique_id=938372457]
+position = Vector2(1137, 442)
+texture = ExtResource("35")
+
+[node name="HikingStick" type="Sprite2D" parent="." unique_id=276336901]
+position = Vector2(1295, 712)
+texture = ExtResource("57")
+
+[node name="Chainsaw" type="Sprite2D" parent="." unique_id=111164504]
+position = Vector2(1283, 659)
+texture = ExtResource("39")
+
+[node name="CaptainsSword" type="Sprite2D" parent="." unique_id=1973770342]
+position = Vector2(1236, 602)
+texture = ExtResource("37")
+
+[node name="Brick" type="Sprite2D" parent="." unique_id=118223630]
+position = Vector2(1236, 552)
+texture = ExtResource("50")
+
+[node name="Stonefish" type="Sprite2D" parent="." unique_id=1820473226]
+position = Vector2(1480, -151)
+texture = ExtResource("27")
+
+[node name="Stargazer" type="Sprite2D" parent="." unique_id=961210629]
+position = Vector2(1806, 439)
+texture = ExtResource("11")
+
+[node name="BabyIcon" type="Sprite2D" parent="." unique_id=1566615079]
+position = Vector2(-501, 1362)
+texture = ExtResource("24")
+
+[node name="BuilderIcon" type="Sprite2D" parent="." unique_id=1273643637]
+position = Vector2(-353, 204)
+texture = ExtResource("74")
+
+[node name="CreatureIcon" type="Sprite2D" parent="." unique_id=1634988166]
+position = Vector2(-359, 535)
+texture = ExtResource("3")
+
+[node name="CuriousIcon" type="Sprite2D" parent="." unique_id=45398179]
+position = Vector2(-361, 638)
+texture = ExtResource("75")
+
+[node name="DiverIcon" type="Sprite2D" parent="." unique_id=655427319]
+position = Vector2(-368, 748)
+texture = ExtResource("4")
+
+[node name="DruidIcon" type="Sprite2D" parent="." unique_id=2026616147]
+position = Vector2(-609, 90)
+texture = ExtResource("85")
+
+[node name="DwarfIcon" type="Sprite2D" parent="." unique_id=2059207701]
+position = Vector2(-622, 193)
+texture = ExtResource("77")
+
+[node name="GangsterIcon" type="Sprite2D" parent="." unique_id=730128569]
+position = Vector2(-615, 302)
+texture = ExtResource("68")
+
+[node name="HikerIcon" type="Sprite2D" parent="." unique_id=1371548190]
+position = Vector2(-642, 425)
+texture = ExtResource("89")
+
+[node name="BuccaneerIcon" type="Sprite2D" parent="." unique_id=726870492]
+position = Vector2(-630, 553)
+texture = ExtResource("81")
+
+[node name="OgreIcon" type="Sprite2D" parent="." unique_id=634053894]
+position = Vector2(-624, 649)
+texture = ExtResource("87")
+
+[node name="RomanticIcon" type="Sprite2D" parent="." unique_id=1869564286]
+position = Vector2(-643, 753)
+texture = ExtResource("88")
+
+[node name="SailorIcon" type="Sprite2D" parent="." unique_id=1402995059]
+position = Vector2(-357, 94)
+texture = ExtResource("80")
+
+[node name="TechnomageIcon" type="Sprite2D" parent="." unique_id=1941869126]
+position = Vector2(-498, 1485)
+texture = ExtResource("79")
+
+[node name="VampireIcon" type="Sprite2D" parent="." unique_id=1744500161]
+position = Vector2(-496, 1596)
+texture = ExtResource("84")
+
+[node name="ChefIcon" type="Sprite2D" parent="." unique_id=837733479]
+position = Vector2(-363, 314)
+texture = ExtResource("82")
+
+[node name="CommanderIcon" type="Sprite2D" parent="." unique_id=1275713156]
+position = Vector2(-368, 422)
+
+[node name="Viperfish" type="Sprite2D" parent="." unique_id=1670586819]
+position = Vector2(831, -310)
+texture = ExtResource("111")
+
+[node name="VampireSquid" type="Sprite2D" parent="." unique_id=1228189801]
+position = Vector2(1360, -37)
+texture = ExtResource("121")
+
+[node name="Walrus" type="Sprite2D" parent="." unique_id=1728836121]
+position = Vector2(1061, 87)
+texture = ExtResource("115")
+
+[node name="Turtle" type="Sprite2D" parent="." unique_id=942065881]
+position = Vector2(1577, 1248)
+texture = ExtResource("118")
+
+[node name="Shrimp" type="Sprite2D" parent="." unique_id=18672694]
+position = Vector2(1254, -340)
+texture = ExtResource("117")
+
+[node name="SeaPig" type="Sprite2D" parent="." unique_id=145663866]
+position = Vector2(1781, -187)
+texture = ExtResource("120")
+
+[node name="Pufferfish" type="Sprite2D" parent="." unique_id=791128415]
+position = Vector2(1952, -2)
+texture = ExtResource("107")
+
+[node name="Plankton" type="Sprite2D" parent="." unique_id=24667518]
+position = Vector2(1117, -337)
+texture = ExtResource("99")
+
+[node name="SpiderCrab" type="Sprite2D" parent="." unique_id=851734880]
+position = Vector2(2191, 1505)
+texture = ExtResource("112")
+
+[node name="Narwhal" type="Sprite2D" parent="." unique_id=1430981470]
+position = Vector2(1270, 107)
+texture = ExtResource("100")
+
+[node name="Megalodon" type="Sprite2D" parent="." unique_id=816444778]
+position = Vector2(1899, 1455)
+texture = ExtResource("101")
+
+[node name="Lobster" type="Sprite2D" parent="." unique_id=1888243355]
+position = Vector2(1600, -361)
+texture = ExtResource("102")
+
+[node name="KillerWhale" type="Sprite2D" parent="." unique_id=1478840122]
+position = Vector2(2232, -461)
+scale = Vector2(0.95, 1)
+texture = ExtResource("98")
+
+[node name="Hermit" type="Sprite2D" parent="." unique_id=554598157]
+position = Vector2(2005, 114)
+texture = ExtResource("103")
+
+[node name="GoblinShark" type="Sprite2D" parent="." unique_id=393168427]
+position = Vector2(1251, -108)
+texture = ExtResource("104")
+
+[node name="GiantIsopod" type="Sprite2D" parent="." unique_id=701768294]
+position = Vector2(1803, 1251)
+texture = ExtResource("114")
+
+[node name="Dragonfish" type="Sprite2D" parent="." unique_id=1805051400]
+position = Vector2(1916, 354)
+texture = ExtResource("105")
+
+[node name="Diplocaulus" type="Sprite2D" parent="." unique_id=1409831346]
+position = Vector2(952, -147)
+texture = ExtResource("95")
+
+[node name="Eel" type="Sprite2D" parent="." unique_id=1962517364]
+position = Vector2(1080, 1429)
+texture = ExtResource("96")
+
+[node name="Jellyfish" type="Sprite2D" parent="." unique_id=308792866]
+position = Vector2(1944, 851)
+texture = ExtResource("113")
+
+[node name="DeadWhale" type="Sprite2D" parent="." unique_id=972165985]
+position = Vector2(1633, 860)
+texture = ExtResource("108")
+
+[node name="Crab" type="Sprite2D" parent="." unique_id=1743843835]
+position = Vector2(1786, -359)
+texture = ExtResource("119")
+
+[node name="ColossalSquid" type="Sprite2D" parent="." unique_id=1744532630]
+position = Vector2(553, 525)
+texture = ExtResource("106")
+offset = Vector2(973, -491)
+
+[node name="Clam" type="Sprite2D" parent="." unique_id=1610211043]
+position = Vector2(1414, -339)
+texture = ExtResource("109")
+
+[node name="Blobfish" type="Sprite2D" parent="." unique_id=1253876859]
+position = Vector2(1635, -167)
+texture = ExtResource("97")
+
+[node name="Anemone" type="Sprite2D" parent="." unique_id=1863992831]
+position = Vector2(2090, 11)
+texture = ExtResource("116")
+
+[node name="Anglerfish" type="Sprite2D" parent="." unique_id=1965011091]
+position = Vector2(968, -337)
+texture = ExtResource("110")
+
+[node name="11" type="Sprite2D" parent="." unique_id=1293597299]
+position = Vector2(2412, 51)
+texture = ExtResource("93")
+
+[node name="10" type="Sprite2D" parent="." unique_id=951352616]
+position = Vector2(2858, 28)
+texture = ExtResource("94")
+
+[node name="34" type="Sprite2D" parent="." unique_id=504236148]
+position = Vector2(2674, 287)
+texture = ExtResource("91")
+
+[node name="26" type="Sprite2D" parent="." unique_id=366957980]
+position = Vector2(2422, -258)
+texture = ExtResource("92")
+
+[node name="14" type="Sprite2D" parent="." unique_id=4530488]
+position = Vector2(2201, -279)
+texture = ExtResource("90")
+
+[node name="Giant" type="Sprite2D" parent="." unique_id=1843550442]
+position = Vector2(1354, 1446)
+texture = ExtResource("123")
+
+[node name="Bat" type="Sprite2D" parent="." unique_id=1005097399]
+position = Vector2(2238, 811)
+texture = ExtResource("125")
+
+[node name="ScreamingDude" type="Sprite2D" parent="." unique_id=19214847]
+position = Vector2(2057, 1247)
+texture = ExtResource("124")
+
+[node name="IronLung" type="Sprite2D" parent="ScreamingDude" unique_id=736803875]
+position = Vector2(-2160, -358)
+texture = ExtResource("66")
+
+[node name="Prisoner" type="Sprite2D" parent="." unique_id=1534893811]
+position = Vector2(1615, 1491)
+texture = ExtResource("122")
+
+[node name="24" type="Sprite2D" parent="." unique_id=163880310]
+position = Vector2(640, -165)
+texture = ExtResource("126")
+
+[node name="Anchor" type="Sprite2D" parent="." unique_id=1487075816]
+position = Vector2(1253, 506)
+texture = ExtResource("47")
+
+[node name="AnchorIcon" type="Sprite2D" parent="." unique_id=682930644]
+position = Vector2(88, 524)
+texture = ExtResource("46")
+
+[node name="ReinforcedSteelIcon" type="Sprite2D" parent="." unique_id=1057892734]
+position = Vector2(345, 52)
+texture = ExtResource("127")
+
+[node name="IcicleIcon" type="Sprite2D" parent="." unique_id=1450089743]
+position = Vector2(-182, 1538)
+texture = ExtResource("130")
+
+[node name="Icicle" type="Sprite2D" parent="." unique_id=238122427]
+position = Vector2(482, 1529)
+texture = ExtResource("129")
+
+[node name="FireballIcon" type="Sprite2D" parent="." unique_id=1134662724]
+position = Vector2(-91, 1539)
+texture = ExtResource("135")
+
+[node name="Fireball" type="Sprite2D" parent="." unique_id=357756100]
+position = Vector2(492, 1586)
+texture = ExtResource("134")
+
+[node name="DecomposingFleshIcon" type="Sprite2D" parent="." unique_id=850308235]
+position = Vector2(-387, 1591)
+texture = ExtResource("133")
+
+[node name="GreekFireIcon" type="Sprite2D" parent="." unique_id=1663750526]
+position = Vector2(32, 1527)
+texture = ExtResource("131")
+
+[node name="BallAndChainIcon" type="Sprite2D" parent="." unique_id=2125404701]
+position = Vector2(155, 1525)
+texture = ExtResource("136")
+
+[node name="NailIcon" type="Sprite2D" parent="." unique_id=1996525986]
+position = Vector2(265, 1527)
+texture = ExtResource("128")
+
+[node name="FrozenHeartIcon" type="Sprite2D" parent="." unique_id=1854567363]
+position = Vector2(263, 1312)
+texture = ExtResource("132")
+
+[node name="CaptainIcon" type="Sprite2D" parent="." unique_id=143038812]
+position = Vector2(-368, 416)
+texture = ExtResource("66")

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StatGainsModificationEffect" format=3 uid="uid://h78jgem6v0hm"]
+
+[ext_resource type="Script" uid="uid://b7tdfum6c8wrr" path="res://effects/items/stat_gains_modification_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+stat_displayed = "stat_speed"
+stats_modified = Array[String](["stat_speed"])
+key = "effect_reduce_stat_gains"
+value = -100

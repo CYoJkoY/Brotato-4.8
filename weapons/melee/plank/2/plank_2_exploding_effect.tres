@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ExplodingEffect" format=3 uid="uid://h8x5xun4onyc"]
+
+[ext_resource type="PackedScene" uid="uid://ut3ocute5w" path="res://projectiles/explosion.tscn" id="1"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="2"]
+[ext_resource type="Script" uid="uid://d2xcmpttewq0p" path="res://effects/weapons/exploding_effect.gd" id="6"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("6")
+chance = 0.3
+explosion_scene = ExtResource("1")
+scale = 0.75
+base_smoke_amount = 10
+sound_db_mod = -20
+key = "effect_explode_melee"
+value = 1
+custom_args = Array[Resource]([SubResource("1")])

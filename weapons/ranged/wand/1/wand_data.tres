@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://ch6ms6iicgadp"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://c305q1jxxj83k" path="res://weapons/ranged/wand/wand.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://bqujinrsmb2oh" path="res://weapons/ranged/wand/wand_icon.png" id="3"]
+[ext_resource type="Resource" path="res://weapons/ranged/wand/1/wand_stats.tres" id="4"]
+[ext_resource type="Resource" path="res://weapons/ranged/wand/1/wand_effect_1.tres" id="5"]
+[ext_resource type="Resource" path="res://weapons/ranged/wand/2/wand_2_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://d2eyqiiqffa48" path="res://items/sets/fire/fire_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_wand"
+type = 1
+sets = Array[Resource]([ExtResource("7")])
+scene = ExtResource("2")
+stats = ExtResource("4")
+upgrades_into = ExtResource("6")
+my_id = "weapon_wand_1"
+unlocked_by_default = true
+icon = ExtResource("3")
+name = "WEAPON_WAND"
+value = 10
+effects = Array[Resource]([ExtResource("5")])

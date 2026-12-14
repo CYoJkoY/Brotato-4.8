@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://c70ltqqxq0g0p"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+damage = 5
+crit_chance = 0.0
+scaling_stats = Array[Array]([["stat_melee_damage", 0.5], ["stat_ranged_damage", 0.5], ["stat_elemental_damage", 0.5]])

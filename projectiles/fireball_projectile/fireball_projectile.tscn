@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dqn14b05845iw"]
+
+[ext_resource type="PackedScene" uid="uid://c7mp3hvum4bey" path="res://projectiles/player_projectile.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://bj4rg8fhlhi3i" path="res://projectiles/fireball_projectile/fireball_projectile.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://c05vmnwyqcm1a" path="res://particles/burning/torch_burning_particles.tscn" id="3"]
+[ext_resource type="Script" uid="uid://dd17t7movi5yv" path="res://projectiles/fireball_projectile/fireball_projectile.gd" id="4"]
+
+[node name="FireballProjectile" unique_id=926867217 instance=ExtResource("1")]
+script = ExtResource("4")
+stop_delay = 20.0
+
+[node name="Sprite2D" parent="." index="0" unique_id=1267947452]
+position = Vector2(1, 0)
+texture = ExtResource("2")
+
+[node name="Hitbox" parent="." index="1" unique_id=1520452848]
+position = Vector2(-18, 1)
+
+[node name="Collision" parent="Hitbox" index="0" unique_id=1139598001]
+position = Vector2(19, -2)
+
+[node name="BurningParticles" parent="." index="3" unique_id=1481385876 instance=ExtResource("3")]
+position = Vector2(1, 0)
+amount = 8
+
+[editable path="Hitbox"]

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c88gvdc0lbxco"]
+
+[ext_resource type="Script" uid="uid://bobhvvwggbqet" path="res://ui/menus/global/popup_manager.gd" id="1"]
+
+[node name="PopupManager" type="Node" unique_id=339669943]
+script = ExtResource("1")

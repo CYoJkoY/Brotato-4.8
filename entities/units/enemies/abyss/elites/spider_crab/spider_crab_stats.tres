@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://vbf4y88wmvoq"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b3wyk6unsclot" path="res://entities/units/enemies/abyss/elites/spider_crab/spider_crab_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health_increase_each_wave = 750.0
+speed = 200
+damage_increase_each_wave = 1.5
+value = 10
+knockback_resistance = 1.0
+always_drop_consumables = true
+base_drop_chance = 1.0
+item_drop_chance = 1.0

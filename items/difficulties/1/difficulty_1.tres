@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="DifficultyData" format=3 uid="uid://li6abblej3ie"]
+
+[ext_resource type="Script" uid="uid://dns4p37tbnnmw" path="res://items/difficulties/difficulty_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://ckbv2cgx8ymhu" path="res://items/difficulties/1/difficulty_1_effect_0.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://q2ctfdeb0u31" path="res://ui/menus/run/difficulty_selection/difficulty_icons/1.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+my_id = "difficulty_1"
+icon = ExtResource("3")
+name = "DIFFICULTY_NB"
+tier = 1
+effects = Array[Resource]([ExtResource("2")])

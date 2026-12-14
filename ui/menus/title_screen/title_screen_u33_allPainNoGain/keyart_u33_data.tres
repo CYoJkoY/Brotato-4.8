@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="TitleScreenBackgroundData" format=3 uid="uid://djncwn4u8hm27"]
+
+[ext_resource type="PackedScene" uid="uid://dyndhiyjv3n62" path="res://ui/menus/title_screen/title_screen_u33_allPainNoGain/title_screen_u33_allPainNoGain_background.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://ckdf5m2yeqgca" path="res://ui/menus/title_screen/title_screen_u33_allPainNoGain/keyart_u33_logo.tscn" id="2"]
+[ext_resource type="Script" uid="uid://bhumuti31dao" path="res://ui/menus/title_screen/title_screen_background/title_screen_background_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+my_id = "KEYART_U33"
+index_priority = 33
+scene = ExtResource("1")
+logo_scene = ExtResource("2")

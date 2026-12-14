@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemPet" format=3 uid="uid://b24h286rn7mtk"]
+
+[ext_resource type="Resource" path="res://entities/units/pet/blazemander/blazemander_stats.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/03_paws_n_claws/blazemander/blazemander.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://gtjj1kpn86xr" path="res://entities/units/pet/blazemander/blazemander_icon.png" id="3"]
+[ext_resource type="Script" uid="uid://c8g1j0u8hf5xr" path="res://entities/units/pet/ItemPet.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://crymuax3xhmen" path="res://entities/units/pet/blazemander/blazemander_screen.png" id="5"]
+
+[resource]
+script = ExtResource("4")
+item_drop = ExtResource("2")
+stats = ExtResource("1")
+behaviour_description = "BLAZEMANDER_BEHAVIOUR_DESCRIPTION"
+show_hp = false
+show_dammage = false
+show_knoback_resistance = false
+show_material_dropped = false
+screen_example = ExtResource("5")
+my_id = "blazemander"
+icon = ExtResource("3")
+name = "BLAZEMANDER_NAME"

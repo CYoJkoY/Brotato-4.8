@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemPet" format=3 uid="uid://dg7rv1quhfp2w"]
+
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/hungry_hungry_dinosaur/hungry_hungry_dinosaur.tres" id="1"]
+[ext_resource type="Script" uid="uid://c8g1j0u8hf5xr" path="res://entities/units/pet/ItemPet.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://dmmd5j7s3xxjv" path="res://entities/units/pet/hungry_hungry_dinosaur/hhd_icon.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://da8qx8yd8kslb" path="res://entities/units/pet/hungry_hungry_dinosaur/hungry_hungry_dinosaur_screen.png" id="4"]
+
+[resource]
+script = ExtResource("2")
+item_drop = ExtResource("1")
+behaviour_description = "HUNGRY_HUNGRY_DINOSAUR_BEHAVIOUR_DESCRIPTION"
+show_hp = false
+show_dammage = false
+show_knoback_resistance = false
+show_material_dropped = false
+screen_example = ExtResource("4")
+my_id = "hungry_hungry_dinosaur"
+icon = ExtResource("3")
+name = "HUNGRY_HUNGRY_DINOSAUR_NAME"

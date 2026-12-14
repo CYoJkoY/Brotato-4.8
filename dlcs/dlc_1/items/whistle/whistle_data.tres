@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dcxgav8ngny4h"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cwjjpx2klhq54" path="res://dlcs/dlc_1/items/whistle/whistle_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/whistle/effects/whistle_effect_0.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/whistle/appearances/whistle_app_0.tres" id="4"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/whistle/effects/whistle_effect_1.tres" id="5"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/whistle/effects/whistle_effect_2.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("4")])
+my_id = "item_whistle"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_WHISTLE"
+value = 25
+effects = Array[Resource]([ExtResource("3"), ExtResource("5"), ExtResource("6")])

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bufia80tpidg6"]
+
+[ext_resource type="Resource" uid="uid://bebc8dvglydr2" path="res://items/all/03_paws_n_claws/jellyshield/jellyshield_effect_1.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/03_paws_n_claws/jellyshield/jellyshield_effect_0.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://dv088tvy5cxtt" path="res://items/all/03_paws_n_claws/jellyshield/jellyshield_egg_icon.png" id="3"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="4"]
+
+[resource]
+script = ExtResource("4")
+max_nb = 3
+tags = Array[String](["pet"])
+my_id = "item_jellyshield"
+icon = ExtResource("3")
+name = "ITEM_JELLYSHIELD"
+tier = 2
+value = 50
+effects = Array[Resource]([ExtResource("2"), ExtResource("1")])
+tracking_text = "INTERCEPTED_PROJECTILES"

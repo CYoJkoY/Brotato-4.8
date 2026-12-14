@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dtrib4dwwv7bt"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://vx4vqdp4ox42" path="res://items/all/00_base_game/hunting_trophy/hunting_trophy_appearance_1.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/hunting_trophy/hunting_trophy_effect_1.tres" id="3"]
+[ext_resource type="Resource" uid="uid://d1w8djllmhebg" path="res://items/all/00_base_game/hunting_trophy/hunting_trophy_appearance_2.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://dxy1kpkvne4je" path="res://items/all/00_base_game/hunting_trophy/hunting_trophy_icon.png" id="5"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 3
+item_appearances = Array[Resource]([ExtResource("2"), ExtResource("4")])
+tags = Array[String](["stat_crit_chance"])
+my_id = "item_hunting_trophy"
+icon = ExtResource("5")
+name = "ITEM_HUNTING_TROPHY"
+tier = 2
+value = 55
+effects = Array[Resource]([ExtResource("3")])
+tracking_text = "MATERIALS_GAINED"

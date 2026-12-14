@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cdnod8l77lman"]
+
+[ext_resource type="Script" uid="uid://c0k1o8hr2w0mw" path="res://singletons/debug_service.gd" id="1"]
+[ext_resource type="Resource" path="res://zones/common/debug/debug_unit_1.tres" id="2"]
+[ext_resource type="PackedScene" path="res://ui/menus/debug/debug_menu.tscn" id="3"]
+
+[node name="DebugService" type="Node" unique_id=1281361684]
+script = ExtResource("1")
+debug_menu = ExtResource("3")
+debug_enemies = Array[Resource]([ExtResource("2")])
+no_skin = true

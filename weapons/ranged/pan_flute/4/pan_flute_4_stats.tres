@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://dmtsvhvgrgusu"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://ba6dgl61vm7e4" path="res://projectiles/bullet_flute/bullet_flute.tscn" id="2"]
+[ext_resource type="AudioStream" uid="uid://busnngre0nbro" path="res://weapons/ranged/pan_flute/pan_flute_00.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://bt1r015of3bm4" path="res://weapons/ranged/pan_flute/pan_flute_01.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://x8k51q5hp0ws" path="res://weapons/ranged/pan_flute/pan_flute_05.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://cqnyip6j4lqin" path="res://weapons/ranged/pan_flute/pan_flute_03.wav" id="6"]
+[ext_resource type="AudioStream" uid="uid://t4jecp3qnlfq" path="res://weapons/ranged/pan_flute/pan_flute_02.wav" id="7"]
+[ext_resource type="AudioStream" uid="uid://dlsvjxbjblgsw" path="res://weapons/ranged/pan_flute/pan_flute_04.wav" id="8"]
+[ext_resource type="AudioStream" uid="uid://bet6coqo4hkfr" path="res://weapons/ranged/pan_flute/pan_flute_06.wav" id="9"]
+
+[resource]
+script = ExtResource("1")
+nb_projectiles = 5
+projectile_spread = 0.4
+projectile_speed = 2000
+projectile_scene = ExtResource("2")
+cooldown = 50
+damage = 6
+accuracy = 0.9
+max_range = 350
+scaling_stats = Array[Array]([["stat_luck", 0.2]])
+shooting_sounds = Array[Resource]([ExtResource("3"), ExtResource("4"), ExtResource("7"), ExtResource("6"), ExtResource("8"), ExtResource("5"), ExtResource("9")])
+sound_db_mod = 0

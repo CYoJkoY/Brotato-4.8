@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://danm4tgvsa2mi"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "crate_chance"
+text_key = "EFFECT_CRATE_CHANCE"
+value = 25

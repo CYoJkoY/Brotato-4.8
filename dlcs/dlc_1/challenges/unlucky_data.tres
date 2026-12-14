@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://oqqccvwuusks"]
+
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="1"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/characters/gangster/gangster_data.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://dwrfu7aoyk0xo" path="res://dlcs/dlc_1/items/bone_dice/bone_dice_icon.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+description = "CHAL_UNLUCKY_DESC"
+reward_type = 6
+reward = ExtResource("2")
+my_id = "chal_unlucky"
+icon = ExtResource("3")
+name = "CHAL_UNLUCKY"
+value = 10

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://d2d2cs3jjldcl"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Resource" path="res://weapons/ranged/shuriken/1/shuriken_stats.tres" id="2"]
+[ext_resource type="Resource" path="res://weapons/ranged/shuriken/2/shuriken_2_data.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://bhonv3y6ial7m" path="res://weapons/ranged/shuriken/shuriken.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://b3rns6urvnnvk" path="res://weapons/ranged/shuriken/shuriken_icon.png" id="5"]
+[ext_resource type="Resource" uid="uid://b1h7a17nqhfm4" path="res://weapons/ranged/shuriken/1/shuriken_effect.tres" id="6"]
+[ext_resource type="Resource" uid="uid://b1vac4dj6j7vi" path="res://items/sets/precise/precise_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_shuriken"
+type = 1
+sets = Array[Resource]([ExtResource("7")])
+scene = ExtResource("4")
+stats = ExtResource("2")
+upgrades_into = ExtResource("3")
+my_id = "weapon_shuriken_1"
+unlocked_by_default = true
+icon = ExtResource("5")
+name = "WEAPON_SHURIKEN"
+value = 12
+effects = Array[Resource]([ExtResource("6")])

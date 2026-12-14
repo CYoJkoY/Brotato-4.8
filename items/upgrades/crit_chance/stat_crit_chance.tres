@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StatData" format=3 uid="uid://doaleua6iigyk"]
+
+[ext_resource type="Script" uid="uid://dw8fb32cvrhyk" path="res://items/upgrades/stat_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dgqkfebd2jhms" path="res://items/upgrades/crit_chance/crit_chance.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://csorr5f3ds1nd" path="res://items/stats/crit_chance.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+stat_name = "stat_crit_chance"
+icon = ExtResource("2")
+small_icon = ExtResource("3")
+is_primary_stat = true

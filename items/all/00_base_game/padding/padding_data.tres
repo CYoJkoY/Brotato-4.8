@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bu75nuldqaxkq"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b74j84yndobf3" path="res://items/all/00_base_game/padding/padding_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/padding/padding_effect_0.tres" id="3"]
+[ext_resource type="Resource" uid="uid://cc6t0j4ueptvb" path="res://items/all/00_base_game/padding/padding_appearance.tres" id="4"]
+[ext_resource type="Resource" uid="uid://d0ucebsu6fa5j" path="res://items/all/00_base_game/padding/padding_effect_1.tres" id="5"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["stat_max_hp"])
+my_id = "item_padding"
+icon = ExtResource("2")
+name = "ITEM_PADDING"
+tier = 1
+value = 45
+effects = Array[Resource]([ExtResource("3"), ExtResource("5")])

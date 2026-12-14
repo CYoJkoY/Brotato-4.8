@@ -1,0 +1,174 @@
+[gd_scene format=3 uid="uid://bgku6k2p13m15"]
+
+[ext_resource type="PackedScene" uid="uid://cq76xj2fjfx68" path="res://entities/units/pet/pet.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cvpr8yhlo743e" path="res://entities/units/pet/ratzilla/ratzilla.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://bsen1tvnk4h3t" path="res://entities/units/pet/ratzilla/sp_eyes_blink.png" id="3"]
+[ext_resource type="Script" uid="uid://dkuyhjlmulow4" path="res://entities/units/target_behavior/closest_enemy_target_behavior.gd" id="4"]
+[ext_resource type="Resource" path="res://entities/units/pet/ratzilla/ratzilla_stats.tres" id="5"]
+[ext_resource type="Script" uid="uid://ga5ns7i6aupx" path="res://overlap/hitbox.gd" id="6"]
+[ext_resource type="Texture2D" uid="uid://cqa6xif0lqefb" path="res://entities/units/pet/ratzilla/sp_shadow.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://3ib3kyeam7r2" path="res://entities/units/pet/ratzilla/sp_body.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://spslolttbb4a" path="res://entities/units/pet/ratzilla/sp_eyes.png" id="9"]
+[ext_resource type="Shader" path="res://visual_effects/shader_noise_displacement.tres" id="10"]
+[ext_resource type="Texture2D" uid="uid://c1d5aaadx3k2w" path="res://entities/units/pet/ratzilla/sp_tail.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://cceiu4gkj5056" path="res://entities/units/pet/hand_pet.png" id="17"]
+
+[sub_resource type="ShaderMaterial" id="12"]
+shader = ExtResource("10")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[sub_resource type="ViewportTexture" id="7"]
+viewport_path = NodePath("Animation/SubViewport")
+
+[sub_resource type="CircleShape2D" id="10"]
+radius = 20.0
+
+[sub_resource type="CircleShape2D" id="11"]
+radius = 22.0
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 600.0
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 33.39
+
+[sub_resource type="Animation" id="8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Animation/SubViewport/offset/eyes:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("3")]
+}
+
+[sub_resource type="Animation" id="9"]
+resource_name = "blink_animation"
+length = 1.666
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Animation/SubViewport/offset/eyes:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("9"), ExtResource("3")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_1602x"]
+_data = {
+&"RESET": SubResource("8"),
+&"blink_animation": SubResource("9")
+}
+
+[node name="Ratzilla" unique_id=1656641312 instance=ExtResource("1")]
+script = ExtResource("2")
+stats = ExtResource("5")
+
+[node name="Animation" parent="." index="0" unique_id=13954443]
+position = Vector2(0, -12)
+
+[node name="SubViewport" type="SubViewport" parent="Animation" index="0" unique_id=374110009]
+disable_3d = true
+transparent_bg = true
+size = Vector2i(200, 200)
+render_target_update_mode = 3
+
+[node name="offset" type="Node2D" parent="Animation/SubViewport" index="0" unique_id=1483706013]
+position = Vector2(100, 128.987)
+
+[node name="shadow" type="Sprite2D" parent="Animation/SubViewport/offset" index="0" unique_id=1665313467]
+position = Vector2(0, -33.778)
+texture = ExtResource("7")
+
+[node name="Node2D" type="Node2D" parent="Animation/SubViewport/offset" index="1" unique_id=628724946]
+position = Vector2(-10, -1.987)
+
+[node name="trail" type="Sprite2D" parent="Animation/SubViewport/offset/Node2D" index="0" unique_id=682928938]
+material = SubResource("12")
+position = Vector2(10, -31.791)
+texture = ExtResource("11")
+
+[node name="body" type="Sprite2D" parent="Animation/SubViewport/offset" index="2" unique_id=2084181093]
+position = Vector2(0, -33.778)
+texture = ExtResource("8")
+
+[node name="eyes" type="Sprite2D" parent="Animation/SubViewport/offset" index="3" unique_id=376934268]
+position = Vector2(-1.458, -33.778)
+texture = ExtResource("3")
+
+[node name="Sprite2D" parent="Animation" index="1" unique_id=2072580014]
+texture = SubResource("7")
+offset = Vector2(-1, -39.046)
+
+[node name="hand_pet" type="Sprite2D" parent="Animation" index="2" unique_id=418159608]
+visible = false
+position = Vector2(29.9376, -13.1461)
+rotation = 0.39619
+texture = ExtResource("17")
+offset = Vector2(-14.2688, 31.621)
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+position = Vector2(0, 10)
+shape = SubResource("10")
+
+[node name="Hurtbox" parent="." index="2"]
+visible = false
+position = Vector2(0, -5)
+
+[node name="Collision" parent="Hurtbox" index="0"]
+shape = SubResource("11")
+
+[node name="AnimationPlayer" parent="." index="3" unique_id=1385912510]
+
+[node name="MovementBehavior" parent="." index="5" unique_id=1463225823]
+stop_close_to_target = true
+distance_to_target = 100.0
+
+[node name="TargetBehavior" parent="." index="6" unique_id=311572106]
+visible = false
+script = ExtResource("4")
+target_player_if_no_target = false
+pet_id = "ratzilla"
+exclude_elite_and_boss_target = true
+
+[node name="Range" type="Area2D" parent="TargetBehavior" index="0" unique_id=483697904]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TargetBehavior/Range" index="0" unique_id=1137917996]
+shape = SubResource("1")
+
+[node name="Hitbox" type="Area2D" parent="." index="10" unique_id=750267300]
+unique_name_in_owner = true
+collision_layer = 1024
+collision_mask = 0
+script = ExtResource("6")
+
+[node name="Collision" type="CollisionShape2D" parent="Hitbox" index="0" unique_id=940108052]
+unique_name_in_owner = true
+position = Vector2(0, 10)
+shape = SubResource("2")
+
+[node name="blink_animation" type="AnimationPlayer" parent="." index="11" unique_id=1395311181]
+libraries/ = SubResource("AnimationLibrary_1602x")
+autoplay = &"blink_animation"
+
+[connection signal="target_found" from="TargetBehavior" to="MovementBehavior" method="_on_TargetBehavior_target_found"]
+[connection signal="target_player" from="TargetBehavior" to="MovementBehavior" method="_on_TargetBehavior_target_player"]
+[connection signal="body_entered" from="TargetBehavior/Range" to="TargetBehavior" method="_on_Range_body_entered"]
+[connection signal="body_exited" from="TargetBehavior/Range" to="TargetBehavior" method="_on_Range_body_exited"]
+[connection signal="hit_something" from="Hitbox" to="." method="_on_Hitbox_hit_something"]
+
+[editable path="Hurtbox"]

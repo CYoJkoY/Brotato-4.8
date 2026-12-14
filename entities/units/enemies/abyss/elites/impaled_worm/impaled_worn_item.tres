@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://duvxqynmml8sl"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dplq6o87mk83n" path="res://entities/units/enemies/abyss/elites/impaled_worm/impaled_worm_screen.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://7jb87fetplif" path="res://entities/units/enemies/abyss/elites/impaled_worm/impaled_worm_icon.png" id="3"]
+[ext_resource type="Resource" uid="uid://c5dbmn7dfqckq" path="res://entities/units/enemies/abyss/elites/impaled_worm/impaled_worm_stats.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+is_elite = true
+stats = ExtResource("4")
+behaviour_description = "IMPALED_WORN_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("2")
+my_id = "impaled_worm"
+icon = ExtResource("3")
+name = "IMPALED_WORN_NAME"

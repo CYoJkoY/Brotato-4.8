@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="WaveData" format=3 uid="uid://djouk2qs18qot"]
+
+[ext_resource type="Script" uid="uid://bicu71u5tnwqk" path="res://zones/wave_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://bxubifqn03g6g" path="res://zones/zone_1_crash/007/d1_group_1.tres" id="2"]
+[ext_resource type="Resource" uid="uid://dkmgtlqv51fhh" path="res://zones/zone_1_crash/007/d6_group_horned_spitter.tres" id="3"]
+[ext_resource type="Resource" uid="uid://dhayshb2nndm2" path="res://zones/zone_1_crash/007/group_3.tres" id="4"]
+[ext_resource type="Resource" uid="uid://opa5hfygq02h" path="res://zones/zone_1_crash/007/d5_group_1.tres" id="5"]
+[ext_resource type="Resource" uid="uid://d87dfxuclyx1" path="res://zones/zone_1_crash/007/d6_group_1.tres" id="6"]
+[ext_resource type="Resource" uid="uid://sfv1eai55l4l" path="res://zones/zone_1_crash/007/group_2.tres" id="7"]
+[ext_resource type="Resource" uid="uid://3fgy378n2kkq" path="res://zones/zone_1_crash/007/d6_group_charger.tres" id="8"]
+[ext_resource type="Resource" uid="uid://jdwlmvfqlku" path="res://zones/zone_1_crash/007/group_1.tres" id="9"]
+
+[resource]
+script = ExtResource("1")
+wave_duration = 50
+groups_data = Array[Resource]([ExtResource("9"), ExtResource("7"), ExtResource("4"), ExtResource("2"), ExtResource("5"), ExtResource("6"), ExtResource("8"), ExtResource("3")])

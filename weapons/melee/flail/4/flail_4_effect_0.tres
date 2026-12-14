@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="NullEffect" format=3 uid="uid://c8xcrqpylnn3e"]
+
+[ext_resource type="Script" uid="uid://b5q146chbx78j" path="res://effects/weapons/null_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "crit_on_whip_tip"
+text_key = "EFFECT_CRIT_ON_WHIP_TIP"
+value = 48

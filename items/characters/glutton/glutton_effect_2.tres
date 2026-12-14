@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemExplodingEffect" format=3 uid="uid://dd7lyr3hbe317"]
+
+[ext_resource type="Script" uid="uid://bw226tit85fvd" path="res://effects/items/item_exploding_effect.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://ut3ocute5w" path="res://projectiles/explosion.tscn" id="2"]
+[ext_resource type="Resource" path="res://items/characters/glutton/glutton_explosion_stats.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("3")
+tracking_key = "character_glutton"
+explosion_scene = ExtResource("2")
+scale = 2.0
+base_smoke_amount = 20
+sound_db_mod = -13
+key = "explode_on_consumable"
+text_key = "effect_explode_on_consumable"
+value = 1

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemAppearanceData" format=3 uid="uid://84kf2md56g6d"]
+
+[ext_resource type="Texture2D" uid="uid://185ys47vb0rh" path="res://items/all/00_base_game/decomposing_flesh/appearances/decomposing_flesh_app_0.png" id="1"]
+[ext_resource type="Script" uid="uid://uud3k6ym61f1" path="res://items/global/item_appearance_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+sprite = ExtResource("1")
+position = 14
+display_priority = 3

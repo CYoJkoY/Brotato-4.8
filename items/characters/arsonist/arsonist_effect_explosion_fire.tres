@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="FireTrailEffect" format=3 uid="uid://c4lm6j50x6r3a"]
+
+[ext_resource type="Script" uid="uid://e88v073iouot" path="res://effects/items/fire_trail_effect.gd" id="1"]
+[ext_resource type="Resource" path="res://items/characters/arsonist/arsonist_explosion_burning_data.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+burning_data = ExtResource("2")
+key = "fire_explosion"
+text_key = "FIRE_EXPLOSION"
+value = 1

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dg6q1k11nrtd"]
+
+[ext_resource type="Script" uid="uid://meev1qv7piry" path="res://effect_behaviors/enemies/percent_damage_taken_enemy_effect_behavior.gd" id="2"]
+
+[node name="PercentDamageTakenEnemyEffectBehavior" type="Node2D" unique_id=979301103]
+script = ExtResource("2")

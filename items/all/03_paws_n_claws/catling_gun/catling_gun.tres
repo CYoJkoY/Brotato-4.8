@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cx7a2ne258vgj"]
+
+[ext_resource type="Resource" uid="uid://mqcx8gf7x5lg" path="res://items/all/03_paws_n_claws/catling_gun/catling_gun_effect_0.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://ccrkn1l4p14ll" path="res://items/all/03_paws_n_claws/catling_gun/catling_gun_box_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+tags = Array[String](["pet", "stat_ranged_damage"])
+my_id = "item_catling_gun"
+icon = ExtResource("2")
+name = "ITEM_CATLING_GUN"
+tier = 1
+value = 34
+effects = Array[Resource]([ExtResource("1")])
+tracking_text = "DAMAGE_DEALT"

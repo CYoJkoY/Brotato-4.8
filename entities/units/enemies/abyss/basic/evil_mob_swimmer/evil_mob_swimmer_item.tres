@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://cqefx0pjplivo"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dhby42kqffm4g" path="res://entities/units/enemies/abyss/basic/evil_mob_swimmer/evil_mob_swimmer_0.png" id="2"]
+[ext_resource type="Resource" uid="uid://bopnloq3pthsd" path="res://entities/units/enemies/abyss/basic/evil_mob_swimmer/evil_mob_swimmer.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("3")
+behaviour_description = "EVIL_MOB_SWIMMER_BEHAVIOUR_DESCRIPTION"
+my_id = "evil_mob"
+icon = ExtResource("2")
+name = "EVIL_MOB_SWIMMER_NAME"

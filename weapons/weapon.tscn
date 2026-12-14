@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://bb3i1y1jpxg1f"]
+
+[ext_resource type="Texture2D" uid="uid://dvlgarmjtgxnu" path="res://icon.png" id="1"]
+[ext_resource type="Script" uid="uid://bemc6amndfo0m" path="res://weapons/weapon.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://cxj7vs3iifv" path="res://overlap/hitbox.tscn" id="3"]
+[ext_resource type="Script" uid="uid://cmk4gsfh1vcs3" path="res://weapons/shooting_behaviors/ranged_weapon_shooting_behavior.gd" id="4"]
+[ext_resource type="Material" path="res://resources/shaders/weapon_outline_shadermat.tres" id="5"]
+[ext_resource type="PackedScene" uid="uid://crvdr1cdxql4v" path="res://particles/curse/curse_particles.tscn" id="6"]
+
+[sub_resource type="RectangleShape2D" id="4"]
+size = Vector2(64, 20)
+
+[sub_resource type="CircleShape2D" id="5"]
+resource_local_to_scene = true
+radius = 72.4431
+
+[node name="Weapon" type="Node2D" unique_id=887105195]
+script = ExtResource("2")
+curse_particles = ExtResource("6")
+outline_shader_mat = ExtResource("5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2142352091]
+texture = ExtResource("1")
+
+[node name="Hitbox" parent="Sprite2D" unique_id=1982303982 instance=ExtResource("3")]
+collision_layer = 8
+
+[node name="Collision" parent="Sprite2D/Hitbox" index="0" unique_id=1139598001]
+shape = SubResource("4")
+
+[node name="Muzzle" type="Marker2D" parent="Sprite2D" unique_id=1210862146]
+
+[node name="Attach" type="Marker2D" parent="Sprite2D" unique_id=1476680746]
+
+[node name="Range" type="Area2D" parent="." unique_id=988966627]
+collision_layer = 0
+collision_mask = 5
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Range" unique_id=140108034]
+shape = SubResource("5")
+
+[node name="ShootingBehavior" type="Node2D" parent="." unique_id=1866634219]
+script = ExtResource("4")
+
+[connection signal="hit_something" from="Sprite2D/Hitbox" to="." method="_on_Hitbox_hit_something"]
+[connection signal="body_entered" from="Range" to="." method="_on_Range_body_entered"]
+[connection signal="body_exited" from="Range" to="." method="_on_Range_body_exited"]
+
+[editable path="Sprite2D/Hitbox"]

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://b2xarmm3uj0l2"]
+
+[ext_resource type="PackedScene" uid="uid://bheb02wl7n1g1" path="res://items/all/00_base_game/alien_eyes/alien_eye_projectile.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+projectile_speed = 500
+projectile_scene = ExtResource("1")
+crit_chance = 0.0
+crit_damage = 2.0
+max_range = 10000
+scaling_stats = Array[Array]([["stat_max_hp", 0.5]])

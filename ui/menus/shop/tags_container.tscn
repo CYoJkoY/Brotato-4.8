@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://diyodivlw5wlc"]
+
+[ext_resource type="Script" uid="uid://5rtn2t16otrr" path="res://ui/menus/shop/tags_container.gd" id="1"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/tag_panel.tscn" id="2"]
+
+[node name="TagsContainer" type="VBoxContainer" unique_id=2108921150]
+offset_right = 212.0
+offset_bottom = 284.0
+script = ExtResource("1")
+
+[node name="TagPanel" parent="." unique_id=467486213 instance=ExtResource("2")]
+layout_mode = 2
+
+[node name="TagPanel2" parent="." unique_id=808054276 instance=ExtResource("2")]
+layout_mode = 2
+
+[node name="TagPanel3" parent="." unique_id=1396726727 instance=ExtResource("2")]
+layout_mode = 2

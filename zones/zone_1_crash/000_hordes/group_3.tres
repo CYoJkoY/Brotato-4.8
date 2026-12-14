@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="WaveGroupData" format=3 uid="uid://db0tx5p1vi22c"]
+
+[ext_resource type="Script" uid="uid://bqcw4jrsw3ww8" path="res://zones/wave_group_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+spawn_timing = 15
+reduce_repeating_interval = 1
+area = 200
+wave_units_data = Array[Resource]([null])
+is_horde = true

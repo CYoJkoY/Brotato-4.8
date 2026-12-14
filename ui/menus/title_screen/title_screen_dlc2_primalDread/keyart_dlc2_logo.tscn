@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://cwkhw1l5wow8a"]
+
+[ext_resource type="Texture2D" uid="uid://c3lfyvffq2cab" path="res://ui/menus/title_screen/title_screen_background/ui_logo.png" id="1"]
+[ext_resource type="Shader" path="res://visual_effects/shader_noise_displacement.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://dxc4h3t8tqk14" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_primal_dread_LOGO_text.PNG" id="3"]
+[ext_resource type="Texture2D" uid="uid://bnw8rerjbtat4" path="res://ui/menus/title_screen/title_screen_dlc2_primalDread/keyart_dlc2_primal_dread_LOGO_leafs.PNG" id="4"]
+
+[sub_resource type="ShaderMaterial" id="1"]
+shader = ExtResource("2")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[node name="Logo" type="Control" unique_id=1090485268]
+custom_minimum_size = Vector2(1000, 200)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 4
+
+[node name="Leafs" type="TextureRect" parent="." unique_id=2117505358]
+material = SubResource("1")
+layout_mode = 0
+offset_left = 26.0
+offset_top = 147.0
+offset_right = 702.0
+offset_bottom = 410.0
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Brotato" type="TextureRect" parent="." unique_id=1975055621]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 3.0
+offset_right = 684.0
+offset_bottom = 210.0
+texture = ExtResource("1")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="PrimalDread" type="TextureRect" parent="." unique_id=470795570]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 147.0
+offset_right = 702.0
+offset_bottom = 410.0
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 6

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="MeleeWeaponStats" format=3 uid="uid://bwo3i10ggk4h5"]
+
+[ext_resource type="Script" uid="uid://demjjfnbhyj1j" path="res://weapons/weapon_stats/melee_weapon_stats.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://b38v763co1kn1" path="res://dlcs/dlc_1/resources/sounds/TOOL_Chainsaw_1_Burst_02_mono.wav" id="2"]
+[ext_resource type="AudioStream" uid="uid://hrr2hrbrk42w" path="res://dlcs/dlc_1/resources/sounds/TOOL_Chainsaw_1_Burst_01_mono.wav" id="3"]
+[ext_resource type="Texture2D" uid="uid://k0w3a0t84501" path="res://dlcs/dlc_1/weapons/melee/chainsaw/chainsaw_reloading.png" id="4"]
+
+[resource]
+script = ExtResource("1")
+cooldown = 2
+damage = 10
+max_range = 175
+scaling_stats = Array[Array]([["stat_melee_damage", 0.75], ["stat_engineering", 0.75], ["stat_lifesteal", 0.75]])
+lifesteal = 0.15
+shooting_sounds = Array[Resource]([ExtResource("3"), ExtResource("2")])
+custom_on_cooldown_sprite = ExtResource("4")
+recoil = 0
+recoil_duration = 0.01
+additional_cooldown_every_x_shots = 30
+additional_cooldown_multiplier = 40.0

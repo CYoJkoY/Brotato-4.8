@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://c0tjfsq7cbq5p"]
+
+[ext_resource type="PackedScene" uid="uid://dcoa3hw1u6vb" path="res://items/global/item.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dat5qfmyxpn1y" path="res://items/materials/gold.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://1wjnxxtk2md3" path="res://items/materials/material_0000.png" id="3"]
+
+[node name="Gold" unique_id=425313717 instance=ExtResource("1")]
+modulate = Color(0.462745, 1, 0.462745, 1)
+collision_layer = 64
+script = ExtResource("2")
+
+[node name="Sprite2D" parent="." index="0" unique_id=1508119164]
+texture = ExtResource("3")

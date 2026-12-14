@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://b4ig7nluya4io"]
+
+[ext_resource type="Script" uid="uid://d2sk03v7y7qib" path="res://items/upgrades/upgrade_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bnyiouqt361bo" path="res://items/upgrades/weapon_slot/weapon_slot.png" id="2"]
+[ext_resource type="Resource" path="res://items/upgrades/weapon_slot/weapon_slot_effect.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+upgrade_id = "upgrade_weapon_slot"
+my_id = "upgrade_weapon_slot"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "WEAPON_SLOT"
+effects = Array[Resource]([ExtResource("3")])

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="BurnChanceEffect" format=3 uid="uid://bs28epew52jwm"]
+
+[ext_resource type="Resource" uid="uid://d38yewnqpvhu2" path="res://items/all/00_base_game/scared_sausage/scared_sausage_burning_data.tres" id="2"]
+[ext_resource type="Script" uid="uid://c1h7meiytktdm" path="res://effects/items/burn_chance_effect.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+burning_data = ExtResource("2")
+key = "burn_chance"
+text_key = "effect_burn_chance"
+effect_sign = 0

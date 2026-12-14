@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://bcf6hwuwointl"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://dt1jejk67365b" path="res://weapons/ranged/blowgun/blowgun_02.wav" id="2"]
+[ext_resource type="AudioStream" uid="uid://hk1j1rviq8l2" path="res://weapons/ranged/blowgun/blowgun_00.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://c61yvtptevxri" path="res://weapons/ranged/blowgun/blowgun_01.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://cxtvyyhw7sx8u" path="res://weapons/ranged/blowgun/blowgun_03.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://wrxjwxnxxhtj" path="res://weapons/ranged/blowgun/blowgun_05.wav" id="6"]
+[ext_resource type="AudioStream" uid="uid://dogot38onpdx5" path="res://weapons/ranged/blowgun/blowgun_04.wav" id="7"]
+[ext_resource type="PackedScene" uid="uid://dejw2fhhfj3i" path="res://projectiles/blowgun_projectile/blowgun_projectile.tscn" id="8"]
+
+[resource]
+script = ExtResource("1")
+projectile_speed = 2500
+projectile_scene = ExtResource("8")
+cooldown = 26
+damage = 7
+crit_chance = 0.15
+crit_damage = 2.15
+max_range = 600
+scaling_stats = Array[Array]([["stat_ranged_damage", 0.6]])
+shooting_sounds = Array[Resource]([ExtResource("3"), ExtResource("4"), ExtResource("2"), ExtResource("5"), ExtResource("7"), ExtResource("6")])
+sound_db_mod = -18
+recoil = 15
+recoil_duration = 0.05

@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://bic43laa4mmeh"]
+
+[ext_resource type="PackedScene" path="res://ui/menus/shop/inventory.tscn" id="1"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_26.tres" id="2"]
+[ext_resource type="Theme" uid="uid://q86shq7ae06q" path="res://resources/themes/verysmall_option_button_theme.tres" id="3"]
+[ext_resource type="Script" uid="uid://b473lkr6wswe8" path="res://ui/menus/shop/inventory_container.gd" id="4"]
+[ext_resource type="Script" uid="uid://dygfpdey6xf36" path="res://ui/menus/pages/sort_inventory_button.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://dc75s2nubicdx" path="res://ui/menus/global/inverse_order_icon.png" id="6"]
+
+[node name="CoopInventoryContainer" type="VBoxContainer" unique_id=747382505]
+offset_right = 150.0
+offset_bottom = 171.0
+theme_override_constants/separation = 10
+script = ExtResource("4")
+auto_add_columns = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1063269130]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HBoxContainer" unique_id=150094025]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 8
+theme_override_fonts/font = ExtResource("2")
+text = "LABEL"
+
+[node name="Sort_Inventory_button" type="OptionButton" parent="HBoxContainer" unique_id=1622266381]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+focus_neighbor_top = NodePath("../../../../../BackButton")
+theme = ExtResource("3")
+script = ExtResource("5")
+inventory_to_sort_path = NodePath("../../ScrollSizeContainer/ScrollContainer/Elements")
+reverse_order_button_path = NodePath("../button_reverse_order")
+sort_by_tier = true
+sort_by_name = true
+sort_by_when_got_it = true
+
+[node name="button_reverse_order" type="Button" parent="HBoxContainer" unique_id=1296864248]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(45, 45)
+layout_mode = 2
+theme = ExtResource("3")
+toggle_mode = true
+icon = ExtResource("6")
+icon_alignment = 1
+expand_icon = true
+
+[node name="ScrollSizeContainer" type="Control" parent="." unique_id=1242403122]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(74, 155)
+clip_contents = true
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ScrollContainer" type="ScrollContainer" parent="ScrollSizeContainer" unique_id=639078913]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 155)
+layout_mode = 0
+anchor_right = 1.0
+follow_focus = true
+
+[node name="Elements" parent="ScrollSizeContainer/ScrollContainer" unique_id=1307125381 instance=ExtResource("1")]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 5
+theme_override_constants/v_separation = 5
+columns = 2
+element_size = Vector2(70, 70)
+
+[connection signal="elements_changed" from="ScrollSizeContainer/ScrollContainer/Elements" to="." method="_on_Elements_elements_changed"]

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://blfm8ll7hee5w"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://d1p6fdjr7kup6" path="res://items/all/00_base_game/wheat/wheat_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/wheat/wheat_effect_1.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/wheat/wheat_effect_2.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/wheat/wheat_effect_3.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/wheat/wheat_effect_4.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+tags = Array[String](["stat_melee_damage", "stat_ranged_damage", "stat_harvesting"])
+my_id = "item_wheat"
+icon = ExtResource("2")
+name = "ITEM_WHEAT"
+tier = 2
+value = 85
+effects = Array[Resource]([ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6")])

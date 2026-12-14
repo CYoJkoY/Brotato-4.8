@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://bdvhmxrvfl8ss"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://r5iq2wk6lpbp" path="res://dlcs/dlc_1/weapons/melee/spoon/spoon_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/melee/spoon/2/spoon_2_stats.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/melee/spoon/3/spoon_3_data.tres" id="4"]
+[ext_resource type="PackedScene" uid="uid://di3wf6m4l7ckw" path="res://dlcs/dlc_1/weapons/melee/spoon/spoon.tscn" id="5"]
+[ext_resource type="Resource" uid="uid://c3ai5v04esb2q" path="res://dlcs/dlc_1/weapons/melee/spoon/spoon_effect.tres" id="6"]
+[ext_resource type="Resource" path="res://items/sets/blunt/blunt_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_spoon"
+sets = Array[Resource]([ExtResource("7")])
+scene = ExtResource("5")
+stats = ExtResource("3")
+upgrades_into = ExtResource("4")
+my_id = "weapon_spoon_2"
+icon = ExtResource("2")
+name = "WEAPON_SPOON"
+tier = 1
+value = 31
+effects = Array[Resource]([ExtResource("6")])

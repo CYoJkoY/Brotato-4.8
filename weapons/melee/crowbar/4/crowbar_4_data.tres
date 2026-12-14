@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://bv7guq3ls26yc"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cexnevwcllaj8" path="res://weapons/melee/crowbar/crowbar_icon.png" id="2"]
+[ext_resource type="Resource" path="res://weapons/melee/crowbar/4/crowbar_4_stats.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://c7wfev5geqqin" path="res://weapons/melee/crowbar/crowbar.tscn" id="4"]
+[ext_resource type="Resource" uid="uid://cid2bdy5e2eib" path="res://items/sets/tool/tool_set_data.tres" id="5"]
+[ext_resource type="Resource" path="res://weapons/melee/crowbar/4/crowbar_4_effect_0.tres" id="6"]
+[ext_resource type="Resource" uid="uid://dd0rlkfjwchtb" path="res://items/all/04_primal_dread/blood_turret/bleeding_turret_effect_1.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_crowbar"
+sets = Array[Resource]([ExtResource("5")])
+scene = ExtResource("4")
+stats = ExtResource("3")
+my_id = "weapon_crowbar_4"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "WEAPON_CROWBAR"
+tier = 3
+value = 149
+effects = Array[Resource]([ExtResource("6"), ExtResource("7")])
+tracking_text = "TURRETS_SPAWNED"

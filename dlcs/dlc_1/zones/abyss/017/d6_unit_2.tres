@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="WaveUnitData" format=3 uid="uid://dx4f6gbuykbn8"]
+
+[ext_resource type="Script" uid="uid://bbgm0fuhok6xd" path="res://zones/wave_unit_data.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://c51qm2jie2vsx" path="res://entities/units/enemies/abyss/basic/infected_blobfish/infected_blobfish.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+unit_scene = ExtResource("2")
+unit_scene_name = "infected_blobfish.tscn"
+max_number = 2
+additional_min_distance_from_player = 300.0

@@ -1,0 +1,154 @@
+[gd_scene format=3 uid="uid://cshhi24d2jsql"]
+
+[ext_resource type="Script" uid="uid://dndkwfvlm4irc" path="res://projectiles/bullet_particle_accelerator/particle_accelerator_projectile.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b8kl74arelqhv" path="res://projectiles/bullet_particle_accelerator/particle_accelerator_projectile.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://5bljpgrwikxd" path="res://projectiles/bullet_particle_accelerator/particle_accelerator_projectile_end.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://cxj7vs3iifv" path="res://overlap/hitbox.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://cd3ge1hcplq32" path="res://projectiles/bullet_particle_accelerator/particle_accelerator_projectile_start.png" id="5"]
+
+[sub_resource type="RectangleShape2D" id="1"]
+size = Vector2(100, 45)
+
+[sub_resource type="Animation" id="3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Contents:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("EndContainer:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("StartContainer:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="2"]
+resource_name = "fire"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Contents:scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 0.1), Vector2(1, 1), Vector2(1, 1e-05)]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.4),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"stop"
+}]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("EndContainer:scale")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 0.1), Vector2(1, 1), Vector2(1, 1e-05)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("StartContainer:scale")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 0.1), Vector2(1, 1), Vector2(1, 1e-05)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2hibs"]
+_data = {
+&"RESET": SubResource("3"),
+&"fire": SubResource("2")
+}
+
+[node name="Projectile" type="Node2D" unique_id=579470761]
+script = ExtResource("1")
+destroy_on_leaving_screen = false
+
+[node name="StartContainer" type="Node2D" parent="." unique_id=1988040577]
+position = Vector2(-100, 0)
+
+[node name="StartProjectile" type="Sprite2D" parent="StartContainer" unique_id=948075037]
+position = Vector2(0, -16)
+texture = ExtResource("5")
+centered = false
+
+[node name="EndContainer" type="Node2D" parent="." unique_id=279195088]
+position = Vector2(100, 0)
+
+[node name="EndProjecitle" type="Sprite2D" parent="EndContainer" unique_id=912169711]
+position = Vector2(0, -16)
+texture = ExtResource("3")
+centered = false
+
+[node name="Contents" type="Node2D" parent="." unique_id=1006323764]
+
+[node name="Sprite2D" type="Sprite2D" parent="Contents" unique_id=1914962001]
+unique_name_in_owner = true
+position = Vector2(0, -16)
+texture = ExtResource("2")
+centered = false
+
+[node name="Hitbox" parent="Contents" unique_id=1238960662 instance=ExtResource("4")]
+unique_name_in_owner = true
+collision_layer = 8
+
+[node name="Collision" parent="Contents/Hitbox" index="0" unique_id=1139598001]
+position = Vector2(50, 0.5)
+shape = SubResource("1")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=718931088]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_2hibs")
+autoplay = &"fire"
+
+[connection signal="hit_something" from="Contents/Hitbox" to="." method="_on_Hitbox_hit_something"]
+
+[editable path="Contents/Hitbox"]

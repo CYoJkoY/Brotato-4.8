@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://dd7l6hqje6p0x"]
+
+[ext_resource type="Script" uid="uid://y4s41btxe68t" path="res://projectiles/bullet_hells/bullet_hell.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcs4uunu3xsb3" path="res://projectiles/bullet_hells/bullets_generator.gd" id="2"]
+[ext_resource type="PackedScene" path="res://projectiles/bullet_hells/bullet_hell_projectile.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://nths3q2m6rgm" path="res://projectiles/bullet_hells/bullet_environment.png" id="4"]
+
+[node name="BulletHell_Left_3" type="Node2D" unique_id=475264787]
+script = ExtResource("1")
+projectile_scene = ExtResource("3")
+projectile_damage = 3
+projectile_damage_increase_each_wave = 1.0
+projectile_speed = 200.0
+spawn_rate = 2.0
+icon = ExtResource("4")
+
+[node name="left_spawn" type="Node2D" parent="." unique_id=1101151061]
+script = ExtResource("2")
+anchor_position = 1
+offset_anchor_positon = Vector2(-64, -100)
+duplication_constant_along = 2
+duplication_offset_position = Vector2(0, 450)
+spawn_rate_factor = 6.0
+sinusoidal_motion = Vector2(0, 50)
+sinusoidal_motion_speed = Vector2(1, 1)
+
+[node name="left_spawn3" type="Node2D" parent="." unique_id=1944429821]
+script = ExtResource("2")
+anchor_position = 1
+offset_anchor_positon = Vector2(-64, -400)
+start_cool_down = 0.166
+duplication_constant_along = 2
+duplication_offset_position = Vector2(0, 450)
+spawn_rate_factor = 6.0
+sinusoidal_motion = Vector2(0, 50)
+sinusoidal_motion_speed = Vector2(1, 1)
+
+[node name="left_spawn5" type="Node2D" parent="." unique_id=1980877949]
+script = ExtResource("2")
+anchor_position = 1
+offset_anchor_positon = Vector2(-64, -250)
+start_cool_down = 0.333
+duplication_constant_along = 2
+duplication_offset_position = Vector2(0, 450)
+spawn_rate_factor = 6.0
+sinusoidal_motion = Vector2(0, 50)
+sinusoidal_motion_speed = Vector2(1, 1)
+
+[node name="left_spawn7" type="Node2D" parent="." unique_id=1731878188]
+script = ExtResource("2")
+anchor_position = 1
+offset_anchor_positon = Vector2(-64, -100)
+start_cool_down = 0.5
+duplication_constant_along = 2
+duplication_offset_position = Vector2(0, 450)
+spawn_rate_factor = 6.0
+sinusoidal_motion = Vector2(0, 50)
+sinusoidal_motion_speed = Vector2(1, 1)
+
+[node name="left_spawn9" type="Node2D" parent="." unique_id=1198880809]
+script = ExtResource("2")
+anchor_position = 1
+offset_anchor_positon = Vector2(-64, -400)
+start_cool_down = 0.667
+duplication_constant_along = 2
+duplication_offset_position = Vector2(0, 450)
+spawn_rate_factor = 6.0
+sinusoidal_motion = Vector2(0, 50)
+sinusoidal_motion_speed = Vector2(1, 1)
+
+[node name="left_spawn11" type="Node2D" parent="." unique_id=180995647]
+script = ExtResource("2")
+anchor_position = 1
+offset_anchor_positon = Vector2(-64, -250)
+start_cool_down = 0.833
+duplication_constant_along = 2
+duplication_offset_position = Vector2(0, 450)
+spawn_rate_factor = 6.0
+sinusoidal_motion = Vector2(0, 50)
+sinusoidal_motion_speed = Vector2(1, 1)

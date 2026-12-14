@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://d3tqswxhy38le"]
+
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_22.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://bamapgc5uf33m" path="res://particles/sprites/particle_23.png" id="2"]
+[ext_resource type="Script" uid="uid://buiyt2myab5v6" path="res://ui/menus/shop/stat_container.gd" id="3"]
+[ext_resource type="Theme" uid="uid://ecqf757wdarb" path="res://resources/themes/small_stat_theme.tres" id="4"]
+[ext_resource type="Script" uid="uid://rghj2d01568f" path="res://ui/menus/global/trimmed_button.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://clojty2457ggj" path="res://items/stats/empty.png" id="6"]
+
+[sub_resource type="StyleBoxEmpty" id="3"]
+
+[node name="StatContainer" type="PanelContainer" unique_id=1713931150]
+offset_right = 500.0
+offset_bottom = 30.0
+size_flags_horizontal = 3
+theme = ExtResource("4")
+script = ExtResource("3")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1841079123]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=246313158]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 0
+
+[node name="Icon" type="TextureRect" parent="VBoxContainer/HBoxContainer" unique_id=2030704234]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=807764776]
+layout_mode = 2
+size_flags_horizontal = 3
+focus_mode = 0
+mouse_filter = 1
+theme_override_fonts/font = ExtResource("1")
+text = "STAT_HEALTH"
+flat = true
+clip_text = true
+script = ExtResource("5")
+
+[node name="Value" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=1758308472]
+custom_minimum_size = Vector2(45, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1")
+text = "0"
+horizontal_alignment = 2
+
+[node name="dual_container" type="VBoxContainer" parent="VBoxContainer" unique_id=892352764]
+visible = false
+layout_mode = 2
+
+[node name="vbox_container" type="HBoxContainer" parent="VBoxContainer/dual_container" unique_id=721559880]
+custom_minimum_size = Vector2(0, 12)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="bar_left" type="ProgressBar" parent="VBoxContainer/dual_container/vbox_container" unique_id=1083636706]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+step = 1.0
+value = 100.0
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/dual_container/vbox_container" unique_id=1931341315]
+custom_minimum_size = Vector2(24, 12)
+layout_mode = 2
+texture = ExtResource("6")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="bar_right" type="ProgressBar" parent="VBoxContainer/dual_container/vbox_container" unique_id=204667493]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+step = 1.0
+value = 50.0
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/dual_container" unique_id=1555818624]
+layout_mode = 2
+theme_override_styles/separator = SubResource("3")
+
+[connection signal="focus_entered" from="." to="." method="_on_StatContainer_focus_entered"]
+[connection signal="focus_exited" from="." to="." method="_on_StatContainer_focus_exited"]
+[connection signal="focus_entered" from="VBoxContainer/HBoxContainer/Label" to="." method="_on_Label_focus_entered"]
+[connection signal="focus_exited" from="VBoxContainer/HBoxContainer/Label" to="." method="_on_Label_focus_exited"]
+[connection signal="mouse_entered" from="VBoxContainer/HBoxContainer/Label" to="." method="_on_Label_mouse_entered"]
+[connection signal="mouse_exited" from="VBoxContainer/HBoxContainer/Label" to="." method="_on_Label_mouse_exited"]

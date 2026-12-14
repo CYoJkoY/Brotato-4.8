@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ca6awflpynpe1"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dl18064qnmh5w" path="res://dlcs/dlc_1/items/crystal/crystal_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/crystal/appearances/crystal_app_0.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/crystal/effects/crystal_effect_0a.tres" id="4"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/crystal/effects/crystal_effect_0b.tres" id="5"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/crystal/effects/crystal_effect_0c.tres" id="6"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/crystal/effects/crystal_effect_00.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_attack_speed"])
+my_id = "item_crystal"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_CRYSTAL"
+tier = 2
+value = 65
+effects = Array[Resource]([ExtResource("7"), ExtResource("4"), ExtResource("5"), ExtResource("6")])

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://c1haisg8bs6ig"]
+
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/dino_egg/dino_egg.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://cnnsc7v7c7a2b" path="res://dlcs/dlc_2/challenges/egg_hunt_challenge_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_EGG_HUNT_DESC"
+reward = ExtResource("1")
+additional_args = ["dino_egg"]
+my_id = "chal_egg_hunt"
+icon = ExtResource("2")
+name = "CHAL_EGG_HUNT"
+value = 25

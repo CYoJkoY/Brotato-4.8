@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="WeaponPercentDamageEffect" format=3 uid="uid://csb6xs6b6mnqy"]
+
+[ext_resource type="Script" uid="uid://urml4ssjqfro" path="res://effects/weapons/weapon_percent_damage_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+source_id = "weapon_lute"
+max_stacks = 4
+outline_color = Color(0.74902, 0.921569, 1, 1)
+key = "stat_all"
+text_key = "EFFECT_INCREASE_DAMAGE_RECEIVED"
+value = 25
+custom_key = "enemy_percent_damage_taken"

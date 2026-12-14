@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b6xuda1uajl75"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dm5075ju30qmy" path="res://items/all/04_primal_dread/chimera_cells/chimera_cells_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/chimera_cells/chimera_cells_effect_0.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/chimera_cells/chimera_cells_eyes_app.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 4
+item_appearances = Array[Resource]([ExtResource("4")])
+my_id = "item_chimera_cells"
+icon = ExtResource("2")
+name = "ITEM_CHIMERA_CELLS"
+tier = 1
+value = 30
+effects = Array[Resource]([ExtResource("3")])

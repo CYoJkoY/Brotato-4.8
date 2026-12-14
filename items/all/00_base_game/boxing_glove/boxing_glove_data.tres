@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bsrqacu3ayxv1"]
+
+[ext_resource type="Texture2D" uid="uid://uw06q4k1w0e3" path="res://items/all/00_base_game/boxing_glove/boxing_glove_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/boxing_glove/boxing_glove_effect_0.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/boxing_glove/boxing_glove_effect_1.tres" id="3"]
+[ext_resource type="Resource" uid="uid://bvcyte7jayov4" path="res://items/all/00_base_game/boxing_glove/boxing_glove_appearance.tres" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+
+[resource]
+script = ExtResource("5")
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["stat_melee_damage", "knockback"])
+my_id = "item_boxing_glove"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_BOXING_GLOVE"
+value = 18
+effects = Array[Resource]([ExtResource("2"), ExtResource("3")])

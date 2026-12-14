@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://68vmt8cleheg"]
+
+[ext_resource type="Resource" uid="uid://242c7tse4wmy" path="res://items/all/00_base_game/alien_baby/alien_baby_appearance.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/alien_baby/alien_baby_effect_1.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/alien_baby/alien_baby_effect_2.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://biyqo551chvms" path="res://items/all/00_base_game/alien_baby/alien_baby_icon.png" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+
+[resource]
+script = ExtResource("5")
+item_appearances = Array[Resource]([ExtResource("1")])
+tags = Array[String](["stat_max_hp"])
+my_id = "item_alien_baby"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "ITEM_ALIEN_BABY"
+tier = 2
+value = 80
+effects = Array[Resource]([ExtResource("2"), ExtResource("3")])

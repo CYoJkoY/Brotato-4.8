@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://b77a5kxymv0u0"]
+
+[ext_resource type="PackedScene" uid="uid://bb3i1y1jpxg1f" path="res://weapons/weapon.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b4n83v4mkd7oe" path="res://weapons/melee/knife/knife.png" id="2"]
+[ext_resource type="Script" uid="uid://cnmivreqkwt1o" path="res://weapons/shooting_behaviors/melee_weapon_shooting_behavior.gd" id="4"]
+[ext_resource type="Script" uid="uid://dgnca5jha2jog" path="res://weapons/melee/melee_weapon.gd" id="7"]
+
+[sub_resource type="RectangleShape2D" id="1"]
+size = Vector2(144, 32)
+
+[sub_resource type="CircleShape2D" id="2"]
+resource_local_to_scene = true
+radius = 72.4431
+
+[node name="Knife" unique_id=860331946 instance=ExtResource("1")]
+script = ExtResource("7")
+
+[node name="Sprite2D" parent="." index="0" unique_id=2142352091]
+texture = ExtResource("2")
+offset = Vector2(25, 0)
+
+[node name="Hitbox" parent="Sprite2D" index="0" unique_id=1982303982]
+position = Vector2(32, 0)
+
+[node name="Collision" parent="Sprite2D/Hitbox" index="0" unique_id=1139598001]
+position = Vector2(-24, 0)
+shape = SubResource("1")
+
+[node name="Muzzle" parent="Sprite2D" index="1" unique_id=1210862146]
+position = Vector2(48, 0)
+
+[node name="CollisionShape2D" parent="Range" parent_id_path=PackedInt32Array(988966627) index="0" unique_id=140108034]
+shape = SubResource("2")
+
+[node name="ShootingBehavior" parent="." index="2" unique_id=1866634219]
+script = ExtResource("4")
+
+[editable path="Sprite2D/Hitbox"]

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dbngokh5e7u7g"]
+
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/fresh_meat/effects/fresh_meat_effect_0.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/fresh_meat/appearance/fresh_meat_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/fresh_meat/effects/fresh_meat_effect_1.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://dxe51mffuv6i1" path="res://items/all/02_new_dawn/fresh_meat/icon.png" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+
+[resource]
+script = ExtResource("5")
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_lifesteal"])
+my_id = "item_fresh_meat"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "ITEM_FRESH_MEAT"
+value = 25
+effects = Array[Resource]([ExtResource("1"), ExtResource("3")])

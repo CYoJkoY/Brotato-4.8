@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://deq3m2pnfg5s5"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ihn54ftnbyw8" path="res://dlcs/dlc_1/items/black_flag/black_flag_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/black_flag/effects/black_flag_effect_0b.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/black_flag/effects/black_flag_effect_0.tres" id="4"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/black_flag/effects/black_flag_effect_2.tres" id="5"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/black_flag/effects/black_flag_effect_1.tres" id="6"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/black_flag/effects/black_flag_effect_3.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+tags = Array[String](["stat_curse", "more_enemies"])
+my_id = "item_black_flag"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_BLACK_FLAG"
+tier = 2
+value = 60
+effects = Array[Resource]([ExtResource("4"), ExtResource("3"), ExtResource("6"), ExtResource("5"), ExtResource("7")])
+tracking_text = "MATERIALS_GAINED"
+required_dlc_stat = "curse"

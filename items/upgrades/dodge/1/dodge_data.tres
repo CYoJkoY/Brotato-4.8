@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://deoedp80s8dd8"]
+
+[ext_resource type="Script" uid="uid://d2sk03v7y7qib" path="res://items/upgrades/upgrade_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bhjqel8av5y1x" path="res://items/upgrades/dodge/dodge.png" id="2"]
+[ext_resource type="Resource" path="res://items/upgrades/dodge/1/dodge_effect.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+upgrade_id = "upgrade_dodge"
+my_id = "upgrade_dodge_1"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "UPGRADE_DODGE"
+effects = Array[Resource]([ExtResource("3")])

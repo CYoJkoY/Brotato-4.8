@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://dkkh4i06spb5f"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://3hy7swn17ud8" path="res://weapons/melee/awl/awl_icon.png" id="2"]
+[ext_resource type="Resource" path="res://weapons/melee/awl/3/awl_3_stats.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://c5uwq6l6o3xbp" path="res://weapons/melee/awl/awl.tscn" id="4"]
+[ext_resource type="Resource" uid="uid://cid2bdy5e2eib" path="res://items/sets/tool/tool_set_data.tres" id="5"]
+[ext_resource type="Resource" path="res://weapons/melee/awl/3/awl_3_effect_0.tres" id="6"]
+[ext_resource type="Resource" path="res://weapons/melee/awl/4/awl_4_data.tres" id="7"]
+[ext_resource type="Resource" uid="uid://bs4qyycdo5bm4" path="res://items/sets/primitive/primitive_set_data.tres" id="9"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_awl"
+sets = Array[Resource]([ExtResource("9"), ExtResource("5")])
+scene = ExtResource("4")
+stats = ExtResource("3")
+upgrades_into = ExtResource("7")
+my_id = "weapon_awl_3"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "WEAPON_AWL"
+tier = 2
+value = 62
+effects = Array[Resource]([ExtResource("6")])

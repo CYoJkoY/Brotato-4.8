@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://cpsb17fl6sxdx"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/dragonfish/dragonfish_stats.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://wcuyapukrqvr" path="res://entities/units/enemies/abyss/basic/dragonfish/dragonfish_screen.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://5bhknn8a8igt" path="res://entities/units/enemies/abyss/basic/dragonfish/dragonfish_icon.png" id="4"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("2")
+behaviour_description = "DRAGONFISH_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("3")
+my_id = "dragonfish"
+icon = ExtResource("4")
+name = "DRAGONFISH_NAME"

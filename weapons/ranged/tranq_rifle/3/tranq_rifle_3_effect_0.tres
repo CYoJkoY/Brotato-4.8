@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SlowAreaOnHitEffect" format=3 uid="uid://1fcpwo71flm2"]
+
+[ext_resource type="Script" uid="uid://ccqkr3q3h488p" path="res://effects/weapons/slow_area_on_hit_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+radius = 175.0
+key = "slow_area_on_hit"
+text_key = "effect_slow_area_on_hit"
+value = 50

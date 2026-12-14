@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://dip3r4ipnmec7"]
+
+[ext_resource type="Script" uid="uid://dt18kj81ahbrc" path="res://entities/units/enemies/enemy_data.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://rbdf6v7l35qa" path="res://entities/units/enemies/abyss/elites/spider_crab/spider_crab.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+my_id = "elite_spider_crab"
+zone_id = 1
+scene = ExtResource("2")

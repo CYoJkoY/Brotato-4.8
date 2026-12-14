@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://v2bcwl05qye1"]
+
+[ext_resource type="PackedScene" uid="uid://ccgiydujk3mpb" path="res://ui/menus/ingame/challenge_ui.tscn" id="1"]
+
+[node name="ProgressChallengeUI" unique_id=558554188 instance=ExtResource("1")]
+
+[node name="Icon" parent="MarginContainer/VBoxContainer/HBoxContainer" parent_id_path=PackedInt32Array(580820758) index="0" unique_id=1489172350]
+stretch_mode = 0
+
+[node name="MarginContainer" parent="MarginContainer/VBoxContainer/HBoxContainer" parent_id_path=PackedInt32Array(580820758) index="1" unique_id=2096921733]
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/MarginContainer" index="0" unique_id=586357509]
+alignment = 0

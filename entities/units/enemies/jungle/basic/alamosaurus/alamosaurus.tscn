@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://ckfcyt8ch4wol"]
+
+[ext_resource type="PackedScene" path="res://entities/units/enemies/jungle/basic/dino_egg/dino_egg.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://bajpi5r0od0q1" path="res://entities/units/enemies/jungle/basic/alamosaurus/alamosaurus.png" id="3"]
+[ext_resource type="Script" uid="uid://d0xjtuqsbhidy" path="res://entities/units/enemies/attack_behaviors/spawning_attack_behavior.gd" id="4"]
+[ext_resource type="Script" uid="uid://duvu3md3lo4pb" path="res://entities/units/movement_behaviors/target_rand_pos_movement_behavior.gd" id="5"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/alamosaurus/alamosaurus_stats.tres" id="6"]
+[ext_resource type="Texture2D" uid="uid://canlduo2nu4v5" path="res://entities/units/enemies/jungle/basic/alamosaurus/alamosaurus_mutant.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://ddklilv5bwskv" path="res://entities/units/enemies/jungle/basic/alamosaurus/alamosaurus_meca.png" id="8"]
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 35.0
+
+[sub_resource type="CircleShape2D" id="3"]
+radius = 50.0
+
+[sub_resource type="CircleShape2D" id="4"]
+radius = 37.0135
+
+[node name="Enemy2" unique_id=1137705147 instance=ExtResource("2")]
+mass = 50.0
+enemy_id = "alamosaurus"
+evolution_meca = ExtResource("8")
+evolution_mutant = ExtResource("7")
+stats = ExtResource("6")
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+position = Vector2(-5, -29.1252)
+texture = ExtResource("3")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+position = Vector2(-1, -9)
+shape = SubResource("2")
+
+[node name="Collision" parent="Hurtbox" index="0"]
+position = Vector2(0, -8)
+shape = SubResource("3")
+
+[node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(37693228) index="0"]
+position = Vector2(0, -11)
+shape = SubResource("4")
+
+[node name="MovementBehavior" parent="." index="6" unique_id=1369972738]
+script = ExtResource("5")
+
+[node name="AttackBehavior" parent="." index="7" unique_id=1548665345]
+script = ExtResource("4")
+enemy_to_spawn = ExtResource("1")
+cooldown = 180.0
+max_cd_randomization = 10
+attack_anim_speed = 1.0
+nb_to_spawn = 3
+spawn_random_pos_area = 100
+spawn_at_random_pos = false
+spawn_at_player_range = false
+spawn_at_player_radius = -1
+spawn_in_radius_around_unit = 100
+max_nb_of_spawns = 999
+max_unit_to_spawn = -1
+
+[connection signal="wanted_to_spawn_an_enemy" from="AttackBehavior" to="." method="_on_AttackBehavior_wanted_to_spawn_an_enemy"]
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

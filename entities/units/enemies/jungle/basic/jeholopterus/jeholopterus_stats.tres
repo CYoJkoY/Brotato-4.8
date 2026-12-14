@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://cqgb1tsrmo23e"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bmmhd0f4p0plb" path="res://entities/units/enemies/jungle/basic/jeholopterus/jeholopterus_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 3
+health_increase_each_wave = 2.0
+speed = 150
+speed_randomization = 20
+damage_increase_each_wave = 0.85

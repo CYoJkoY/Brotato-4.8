@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="BurningEffect" format=3 uid="uid://wqh0pafgdm3"]
+
+[ext_resource type="Script" uid="uid://b0dww221bbv47" path="res://effects/weapons/burning_effect.gd" id="1"]
+[ext_resource type="Resource" uid="uid://bojdyvndsa6tg" path="res://weapons/ranged/flamethrower/3/flamethrower_3_burning_data.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+burning_data = ExtResource("2")
+key = "effect_burning"
+effect_sign = 0

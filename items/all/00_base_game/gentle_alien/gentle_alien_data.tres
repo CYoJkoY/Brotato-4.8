@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dpnqoe7o4154c"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://caxem6pfbsbo0" path="res://items/all/00_base_game/gentle_alien/gentle_alien_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/gentle_alien/gentle_alien_effect_3.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/gentle_alien/gentle_alien_effect_1.tres" id="4"]
+[ext_resource type="Resource" uid="uid://cdjkyx7205ch6" path="res://items/all/00_base_game/gentle_alien/gentle_alien_appearance.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/gentle_alien/gentle_alien_effect_2.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 10
+item_appearances = Array[Resource]([ExtResource("5")])
+tags = Array[String](["stat_max_hp", "stat_percent_damage", "more_enemies"])
+my_id = "item_gentle_alien"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_GENTLE_ALIEN"
+value = 30
+effects = Array[Resource]([ExtResource("3"), ExtResource("4"), ExtResource("6")])

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://cp3h58eod6k3d"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Resource" path="res://weapons/melee/dextroyer/4/dextroyer_4_stats.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://vm1aur10qxny" path="res://weapons/melee/dextroyer/dextroyer.tscn" id="3"]
+[ext_resource type="Resource" uid="uid://bnflarbnnb8la" path="res://items/sets/legendary/legendary_set_data.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://cbbblgi4xa1e7" path="res://weapons/melee/dextroyer/dextroyer_icon.png" id="5"]
+[ext_resource type="Resource" uid="uid://nxakl0rqnw3y" path="res://weapons/melee/dextroyer/4/dextroyer_4_effect_2.tres" id="6"]
+[ext_resource type="Resource" uid="uid://dutfkmyq5uh6f" path="res://items/sets/explosive/explosive_set_data.tres" id="7"]
+[ext_resource type="Resource" uid="uid://dh6u7v5itlh88" path="res://weapons/melee/dextroyer/4/dextroyer_4_effect_1.tres" id="8"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_dextroyer"
+sets = Array[Resource]([ExtResource("4"), ExtResource("7")])
+scene = ExtResource("3")
+stats = ExtResource("2")
+my_id = "weapon_dextroyer_4"
+unlocked_by_default = true
+icon = ExtResource("5")
+name = "WEAPON_DEXTROYER"
+tier = 3
+value = 315
+effects = Array[Resource]([ExtResource("8"), ExtResource("6")])

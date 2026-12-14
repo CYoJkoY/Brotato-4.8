@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://c31lx7jk14he8"]
+
+[ext_resource type="PackedScene" uid="uid://cjxtqs3dy05hp" path="res://entities/entity.tscn" id="1"]
+[ext_resource type="Shader" path="res://visual_effects/shader_noise_displacement.tres" id="2"]
+[ext_resource type="Script" uid="uid://c3l8vfd5y54kc" path="res://overlap/hurtbox.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://dgws58scfauul" path="res://entities/units/pet/jellyshield/jellyshield_head.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://c662qis3aladq" path="res://entities/units/pet/jellyshield/jellyshield_tentacle.png" id="5"]
+[ext_resource type="Script" uid="uid://bpnr13g8okogn" path="res://entities/units/pet/jellyshield/jellyshield.gd" id="6"]
+
+[sub_resource type="ShaderMaterial" id="2"]
+shader = ExtResource("2")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[sub_resource type="ShaderMaterial" id="3"]
+shader = ExtResource("2")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[sub_resource type="ViewportTexture" id="5"]
+viewport_path = NodePath("Animation/SubViewport")
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 30.0
+
+[node name="Jellyshield" unique_id=861146184 instance=ExtResource("1")]
+script = ExtResource("6")
+radius = 100
+rotation_speed = 1
+
+[node name="Animation" parent="." index="0" unique_id=13954443]
+position = Vector2(0, -27)
+
+[node name="SubViewport" type="SubViewport" parent="Animation" index="0" unique_id=335743260]
+disable_3d = true
+transparent_bg = true
+size = Vector2i(64, 64)
+render_target_update_mode = 3
+
+[node name="sp_tentacle" type="Sprite2D" parent="Animation/SubViewport" index="0" unique_id=1589628586]
+material = SubResource("2")
+position = Vector2(32, 30)
+texture = ExtResource("5")
+
+[node name="sp_body" type="Sprite2D" parent="Animation/SubViewport" index="1" unique_id=2022488073]
+material = SubResource("3")
+position = Vector2(32, 30)
+texture = ExtResource("4")
+
+[node name="Sprite2D" parent="Animation" index="1" unique_id=2072580014]
+texture = SubResource("5")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+visible = false
+
+[node name="Hurtbox" type="Area2D" parent="." index="3" unique_id=424413589]
+collision_layer = 0
+collision_mask = 16
+script = ExtResource("3")
+
+[node name="Collision" type="CollisionShape2D" parent="Hurtbox" index="0" unique_id=749108067]
+position = Vector2(0, -18)
+shape = SubResource("1")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." index="4" unique_id=1884393399]
+bus = &"Sound"
+
+[node name="gun_offset" type="Node2D" parent="." index="5" unique_id=1896478628]
+
+[connection signal="area_entered" from="Hurtbox" to="." method="_on_Hurtbox_area_entered"]

@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://c28ayapakvvwb"]
+
+[ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="1"]
+[ext_resource type="Script" uid="uid://6tyepn15pqpy" path="res://entities/units/enemies/attack_behaviors/charging_attack_behavior.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://wnv6e7bdksqb" path="res://entities/units/enemies/crash_zone/basic/horned_bruiser/horned_bruiser.png" id="4"]
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/basic/horned_bruiser/horned_bruiser_stats.tres" id="5"]
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 16.2788
+
+[sub_resource type="CircleShape2D" id="4"]
+radius = 40.0125
+
+[sub_resource type="CircleShape2D" id="3"]
+radius = 27.0
+
+[node name="Enemy" unique_id=2069010392 instance=ExtResource("1")]
+enemy_id = "horned_bruiser"
+stats = ExtResource("5")
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+position = Vector2(0, -25)
+texture = ExtResource("4")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+position = Vector2(0, -1)
+shape = SubResource("2")
+
+[node name="Collision" parent="Hurtbox" index="0"]
+shape = SubResource("4")
+
+[node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(37693228) index="0"]
+position = Vector2(-1, -10)
+shape = SubResource("3")
+
+[node name="AttackBehavior" parent="." index="7" unique_id=1548665345]
+script = ExtResource("3")
+cooldown = 60.0
+long_cooldown_every_x_shoots = 0
+long_cooldown = 0.0
+max_cd_randomization = 10
+min_range = 0
+max_range = 500
+range_X = -1
+range_Y = -1
+attack_anim_speed = 1.0
+charge_duration = 0.75
+charge_speed = 700.0
+target_calculation_timing = 0
+target = 1
+rand_target_size = -1
+only_positions_in_target_direction = false
+scale_charge_duration_with_range = false
+recovery_duration = 0.05
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

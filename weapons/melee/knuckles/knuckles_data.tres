@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://bf4pihnt7gsbg"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dip02uxtopmvp" path="res://weapons/melee/knuckles/knuckles.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://df0snq81hkp5t" path="res://weapons/melee/knuckles/knuckles_icon.png" id="3"]
+[ext_resource type="Resource" path="res://weapons/melee/knuckles/knuckles_stats.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+scene = ExtResource("2")
+stats = ExtResource("4")
+my_id = "weapon_knuckles"
+unlocked_by_default = true
+icon = ExtResource("3")
+name = "WEAPON_BRASS_KNUCKLES"
+tier = 1
+value = 40

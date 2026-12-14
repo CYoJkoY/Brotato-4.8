@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemExplodingEffect" format=3 uid="uid://dgo5cnpxoi5h1"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/spicy_sauce/spicy_sauce_stats.tres" id="1"]
+[ext_resource type="PackedScene" uid="uid://ut3ocute5w" path="res://projectiles/explosion.tscn" id="2"]
+[ext_resource type="Script" uid="uid://bw226tit85fvd" path="res://effects/items/item_exploding_effect.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+stats = ExtResource("1")
+tracking_key = "item_spicy_sauce"
+chance = 0.5
+explosion_scene = ExtResource("2")
+scale = 1.25
+base_smoke_amount = 20
+sound_db_mod = -13
+key = "explode_on_consumable"
+text_key = "effect_explode_on_consumable"
+value = 1

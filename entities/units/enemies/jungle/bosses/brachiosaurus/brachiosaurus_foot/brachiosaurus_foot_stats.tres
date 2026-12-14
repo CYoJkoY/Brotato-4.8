@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://bwj6vx5ubaavr"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dlpa2toeuo7f2" path="res://entities/units/enemies/jungle/bosses/brachiosaurus/brachiosaurus_foot_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 2500
+health_increase_each_wave = 500.0
+speed = 125
+speed_randomization = 25
+damage_increase_each_wave = 1.5
+value = 3
+knockback_resistance = 1.0

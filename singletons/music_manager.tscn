@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://uluf6skra71j"]
+
+[ext_resource type="Script" uid="uid://x1w3gusfocs7" path="res://singletons/music_manager.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://tbm7nm21x783" path="res://resources/music/after-midnight by luke-melville Artlist.mp3" id="2"]
+[ext_resource type="AudioStream" uid="uid://cs346npt8km8y" path="res://resources/music/density-wave by _aviad-zinemanas__ Artlist.mp3" id="3"]
+[ext_resource type="AudioStream" uid="uid://c0awiraibomcf" path="res://resources/music/time-jumper by 2050 Artlist.mp3" id="4"]
+[ext_resource type="AudioStream" uid="uid://3n3ntnvxd3oy" path="res://resources/music/streamer_mode/Adonai - Turbine Kick.mp3" id="5"]
+[ext_resource type="AudioStream" uid="uid://c4c31tq0prjal" path="res://resources/music/wasteland-survivors by evgeny-bardyuzha Artlist.mp3" id="6"]
+[ext_resource type="AudioStream" uid="uid://dyotle2ckb1tt" path="res://resources/music/extreme-chaos by 2050 Artlist.mp3" id="7"]
+[ext_resource type="AudioStream" uid="uid://b32fje1ius0bb" path="res://resources/music/streamer_mode/Adonai - Hyperspace.mp3" id="8"]
+[ext_resource type="AudioStream" uid="uid://dw640pvcubskx" path="res://resources/music/power-punch by 2050 Artlist.mp3" id="9"]
+[ext_resource type="AudioStream" uid="uid://cyukuhnudppc" path="res://resources/music/streamer_mode/Adonai - Wubs of the Deep.mp3" id="10"]
+[ext_resource type="AudioStream" uid="uid://xwoy1mw84vta" path="res://resources/music/streamer_mode/Adonai - Liquid Glass.mp3" id="11"]
+[ext_resource type="AudioStream" uid="uid://p172ooq1nnyu" path="res://resources/music/streamer_mode/Adonai - Phase Break.mp3" id="12"]
+
+[node name="MusicManager" type="Node" unique_id=1992596383]
+script = ExtResource("1")
+old_tracks = Array[Resource]([ExtResource("2"), ExtResource("3"), ExtResource("7"), ExtResource("9"), ExtResource("4"), ExtResource("6")])
+new_tracks = Array[Resource]([ExtResource("8"), ExtResource("11"), ExtResource("12"), ExtResource("5"), ExtResource("10")])

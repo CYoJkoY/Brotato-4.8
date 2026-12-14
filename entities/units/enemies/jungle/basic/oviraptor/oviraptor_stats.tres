@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://d4ddq2buu0dh3"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://t7qm01hye7mw" path="res://entities/units/enemies/jungle/basic/oviraptor/oviraptor_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 4
+health_increase_each_wave = 5.0
+speed = 650
+speed_randomization = 175
+damage_increase_each_wave = 0.6
+knockback_resistance = 0.25

@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://b1wtog1ra366y"
+
+[deps]
+
+files=["res://tools/output/achievementLocalizations.locale.translation", "res://tools/output/achievementLocalizations.lockedTitle.translation", "res://tools/output/achievementLocalizations.lockedDescription.translation", "res://tools/output/achievementLocalizations.unlockedTitle.translation", "res://tools/output/achievementLocalizations.unlockedDescription.translation", "res://tools/output/achievementLocalizations.lockedIcon.translation", "res://tools/output/achievementLocalizations.unlockedIcon.translation"]
+
+source_file="res://tools/output/achievementLocalizations.csv"
+dest_files=["res://tools/output/achievementLocalizations.locale.translation", "res://tools/output/achievementLocalizations.lockedTitle.translation", "res://tools/output/achievementLocalizations.lockedDescription.translation", "res://tools/output/achievementLocalizations.unlockedTitle.translation", "res://tools/output/achievementLocalizations.unlockedDescription.translation", "res://tools/output/achievementLocalizations.lockedIcon.translation", "res://tools/output/achievementLocalizations.unlockedIcon.translation"]
+
+[params]
+
+compress=true
+delimiter=0
+unescape_keys=false
+unescape_translations=true

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://cvo5fv2hi077b"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dksbfncypxudg" path="res://projectiles/bullet_wand/bullet_wand.tscn" id="2"]
+[ext_resource type="AudioStream" uid="uid://balobxq3ekkwn" path="res://weapons/melee_sounds/whoosh_swish_small_harsh_03.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://b7bp763aff4r8" path="res://weapons/melee_sounds/whoosh_swish_small_harsh_02.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://ddutvh3w8454t" path="res://weapons/melee_sounds/whoosh_swish_small_harsh_01.wav" id="5"]
+
+[resource]
+script = ExtResource("1")
+piercing = 1
+projectile_speed = 2000
+projectile_scene = ExtResource("2")
+cooldown = 40
+crit_chance = 0.0
+crit_damage = 2.0
+max_range = 350
+knockback = 10
+scaling_stats = Array[Array]([["stat_elemental_damage", 0.5]])
+shooting_sounds = Array[Resource]([ExtResource("5"), ExtResource("4"), ExtResource("3")])
+recoil = 40

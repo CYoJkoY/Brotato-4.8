@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://yb316q6ax4q4"]
+
+[ext_resource type="Texture2D" uid="uid://7hogsfv1lwup" path="res://weapons/melee/chopper/chopper_icon.png" id="1"]
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="2"]
+[ext_resource type="Resource" path="res://weapons/melee/chopper/3/chopper_3_stats.tres" id="3"]
+[ext_resource type="Resource" path="res://weapons/melee/chopper/4/chopper_4_data.tres" id="4"]
+[ext_resource type="PackedScene" uid="uid://cbkst1hs03hdm" path="res://weapons/melee/chopper/chopper.tscn" id="5"]
+[ext_resource type="Resource" uid="uid://crm04lds1gljc" path="res://weapons/melee/chopper/chopper_effect.tres" id="6"]
+[ext_resource type="Resource" uid="uid://bvdlcfktekj4k" path="res://items/sets/blade/blade_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("2")
+weapon_id = "weapon_chopper"
+sets = Array[Resource]([ExtResource("7")])
+scene = ExtResource("5")
+stats = ExtResource("3")
+upgrades_into = ExtResource("4")
+my_id = "weapon_chopper_3"
+icon = ExtResource("1")
+name = "WEAPON_CHOPPER"
+tier = 2
+value = 61
+effects = Array[Resource]([ExtResource("6")])

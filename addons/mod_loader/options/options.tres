@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ModLoaderCurrentOptions" format=3 uid="uid://ds87a1r4c5sxg"]
+
+[ext_resource type="Resource" path="res://addons/mod_loader/options/profiles/steam.tres" id="1"]
+[ext_resource type="Script" uid="uid://navkuthwelw2" path="res://addons/mod_loader/resources/options_current.gd" id="2"]
+[ext_resource type="Resource" path="res://addons/mod_loader/options/profiles/editor.tres" id="3"]
+[ext_resource type="Resource" path="res://addons/mod_loader/options/profiles/epic.tres" id="4"]
+[ext_resource type="Resource" path="res://addons/mod_loader/options/profiles/default.tres" id="5"]
+[ext_resource type="Resource" path="res://addons/mod_loader/options/profiles/gog.tres" id="6"]
+
+[resource]
+script = ExtResource("2")
+feature_override_options = {
+"editor": ExtResource("3"),
+"epic": ExtResource("4"),
+"gog": ExtResource("6"),
+"steam": ExtResource("1")
+}

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bf1mely7sub0n"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/wandering_bot/wandering_bot_effect_1.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://bcjl53qio5m7o" path="res://items/all/00_base_game/wandering_bot/wandering_bot_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+tags = Array[String](["less_enemy_speed", "structure", "pet"])
+my_id = "item_wandering_bot"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_WANDERING_BOT"
+tier = 2
+value = 60
+effects = Array[Resource]([ExtResource("1")])

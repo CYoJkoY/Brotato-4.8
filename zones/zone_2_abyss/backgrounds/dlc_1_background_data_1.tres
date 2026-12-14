@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="BackgroundData" format=3]
+
+[ext_resource type="Texture2D" path="res://dlcs/dlc_1/resources/tiles/tiles_1.png" id="1"]
+[ext_resource type="Texture2D" path="res://dlcs/dlc_1/resources/tiles/bg_shipwreck_icon.png" id="2"]
+[ext_resource type="Script" path="res://zones/backgrounds/background_data.gd" id="3"]
+[ext_resource type="Texture2D" path="res://zones/zone_2_abyss/resources/fruit.png" id="4"]
+[ext_resource type="Texture2D" path="res://zones/zone_2_abyss/resources/item_box.png" id="5"]
+[ext_resource type="Texture2D" path="res://zones/zone_2_abyss/resources/legendary_item_box.png" id="6"]
+
+[resource]
+script = ExtResource("3")
+name = "BG_SHIPWRECK"
+icon = ExtResource("2")
+outline_color = Color(0.290196, 0.278431, 0.266667, 1)
+tiles_sprite = ExtResource("1")
+fruit_sprite = ExtResource("4")
+item_box_sprite = ExtResource("5")
+legendary_box_sprite = ExtResource("6")

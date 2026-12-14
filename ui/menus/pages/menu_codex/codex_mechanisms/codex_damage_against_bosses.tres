@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://ba0ma8dqbcejo"]
+
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://clojty2457ggj" path="res://items/stats/empty.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://fj54bt1mgx4w" path="res://ui/menus/pages/menu_codex/codex_mechanisms/dammage_against_bosses_screen.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+name = "DAMAGE_AGAINST_BOSSES"
+subtitle = "SECONDARY"
+all_texts = Array[String](["MECHANISM_STAT_DAMAGE_AGAINST_BOSS_DESC0"])
+all_images = Array[Texture2D]([ExtResource("3")])

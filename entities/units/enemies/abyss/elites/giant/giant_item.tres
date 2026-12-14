@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://5eecy6xlv0ht"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/elites/giant/giant_stats.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://cimiuxlf4r5we" path="res://entities/units/enemies/abyss/elites/giant/giant_screen.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c75g5qgrd6378" path="res://entities/units/enemies/abyss/elites/giant/giant_icon.png" id="4"]
+
+[resource]
+script = ExtResource("1")
+is_elite = true
+stats = ExtResource("2")
+behaviour_description = "GIANT_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("3")
+my_id = "giant"
+icon = ExtResource("4")
+name = "GIANT_NAME"

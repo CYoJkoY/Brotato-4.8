@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://lgrgtf4ophai"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://ycsqy2unsy6s" path="res://weapons/ranged/medical_gun/weapon_fun_small_zapper_02.wav" id="2"]
+[ext_resource type="AudioStream" uid="uid://djwqo6jpm0nmx" path="res://weapons/ranged/medical_gun/weapon_fun_pea_shooter_01.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://dcxqt603c5qe" path="res://weapons/ranged/medical_gun/weapon_fun_pea_shooter_02.wav" id="4"]
+
+[resource]
+script = ExtResource("1")
+nb_projectiles = 0
+cooldown = 720
+damage = 0
+crit_chance = 0.0
+scaling_stats = Array[Array]([])
+shooting_sounds = Array[Resource]([ExtResource("3"), ExtResource("4"), ExtResource("2")])
+sound_db_mod = -8
+is_healing = true

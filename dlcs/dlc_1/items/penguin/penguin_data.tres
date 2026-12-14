@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://d1gmti6l0l3u5"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cq2ew8qsot6eg" path="res://dlcs/dlc_1/items/penguin/penguin_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/penguin/appearances/penguin_app_1.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/penguin/effects/penguin_effect_0.tres" id="4"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/penguin/appearances/penguin_app_0.tres" id="5"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/penguin/effects/penguin_effect_1.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 3
+item_appearances = Array[Resource]([ExtResource("5"), ExtResource("3")])
+tags = Array[String](["stat_hp_regeneration"])
+my_id = "item_penguin"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_PENGUIN"
+value = 25
+effects = Array[Resource]([ExtResource("4"), ExtResource("6")])

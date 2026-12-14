@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://dxl3jvv2cucqa"]
+
+[ext_resource type="Texture2D" uid="uid://cw4avxu0hdsey" path="res://items/characters/artificer/artificer_icon.png" id="1"]
+[ext_resource type="Script" uid="uid://bxquaptypwqtl" path="res://items/characters/character_data.gd" id="2"]
+[ext_resource type="Resource" path="res://weapons/melee/screwdriver/1/screwdriver_data.tres" id="3"]
+[ext_resource type="Resource" path="res://weapons/ranged/shredder/1/shredder_data.tres" id="4"]
+[ext_resource type="Resource" path="res://items/characters/artificer/artificer_eyes_appearance.tres" id="5"]
+[ext_resource type="Resource" path="res://items/characters/artificer/artificer_mouth_appearance.tres" id="6"]
+[ext_resource type="Resource" path="res://items/characters/artificer/artificer_effect_1.tres" id="7"]
+[ext_resource type="Resource" uid="uid://buxa6agrnbydu" path="res://items/characters/artificer/artificer_effect_1b.tres" id="8"]
+[ext_resource type="Resource" path="res://weapons/melee/wrench/1/wrench_data.tres" id="9"]
+[ext_resource type="Resource" path="res://items/characters/artificer/artificer_effect_2.tres" id="10"]
+[ext_resource type="Resource" path="res://items/characters/artificer/artificer_effect_3.tres" id="11"]
+[ext_resource type="Resource" path="res://weapons/melee/plank/1/plank_data.tres" id="12"]
+[ext_resource type="Resource" path="res://items/characters/artificer/artificer_effect_1c.tres" id="13"]
+[ext_resource type="Resource" path="res://weapons/ranged/sticky_grenade/1/sticky_grenade_data.tres" id="14"]
+
+[resource]
+script = ExtResource("2")
+wanted_tags = Array[String](["explosive"])
+starting_weapons = Array[Resource]([ExtResource("12"), ExtResource("3"), ExtResource("9"), ExtResource("4"), ExtResource("14")])
+item_appearances = Array[Resource]([ExtResource("5"), ExtResource("6")])
+my_id = "character_artificer"
+icon = ExtResource("1")
+name = "CHARACTER_ARTIFICER"
+effects = Array[Resource]([ExtResource("7"), ExtResource("8"), ExtResource("13"), ExtResource("10"), ExtResource("11")])

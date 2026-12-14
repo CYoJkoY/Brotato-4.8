@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://t842k2uwx3mu"]
+
+[ext_resource type="Texture2D" uid="uid://btjgj7syo8j0u" path="res://items/all/00_base_game/jelly/jelly_icon.png" id="1"]
+[ext_resource type="Resource" uid="uid://b4x7xvghog6oq" path="res://items/all/00_base_game/jelly/effects/jelly_effect_0.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/jelly/appearances/jelly_app_0.tres" id="3"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="4"]
+
+[resource]
+script = ExtResource("4")
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_max_hp"])
+my_id = "item_jelly"
+icon = ExtResource("1")
+name = "ITEM_JELLY"
+value = 15
+effects = Array[Resource]([ExtResource("2")])

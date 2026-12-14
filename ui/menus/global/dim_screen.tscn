@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://7qohoc8jip2s"]
+
+[ext_resource type="Script" uid="uid://bt3a0xfkojdwv" path="res://ui/hud/ui_dim_screen.gd" id="1"]
+
+[node name="DimScreen" type="ColorRect" unique_id=1138713228]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0)
+script = ExtResource("1")

@@ -1,0 +1,8 @@
+[gd_resource type="Theme" format=3 uid="uid://ck72rd0v5s4p8"]
+
+[ext_resource type="FontFile" uid="uid://bhbujqxjyrfmi" path="res://resources/fonts/actual/base/font_26.tres" id="1"]
+[ext_resource type="FontFile" uid="uid://b4irrg3lr41c3" path="res://resources/fonts/actual/base/font_menus.tres" id="2"]
+
+[resource]
+default_font = ExtResource("2")
+Label/fonts/font = ExtResource("1")

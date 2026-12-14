@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://bnvgq70tdwgo3"]
+
+[ext_resource type="PackedScene" path="res://weapons/weapon.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dgnca5jha2jog" path="res://weapons/melee/melee_weapon.gd" id="2"]
+[ext_resource type="Script" uid="uid://cnmivreqkwt1o" path="res://weapons/shooting_behaviors/melee_weapon_shooting_behavior.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://eh7v4raljt28" path="res://dlcs/dlc_1/weapons/melee/lute/lute.png" id="4"]
+[ext_resource type="Shader" uid="uid://bwibfb5clqjev" path="res://resources/shaders/outline.gdshader" id="5"]
+[ext_resource type="AudioStream" uid="uid://dw3ms0ws062xx" path="res://dlcs/dlc_1/weapons/melee/lute/Lute_7.wav" id="6"]
+[ext_resource type="AudioStream" uid="uid://bakgikv1kyxjp" path="res://dlcs/dlc_1/weapons/melee/lute/Lute_9.wav" id="7"]
+[ext_resource type="AudioStream" uid="uid://b6q1losb4ghgg" path="res://dlcs/dlc_1/weapons/melee/lute/Lute_6.wav" id="8"]
+[ext_resource type="AudioStream" uid="uid://cinncjgcmi87c" path="res://dlcs/dlc_1/weapons/melee/lute/Lute_4.wav" id="9"]
+[ext_resource type="AudioStream" uid="uid://dyl8vfvlehjcf" path="res://dlcs/dlc_1/weapons/melee/lute/Lute_8.wav" id="10"]
+[ext_resource type="AudioStream" uid="uid://cna6v3wtj4i5f" path="res://dlcs/dlc_1/weapons/melee/lute/Lute_3.wav" id="11"]
+
+[sub_resource type="ShaderMaterial" id="3"]
+resource_local_to_scene = true
+shader = ExtResource("5")
+shader_parameter/width = 2.0
+shader_parameter/alpha = 1.0
+shader_parameter/desaturation = 0.0
+shader_parameter/texture_size = Vector2(0, 0)
+shader_parameter/outline_color_0 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_1 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_2 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_3 = Color(0, 0, 0, 0)
+
+[sub_resource type="RectangleShape2D" id="1"]
+size = Vector2(147, 43)
+
+[sub_resource type="CircleShape2D" id="2"]
+resource_local_to_scene = true
+radius = 72.4431
+
+[node name="Lute" unique_id=571990935 instance=ExtResource("1")]
+script = ExtResource("2")
+custom_hit_sounds = Array[Resource]([ExtResource("11"), ExtResource("9"), ExtResource("8"), ExtResource("6"), ExtResource("10"), ExtResource("7")])
+outline_shader_mat = SubResource("3")
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("4")
+offset = Vector2(25, 0)
+
+[node name="Hitbox" parent="Sprite2D" index="0"]
+position = Vector2(32, 0)
+
+[node name="Collision" parent="Sprite2D/Hitbox" index="0"]
+position = Vector2(-22.5, -0.5)
+shape = SubResource("1")
+
+[node name="Muzzle" parent="Sprite2D" index="1"]
+position = Vector2(60, 0)
+
+[node name="CollisionShape2D" parent="Range" index="0"]
+shape = SubResource("2")
+
+[node name="ShootingBehavior" parent="." index="2"]
+script = ExtResource("3")
+
+[editable path="Sprite2D/Hitbox"]

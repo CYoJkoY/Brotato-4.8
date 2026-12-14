@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://b6pjafrd0riw5"]
+
+[ext_resource type="Script" uid="uid://dt18kj81ahbrc" path="res://entities/units/enemies/enemy_data.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://b1kdjwn5jvidy" path="res://entities/units/enemies/crash_zone/elites/croc/croc.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+my_id = "elite_croco"
+scene = ExtResource("2")

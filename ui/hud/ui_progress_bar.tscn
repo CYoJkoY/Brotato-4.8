@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://d0idwvuh5lp3s"]
+
+[ext_resource type="Texture2D" uid="uid://0x8hpyn854ae" path="res://ui/hud/ui_lifebar_bg.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cbbpl364xtuqb" path="res://ui/hud/ui_lifebar_fill.png" id="2"]
+[ext_resource type="Script" uid="uid://dsl4u75ntwf5h" path="res://ui/hud/ui_progress_bar.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://bjn4fhvnu80qr" path="res://ui/hud/ui_lifebar_frame.png" id="4"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="5"]
+[ext_resource type="Script" uid="uid://jb2oxvyddi64" path="res://global/flasher.gd" id="6"]
+
+[node name="UIProgressBar" type="TextureProgressBar" unique_id=2110033374]
+offset_right = 320.0
+offset_bottom = 50.0
+theme = ExtResource("5")
+step = 0.01
+value = 100.0
+texture_under = ExtResource("1")
+texture_over = ExtResource("4")
+texture_progress = ExtResource("2")
+tint_progress = Color(0.25098, 0.85098, 0.25098, 1)
+script = ExtResource("3")
+progress_color = Color(0.25098, 0.85098, 0.25098, 1)
+
+[node name="Timer" type="Timer" parent="." unique_id=773601043]
+wait_time = 0.2
+one_shot = true
+
+[node name="HideFlasher" type="Node" parent="." unique_id=1210403012]
+script = ExtResource("6")
+node_paths = Array[NodePath]([NodePath("..")])
+hide_after_flash = true
+flash_count = 20
+
+[connection signal="timeout" from="Timer" to="." method="_on_Timer_timeout"]

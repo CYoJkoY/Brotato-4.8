@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DoubleValueEffect" format=3 uid="uid://b4fj8pa4an6by"]
+
+[ext_resource type="Script" uid="uid://1dgon1a0l5uf" path="res://effects/items/double_value_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value2 = 1
+key = "giant_crit_damage"
+text_key = "effect_giant_crit_damage"
+value = 10

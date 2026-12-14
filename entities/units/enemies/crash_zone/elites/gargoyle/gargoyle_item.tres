@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://ds1o68xe8w7xk"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dxlhnkq3dhxki" path="res://entities/units/enemies/crash_zone/elites/gargoyle/gargoyle_icon.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/elites/gargoyle/gargoyle_stats.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://tbjo67bj0dmv" path="res://entities/units/enemies/crash_zone/elites/gargoyle/gargoyle_screen.png" id="4"]
+
+[resource]
+script = ExtResource("1")
+is_elite = true
+stats = ExtResource("3")
+behaviour_description = "GARGOYLE_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("4")
+my_id = "gargoyle"
+icon = ExtResource("2")
+name = "GARGOYLE_NAME"

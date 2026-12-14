@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dtyjydlp5pvk7"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://cp0g4q3yqpm3x" path="res://items/all/00_base_game/mouse/mouse_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/mouse/mouse_effect_1.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/mouse/mouse_effect_3.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/mouse/mouse_effect_2.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://k7emv8527fqq" path="res://items/all/00_base_game/mouse/mouse_icon.png" id="6"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 5
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_lifesteal", "more_enemies"])
+my_id = "item_mouse"
+unlocked_by_default = true
+icon = ExtResource("6")
+name = "ITEM_MOUSE"
+tier = 2
+value = 55
+effects = Array[Resource]([ExtResource("3"), ExtResource("5"), ExtResource("4")])

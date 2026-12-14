@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StatData" format=3 uid="uid://bauvpg5ysegde"]
+
+[ext_resource type="Script" uid="uid://dw8fb32cvrhyk" path="res://items/upgrades/stat_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cot002rs1e15a" path="res://items/upgrades/health/health.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bmgutj2x12tch" path="res://items/stats/max_hp.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+stat_name = "stat_max_hp"
+icon = ExtResource("2")
+small_icon = ExtResource("3")
+is_primary_stat = true

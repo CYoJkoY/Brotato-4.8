@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GainStatForEveryStatEffect" format=3 uid="uid://bmtjn05guisup"]
+
+[ext_resource type="Script" uid="uid://b8qaw2kfit81w" path="res://effects/items/gain_stat_for_every_stat_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+arg_index = 4
+
+[resource]
+script = ExtResource("1")
+nb_stat_scaled = 1
+stat_scaled = "fossil_count"
+key = "stat_lifesteal"
+text_key = "EFFECT_GAIN_STAT_FOR_EVERY_FOSSIL"
+value = 1
+effect_sign = 0
+custom_args = Array[Resource]([SubResource("1")])

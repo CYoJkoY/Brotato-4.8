@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://drw11511pa2r5"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://d4jquaysuusib" path="res://projectiles/bullet_taser/taser_projectile.tscn" id="2"]
+[ext_resource type="AudioStream" uid="uid://ghlrrlfntixm" path="res://weapons/ranged/taser/taser.wav" id="3"]
+
+[resource]
+script = ExtResource("1")
+nb_projectiles = 4
+projectile_spread = 0.7
+projectile_speed = 2000
+projectile_scene = ExtResource("2")
+cooldown = 45
+damage = 14
+crit_damage = 2.0
+max_range = 200
+scaling_stats = Array[Array]([["stat_elemental_damage", 0.5]])
+shooting_sounds = Array[Resource]([ExtResource("3")])

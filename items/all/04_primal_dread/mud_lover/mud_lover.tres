@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://db7gr1dm26xmf"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cfvsubngbpeba" path="res://items/all/04_primal_dread/mud_lover/mud_lover_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/mud_lover/mud_lover_effect_0.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/mud_lover/mud_lover_appearance.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("4")])
+my_id = "item_mud_lover"
+icon = ExtResource("2")
+name = "ITEM_MUD_LOVER"
+tier = 3
+value = 80
+effects = Array[Resource]([ExtResource("3")])

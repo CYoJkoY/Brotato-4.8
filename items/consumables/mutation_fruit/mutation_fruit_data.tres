@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ConsumableData" format=3 uid="uid://dc1n53nemwrvl"]
+
+[ext_resource type="Script" uid="uid://cqeypk3vqfddh" path="res://items/consumables/consumable_data.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://bkucc6jk01bhg" path="res://items/consumables/mutation_fruit/get_mutation_fruit.wav" id="2"]
+[ext_resource type="Texture2D" uid="uid://v15tr51paq3x" path="res://items/consumables/mutation_fruit/mutation_fruit.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+pickup_sounds = Array[Resource]([ExtResource("2")])
+my_id = "mutation_consumable_fruit"
+unlocked_by_default = true
+icon = ExtResource("3")
+name = "MUTATION_CONSUMABLE_FRUIT"
+unlock_codex_descr_after_get_it = 5

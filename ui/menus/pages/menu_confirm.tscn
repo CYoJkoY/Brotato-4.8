@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://borqp5wfvmfgn"]
+
+[ext_resource type="Script" uid="uid://dtqk8lvja37gt" path="res://ui/menus/pages/menu_confirm.gd" id="1"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="2"]
+[ext_resource type="Script" uid="uid://d7mml4q2ujix" path="res://ui/menus/global/my_menu_button.gd" id="3"]
+
+[node name="MenuConfirm" type="VBoxContainer" unique_id=563912008]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("2")
+alignment = 1
+script = ExtResource("1")
+
+[node name="Buttons" type="VBoxContainer" parent="." unique_id=858451161]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 25
+alignment = 1
+
+[node name="Label" type="Label" parent="Buttons" unique_id=366049974]
+layout_mode = 2
+text = "MENU_RETURN_MAIN_QUESTION"
+horizontal_alignment = 1
+
+[node name="ConfirmButton" type="Button" parent="Buttons" unique_id=114678860]
+layout_mode = 2
+text = "MENU_YES"
+script = ExtResource("3")
+
+[node name="CancelButton" type="Button" parent="Buttons" unique_id=1936169691]
+layout_mode = 2
+text = "MENU_NO"
+script = ExtResource("3")
+
+[connection signal="pressed" from="Buttons/ConfirmButton" to="." method="_on_ConfirmButton_pressed"]
+[connection signal="pressed" from="Buttons/CancelButton" to="." method="_on_CancelButton_pressed"]

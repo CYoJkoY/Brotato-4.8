@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemAppearanceData" format=3 uid="uid://di0sr2gt0wftk"]
+
+[ext_resource type="Script" uid="uid://uud3k6ym61f1" path="res://items/global/item_appearance_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dahhw16w1710i" path="res://items/all/00_base_game/cape/cape.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+sprite = ExtResource("2")
+position = 9
+display_priority = 4
+depth = -1000.0

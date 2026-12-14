@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemAppearanceData" format=3 uid="uid://b2e3gkfxgyo3b"]
+
+[ext_resource type="Script" uid="uid://uud3k6ym61f1" path="res://items/global/item_appearance_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ruw1yad3n2by" path="res://items/all/00_base_game/vigilante_ring/vigilante_ring.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+sprite = ExtResource("2")
+position = 8
+display_priority = 3
+depth = 250.0

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://dsh26kaqvajj8"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+arg_format = 3
+
+[resource]
+script = ExtResource("1")
+key = "burning_cooldown_reduction"
+text_key = "effect_burning_cooldown_increase"
+value = -100
+effect_sign = 1
+custom_args = Array[Resource]([SubResource("1")])

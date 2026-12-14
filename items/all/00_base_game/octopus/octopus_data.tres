@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dkmgycjo3nj53"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/octopus/octopus_effect_3.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/octopus/octopus_effect_1.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/octopus/octopus_effect_2b.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/octopus/octopus_effect_2c.tres" id="4"]
+[ext_resource type="Resource" uid="uid://buuapp371v0if" path="res://items/all/00_base_game/octopus/octopus_appearance.tres" id="5"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="6"]
+[ext_resource type="Texture2D" uid="uid://bep12samdfnto" path="res://items/all/00_base_game/octopus/octopus_icon.png" id="7"]
+
+[resource]
+script = ExtResource("6")
+item_appearances = Array[Resource]([ExtResource("5")])
+tags = Array[String](["stat_max_hp", "stat_lifesteal", "stat_hp_regeneration"])
+my_id = "item_octopus"
+icon = ExtResource("7")
+name = "ITEM_OCTOPUS"
+tier = 3
+value = 105
+effects = Array[Resource]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("1")])

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://bxmi8tgqw3y2d"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cheoh528maic8" path="res://weapons/melee/dagger/dagger_icon.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://d1ugwtrskej6n" path="res://weapons/melee/dagger/dagger.tscn" id="3"]
+[ext_resource type="Resource" path="res://weapons/melee/dagger/3/dagger_3_stats.tres" id="4"]
+[ext_resource type="Resource" path="res://weapons/melee/dagger/4/dagger_4_data.tres" id="5"]
+[ext_resource type="Resource" uid="uid://dh3m5jsn46jlr" path="res://weapons/melee/dagger/3/dagger_3_effect.tres" id="6"]
+[ext_resource type="Resource" uid="uid://b1vac4dj6j7vi" path="res://items/sets/precise/precise_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_dagger"
+sets = Array[Resource]([ExtResource("7")])
+scene = ExtResource("3")
+stats = ExtResource("4")
+upgrades_into = ExtResource("5")
+my_id = "weapon_dagger_3"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "WEAPON_DAGGER"
+tier = 2
+value = 52
+effects = Array[Resource]([ExtResource("6")])
+tracking_text = "MATERIALS_GAINED"

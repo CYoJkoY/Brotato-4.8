@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://betopq7l2himn"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ddnhp8a05l78y" path="res://items/all/04_primal_dread/ammosaurus/dinosaur_egg_used_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/ammosaurus/ammosaurus_effect_0.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+tags = Array[String](["pet"])
+my_id = "item_ammosaurus"
+unlocked_by_default = true
+can_be_looted = false
+icon = ExtResource("2")
+name = "ITEM_AMMOSAURUS"
+tier = 2
+value = 90
+effects = Array[Resource]([ExtResource("3")])
+tracking_text = "DAMAGE_DEALT"

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="BuilderTurretEffect" format=3 uid="uid://d1nl2xupl4eux"]
+
+[ext_resource type="Script" uid="uid://c40i48006ecsl" path="res://effects/items/builder_turret_effect.gd" id="1"]
+[ext_resource type="Resource" path="res://entities/structures/turret/builder/builder_turret_stats.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://8rk8wcco0nfv" path="res://entities/structures/turret/builder/builder_turret.tscn" id="3"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="4"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("4")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("1")
+scene = ExtResource("3")
+stats = ExtResource("2")
+spawn_in_center = 200
+tracking_key = "item_builder_turret_0"
+key = "stat_engineering"
+text_key = "effect_builder_turret_alt"
+value = 1
+custom_args = Array[Resource]([SubResource("1")])

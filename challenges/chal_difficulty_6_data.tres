@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://bsfqg72mm48rr"]
+
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/characters/wounded/wounded_data.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://bvwp7v2oj252c" path="res://ui/menus/run/difficulty_selection/difficulty_icons/nightmare.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+description = "CHAL_DIFFICULTY_NIGHTMARE_1_DESC"
+reward_type = 6
+reward = ExtResource("2")
+number = 6
+my_id = "chal_difficulty_6"
+icon = ExtResource("3")
+name = "DIFFICULTY_NIGHTMARE_1"
+value = 6

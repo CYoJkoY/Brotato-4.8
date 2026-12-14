@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ci3yj08deqgx4"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/candle/candle_effect_2.tres" id="2"]
+[ext_resource type="Resource" uid="uid://dft4sdu3jsfp7" path="res://items/all/00_base_game/candle/candle_appearance.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/candle/candle_effect_1.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/candle/candle_effect_3.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/candle/candle_effect_4.tres" id="6"]
+[ext_resource type="Resource" uid="uid://wc8a5iksvpi4" path="res://items/all/00_base_game/candle/candle_effect_5.tres" id="7"]
+[ext_resource type="Texture2D" uid="uid://cwefcurm6lkql" path="res://items/all/00_base_game/candle/candle_icon.png" id="8"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_elemental_damage", "stat_hp_regeneration", "less_enemies"])
+my_id = "item_candle"
+unlocked_by_default = true
+icon = ExtResource("8")
+name = "ITEM_CANDLE"
+tier = 2
+value = 65
+effects = Array[Resource]([ExtResource("4"), ExtResource("2"), ExtResource("5"), ExtResource("6"), ExtResource("7")])

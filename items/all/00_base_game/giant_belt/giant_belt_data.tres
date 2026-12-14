@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cwfe0wfoqoni3"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/giant_belt/giant_belt_effect_1.tres" id="1"]
+[ext_resource type="Resource" uid="uid://bolau4klob22h" path="res://items/all/00_base_game/giant_belt/giant_belt_appearance.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://sojeevh4qvwk" path="res://items/all/00_base_game/giant_belt/giant_belt_icon.png" id="3"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="4"]
+
+[resource]
+script = ExtResource("4")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_crit_chance"])
+my_id = "item_giant_belt"
+icon = ExtResource("3")
+name = "ITEM_GIANT_BELT"
+tier = 3
+value = 110
+effects = Array[Resource]([ExtResource("1")])
+tracking_text = "DAMAGE_DEALT"

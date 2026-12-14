@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://diyd8yr3drhar"]
+
+[ext_resource type="Resource" uid="uid://cs5f44b81k6j3" path="res://items/all/00_base_game/dangerous_bunny/dangerous_bunny_appearance.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/dangerous_bunny/dangerous_bunny_effect_0.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://b7qhblta5typq" path="res://items/all/00_base_game/dangerous_bunny/dangerous_bunny_icon.png" id="3"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="4"]
+
+[resource]
+script = ExtResource("4")
+max_nb = 3
+item_appearances = Array[Resource]([ExtResource("1")])
+tags = Array[String](["economy"])
+my_id = "item_dangerous_bunny"
+unlocked_by_default = true
+icon = ExtResource("3")
+name = "ITEM_DANGEROUS_BUNNY"
+tier = 1
+value = 30
+effects = Array[Resource]([ExtResource("2")])
+tracking_text = "MATERIALS_SAVED"

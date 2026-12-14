@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="SpritesWithRandomParameters" format=3 uid="uid://5x0s6djbqhrs"]
+
+[ext_resource type="Script" uid="uid://cld7ulp5t1kxq" path="res://zones/generation_elements/sprite_with_random_parameters.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cr27qk2n4idcv" path="res://zones/zone_3_jungle/structures/trees_jungle/fern_5.PNG" id="2"]
+[ext_resource type="Texture2D" uid="uid://d0yaq61gu4qrl" path="res://zones/zone_3_jungle/structures/trees_jungle/fern_1.PNG" id="3"]
+[ext_resource type="Texture2D" uid="uid://dpqwdu0kdlv0v" path="res://zones/zone_3_jungle/structures/trees_jungle/fern_3.PNG" id="4"]
+[ext_resource type="Texture2D" uid="uid://cqbnq1vbvdxfy" path="res://zones/zone_3_jungle/structures/trees_jungle/fern_alien_1.PNG" id="5"]
+[ext_resource type="Texture2D" uid="uid://cv7duvo7me8bd" path="res://zones/zone_3_jungle/structures/trees_jungle/fern_8.PNG" id="6"]
+[ext_resource type="Texture2D" uid="uid://4ajjybxlcisc" path="res://zones/zone_3_jungle/structures/trees_jungle/fern_6.PNG" id="7"]
+[ext_resource type="Texture2D" uid="uid://ckywwklhqca50" path="res://zones/zone_3_jungle/structures/trees_jungle/fern_7.PNG" id="8"]
+[ext_resource type="Texture2D" uid="uid://c6bxrc4klhayt" path="res://zones/zone_3_jungle/structures/trees_jungle/fern_2.PNG" id="9"]
+[ext_resource type="Texture2D" uid="uid://c1aecxs6m5huk" path="res://zones/zone_3_jungle/structures/trees_jungle/fern_alien_2.PNG" id="10"]
+[ext_resource type="Texture2D" uid="uid://cajb0avxttwp7" path="res://zones/zone_3_jungle/structures/trees_jungle/fern_alien_4.PNG" id="11"]
+[ext_resource type="Texture2D" uid="uid://bqe0poibhba7o" path="res://zones/zone_3_jungle/structures/trees_jungle/fern_4.PNG" id="12"]
+[ext_resource type="Texture2D" uid="uid://bb57bp7psvnev" path="res://zones/zone_3_jungle/structures/trees_jungle/fern_alien_3.PNG" id="13"]
+[ext_resource type="Shader" path="res://visual_effects/shader_noise_displacement.tres" id="18"]
+
+[sub_resource type="ShaderMaterial" id="4"]
+resource_local_to_scene = true
+shader = ExtResource("18")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[resource]
+script = ExtResource("1")
+all_sprites = [ExtResource("3"), ExtResource("9"), ExtResource("4"), ExtResource("12"), ExtResource("2"), ExtResource("7"), ExtResource("8"), ExtResource("6"), ExtResource("5"), ExtResource("10"), ExtResource("13"), ExtResource("11")]
+custom_material = SubResource("4")
+modulate_color = Color(0.333333, 0.470588, 0.431373, 1)
+pivot = Vector2(0.5, 0.75)
+noise_material_random_wave_size = 0.002
+noise_material_random_wave_speed = 0.002

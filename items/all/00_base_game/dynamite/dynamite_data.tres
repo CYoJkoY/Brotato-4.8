@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://7oggivmyw3hp"]
+
+[ext_resource type="Resource" uid="uid://c46bqnkr44ptj" path="res://items/all/00_base_game/dynamite/dynamite_appearance.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/dynamite/dynamite_effect_1.tres" id="2"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://bhulvae085yy8" path="res://items/all/00_base_game/dynamite/dynamite_icon.png" id="4"]
+
+[resource]
+script = ExtResource("3")
+item_appearances = Array[Resource]([ExtResource("1")])
+tags = Array[String](["explosive"])
+my_id = "item_dynamite"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "ITEM_DYNAMITE"
+value = 20
+effects = Array[Resource]([ExtResource("2")])

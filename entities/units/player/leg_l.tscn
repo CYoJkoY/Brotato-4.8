@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cj0ln0fsynysi"]
+
+[ext_resource type="Texture2D" uid="uid://cb3ft2p6k0qpw" path="res://entities/units/player/legs.png" id="1"]
+
+[node name="LegL" type="Node2D" unique_id=626005714]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=480254027]
+position = Vector2(4, 7)
+texture = ExtResource("1")
+hframes = 2
+frame = 1

@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://c8biutsvk4b64"]
+
+[ext_resource type="PackedScene" path="res://particles/curse/curse_particles.tscn" id="1"]
+[ext_resource type="Script" uid="uid://spwaff5wjvmc" path="res://effect_behaviors/enemies/mutant_enemy_effect_behavior.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://codyhboqjvhcx" path="res://particles/sprites/particle_9.png" id="3"]
+
+[sub_resource type="CanvasItemMaterial" id="1"]
+blend_mode = 1
+particles_animation = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = true
+
+[sub_resource type="Gradient" id="2"]
+offsets = PackedFloat32Array(0, 0.379242, 0.475432, 1)
+colors = PackedColorArray(0.791362, 0.814941, 0.226019, 0, 0.742573, 1, 0.300781, 1, 0.132968, 0.521973, 0.103987, 1, 0.0944252, 0.32666, 0.203512, 0)
+
+[sub_resource type="Gradient" id="3"]
+offsets = PackedFloat32Array(0, 0.34471, 1)
+colors = PackedColorArray(0.835294, 1, 0.152941, 0, 0.835294, 1, 0.152941, 1, 0.363568, 0.828125, 0.174683, 0)
+
+[node name="MutantEnemyEffectBehavior" type="Node2D" unique_id=821414740]
+script = ExtResource("2")
+
+[node name="CurseParticles" parent="." unique_id=374393497 instance=ExtResource("1")]
+material = SubResource("1")
+amount = 5
+texture = ExtResource("3")
+color = Color(1, 1, 1, 1)
+color_ramp = SubResource("2")
+
+[node name="CPUParticles2D" parent="CurseParticles" index="0"]
+lifetime = 0.5
+color = Color(0.27, 0.27, 0.27, 1)
+color_initial_ramp = SubResource("3")
+
+[editable path="CurseParticles"]

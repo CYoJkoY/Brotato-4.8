@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://66ke1obwufj5"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://cm8kgjsjqwxl3" path="res://items/all/00_base_game/lemonade/lemonade_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/lemonade/lemonade_effect_1.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://cx1kwgns2hrp4" path="res://items/all/00_base_game/lemonade/lemonade_icon.png" id="4"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["consumable"])
+my_id = "item_lemonade"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "ITEM_LEMONADE"
+value = 15
+effects = Array[Resource]([ExtResource("3")])

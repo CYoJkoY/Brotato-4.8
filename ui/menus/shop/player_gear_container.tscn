@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://qudq6o8kpcye"]
+
+[ext_resource type="Script" uid="uid://jf8x3roub56i" path="res://ui/menus/shop/player_gear_container.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://dq6a4o3x83ou" path="res://ui/menus/shop/inventory_container.tscn" id="3"]
+
+[node name="PlayerGearContainer" type="HBoxContainer" unique_id=1528855617]
+offset_right = 886.0
+offset_bottom = 245.0
+size_flags_horizontal = 3
+script = ExtResource("2")
+
+[node name="ItemsContainer" parent="." unique_id=636291962 instance=ExtResource("3")]
+layout_mode = 2
+display_recently_mutated_icon = true
+reserve_column_count = 8
+
+[node name="EmptySpace" type="ColorRect" parent="." unique_id=414461454]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="WeaponsContainer" parent="." unique_id=1774116796 instance=ExtResource("3")]
+layout_mode = 2
+display_recently_mutated_icon = true
+reserve_column_count = 3

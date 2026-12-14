@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://poal50ybwo6g"]
+
+[ext_resource type="Texture2D" uid="uid://dah72oxii4byf" path="res://items/all/00_base_game/insanity/insanity_icon.png" id="1"]
+[ext_resource type="Script" uid="uid://c6dbmgffr1w2k" path="res://zones/zone_data.gd" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/zones/abyss/000_hordes/group_1.tres" id="7"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/zones/abyss/020/wave_20.tres" id="8"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/zones/abyss/013/wave_13.tres" id="9"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/zones/abyss/019/wave_19.tres" id="11"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/zones/abyss/014/wave_14.tres" id="13"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/zones/abyss/009/wave_9.tres" id="15"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/zones/abyss/015/wave_15.tres" id="16"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/zones/abyss/010/wave_10.tres" id="21"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/zones/abyss/016/wave_16.tres" id="22"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/zones/abyss/012/wave_12.tres" id="24"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/zones/abyss/017/wave_17.tres" id="25"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/zones/abyss/018/wave_18.tres" id="26"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/zones/abyss/000_hordes/group_2.tres" id="31"]
+[ext_resource type="PackedScene" uid="uid://c81sc6m2w6gy6" path="res://entities/units/enemies/abyss/basic/walrus/walrus.tscn" id="35"]
+[ext_resource type="PackedScene" uid="uid://3j5c68yjep7y" path="res://entities/units/enemies/abyss/basic/diplocaulus/diplocaulus.tscn" id="36"]
+[ext_resource type="PackedScene" uid="uid://bivxrnwfqdwci" path="res://entities/units/enemies/abyss/basic/stonefish/stonefish.tscn" id="37"]
+[ext_resource type="PackedScene" uid="uid://c06uvigys81au" path="res://entities/units/enemies/abyss/basic/colossal_squid/colossal_squid.tscn" id="38"]
+[ext_resource type="PackedScene" uid="uid://cum0jk3futcps" path="res://entities/units/enemies/abyss/basic/goblin_shark/goblin_shark.tscn" id="39"]
+[ext_resource type="PackedScene" uid="uid://0cd1mhtktmdt" path="res://entities/units/enemies/abyss/basic/narwhal/narwhal.tscn" id="40"]
+[ext_resource type="PackedScene" uid="uid://bt8ibnhkw65yh" path="res://entities/units/enemies/abyss/basic/vampire_squid/vampire_squid.tscn" id="41"]
+[ext_resource type="PackedScene" uid="uid://dnfxuvhwedhms" path="res://entities/units/enemies/abyss/basic/anglerfish/anglerfish.tscn" id="42"]
+[ext_resource type="PackedScene" uid="uid://b6tpersuais4l" path="res://entities/units/enemies/abyss/basic/viperfish/viperfish.tscn" id="43"]
+[ext_resource type="PackedScene" uid="uid://bx18d0hbhaw1w" path="res://entities/units/enemies/abyss/basic/stargazer/stargazer.tscn" id="44"]
+[ext_resource type="PackedScene" uid="uid://cyut0u3w02qe5" path="res://entities/units/enemies/abyss/basic/brainy_squid/brainy_squid.tscn" id="50"]
+[ext_resource type="PackedScene" uid="uid://codx4xsxsufsn" path="res://entities/units/enemies/abyss/basic/shielded_diplocaulus/shielded_diplocaulus.tscn" id="51"]
+[ext_resource type="PackedScene" uid="uid://cud8s40fmywa1" path="res://entities/units/enemies/abyss/basic/scaled_stargazer/scaled_stargazer.tscn" id="52"]
+[ext_resource type="PackedScene" uid="uid://chkv2mjuk6kii" path="res://entities/units/enemies/abyss/basic/scaled_goblin_shark/scaled_goblin_shark.tscn" id="53"]
+[ext_resource type="PackedScene" uid="uid://dixivj52xwqbm" path="res://entities/units/enemies/abyss/basic/cool_walrus/cool_walrus.tscn" id="54"]
+[ext_resource type="PackedScene" uid="uid://c51qm2jie2vsx" path="res://entities/units/enemies/abyss/basic/infected_blobfish/infected_blobfish.tscn" id="55"]
+[ext_resource type="PackedScene" uid="uid://1g4vt0jp0qle" path="res://entities/units/enemies/abyss/basic/bloated_pufferfish/bloated_pufferfish.tscn" id="56"]
+[ext_resource type="PackedScene" uid="uid://bdwvx2cfkwao4" path="res://entities/units/enemies/abyss/basic/firemane_anemone/firemane_anemone.tscn" id="57"]
+
+[resource]
+script = ExtResource("2")
+my_id = 1
+unlocked_by_default = true
+name = "ZONE_ABYSS"
+icon = ExtResource("1")
+waves_data = Array[Resource]([null, null, null, null, null, null, null, null, ExtResource("15"), ExtResource("21"), null, ExtResource("24"), ExtResource("9"), ExtResource("13"), ExtResource("16"), ExtResource("22"), ExtResource("25"), ExtResource("26"), ExtResource("11"), ExtResource("8")])
+loot_alien_groups = Array[Resource]([null])
+groups_data_in_all_waves = Array[Resource]([null, null, null])
+horde_groups = Array[Resource]([ExtResource("7"), ExtResource("31"), null, null, null])
+endless_enemy_scenes = Array[Resource]([ExtResource("42"), ExtResource("38"), ExtResource("36"), ExtResource("39"), ExtResource("40"), ExtResource("44"), ExtResource("37"), ExtResource("41"), ExtResource("43"), ExtResource("35"), null])
+endless_nightmare_enemy_scenes = Array[Resource]([ExtResource("42"), ExtResource("38"), ExtResource("51"), ExtResource("53"), ExtResource("40"), ExtResource("52"), ExtResource("37"), ExtResource("50"), ExtResource("43"), ExtResource("54"), ExtResource("56"), ExtResource("55"), ExtResource("57")])
+default_backgrounds = Array[Resource]([null, null, null])

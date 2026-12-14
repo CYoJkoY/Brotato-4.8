@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://vwdu5j4xnvhn"]
+
+[ext_resource type="Texture2D" uid="uid://c3lfyvffq2cab" path="res://ui/menus/title_screen/title_screen_background/ui_logo.png" id="1"]
+
+[node name="Logo" type="TextureRect" unique_id=39111308]
+custom_minimum_size = Vector2(1000, 200)
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -561.0
+offset_right = 561.0
+offset_bottom = 330.0
+size_flags_horizontal = 4
+texture = ExtResource("1")
+stretch_mode = 4

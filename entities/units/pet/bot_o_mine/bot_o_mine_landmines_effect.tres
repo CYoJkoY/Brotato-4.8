@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="StructureEffect" format=3 uid="uid://ca6l0ywu25ksg"]
+
+[ext_resource type="Script" uid="uid://do3ws6fr0iq7u" path="res://effects/items/structure_effect.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://04gdv3bsqfrf" path="res://entities/structures/landmine/landmine.tscn" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/landmines/landmine_exploding_effect.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/landmines/landmine_stats.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+spawn_cooldown = 300
+scene = ExtResource("2")
+stats = ExtResource("4")
+effects = Array[Resource]([ExtResource("3")])
+can_be_grouped = false
+is_pet = true
+text_key = "effect_landmines"
+value = 1

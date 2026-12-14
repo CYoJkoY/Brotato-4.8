@@ -1,0 +1,217 @@
+[gd_scene format=3 uid="uid://c4dipyf2knb56"]
+
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
+[ext_resource type="Script" uid="uid://cm5ktlt1xuw58" path="res://ui/menus/global/my_h_slider.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://b37wuh8qqjlvy" path="res://resources/themes/panel/outline_panel_simple.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://y5y0hc0e5d0e" path="res://ui/hud/ui_grabber_focus.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://b6tq31clsoite" path="res://ui/hud/ui_grabber_disabled.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://738phh3u3iqy" path="res://ui/hud/ui_panel_transparent.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://c3b87i78riawu" path="res://ui/menus/global/triangle_up_icon.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://clumnenhk655l" path="res://ui/hud/ui_grabber_normal.png" id="8"]
+[ext_resource type="Script" uid="uid://cil75prdluke0" path="res://ui/menus/global/color_option.gd" id="9"]
+[ext_resource type="Texture2D" uid="uid://bvr4crimp05j1" path="res://ui/menus/global/triangle_down_icon.png" id="10"]
+[ext_resource type="Script" uid="uid://csdcb2t630ikd" path="res://ui/button_expand.gd" id="11"]
+[ext_resource type="Texture2D" uid="uid://cp7h7xaigbu4m" path="res://ui/menus/global/reset_icon.png" id="12"]
+[ext_resource type="Script" uid="uid://d7mml4q2ujix" path="res://ui/menus/global/my_menu_button.gd" id="13"]
+
+[sub_resource type="StyleBoxTexture" id="1"]
+texture = ExtResource("3")
+region_rect = Rect2(0, 0, 128, 128)
+modulate_color = Color(0.45098, 0.45098, 0.45098, 1)
+
+[sub_resource type="StyleBoxTexture" id="2"]
+texture = ExtResource("6")
+region_rect = Rect2(0, 0, 64, 64)
+
+[sub_resource type="StyleBoxEmpty" id="3"]
+
+[sub_resource type="StyleBoxEmpty" id="12"]
+
+[sub_resource type="Gradient" id="4"]
+resource_local_to_scene = true
+offsets = PackedFloat32Array(0, 0.121, 0.187328, 0.25, 0.374656, 0.5, 0.61708, 0.75, 0.870523, 1)
+colors = PackedColorArray(1, 0, 0, 1, 1, 0.726697, 0, 1, 0.945312, 1, 0, 1, 0.265625, 1, 0, 1, 0, 1, 0.421591, 1, 0, 1, 1, 1, 0, 0.465146, 1, 1, 0.265625, 0, 1, 1, 1, 0, 0.835788, 1, 1, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="5"]
+resource_local_to_scene = true
+gradient = SubResource("4")
+
+[sub_resource type="StyleBoxEmpty" id="13"]
+
+[sub_resource type="Gradient" id="7"]
+resource_local_to_scene = true
+colors = PackedColorArray(1, 1, 1, 1, 1, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="8"]
+resource_local_to_scene = true
+gradient = SubResource("7")
+
+[sub_resource type="StyleBoxEmpty" id="14"]
+
+[sub_resource type="Gradient" id="10"]
+resource_local_to_scene = true
+colors = PackedColorArray(0, 0, 0, 1, 1, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="11"]
+resource_local_to_scene = true
+gradient = SubResource("10")
+
+[node name="ColorPositiveText" type="HBoxContainer" unique_id=1785435859]
+unique_name_in_owner = true
+offset_right = 990.0
+offset_bottom = 65.0
+theme = ExtResource("1")
+script = ExtResource("9")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1521242924]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="button_expand" type="Button" parent="VBoxContainer" unique_id=738694733]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+toggle_mode = true
+text = "Color_Option"
+icon = ExtResource("10")
+icon_alignment = 2
+script = ExtResource("11")
+group_visible = NodePath("../Setup_Color")
+icon_up = ExtResource("7")
+icon_down = ExtResource("10")
+
+[node name="Rect_color" type="ColorRect" parent="VBoxContainer/button_expand" unique_id=835116312]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 531.0
+offset_top = 8.0
+offset_right = -73.0
+offset_bottom = -16.0
+mouse_filter = 2
+color = Color(0, 1, 0.4, 1)
+
+[node name="Setup_Color" type="MarginContainer" parent="VBoxContainer" unique_id=396760339]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer/Setup_Color" unique_id=1345831102]
+layout_mode = 2
+theme_override_styles/panel = SubResource("1")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Setup_Color/PanelContainer" unique_id=220607627]
+layout_mode = 2
+
+[node name="Slider_Hue" type="HSlider" parent="VBoxContainer/Setup_Color/PanelContainer/VBoxContainer" unique_id=2044335550]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 38)
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_icons/grabber = ExtResource("8")
+theme_override_icons/grabber_highlight = ExtResource("4")
+theme_override_icons/grabber_disabled = ExtResource("5")
+theme_override_styles/slider = SubResource("2")
+theme_override_styles/grabber_area = SubResource("3")
+theme_override_styles/grabber_area_highlight = SubResource("12")
+max_value = 1.0
+step = 0.02
+value = 0.4
+script = ExtResource("2")
+value_change_sound = null
+
+[node name="ramp_hue" type="TextureRect" parent="VBoxContainer/Setup_Color/PanelContainer/VBoxContainer/Slider_Hue" unique_id=366174589]
+show_behind_parent = true
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = 10.0
+offset_right = -9.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = SubResource("5")
+expand_mode = 1
+
+[node name="Slider_Saturation" type="HSlider" parent="VBoxContainer/Setup_Color/PanelContainer/VBoxContainer" unique_id=888049560]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 38)
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_icons/grabber = ExtResource("8")
+theme_override_icons/grabber_highlight = ExtResource("4")
+theme_override_icons/grabber_disabled = ExtResource("5")
+theme_override_styles/slider = SubResource("2")
+theme_override_styles/grabber_area = SubResource("3")
+theme_override_styles/grabber_area_highlight = SubResource("13")
+max_value = 1.0
+step = 0.02
+value = 1.0
+script = ExtResource("2")
+value_change_sound = null
+
+[node name="ramp_saturation" type="TextureRect" parent="VBoxContainer/Setup_Color/PanelContainer/VBoxContainer/Slider_Saturation" unique_id=732849852]
+unique_name_in_owner = true
+show_behind_parent = true
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = 10.0
+offset_right = -9.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = SubResource("8")
+expand_mode = 1
+
+[node name="Slider_Value" type="HSlider" parent="VBoxContainer/Setup_Color/PanelContainer/VBoxContainer" unique_id=989226970]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 38)
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_icons/grabber = ExtResource("8")
+theme_override_icons/grabber_highlight = ExtResource("4")
+theme_override_icons/grabber_disabled = ExtResource("5")
+theme_override_styles/slider = SubResource("2")
+theme_override_styles/grabber_area = SubResource("3")
+theme_override_styles/grabber_area_highlight = SubResource("14")
+max_value = 1.0
+step = 0.02
+value = 1.0
+script = ExtResource("2")
+value_change_sound = null
+
+[node name="ramp_value" type="TextureRect" parent="VBoxContainer/Setup_Color/PanelContainer/VBoxContainer/Slider_Value" unique_id=312684855]
+unique_name_in_owner = true
+show_behind_parent = true
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = 10.0
+offset_right = -9.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = SubResource("11")
+expand_mode = 1
+
+[node name="reset_but" type="Button" parent="." unique_id=2090592933]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(65, 0)
+layout_mode = 2
+icon = ExtResource("12")
+expand_icon = true
+script = ExtResource("13")
+
+[connection signal="value_changed" from="VBoxContainer/Setup_Color/PanelContainer/VBoxContainer/Slider_Hue" to="." method="_on_HSlider_hue_changed"]
+[connection signal="value_changed" from="VBoxContainer/Setup_Color/PanelContainer/VBoxContainer/Slider_Hue" to="VBoxContainer/Setup_Color/PanelContainer/VBoxContainer/Slider_Hue" method="_on_HSlider_value_changed"]
+[connection signal="value_changed" from="VBoxContainer/Setup_Color/PanelContainer/VBoxContainer/Slider_Saturation" to="." method="_on_HSlider_saturation_changed"]
+[connection signal="value_changed" from="VBoxContainer/Setup_Color/PanelContainer/VBoxContainer/Slider_Saturation" to="VBoxContainer/Setup_Color/PanelContainer/VBoxContainer/Slider_Saturation" method="_on_HSlider_value_changed"]
+[connection signal="value_changed" from="VBoxContainer/Setup_Color/PanelContainer/VBoxContainer/Slider_Value" to="." method="_on_HSlider_value_changed"]
+[connection signal="value_changed" from="VBoxContainer/Setup_Color/PanelContainer/VBoxContainer/Slider_Value" to="VBoxContainer/Setup_Color/PanelContainer/VBoxContainer/Slider_Value" method="_on_HSlider_value_changed"]
+[connection signal="pressed" from="reset_but" to="." method="_on_reset_but_pressed"]

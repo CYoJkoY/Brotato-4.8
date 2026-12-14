@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b23mtmg6acwod"]
+
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/fruit_basket/fruit_basket_effect_1.tres" id="1"]
+[ext_resource type="Resource" uid="uid://b46a5vi8br85g" path="res://items/all/02_new_dawn/fruit_basket/fruit_basket_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/fruit_basket/fruit_basket_effect_2.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://fxwbbj0una01" path="res://items/all/02_new_dawn/fruit_basket/fruit_basket_icon.png" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+
+[resource]
+script = ExtResource("5")
+max_nb = 4
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["consumable"])
+my_id = "item_fruit_basket"
+icon = ExtResource("4")
+name = "ITEM_FRUIT_BASKET"
+tier = 1
+value = 45
+effects = Array[Resource]([ExtResource("1"), ExtResource("3")])
+tracking_text = "fruit_count"

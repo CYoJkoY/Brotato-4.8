@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DoubleValueEffect" format=3 uid="uid://0e6im3viy2cm"]
+
+[ext_resource type="Script" uid="uid://1dgon1a0l5uf" path="res://effects/items/double_value_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value2 = 10
+key = "gold"
+text_key = "EFFECT_GOLD_ON_EVERY_STEP"
+value = 6
+custom_key = "gain_stat_for_every_step_after_equip"
+storage_method = 1

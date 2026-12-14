@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://uk8ebgb61t57"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cwawst82lkvu2" path="res://dlcs/dlc_1/items/small_fish/small_fish_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/small_fish/appearances/small_fish_app_0.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/small_fish/effects/small_fish_effect_0.tres" id="4"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/small_fish/effects/small_fish_effect_1.tres" id="5"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_percent_damage"])
+my_id = "item_small_fish"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_SMALL_FISH"
+value = 18
+effects = Array[Resource]([ExtResource("4"), ExtResource("5")])

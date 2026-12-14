@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="ModLoaderOptionsProfile" format=3 uid="uid://clm4hk6xyo1j3"]
+
+[ext_resource type="Script" uid="uid://cuv8mx60watiu" path="res://addons/mod_loader/resources/options_profile.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+allow_modloader_autoloads_anywhere = true
+steam_workshop_enabled = true

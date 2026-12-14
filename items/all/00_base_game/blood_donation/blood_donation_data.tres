@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cvb0mydmr1h1t"]
+
+[ext_resource type="Texture2D" uid="uid://c7w3v746uepv2" path="res://items/all/00_base_game/blood_donation/blood_donation_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/blood_donation/blood_donation_effect_1.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/blood_donation/blood_donation_effect_2.tres" id="3"]
+[ext_resource type="Resource" uid="uid://cpd4vn57583o3" path="res://items/all/00_base_game/blood_donation/blood_donation_appearance.tres" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+
+[resource]
+script = ExtResource("5")
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["stat_harvesting"])
+my_id = "item_blood_donation"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_BLOOD_DONATION"
+tier = 2
+value = 50
+effects = Array[Resource]([ExtResource("2"), ExtResource("3")])

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://pm3cakl3yhq2"]
+
+[ext_resource type="Resource" uid="uid://cve7wevlr77jm" path="res://items/all/00_base_game/focus/focus_appearance.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/focus/focus_effect_1.tres" id="2"]
+[ext_resource type="Resource" uid="uid://qunhyewwvexh" path="res://items/all/00_base_game/focus/focus_effect_2.tres" id="3"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://bfl60l8kedchj" path="res://items/all/00_base_game/focus/focus_icon.png" id="5"]
+
+[resource]
+script = ExtResource("4")
+item_appearances = Array[Resource]([ExtResource("1")])
+tags = Array[String](["stat_percent_damage"])
+my_id = "item_focus"
+icon = ExtResource("5")
+name = "ITEM_FOCUS"
+tier = 3
+value = 110
+effects = Array[Resource]([ExtResource("2"), ExtResource("3")])

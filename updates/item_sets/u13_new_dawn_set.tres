@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemSetData" format=3 uid="uid://3vbcyg3mosyr"]
+
+[ext_resource type="Script" uid="uid://buptjvnljta53" path="res://global/item_set_data.gd" id="1"]
+[ext_resource type="Resource" path="res://weapons/melee/vorpal_sword/4/vorpal_sword_4_data.tres" id="2"]
+[ext_resource type="Resource" path="res://weapons/melee/vorpal_sword/3/vorpal_sword_3_data.tres" id="3"]
+[ext_resource type="Resource" path="res://weapons/melee/vorpal_sword/2/vorpal_sword_2_data.tres" id="4"]
+[ext_resource type="Resource" uid="uid://c1xow3tsb6ttn" path="res://items/all/02_new_dawn/evil_hat/evil_hat.tres" id="5"]
+[ext_resource type="Resource" uid="uid://dbngokh5e7u7g" path="res://items/all/02_new_dawn/fresh_meat/fresh_meat_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://dt4b2t5p5v5qe" path="res://items/all/02_new_dawn/candy_bag/candy_bag_data.tres" id="7"]
+[ext_resource type="Resource" uid="uid://b23mtmg6acwod" path="res://items/all/02_new_dawn/fruit_basket/fruit_basket_data.tres" id="8"]
+[ext_resource type="Resource" uid="uid://dkqbor6ui8jn1" path="res://items/all/02_new_dawn/will_o_the_wisp/will_o_the_wisp_data.tres" id="9"]
+[ext_resource type="Resource" uid="uid://csludd1dcdpgc" path="res://items/all/02_new_dawn/ghost_outfit/ghost_outfit_data.tres" id="10"]
+[ext_resource type="Resource" uid="uid://7knql41s370l" path="res://items/all/02_new_dawn/hourglass/broken_hourglass_data.tres" id="11"]
+[ext_resource type="Resource" uid="uid://dfrjrb0in5kt0" path="res://items/all/02_new_dawn/hourglass/hourglass_data.tres" id="12"]
+
+[resource]
+script = ExtResource("1")
+my_id = "new_dawn_set"
+items = Array[Resource]([ExtResource("5"), ExtResource("6"), ExtResource("10"), ExtResource("8"), ExtResource("12"), ExtResource("11"), ExtResource("7"), ExtResource("9")])
+weapons = Array[Resource]([ExtResource("4"), ExtResource("3"), ExtResource("2")])

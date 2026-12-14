@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://do1lbuaankuaq"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dbdsuqjg0j6rd" path="res://items/all/04_primal_dread/fossil_right_leg/fossil_right_leg_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/fossil_right_leg/fossil_right_leg_effect_3.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/fossil_right_leg/fossil_right_leg_effect_0.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/fossil_right_leg/fossil_right_leg_effect_1.tres" id="5"]
+[ext_resource type="Resource" uid="uid://cm57g74yu2pnc" path="res://items/all/04_primal_dread/fossil_right_leg/fossil_right_leg_effect_2.tres" id="6"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/fossil_right_leg/fossil_right_leg_appearance.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("7")])
+tags = Array[String](["stat_range"])
+my_id = "item_fossil_right_leg"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_FOSSIL_RIGHT_LEG"
+tier = 1
+value = 30
+effects = Array[Resource]([ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("3")])

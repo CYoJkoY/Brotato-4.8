@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://cni7joybqnodl"]
+
+[ext_resource type="Resource" path="res://weapons/melee/light_saber/3/light_saber_3_data.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://b2hsdoy6bfmu4" path="res://items/characters/mad_scientist/mad_scientist_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_CHARACTER_DESC"
+reward_type = 1
+reward = ExtResource("1")
+my_id = "chal_mad_scientist"
+icon = ExtResource("2")
+name = "CHARACTER_MAD_SCIENTIST"

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://ddesi8l71baut"]
+
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/hourglass/hourglass_data.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://dbhe8c2anfr2a" path="res://items/all/02_new_dawn/hourglass/hourglass_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_HOURGLASS_DESC"
+reward = ExtResource("1")
+my_id = "chal_hourglass"
+icon = ExtResource("2")
+name = "CHAL_HOURGLASS"
+value = 5

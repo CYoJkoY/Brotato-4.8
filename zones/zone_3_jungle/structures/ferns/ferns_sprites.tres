@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="SpritesWithRandomParameters" format=3 uid="uid://dvp6t5on56q13"]
+
+[ext_resource type="Script" uid="uid://cld7ulp5t1kxq" path="res://zones/generation_elements/sprite_with_random_parameters.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bg2x8diwlk6xe" path="res://zones/zone_3_jungle/structures/ferns/ferns_02.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://beiwlhdm8w4qw" path="res://zones/zone_3_jungle/structures/ferns/ferns_00.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bfw8t4r634w6d" path="res://zones/zone_3_jungle/structures/ferns/ferns_01.png" id="4"]
+[ext_resource type="Shader" path="res://visual_effects/shader_noise_displacement.tres" id="5"]
+
+[sub_resource type="ShaderMaterial" id="4"]
+resource_local_to_scene = true
+shader = ExtResource("5")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[resource]
+script = ExtResource("1")
+all_sprites = [ExtResource("3"), ExtResource("4"), ExtResource("2")]
+custom_material = SubResource("4")
+pivot = Vector2(0.5, 0.9)

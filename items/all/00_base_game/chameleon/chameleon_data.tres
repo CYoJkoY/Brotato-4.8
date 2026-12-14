@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dwka6d4vsucom"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://pdui5ar3uk5k" path="res://items/all/00_base_game/chameleon/chameleon_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/chameleon/chameleon_effect_2.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/chameleon/chameleon_effect_0.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/chameleon/chameleon_effect_1.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://d24mkxjha7t4r" path="res://items/all/00_base_game/chameleon/chameleon_icon.png" id="6"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_dodge", "stand_still"])
+my_id = "item_chameleon"
+unlocked_by_default = true
+icon = ExtResource("6")
+name = "ITEM_CHAMELEON"
+tier = 2
+value = 70
+effects = Array[Resource]([ExtResource("4"), ExtResource("5"), ExtResource("3")])

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b8ut5lx4bvyb4"]
+
+[ext_resource type="Texture2D" uid="uid://djgutipq3tpa5" path="res://items/all/00_base_game/bait/bait_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/bait/bait_effect_1.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/bait/bait_effect_2.tres" id="3"]
+[ext_resource type="Resource" uid="uid://dn277inaws7b4" path="res://items/all/00_base_game/bait/bait_appearance_0.tres" id="4"]
+[ext_resource type="Resource" uid="uid://dastec46e04rv" path="res://items/all/00_base_game/bait/bait_appearance_1.tres" id="5"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="6"]
+
+[resource]
+script = ExtResource("6")
+item_appearances = Array[Resource]([ExtResource("4"), ExtResource("5")])
+tags = Array[String](["stat_percent_damage", "number_of_enemies"])
+my_id = "item_bait"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_BAIT"
+tier = 1
+value = 25
+effects = Array[Resource]([ExtResource("2"), ExtResource("3")])

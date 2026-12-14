@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://0ipam4psyto4"]
+
+[ext_resource type="Texture2D" uid="uid://b35frtwgngicr" path="res://ui/hud/hit_protection_icon.png" id="1"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="3"]
+[ext_resource type="FontFile" uid="uid://d3amx4vj2ocw7" path="res://resources/fonts/raw/Anybody-Medium.ttf" id="4"]
+[ext_resource type="Script" uid="uid://do8id0r7ajghq" path="res://ui/hud/ui_hit_protection.gd" id="5"]
+
+[sub_resource type="FontFile" id="1"]
+fallbacks = Array[Font]([ExtResource("4")])
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+
+[node name="UIHitProtection" type="HBoxContainer" unique_id=1845265621]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -616.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = 80.0
+alignment = 2
+script = ExtResource("5")
+
+[node name="Icon" type="TextureRect" parent="." unique_id=974747441]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture = ExtResource("1")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1541570732]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+
+[node name="HitProtectionLabel" type="Label" parent="." unique_id=962309452]
+layout_mode = 2
+theme = ExtResource("3")
+theme_override_fonts/font = SubResource("1")
+text = "0"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://5tjjw8bjfgi1"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b3wyk6unsclot" path="res://entities/units/enemies/abyss/elites/spider_crab/spider_crab_icon.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d084eqr7fi8ct" path="res://entities/units/enemies/abyss/elites/spider_crab/spider_crab_screen.png" id="3"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/elites/spider_crab/spider_crab_stats.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+is_elite = true
+stats = ExtResource("4")
+behaviour_description = "SPIDER_CRAB_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("3")
+my_id = "spider_crab"
+icon = ExtResource("2")
+name = "SPIDER_CRAB_NAME"

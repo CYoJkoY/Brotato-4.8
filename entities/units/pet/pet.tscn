@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://cq76xj2fjfx68"]
+
+[ext_resource type="PackedScene" path="res://entities/units/unit/unit.tscn" id="1"]
+[ext_resource type="Script" uid="uid://blod4u5yjdjn6" path="res://entities/units/movement_behaviors/follow_target_movement_behavior.gd" id="2"]
+[ext_resource type="Script" uid="uid://dyhjyjghe0gn2" path="res://entities/units/pet/pet.gd" id="3"]
+[ext_resource type="Script" uid="uid://bdqbtcfswiewe" path="res://entities/units/target_behavior/target_behavior.gd" id="4"]
+[ext_resource type="Shader" uid="uid://bwibfb5clqjev" path="res://resources/shaders/outline.gdshader" id="5"]
+[ext_resource type="PackedScene" path="res://particles/curse/curse_enemy_particles.tscn" id="6"]
+
+[sub_resource type="PhysicsMaterial" id="6"]
+friction = 0.0
+
+[sub_resource type="ShaderMaterial" id="7"]
+shader = ExtResource("5")
+shader_parameter/width = 3.0
+shader_parameter/alpha = 1.0
+shader_parameter/desaturation = 0.0
+shader_parameter/texture_size = Vector2(0, 0)
+shader_parameter/outline_color_0 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_1 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_2 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_3 = Color(0, 0, 0, 0)
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 40.0
+
+[node name="Pet" unique_id=1471147884 instance=ExtResource("1")]
+collision_layer = 512
+collision_mask = 640
+physics_material_override = SubResource("6")
+script = ExtResource("3")
+can_be_targeted_by_enemies = false
+can_be_targeted_by_bosses = true
+curse_particles = ExtResource("6")
+shoot_projectiles = false
+should_collide_with_borders = true
+flash_shield_mat = null
+aim_shape_path = NodePath("")
+flash_duration = 0.1
+shield_flash_duration = 0.05
+outline_material = SubResource("7")
+
+[node name="Animation" parent="." index="0" unique_id=13954443]
+position = Vector2(0, -23.9166)
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+shape = SubResource("2")
+
+[node name="MovementBehavior" type="Node2D" parent="." index="5" unique_id=1463225823]
+script = ExtResource("2")
+
+[node name="TargetBehavior" type="Node2D" parent="." index="6" unique_id=311572106]
+script = ExtResource("4")

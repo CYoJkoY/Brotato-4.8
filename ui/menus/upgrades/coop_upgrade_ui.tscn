@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://c2b12wcsph2cy"]
+
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
+[ext_resource type="PackedScene" uid="uid://nom7wxf37wdr" path="res://ui/menus/shop/item_description.tscn" id="2"]
+[ext_resource type="Script" uid="uid://c5tsyhsi2h58c" path="res://ui/menus/upgrades/upgrade_ui.gd" id="3"]
+[ext_resource type="Script" uid="uid://d7mml4q2ujix" path="res://ui/menus/global/my_menu_button.gd" id="4"]
+
+[sub_resource type="StyleBoxFlat" id="1"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+bg_color = Color(0, 0, 0, 0.901961)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxEmpty" id="4"]
+
+[sub_resource type="StyleBoxFlat" id="3"]
+content_margin_left = 15.0
+content_margin_top = 10.0
+content_margin_right = 15.0
+content_margin_bottom = 10.0
+bg_color = Color(1, 1, 1, 0.196078)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+expand_margin_left = 3.0
+expand_margin_top = 3.0
+expand_margin_right = 3.0
+expand_margin_bottom = 3.0
+
+[node name="CoopUpgradeUI" type="PanelContainer" unique_id=1607565041]
+offset_right = 290.0
+offset_bottom = 160.0
+size_flags_horizontal = 4
+theme = ExtResource("1")
+theme_override_styles/panel = SubResource("1")
+script = ExtResource("3")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=222882626]
+clip_contents = true
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="UpgradeDescription" parent="MarginContainer" unique_id=583977132 instance=ExtResource("2")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="IconPanel" parent="MarginContainer/UpgradeDescription/HBoxContainer" parent_id_path=PackedInt32Array(583977132, 403478681) index="0" unique_id=1159076116]
+custom_minimum_size = Vector2(60, 60)
+
+[node name="ChooseButton" type="Button" parent="." unique_id=25962414]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/normal = SubResource("4")
+theme_override_styles/focus = SubResource("3")
+script = ExtResource("4")
+
+[connection signal="pressed" from="ChooseButton" to="." method="_on_ChooseButton_pressed"]
+
+[editable path="MarginContainer/UpgradeDescription"]

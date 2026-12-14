@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bdjbhlf2tder7"]
+
+[ext_resource type="Resource" uid="uid://cp8mkbkshshw8" path="res://items/all/00_base_game/baby_gecko/baby_gecko_appearance.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/baby_gecko/baby_gecko_effect_0.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/baby_gecko/baby_gecko_effect_1.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://cc8hc7xo4uk6s" path="res://items/all/00_base_game/baby_gecko/baby_gecko_icon.png" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+
+[resource]
+script = ExtResource("5")
+max_nb = 4
+item_appearances = Array[Resource]([ExtResource("1")])
+tags = Array[String](["pickup", "stat_range"])
+my_id = "item_baby_gecko"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "ITEM_BABY_GECKO"
+value = 18
+effects = Array[Resource]([ExtResource("2"), ExtResource("3")])

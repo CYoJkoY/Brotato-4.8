@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CarbonBowStatEffect" format=3 uid="uid://b4semq2tqycyv"]
+
+[ext_resource type="Script" uid="uid://boeadkjin7pug" path="res://effects/weapons/carbon_bow_stat_effect.gd" id="1"]
+[ext_resource type="Resource" uid="uid://d2d8h3ptb2f1o" path="res://items/all/00_base_game/landmines/landmines_effect_1.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+stat_name = "stat_engineering"
+structure_effect = ExtResource("2")
+text_key = "EFFECT_CARBON_BOW_ENGINEERING"
+value = 5

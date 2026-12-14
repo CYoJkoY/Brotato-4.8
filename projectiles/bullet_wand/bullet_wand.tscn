@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dksbfncypxudg"]
+
+[ext_resource type="PackedScene" uid="uid://c7mp3hvum4bey" path="res://projectiles/player_projectile.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://dxpsf0hfo7u7s" path="res://projectiles/bullet_wand/bullet_wand.png" id="2"]
+
+[node name="BulletWand" unique_id=1144022673 instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=1267947452]
+texture = ExtResource("2")
+
+[editable path="Hitbox"]

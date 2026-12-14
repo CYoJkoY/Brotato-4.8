@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://bat7gisiic24p"]
+
+[ext_resource type="Script" uid="uid://d2sk03v7y7qib" path="res://items/upgrades/upgrade_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b118qox1b5kdr" path="res://items/upgrades/percent_damage/percent_dmg.png" id="2"]
+[ext_resource type="Resource" path="res://items/upgrades/percent_damage/1/percent_damage_effect.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+upgrade_id = "upgrade_percent_damage"
+my_id = "upgrade_percent_damage_1"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "UPGRADE_PERCENT_DAMAGE"
+effects = Array[Resource]([ExtResource("3")])

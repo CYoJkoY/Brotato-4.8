@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemAppearanceData" format=3 uid="uid://cngf8uis2engw"]
+
+[ext_resource type="Script" uid="uid://uud3k6ym61f1" path="res://items/global/item_appearance_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bs1vvdahi47oo" path="res://dlcs/dlc_1/items/sunken_bell/appearances/sunken_bell_app_0.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+sprite = ExtResource("2")
+position = 4
+display_priority = 4
+depth = 1000.0

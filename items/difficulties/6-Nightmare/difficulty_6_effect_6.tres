@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://dl6lwhb5w3eot"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "danger_enemy_speed"
+text_key = "EFFECT_ENEMY_SPEED"
+value = 10
+effect_sign = 1

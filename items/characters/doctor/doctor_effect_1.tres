@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ClassBonusEffect" format=3 uid="uid://kcsm3rh0f5te"]
+
+[ext_resource type="Script" uid="uid://bqgocl488s75b" path="res://effects/items/class_bonus_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+set_id = "set_medical"
+stat_displayed_name = "stat_attack_speed"
+stat_name = "attack_speed_mod"
+key = "EFFECT_WEAPON_CLASS_BONUS"
+value = 200

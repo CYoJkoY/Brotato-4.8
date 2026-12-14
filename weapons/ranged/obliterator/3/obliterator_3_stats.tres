@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://cxoxcugdsvud4"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://d1oe1lv0g6ppk" path="res://weapons/ranged/laser_gun/gun_silenced_sniper1_shot_04.wav" id="2"]
+[ext_resource type="AudioStream" uid="uid://ci44ub1hb1eiv" path="res://weapons/ranged/laser_gun/gun_silenced_sniper1_shot_04v2.wav" id="3"]
+[ext_resource type="PackedScene" uid="uid://dukigrehyypvd" path="res://projectiles/obliterator/obliterator_bullet.tscn" id="4"]
+
+[resource]
+script = ExtResource("1")
+piercing = 99
+piercing_dmg_reduction = 0.0
+projectile_speed = 2000
+projectile_scene = ExtResource("4")
+cooldown = 170
+damage = 250
+crit_damage = 2.0
+max_range = 800
+scaling_stats = Array[Array]([["stat_ranged_damage", 10.0]])
+shooting_sounds = Array[Resource]([ExtResource("2"), ExtResource("3")])
+sound_db_mod = -12
+recoil = 40
+recoil_duration = 0.2

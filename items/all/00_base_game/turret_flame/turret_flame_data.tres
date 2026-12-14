@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://carqnymh4wxm7"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/turret_flame/turret_flame_effect_1.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://cpr6qufbaf3e4" path="res://items/all/00_base_game/turret_flame/turret_flame_icon.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+tags = Array[String](["stat_engineering", "structure"])
+my_id = "item_turret_flame"
+unlocked_by_default = true
+icon = ExtResource("3")
+name = "ITEM_TURRET_FLAME"
+tier = 1
+value = 40
+effects = Array[Resource]([ExtResource("2")])
+tracking_text = "DAMAGE_DEALT"

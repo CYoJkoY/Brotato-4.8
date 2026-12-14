@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://csludd1dcdpgc"]
+
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/ghost_outfit/ghost_outfit_effect_1.tres" id="1"]
+[ext_resource type="Resource" uid="uid://csficyhrwhmhj" path="res://items/all/02_new_dawn/ghost_outfit/ghost_outfit_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/ghost_outfit/ghost_outfit_effect_4.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/ghost_outfit/ghost_outfit_effect_3.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/ghost_outfit/ghost_outfit_effect_2.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://doybbqhxlglxn" path="res://items/all/02_new_dawn/ghost_outfit/ghost_outfit_icon.png" id="6"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="7"]
+
+[resource]
+script = ExtResource("7")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_dodge"])
+my_id = "item_ghost_outfit"
+icon = ExtResource("6")
+name = "ITEM_GHOST_OUTFIT"
+tier = 2
+value = 80
+effects = Array[Resource]([ExtResource("1"), ExtResource("5"), ExtResource("4"), ExtResource("3")])

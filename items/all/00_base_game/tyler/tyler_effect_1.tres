@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="TurretEffect" format=3 uid="uid://bnbvw72lhp74k"]
+
+[ext_resource type="Resource" uid="uid://c1ijb664un0mq" path="res://entities/structures/turret/tyler/tyler_stats.tres" id="1"]
+[ext_resource type="Script" uid="uid://dyyj04i50r8xv" path="res://effects/items/turret_effect.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://d1fkvnq6kclkn" path="res://entities/structures/turret/tyler/tyler.tscn" id="3"]
+
+[resource]
+script = ExtResource("2")
+shooting_animation_speed = 0.5
+scene = ExtResource("3")
+stats = ExtResource("1")
+tracking_key = "item_tyler"
+text_key = "effect_tyler"
+value = 1

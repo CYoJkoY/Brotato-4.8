@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://crmwdbwwjnue2"]
+
+[ext_resource type="Script" uid="uid://vets78rrwur3" path="res://ui/menus/ingame/coop_player_selector.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://c16ukskmjbdrj" path="res://ui/menus/global/carousel.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://cjdxoa2hdyhir" path="res://ui/menus/ingame/coop_player_label.tscn" id="3"]
+
+[node name="CoopPlayerSelector" unique_id=1493004590 instance=ExtResource("2")]
+script = ExtResource("1")
+enable_trigger_buttons = false
+
+[node name="CoopPlayerLabel1" parent="MarginContainer/HBoxContainer/Headings" parent_id_path=PackedInt32Array(1945962313) index="0" unique_id=388475910 instance=ExtResource("3")]
+unique_name_in_owner = false
+layout_mode = 2
+
+[node name="CoopPlayerLabel2" parent="MarginContainer/HBoxContainer/Headings" parent_id_path=PackedInt32Array(1945962313) index="1" unique_id=1381438885 instance=ExtResource("3")]
+unique_name_in_owner = false
+layout_mode = 2
+player_index = 1
+
+[node name="CoopPlayerLabel3" parent="MarginContainer/HBoxContainer/Headings" parent_id_path=PackedInt32Array(1945962313) index="2" unique_id=124685390 instance=ExtResource("3")]
+unique_name_in_owner = false
+layout_mode = 2
+player_index = 2
+
+[node name="CoopPlayerLabel4" parent="MarginContainer/HBoxContainer/Headings" parent_id_path=PackedInt32Array(1945962313) index="3" unique_id=530166925 instance=ExtResource("3")]
+unique_name_in_owner = false
+layout_mode = 2
+player_index = 3

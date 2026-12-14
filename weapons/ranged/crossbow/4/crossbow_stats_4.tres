@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://d1bwqjyc2grwx"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://c3gpfgdt62sig" path="res://weapons/ranged/crossbow/crossbow_empty.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://cydnxjevb5wxf" path="res://projectiles/bolt/bolt_projectile.tscn" id="3"]
+[ext_resource type="AudioStream" uid="uid://q8icos4b02vu" path="res://weapons/ranged/crossbow/bow_crossbow_arrow_shoot_type1_03.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://dprduxprt8nwa" path="res://weapons/ranged/crossbow/bow_crossbow_arrow_shoot_type1_01.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://vx0ecw84uoyl" path="res://weapons/ranged/crossbow/bow_crossbow_arrow_shoot_type1_05.wav" id="6"]
+[ext_resource type="AudioStream" uid="uid://bpf85r3kjwskg" path="res://weapons/ranged/crossbow/bow_crossbow_arrow_shoot_type1_04.wav" id="7"]
+[ext_resource type="AudioStream" uid="uid://bukslsgir5o38" path="res://weapons/ranged/crossbow/bow_crossbow_arrow_shoot_type1_02.wav" id="8"]
+
+[resource]
+script = ExtResource("1")
+piercing_dmg_reduction = 0.0
+projectile_scene = ExtResource("3")
+cooldown = 50
+damage = 18
+crit_chance = 0.45
+crit_damage = 2.25
+max_range = 350
+knockback = 8
+scaling_stats = Array[Array]([["stat_ranged_damage", 0.5], ["stat_range", 0.1]])
+shooting_sounds = Array[Resource]([ExtResource("5"), ExtResource("8"), ExtResource("4"), ExtResource("7"), ExtResource("6")])
+sound_db_mod = -10
+custom_on_cooldown_sprite = ExtResource("2")
+recoil = 30
+recoil_duration = 0.15

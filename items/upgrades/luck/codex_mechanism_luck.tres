@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://k4qfm8i110gw"]
+
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cm5468d0r7i2t" path="res://items/stats/luck.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cw1jlfgdp2ogj" path="res://items/upgrades/luck/consumable_drop_chance_screen.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+name = "STAT_LUCK"
+subtitle = "PRIMARY"
+all_texts = Array[String](["MECHANISM_STAT_LUCK_DESC0"])
+all_images = Array[Texture2D]([ExtResource("3")])

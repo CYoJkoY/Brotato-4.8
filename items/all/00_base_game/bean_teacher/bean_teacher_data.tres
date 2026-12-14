@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://4dmrkr5x6fja"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/bean_teacher/bean_teacher_effect_1.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/bean_teacher/bean_teacher_effect_2.tres" id="2"]
+[ext_resource type="Resource" uid="uid://6pxh1rjd4ls2" path="res://items/all/00_base_game/bean_teacher/bean_teacher_appearance.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://dsr84x10blpbw" path="res://items/all/00_base_game/bean_teacher/bean_teacher_icon.png" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+
+[resource]
+script = ExtResource("5")
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["xp_gain"])
+my_id = "item_bean_teacher"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "ITEM_BEAN_TEACHER"
+tier = 2
+value = 70
+effects = Array[Resource]([ExtResource("1"), ExtResource("2")])

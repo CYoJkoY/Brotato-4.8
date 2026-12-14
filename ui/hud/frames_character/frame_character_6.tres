@@ -1,0 +1,11 @@
+[gd_resource type="StyleBoxTexture" format=3 uid="uid://de6v73ftf1fjv"]
+
+[ext_resource type="Texture2D" uid="uid://wlwkmak50js4" path="res://ui/hud/frames_character/frame_character_6.png" id="1"]
+
+[resource]
+texture = ExtResource("1")
+expand_margin_left = 10.0
+expand_margin_top = 10.0
+expand_margin_right = 10.0
+expand_margin_bottom = 10.0
+region_rect = Rect2(0, 0, 86, 86)

@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="WeaponDamageMultiplierIfStatEffect" format=3 uid="uid://0o03f3wsmnfv"]
+
+[ext_resource type="Script" uid="uid://c2y18f5t8b161" path="res://effects/weapons/weapon_damage_multiplier_if_stat_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+text_key = "EFFECT_WEAPON_DOUBLE_DAMAGE_IF_STAT"
+value = 10

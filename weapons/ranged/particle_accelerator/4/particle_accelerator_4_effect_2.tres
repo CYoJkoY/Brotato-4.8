@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="WeaponSlowOnHitEffect" format=3 uid="uid://dy80e6gk85koo"]
+
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="1"]
+[ext_resource type="Script" uid="uid://didrlaqul0121" path="res://effects/weapons/weapon_slow_on_hit_effect.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("1")
+arg_index = 3
+
+[resource]
+script = ExtResource("2")
+key = "EFFECT_WEAPON_SLOW_ON_HIT"
+value = 2
+custom_args = Array[Resource]([SubResource("1")])

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://blu8pwp2g1npp"]
+
+[ext_resource type="Texture2D" uid="uid://tg217qifvtla" path="res://entities/units/enemies/crash_zone/bosses/predator/predator_icon.png" id="1"]
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/bosses/predator/predator_stats.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://druoohpbcdv6q" path="res://entities/units/enemies/crash_zone/bosses/predator/predator_screen.png" id="3"]
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="4"]
+
+[resource]
+script = ExtResource("4")
+is_boss = true
+stats = ExtResource("2")
+behaviour_description = "PREDATOR_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("3")
+my_id = "predator"
+icon = ExtResource("1")
+name = "PREDATOR_NAME"

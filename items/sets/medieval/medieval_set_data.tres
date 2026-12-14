@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="SetData" format=3 uid="uid://8rhj7drxfwrq"]
+
+[ext_resource type="Resource" path="res://items/sets/medieval/6/set_6_effect_1.tres" id="1"]
+[ext_resource type="Resource" path="res://items/sets/medieval/5/set_5_effect_1.tres" id="2"]
+[ext_resource type="Resource" path="res://items/sets/medieval/3/set_3_effect_2.tres" id="3"]
+[ext_resource type="Resource" path="res://items/sets/medieval/4/set_4_effect_1.tres" id="4"]
+[ext_resource type="Resource" path="res://items/sets/medieval/2/set_2_effect_1.tres" id="5"]
+[ext_resource type="Resource" path="res://items/sets/medieval/3/set_3_effect_1.tres" id="6"]
+[ext_resource type="Resource" path="res://items/sets/medieval/6/set_6_effect_2.tres" id="7"]
+[ext_resource type="Resource" path="res://items/sets/medieval/4/set_4_effect_2.tres" id="8"]
+[ext_resource type="Resource" path="res://items/sets/medieval/5/set_5_effect_2.tres" id="9"]
+[ext_resource type="Script" uid="uid://chxkxc8wyshbo" path="res://items/sets/set_data.gd" id="13"]
+
+[resource]
+script = ExtResource("13")
+my_id = "set_medieval"
+name = "WEAPON_CLASS_MEDIEVAL"
+set_bonuses = [[ExtResource("5")], [ExtResource("6"), ExtResource("3")], [ExtResource("4"), ExtResource("8")], [ExtResource("2"), ExtResource("9")], [ExtResource("1"), ExtResource("7")]]

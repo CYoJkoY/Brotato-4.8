@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dtlldcxq5jfp8"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/shaving_foam_can/shaving_foam_can_meca_effect_0.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://ctqqrlfdi0xcv" path="res://items/all/04_primal_dread/shaving_foam_can/shaving_foam_can.png" id="3"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/shaving_foam_can/shaving_foam_can_meca_effect_1.tres" id="4"]
+[ext_resource type="Resource" uid="uid://bm8824bk1gev5" path="res://items/all/04_primal_dread/shaving_foam_can/shaving_foam_appearance.tres" id="5"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("5")])
+tags = Array[String](["stat_evolution"])
+my_id = "item_shaving_foam_can_meca"
+unlocked_by_default = true
+icon = ExtResource("3")
+name = "ITEM_SHAVING_FOAM_CAN"
+tier = 2
+value = 65
+effects = Array[Resource]([ExtResource("4"), ExtResource("2")])

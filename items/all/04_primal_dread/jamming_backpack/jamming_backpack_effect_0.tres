@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DoubleValueEffect" format=3 uid="uid://duoj1ks85mpsa"]
+
+[ext_resource type="Script" uid="uid://1dgon1a0l5uf" path="res://effects/items/double_value_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value2 = 2
+sum_strategy = 1
+key = "slow_meca_on_hit"
+text_key = "effect_slow_meca_on_hit"
+value = 30

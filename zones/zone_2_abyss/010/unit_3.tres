@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="WaveUnitData" format=3]
+
+[ext_resource type="Script" path="res://zones/wave_unit_data.gd" id="1"]
+[ext_resource type="PackedScene" path="res://entities/units/enemies/abyss/basic/anglerfish/anglerfish.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+unit_scene = ExtResource("2")
+unit_scene_name = "anglerfish.tscn"

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://bopnloq3pthsd"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://blyklp21wf5ra" path="res://entities/units/enemies/abyss/basic/evil_mob_swimmer/evil_mob_swimmer_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 5
+health_increase_each_wave = 30.0
+speed = 350
+speed_randomization = 50
+damage_increase_each_wave = 0.85
+value = 8
+knockback_resistance = 0.5
+gold_spread = 125
+can_drop_consumables = false
+always_drop_consumables = true
+base_drop_chance = 1.0
+item_drop_chance = 1.0

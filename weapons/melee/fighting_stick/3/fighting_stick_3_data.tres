@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://bkpoljj8d4qpo"]
+
+[ext_resource type="PackedScene" uid="uid://c6tk0l8q0idmt" path="res://weapons/melee/fighting_stick/fighting_stick.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://llaljpi8wi0p" path="res://weapons/melee/fighting_stick/fighting_stick_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="3"]
+[ext_resource type="Resource" path="res://weapons/melee/fighting_stick/3/fighting_stick_3_stats.tres" id="4"]
+[ext_resource type="Resource" path="res://weapons/melee/fighting_stick/4/fighting_stick_4_data.tres" id="5"]
+[ext_resource type="Resource" uid="uid://bs4qyycdo5bm4" path="res://items/sets/primitive/primitive_set_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://8rhj7drxfwrq" path="res://items/sets/medieval/medieval_set_data.tres" id="7"]
+[ext_resource type="Resource" path="res://weapons/melee/fighting_stick/3/fighting_stick_3_effect_0.tres" id="8"]
+
+[resource]
+script = ExtResource("3")
+weapon_id = "weapon_fighting_stick"
+sets = Array[Resource]([ExtResource("6"), ExtResource("7")])
+scene = ExtResource("1")
+stats = ExtResource("4")
+upgrades_into = ExtResource("5")
+my_id = "weapon_fighting_stick_3"
+icon = ExtResource("2")
+name = "WEAPON_FIGHTING_STICK"
+tier = 2
+value = 61
+effects = Array[Resource]([ExtResource("8")])

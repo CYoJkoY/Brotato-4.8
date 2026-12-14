@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c1arttvpby1ro"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/exoskeleton/exoskeleton_effect_4.tres" id="1"]
+[ext_resource type="Resource" uid="uid://ch26f45g6lpnv" path="res://items/all/00_base_game/exoskeleton/exoskeleton_appearance_2.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/exoskeleton/exoskeleton_effect_1.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/exoskeleton/exoskeleton_effect_2.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/exoskeleton/exoskeleton_effect_3.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/exoskeleton/exoskeleton_effect_5.tres" id="6"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/exoskeleton/exoskeleton_effect_6.tres" id="7"]
+[ext_resource type="Resource" uid="uid://cfsia2cmy8y84" path="res://items/all/00_base_game/exoskeleton/exoskeleton_appearance_1.tres" id="8"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="9"]
+[ext_resource type="Texture2D" uid="uid://c2pixqwnuwi6x" path="res://items/all/00_base_game/exoskeleton/exoskeleton_icon.png" id="10"]
+
+[resource]
+script = ExtResource("9")
+item_appearances = Array[Resource]([ExtResource("8"), ExtResource("2")])
+tags = Array[String](["stat_armor", "stat_crit_chance", "stat_engineering", "stat_speed"])
+my_id = "item_exoskeleton"
+unlocked_by_default = true
+icon = ExtResource("10")
+name = "ITEM_EXOSKELETON"
+tier = 3
+value = 90
+effects = Array[Resource]([ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("1"), ExtResource("6"), ExtResource("7")])

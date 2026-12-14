@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://ci312gr4qa08y"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/basic/bloated_spawner/bloated_spawner_stats.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://bx07ac7s6mdnm" path="res://entities/units/enemies/crash_zone/basic/bloated_spawner/bloated_spawner_icon.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dbfw5uubqkis" path="res://entities/units/enemies/crash_zone/basic/bloated_spawner/bloated_spawner_screen.png" id="4"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("2")
+behaviour_description = "BLOATED_SPAWNER_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("4")
+my_id = "bloated_spawner"
+icon = ExtResource("3")
+name = "BLOATED_SPAWNER_NAME"

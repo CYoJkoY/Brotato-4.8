@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://cx51ry18tbeyu"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "structures_can_crit"
+text_key = "EFFECT_STRUCTURES_CAN_CRIT"
+value = 1

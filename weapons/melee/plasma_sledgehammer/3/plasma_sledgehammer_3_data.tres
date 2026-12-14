@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://benuuk8dr8wqi"]
+
+[ext_resource type="Resource" path="res://weapons/melee/plasma_sledgehammer/4/plasma_sledgehammer_4_data.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://doka8eiuu8x8c" path="res://weapons/melee/plasma_sledgehammer/plasma_sledgehammer_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="3"]
+[ext_resource type="Resource" path="res://weapons/melee/plasma_sledgehammer/3/plasma_sledgehammer_3_stats.tres" id="4"]
+[ext_resource type="PackedScene" uid="uid://di0p0n6sgjvbl" path="res://weapons/melee/plasma_sledgehammer/plasma_sledgehammer.tscn" id="5"]
+[ext_resource type="Resource" uid="uid://clo7jfr4wrjm4" path="res://weapons/melee/plasma_sledgehammer/3/plasma_sledgehammer_3_effect.tres" id="6"]
+[ext_resource type="Resource" uid="uid://d2eyqiiqffa48" path="res://items/sets/fire/fire_set_data.tres" id="7"]
+[ext_resource type="Resource" uid="uid://dutfkmyq5uh6f" path="res://items/sets/explosive/explosive_set_data.tres" id="8"]
+
+[resource]
+script = ExtResource("3")
+weapon_id = "weapon_plasma_sledgehammer"
+sets = Array[Resource]([ExtResource("7"), ExtResource("8")])
+scene = ExtResource("5")
+stats = ExtResource("4")
+upgrades_into = ExtResource("1")
+my_id = "weapon_plasma_sledgehammer_3"
+icon = ExtResource("2")
+name = "WEAPON_PLASMA_SLEDGEHAMMER"
+tier = 2
+value = 136
+effects = Array[Resource]([ExtResource("6")])

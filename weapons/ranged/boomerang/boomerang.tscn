@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://b0u13k7m4p3mv"]
+
+[ext_resource type="PackedScene" uid="uid://bb3i1y1jpxg1f" path="res://weapons/weapon.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b0b4pqo40phgd" path="res://weapons/ranged/boomerang/boomerang.png" id="2"]
+[ext_resource type="Shader" uid="uid://bwibfb5clqjev" path="res://resources/shaders/outline.gdshader" id="3"]
+[ext_resource type="Script" uid="uid://bir7kda6fj5ab" path="res://weapons/ranged/ranged_weapon.gd" id="13"]
+[ext_resource type="Script" uid="uid://cr6cnfvcn3p3m" path="res://weapons/ranged/boomerang/boomerang_shooting_behavior.gd" id="14"]
+
+[sub_resource type="ShaderMaterial" id="2"]
+resource_local_to_scene = true
+shader = ExtResource("3")
+shader_parameter/width = 2.0
+shader_parameter/alpha = 1.0
+shader_parameter/desaturation = 0.0
+shader_parameter/texture_size = Vector2(0, 0)
+shader_parameter/outline_color_0 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_1 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_2 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_3 = Color(0, 0, 0, 0)
+
+[sub_resource type="CircleShape2D" id="1"]
+resource_local_to_scene = true
+radius = 72.4431
+
+[node name="Boomerang" unique_id=2084476474 instance=ExtResource("1")]
+position = Vector2(0, 3)
+script = ExtResource("13")
+throwned_projectile_texture = null
+throwned_projectile_hide = Array[NodePath]([])
+throwned_texture_duration = 0.5
+outline_shader_mat = SubResource("2")
+
+[node name="Sprite2D" parent="." index="0" unique_id=2142352091]
+position = Vector2(12, -1)
+texture = ExtResource("2")
+
+[node name="Muzzle" parent="Sprite2D" index="1" unique_id=1210862146]
+position = Vector2(1, 1)
+
+[node name="CollisionShape2D" parent="Range" parent_id_path=PackedInt32Array(988966627) index="0" unique_id=140108034]
+shape = SubResource("1")
+
+[node name="ShootingBehavior" parent="." index="2" unique_id=1866634219]
+script = ExtResource("14")
+
+[editable path="Sprite2D/Hitbox"]

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="MeleeWeaponStats" format=3 uid="uid://penu282hy2nm"]
+
+[ext_resource type="Script" uid="uid://demjjfnbhyj1j" path="res://weapons/weapon_stats/melee_weapon_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+cooldown = 22
+crit_chance = 0.0
+knockback = 2
+scaling_stats = Array[Array]([["stat_elemental_damage", 0.01]])

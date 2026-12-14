@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://jm8e0hg7cf4d"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "stat_percent_damage"
+text_key = "effect_on_hit"
+value = 5
+custom_key = "temp_stats_on_hit"
+storage_method = 1

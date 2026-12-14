@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StatData" format=3 uid="uid://bk15bk6oetrwf"]
+
+[ext_resource type="Script" uid="uid://dw8fb32cvrhyk" path="res://items/upgrades/stat_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cxc4as4cxh4jv" path="res://items/upgrades/harvesting/harvesting.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cp43xx8ook4ds" path="res://items/stats/harvesting.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+stat_name = "stat_harvesting"
+icon = ExtResource("2")
+small_icon = ExtResource("3")
+is_primary_stat = true

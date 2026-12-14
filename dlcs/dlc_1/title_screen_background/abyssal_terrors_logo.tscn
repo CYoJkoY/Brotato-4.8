@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dxtyq2pr6df65"]
+
+[ext_resource type="Texture2D" uid="uid://c3lfyvffq2cab" path="res://ui/menus/title_screen/title_screen_background/ui_logo.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://d4hv4wwrs4vbi" path="res://dlcs/dlc_1/title_screen_background/logo_abyssal_terrors.png" id="2"]
+
+[node name="Logo" type="HBoxContainer" unique_id=1450025768]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -1133.76
+offset_right = -53.76
+offset_bottom = 463.0
+size_flags_horizontal = 8
+
+[node name="Control" type="Control" parent="." unique_id=123738016]
+layout_mode = 2
+
+[node name="TextureRect3" type="TextureRect" parent="Control" unique_id=196151811]
+layout_mode = 0
+offset_left = 18.76
+offset_top = -13.0
+offset_right = 1069.76
+offset_bottom = 296.0
+pivot_offset = Vector2(-408.24, 80)
+texture = ExtResource("1")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="TextureRect" type="TextureRect" parent="Control" unique_id=681490999]
+layout_mode = 0
+offset_top = 273.0
+offset_right = 1080.0
+offset_bottom = 439.0
+pivot_offset = Vector2(-408.24, 80)
+texture = ExtResource("2")

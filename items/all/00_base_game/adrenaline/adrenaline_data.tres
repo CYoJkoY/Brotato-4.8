@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cmoaocubwcaug"]
+
+[ext_resource type="Texture2D" uid="uid://41j8gd2aj3tc" path="res://items/all/00_base_game/adrenaline/adrenaline_icon.png" id="1"]
+[ext_resource type="Resource" uid="uid://bu6idly4n0mf8" path="res://items/all/00_base_game/adrenaline/adrenaline_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/adrenaline/adrenaline_effect_0.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/adrenaline/adrenaline_effect_1.tres" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+
+[resource]
+script = ExtResource("5")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_dodge"])
+my_id = "item_adrenaline"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_ADRENALINE"
+tier = 2
+value = 60
+effects = Array[Resource]([ExtResource("3"), ExtResource("4")])
+tracking_text = "HEALTH_RECOVERED"

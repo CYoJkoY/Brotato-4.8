@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://u4ldhmr4w2mt"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://4bk85f4h7tuj" path="res://items/all/00_base_game/jetpack/jetpack_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/jetpack/jetpack_effect_4.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/jetpack/jetpack_effect_3.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/jetpack/jetpack_effect_1.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/jetpack/jetpack_effect_2.tres" id="6"]
+[ext_resource type="Texture2D" uid="uid://brd7l6cu7j6ye" path="res://items/all/00_base_game/jetpack/jetpack_icon.png" id="7"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_speed", "stat_dodge"])
+my_id = "item_jetpack"
+unlocked_by_default = true
+icon = ExtResource("7")
+name = "ITEM_JETPACK"
+tier = 3
+value = 100
+effects = Array[Resource]([ExtResource("5"), ExtResource("6"), ExtResource("4"), ExtResource("3")])

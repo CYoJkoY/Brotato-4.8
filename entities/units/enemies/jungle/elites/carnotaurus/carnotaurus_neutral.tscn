@@ -1,0 +1,127 @@
+[gd_scene format=3 uid="uid://dtps44b2gwftl"]
+
+[ext_resource type="Script" uid="uid://nvxavefflqot" path="res://entities/units/enemies/attack_behaviors/shooting_attack_behavior.gd" id="1"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/elites/carnotaurus/carnotaurus_stats.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://ch60h7n0y06f0" path="res://entities/units/enemies/bosses/boss.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://e01qx310wjbh" path="res://entities/units/enemies/bosses/boss_state.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://desq58mpnfcgo" path="res://entities/units/enemies/jungle/elites/carnotaurus/carnotaurus_meca.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://2pypfegwnwx7" path="res://entities/units/enemies/jungle/elites/carnotaurus/shadow.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://ckckpqhhjsd1" path="res://entities/units/enemies/jungle/elites/carnotaurus/land_shadow_warning.png" id="7"]
+[ext_resource type="Script" uid="uid://bgbtlttlrdodb" path="res://entities/units/enemies/attack_behaviors/jump_attack_behavior.gd" id="8"]
+[ext_resource type="Script" uid="uid://dqdw0oi0cslod" path="res://entities/units/enemies/jungle/elites/carnotaurus/carnotaurus.gd" id="9"]
+[ext_resource type="Texture2D" uid="uid://cmee4tejn1pu7" path="res://entities/units/enemies/jungle/elites/carnotaurus/carnotaurus.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://btk63r8emnmf0" path="res://entities/units/enemies/jungle/elites/carnotaurus/carnotaurus_mutant.png" id="11"]
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 56.5685
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 32.0
+
+[sub_resource type="CircleShape2D" id="3"]
+radius = 40.7922
+
+[node name="Boss4" unique_id=846018966 instance=ExtResource("3")]
+script = ExtResource("9")
+enemy_id = "carnotaurus"
+evolution_meca = ExtResource("5")
+evolution_mutant = ExtResource("11")
+stats = ExtResource("2")
+can_be_boosted = false
+
+[node name="Animation" parent="." index="0" unique_id=13954443]
+position = Vector2(0, -20)
+
+[node name="Sprite2D" parent="Animation" index="0" unique_id=2072580014]
+z_index = 1
+position = Vector2(2, -45)
+texture = ExtResource("10")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+position = Vector2(0, -32)
+shape = SubResource("1")
+
+[node name="Collision" parent="Hurtbox" index="0"]
+position = Vector2(0, 0)
+shape = SubResource("2")
+
+[node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(37693228) index="0"]
+position = Vector2(0, -16)
+shape = SubResource("3")
+
+[node name="AttackBehavior" parent="." index="7" unique_id=1548665345]
+script = ExtResource("8")
+cooldown = 3.0
+jump_duration = 1.2
+jump_height = 150.0
+jump_delay = 0.6
+landing_radius = 250.0
+landing_cooldown = 1.0
+damage = 50
+min_range = 200
+max_range = 1000
+
+[node name="Shadow" type="Sprite2D" parent="AttackBehavior" index="0" unique_id=368506208]
+unique_name_in_owner = true
+position = Vector2(-2, -10)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("6")
+
+[node name="Land_shadow_warning" type="Sprite2D" parent="AttackBehavior" index="1" unique_id=1804439010]
+unique_name_in_owner = true
+visible = false
+position = Vector2(-2, -10)
+scale = Vector2(2, 2)
+texture = ExtResource("7")
+
+[node name="State1" parent="States" parent_id_path=PackedInt32Array(1432681371) index="0" unique_id=633997581 instance=ExtResource("4")]
+hp_start = 0.5
+timer_start = 40.0
+
+[node name="AttackBehavior" parent="States/State1" index="1" unique_id=1430997077]
+position = Vector2(50, -100)
+projectile_speed = 600
+cooldown = 30.0
+initial_cooldown = 45
+max_cd_randomization = 0
+long_cooldown_every_x_shoots = 3
+long_cooldown = 120
+damage_increase_each_wave = 1.15
+max_range = 850
+attack_anim_speed = 2.0
+number_projectiles = 12
+projectile_spread = 0.3
+projectile_spawn_spread = 150
+delete_projectile_on_death = true
+parallel_spacing = 0.0
+use_transform_offset = true
+move_locked = true
+recovery_cooldown = 45
+
+[node name="CheckStateTimer" parent="." index="11" unique_id=91011234]
+wait_time = 20.0
+
+[node name="LifeBar" parent="." index="12" unique_id=363633083]
+offset_top = -184.0
+offset_bottom = -168.0
+
+[node name="LandShoot" type="Node2D" parent="." index="14" unique_id=1991361632]
+unique_name_in_owner = true
+script = ExtResource("1")
+projectile_speed = 400
+cooldown = 45.0
+max_cd_randomization = 0
+long_cooldown_every_x_shoots = 1
+long_cooldown = 45
+damage_increase_each_wave = 1.15
+max_range = 99999
+number_projectiles = 14
+projectile_spawn_spread = 25
+projectile_spawn_only_on_borders = true
+constant_spread = true
+shoot_away_from_unit = true
+rotate_projectile = false
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]
+[editable path="States/State1"]

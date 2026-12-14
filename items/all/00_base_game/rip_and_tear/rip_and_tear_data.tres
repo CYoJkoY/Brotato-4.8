@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://n3y8eax8selw"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/rip_and_tear/rip_and_tear_effect_1.tres" id="1"]
+[ext_resource type="Resource" uid="uid://3lmd08mctq8i" path="res://items/all/00_base_game/rip_and_tear/rip_and_tear_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/rip_and_tear/rip_and_tear_effect_2.tres" id="3"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://bct6xjllxwr0e" path="res://items/all/00_base_game/rip_and_tear/rip_and_tear_icon.png" id="5"]
+
+[resource]
+script = ExtResource("4")
+max_nb = 5
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_melee_damage", "explosive"])
+my_id = "item_rip_and_tear"
+icon = ExtResource("5")
+name = "ITEM_RIP_AND_TEAR"
+tier = 2
+value = 65
+effects = Array[Resource]([ExtResource("1"), ExtResource("3")])
+tracking_text = "DAMAGE_DEALT"

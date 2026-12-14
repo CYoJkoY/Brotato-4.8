@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bt7uos0cjja0t"]
+
+[ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="1"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/gallimimus/gallimimus_stats.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://bfrnu7bj8tqa2" path="res://entities/units/enemies/jungle/basic/gallimimus/gallimimus.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bebfi714gnb6p" path="res://entities/units/enemies/jungle/basic/gallimimus/gallimimus_mutant.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://dblm22jwjfxng" path="res://entities/units/enemies/jungle/basic/gallimimus/gallimimus_mecha.png" id="6"]
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 22.0
+
+[node name="Enemy2" unique_id=833371848 instance=ExtResource("1")]
+enemy_id = "gallimimus"
+to_be_removed_in_priority = true
+evolution_meca = ExtResource("6")
+evolution_mutant = ExtResource("5")
+stats = ExtResource("2")
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+texture = ExtResource("3")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+shape = SubResource("2")
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

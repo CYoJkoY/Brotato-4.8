@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="EffectBehaviorData" format=3 uid="uid://bj76ns3ysogwx"]
+
+[ext_resource type="PackedScene" uid="uid://cc4imnbrd3pu4" path="res://effect_behaviors/player/fire_trail_effect_behavior.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cjxy7xurxdd1w" path="res://items/global/effect_behavior_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+scene = ExtResource("1")

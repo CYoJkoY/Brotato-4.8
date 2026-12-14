@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ct3lnu77kyku6"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dyyyy1nk4b1tv" path="res://items/all/04_primal_dread/fossil_spin/fossil_spin_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/fossil_spin/fossil_spine_effect_3.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/fossil_spin/fossil_spine_effect_1.tres" id="4"]
+[ext_resource type="Resource" uid="uid://bhwr2j6i0lfd3" path="res://items/all/04_primal_dread/fossil_spin/fossil_spine_effect_2.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/fossil_spin/fossil_spine_effect_0.tres" id="6"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/fossil_spin/fossil_spine_appearance.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("7")])
+tags = Array[String](["stat_percent_damage"])
+my_id = "item_fossil_spine"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_FOSSIL_SPINE"
+tier = 1
+value = 35
+effects = Array[Resource]([ExtResource("6"), ExtResource("4"), ExtResource("5"), ExtResource("3")])

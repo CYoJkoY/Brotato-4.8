@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemSetData" format=3 uid="uid://d30oc2dnl1qd7"]
+
+[ext_resource type="Script" uid="uid://buptjvnljta53" path="res://global/item_set_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://cx7a2ne258vgj" path="res://items/all/03_paws_n_claws/catling_gun/catling_gun.tres" id="2"]
+[ext_resource type="Resource" uid="uid://bipnjv3hrnkcd" path="res://items/all/03_paws_n_claws/lootworm/lootworm.tres" id="3"]
+[ext_resource type="Resource" uid="uid://j5adbauf0ysk" path="res://items/all/03_paws_n_claws/scapegoat/scapegoat.tres" id="4"]
+[ext_resource type="Resource" uid="uid://duguljtcxpuag" path="res://items/all/03_paws_n_claws/bot_o_mine/bot_o_mine.tres" id="5"]
+[ext_resource type="Resource" uid="uid://bufia80tpidg6" path="res://items/all/03_paws_n_claws/jellyshield/jellyshield.tres" id="6"]
+[ext_resource type="Resource" uid="uid://bc08dcnu10fdl" path="res://items/all/03_paws_n_claws/blazemander/blazemander.tres" id="7"]
+[ext_resource type="Resource" uid="uid://c4adhqg7d8np4" path="res://items/all/03_paws_n_claws/doc_moth/doc_moth.tres" id="8"]
+[ext_resource type="Resource" uid="uid://c5p6ogvbggqbo" path="res://items/all/03_paws_n_claws/bonk_dog/bonk_dog.tres" id="9"]
+[ext_resource type="Resource" uid="uid://ddsur1otjbh64" path="res://items/all/03_paws_n_claws/ratzilla/ratzilla.tres" id="10"]
+
+[resource]
+script = ExtResource("1")
+my_id = "paws_n_claws_set"
+items = Array[Resource]([ExtResource("3"), ExtResource("8"), ExtResource("9"), ExtResource("4"), ExtResource("2"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("10")])

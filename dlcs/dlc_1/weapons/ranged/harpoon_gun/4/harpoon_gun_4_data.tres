@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://d2jnxtluul1s8"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/ranged/harpoon_gun/4/harpoon_gun_4_stats.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://dsodctfflrm2p" path="res://dlcs/dlc_1/weapons/ranged/harpoon_gun/harpoon_gun.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://0fb1k8nls4t4" path="res://dlcs/dlc_1/weapons/ranged/harpoon_gun/harpoon_gun_icon.png" id="4"]
+[ext_resource type="Resource" path="res://items/sets/gun/gun_set_data.tres" id="5"]
+[ext_resource type="Resource" path="res://items/sets/naval/naval_set_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://v5dwupoog5qm" path="res://dlcs/dlc_1/weapons/ranged/harpoon_gun/harpoon_gun_effect.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_harpoon_gun"
+type = 1
+sets = Array[Resource]([ExtResource("6"), ExtResource("5")])
+scene = ExtResource("3")
+stats = ExtResource("2")
+my_id = "weapon_harpoon_gun_4"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "WEAPON_HARPOON_GUN"
+tier = 3
+value = 220
+effects = Array[Resource]([ExtResource("7")])
+required_dlc_stat = "curse"

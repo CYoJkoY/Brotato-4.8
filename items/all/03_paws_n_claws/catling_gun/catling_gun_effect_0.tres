@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="CatlingGunEffect" format=3 uid="uid://mqcx8gf7x5lg"]
+
+[ext_resource type="Resource" uid="uid://bqnlx131jt1yq" path="res://entities/units/pet/catling_gun/catling_gun_weapon_stats.tres" id="1"]
+[ext_resource type="Script" uid="uid://c4fcp5wcb0ux5" path="res://effects/items/catling_gun_effect.gd" id="2"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="3"]
+[ext_resource type="PackedScene" uid="uid://bxyucgsu3tapj" path="res://entities/units/pet/catling_gun/catling_gun.tscn" id="4"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("3")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("2")
+weapon_stats = ExtResource("1")
+scene = ExtResource("4")
+text_key = "EFFECT_PET_CATLING_GUN"
+value = 1
+custom_args = Array[Resource]([SubResource("1")])

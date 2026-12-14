@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://bi7tqd5lu2ltc"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://cinetkny2wrv1" path="res://items/sets/gun/gun_set_data.tres" id="2"]
+[ext_resource type="Resource" uid="uid://bbpbl780ujohl" path="res://items/sets/heavy/heavy_set_data.tres" id="3"]
+[ext_resource type="Resource" path="res://weapons/ranged/rail_gun/4/rail_gun_4_stats.tres" id="4"]
+[ext_resource type="PackedScene" uid="uid://dkry56thyapti" path="res://weapons/ranged/rail_gun/rail_gun.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://dd4phnxhu6sq8" path="res://weapons/ranged/rail_gun/rail_gun_icon.png" id="6"]
+[ext_resource type="Resource" path="res://weapons/ranged/rail_gun/4/rail_gun_4_effect.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_rail_gun"
+type = 1
+sets = Array[Resource]([ExtResource("2"), ExtResource("3")])
+scene = ExtResource("5")
+stats = ExtResource("4")
+my_id = "weapon_rail_gun_4"
+icon = ExtResource("6")
+name = "WEAPON_RAIL_GUN"
+tier = 3
+value = 160
+effects = Array[Resource]([ExtResource("7")])
+tracking_text = "bonus_damage"

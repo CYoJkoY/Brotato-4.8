@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://dwwl1mhbgh4bf"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "item_mirror"
+text_key = "EFFECT_DUPLICATE_ITEM"
+value = 1
+custom_key = "duplicate_item"
+storage_method = 1

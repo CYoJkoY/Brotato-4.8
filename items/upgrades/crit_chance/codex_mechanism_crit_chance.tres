@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://dd1vrhcowkmje"]
+
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://csorr5f3ds1nd" path="res://items/stats/crit_chance.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://kfs37uu82ldm" path="res://items/upgrades/crit_chance/crit_chance_screen.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+name = "STAT_CRIT_CHANCE"
+subtitle = "PRIMARY"
+all_texts = Array[String](["MECHANISM_STAT_CRIT_CHANCE_DESC0"])
+all_images = Array[Texture2D]([ExtResource("3")])

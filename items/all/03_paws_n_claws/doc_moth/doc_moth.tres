@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c4adhqg7d8np4"]
+
+[ext_resource type="Resource" uid="uid://b3w4erg7hr0ee" path="res://items/all/03_paws_n_claws/doc_moth/doc_moth_effect_0.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://c5nbyudcp48uk" path="res://items/all/03_paws_n_claws/doc_moth/healBosster_flower_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+max_nb = 4
+tags = Array[String](["stat_hp_regeneration", "stat_lifesteal", "pet"])
+my_id = "item_doc_moth"
+icon = ExtResource("2")
+name = "ITEM_DOC_MOTH"
+tier = 1
+value = 55
+effects = Array[Resource]([ExtResource("1")])
+tracking_text = "HEALTH_RECOVERED"

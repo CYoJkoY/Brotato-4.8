@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StatCapEffect" format=3 uid="uid://dlyga0v7carwp"]
+
+[ext_resource type="Script" uid="uid://pom3w7jpofeb" path="res://effects/items/stat_cap_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+set_cap_to_current_stat = "stat_max_hp"
+key = "hp_cap"
+text_key = "EFFECT_HP_CAP_AT_CURRENT_VALUE"
+effect_sign = 0

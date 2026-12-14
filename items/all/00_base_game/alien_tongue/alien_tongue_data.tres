@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://d05ycilahqacw"]
+
+[ext_resource type="Resource" uid="uid://bvmy7wevo0vgh" path="res://items/all/00_base_game/alien_tongue/alien_tongue_appearance.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/alien_tongue/alien_tongue_effect_2.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/alien_tongue/alien_tongue_effect_1.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://bxly7gd2fylou" path="res://items/all/00_base_game/alien_tongue/alien_tongue_icon.png" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+
+[resource]
+script = ExtResource("5")
+item_appearances = Array[Resource]([ExtResource("1")])
+tags = Array[String](["pickup", "knockback"])
+my_id = "item_alien_tongue"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "ITEM_ALIEN_TONGUE"
+value = 25
+effects = Array[Resource]([ExtResource("3"), ExtResource("2")])

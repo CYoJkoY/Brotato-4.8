@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://bhowr16qsu8ey"]
+
+[ext_resource type="Resource" path="res://items/characters/poacher/poacher_data.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://bkuqxxc7pf00h" path="res://dlcs/dlc_2/challenges/trophy_hunter_challenge_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_TROPHY_HUNTER_DESC"
+reward_type = 6
+reward = ExtResource("1")
+my_id = "chal_trophy_hunter"
+icon = ExtResource("2")
+name = "CHAL_TROPHY_HUNTER"
+value = 20

@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://oc6jpcrynqgn"]
+
+[ext_resource type="Script" uid="uid://c7u1b04iug7h" path="res://effect_behaviors/scenes/evolution_scene_effect_behavior.gd" id="1"]
+[ext_resource type="Resource" path="res://effect_behaviors/enemies/mutant_enemy_effect_behavior_data.tres" id="2"]
+[ext_resource type="Resource" path="res://effect_behaviors/enemies/meca_enemy_effect_behavior_data.tres" id="3"]
+
+[node name="EvolutionSceneEffectBehavior" type="Node" unique_id=583356715]
+script = ExtResource("1")
+mutant_enemy_effect_behavior_data = ExtResource("2")
+meca_enemy_effect_behavior_data = ExtResource("3")

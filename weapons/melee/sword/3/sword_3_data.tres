@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://cex13av1urwcb"]
+
+[ext_resource type="Resource" path="res://weapons/melee/sword/3/sword_3_stats.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://bn847jtt7ql3u" path="res://weapons/melee/sword/sword_icon.png" id="2"]
+[ext_resource type="Resource" path="res://weapons/melee/sword/4/sword_4_data.tres" id="3"]
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="4"]
+[ext_resource type="PackedScene" uid="uid://ce80yrjijtyfm" path="res://weapons/melee/sword/sword.tscn" id="5"]
+[ext_resource type="Resource" uid="uid://bvdlcfktekj4k" path="res://items/sets/blade/blade_set_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://8rhj7drxfwrq" path="res://items/sets/medieval/medieval_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("4")
+weapon_id = "weapon_sword"
+sets = Array[Resource]([ExtResource("6"), ExtResource("7")])
+scene = ExtResource("5")
+stats = ExtResource("1")
+upgrades_into = ExtResource("3")
+my_id = "weapon_sword_3"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "WEAPON_SWORD"
+tier = 2
+value = 95

@@ -1,0 +1,92 @@
+class_name BasePopup
+extends Control
+
+const DIST = 10
+
+@export var parent_node_path: NodePath
+
+
+@export var anchor_to_panel: = true
+
+var _attachment: Control
+var _anchor_panel: Control
+
+
+func _process(_delta) -> void :
+	
+	_reposition()
+
+
+
+func hide_popup(_player_index: = - 1) -> void :
+	super.hide()
+
+
+func set_pos_from(control: Control, panel: Node) -> void :
+	if not is_instance_valid(control) or not is_instance_valid(panel):
+		return
+
+	_attachment = control
+	_anchor_panel = panel
+
+	custom_minimum_size = Vector2(min(_get_parent_rect().size.x, 350), 0)
+	_reposition()
+
+
+func _reposition() -> void :
+	size = custom_minimum_size
+	global_position = _get_new_position(_attachment, _anchor_panel)
+
+
+func _get_new_position(control: Control, panel: Node) -> Vector2:
+	if not is_instance_valid(control) or not is_instance_valid(panel) or not control.is_inside_tree() or not panel.is_inside_tree():
+		return global_position
+
+	var pos: = control.global_position
+
+	var parent_rect: = _get_parent_rect()
+	
+	var anchor_top: = pos.y >= parent_rect.position.y + parent_rect.size.y / 2
+	
+	var anchor_right: = pos.x >= parent_rect.position.x + parent_rect.size.x / 2
+
+	if control.size.x > size.x:
+		anchor_right = true
+
+	var anchor_node = panel if anchor_to_panel else self
+	if anchor_right:
+		pos.x = min(pos.x, parent_rect.position.x + parent_rect.size.x) + control.size.x - anchor_node.size.x
+
+	if anchor_top:
+		pos.y = min(pos.y, parent_rect.position.y + parent_rect.size.y) - size.y - DIST
+	else:
+		pos.y = pos.y + control.size.y + DIST
+
+	
+	pos.x = clamp(pos.x, parent_rect.position.x, parent_rect.position.x + parent_rect.size.x - size.x)
+	pos.y = clamp(pos.y, parent_rect.position.y, parent_rect.position.y + parent_rect.size.y - size.y)
+
+	if Rect2(pos, size).intersects(Rect2(control.global_position, control.size)):
+		if control is ButtonWithIcon:
+			
+			if pos.x - parent_rect.position.x >= 0.9 * 100:
+				pos.x -= 100
+		else:
+			
+			var offset: = control.size.x + DIST
+			if anchor_right:
+				if pos.x - parent_rect.position.x >= offset:
+					pos.x -= offset
+			else:
+				if parent_rect.end.x - (pos.x + size.x) >= offset:
+					pos.x += offset
+
+	return pos
+
+
+func _get_parent_rect() -> Rect2:
+	if not parent_node_path:
+		return Rect2(0, 0, Utils.project_width, Utils.project_height)
+	var parent = get_node(parent_node_path)
+	var style = parent.get_theme_stylebox("normal")
+	return Rect2(parent.global_position + style.get_offset(), parent.size - style.get_minimum_size())

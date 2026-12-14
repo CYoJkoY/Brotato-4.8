@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dfrjrb0in5kt0"]
+
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/hourglass/hourglass_effect_1.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/hourglass/hourglass_effect_2.tres" id="2"]
+[ext_resource type="Resource" uid="uid://fdnv8r711qam" path="res://items/all/02_new_dawn/hourglass/hourglass_appearance_0.tres" id="3"]
+[ext_resource type="Resource" uid="uid://7knql41s370l" path="res://items/all/02_new_dawn/hourglass/broken_hourglass_data.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://dbhe8c2anfr2a" path="res://items/all/02_new_dawn/hourglass/hourglass_icon.png" id="5"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="6"]
+
+[resource]
+script = ExtResource("6")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("3")])
+replaced_by = ExtResource("4")
+my_id = "item_hourglass"
+icon = ExtResource("5")
+name = "ITEM_HOURGLASS"
+tier = 3
+value = 100
+effects = Array[Resource]([ExtResource("1"), ExtResource("2")])
+is_lockable = false

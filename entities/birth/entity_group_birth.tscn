@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bgnyymludfv1p"]
+
+[ext_resource type="Script" uid="uid://c7g38n1nwiafn" path="res://entities/birth/entity_group_birth.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://m7awblrs7ibx" path="res://ui/warning_big_arrow.png" id="2"]
+[ext_resource type="AudioStream" uid="uid://bguwk6cap4745" path="res://entities/birth/birth_end_sound.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://yo5hq3vw4qyl" path="res://entities/birth/birth_begin_sound.wav" id="4"]
+[ext_resource type="Texture2D" uid="uid://1cfd7xhpepfv" path="res://entities/birth/structure_birth.png" id="5"]
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 72.0
+
+[node name="EntityGroupBirth" type="Area2D" unique_id=77227543]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1")
+time_before_spawn = 85.0
+birth_begin_sound = ExtResource("4")
+birth_end_sound = ExtResource("3")
+entity_sprite = ExtResource("2")
+structure_sprite = ExtResource("5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1902990896]
+unique_name_in_owner = true
+modulate = Color(1, 0.215686, 0.215686, 1)
+position = Vector2(-377, -193)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2")
+offset = Vector2(763.636, 396.97)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1265054589]
+unique_name_in_owner = true
+shape = SubResource("1")
+
+[connection signal="body_entered" from="." to="." method="_on_EntityBirth_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_EntityBirth_body_exited"]

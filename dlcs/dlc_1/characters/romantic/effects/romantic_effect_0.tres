@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CharmEffect" format=3 uid="uid://t8f2clycu34g"]
+
+[ext_resource type="Script" uid="uid://qgf7jirrccjc" path="res://effects/items/charm_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value2 = 25
+key = "stat_max_hp"
+text_key = "EFFECT_CHARM_BELOW_HP"
+value = 50
+custom_key = "charm_on_hit"
+storage_method = 1

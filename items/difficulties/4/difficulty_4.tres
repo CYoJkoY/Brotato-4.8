@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="DifficultyData" format=3 uid="uid://dgyyqvd7ux3s3"]
+
+[ext_resource type="Script" uid="uid://dns4p37tbnnmw" path="res://items/difficulties/difficulty_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://dnar0dh33boga" path="res://items/difficulties/4/difficulty_4_effect_1.tres" id="2"]
+[ext_resource type="Resource" uid="uid://c0lmuu8bjjsp0" path="res://items/difficulties/4/difficulty_4_effect_3.tres" id="3"]
+[ext_resource type="Resource" path="res://items/difficulties/4/difficulty_4_effect_2.tres" id="4"]
+[ext_resource type="Resource" uid="uid://biqhcefbvyd3b" path="res://items/difficulties/4/difficulty_4_effect_0.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://ceekipwmcu1gc" path="res://ui/menus/run/difficulty_selection/difficulty_icons/4.png" id="6"]
+[ext_resource type="Resource" path="res://items/difficulties/4/difficulty_4_effect_4.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+my_id = "difficulty_4"
+icon = ExtResource("6")
+name = "DIFFICULTY_NB"
+tier = 4
+value = 4
+effects = Array[Resource]([ExtResource("7"), ExtResource("4"), ExtResource("5"), ExtResource("2"), ExtResource("3")])

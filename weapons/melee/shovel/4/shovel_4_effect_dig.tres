@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="CrateDigChanceEffect" format=3 uid="uid://c7yb8hunok3s8"]
+
+[ext_resource type="Script" uid="uid://cqo0lpederg30" path="res://effects/weapons/crate_dig_chance_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+text_key = "EFFECT_CRATE_DIG_CHANCE"
+value = 50

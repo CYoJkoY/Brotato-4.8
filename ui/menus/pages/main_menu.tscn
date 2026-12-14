@@ -1,0 +1,220 @@
+[gd_scene format=3 uid="uid://cm2jwc1xuwe27"]
+
+[ext_resource type="PackedScene" uid="uid://q0nrxxxjjt4v" path="res://ui/menus/pages/announcement.tscn" id="1"]
+[ext_resource type="Script" uid="uid://bddbu3rildn84" path="res://ui/menus/pages/main_menu.gd" id="2"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="3"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_26_outline.tres" id="4"]
+[ext_resource type="Script" uid="uid://d7mml4q2ujix" path="res://ui/menus/global/my_menu_button.gd" id="5"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_22.tres" id="6"]
+[ext_resource type="Theme" path="res://resources/themes/special_button_theme.tres" id="7"]
+
+[node name="MainMenu" type="VBoxContainer" unique_id=47873317]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("3")
+theme_override_constants/separation = 0
+script = ExtResource("2")
+
+[node name="LogoContainer" type="Control" parent="." unique_id=55972626]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Announcement" parent="." unique_id=1558763220 instance=ExtResource("1")]
+layout_mode = 2
+
+[node name="EmptySpace" type="Control" parent="." unique_id=652481501]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2014207783]
+layout_mode = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1499699454]
+layout_mode = 2
+theme_override_constants/separation = 25
+alignment = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1554906367]
+layout_mode = 2
+alignment = 1
+
+[node name="ButtonsLeft" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=509208634]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+size_flags_horizontal = 2
+size_flags_vertical = 8
+theme_override_constants/separation = 10
+
+[node name="ContinueButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/ButtonsLeft" unique_id=1650581937]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+focus_neighbor_left = NodePath("../../ButtonsRight/ModsButton")
+focus_neighbor_top = NodePath("../QuitButton")
+focus_neighbor_right = NodePath("../../ButtonsRight/ModsButton")
+text = "MENU_RESUME"
+expand_icon = true
+script = ExtResource("5")
+
+[node name="StartButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/ButtonsLeft" unique_id=1968664419]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+focus_neighbor_left = NodePath("../../ButtonsRight/ModsButton")
+focus_neighbor_right = NodePath("../../ButtonsRight/ModsButton")
+text = "MENU_START"
+expand_icon = true
+script = ExtResource("5")
+
+[node name="empty_space" type="Control" parent="MarginContainer/VBoxContainer/HBoxContainer/ButtonsLeft" unique_id=1754389306]
+custom_minimum_size = Vector2(0, 12)
+layout_mode = 2
+
+[node name="ItemSetButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/ButtonsLeft" unique_id=32163809]
+unique_name_in_owner = true
+layout_mode = 2
+text = "MENU_ITEMSET"
+script = ExtResource("5")
+
+[node name="ProfileButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/ButtonsLeft" unique_id=1403141639]
+unique_name_in_owner = true
+layout_mode = 2
+focus_neighbor_left = NodePath("../../ButtonsRight/ModsButton")
+focus_neighbor_right = NodePath("../../ButtonsRight/ModsButton")
+text = "MENU_PROFILE"
+expand_icon = true
+script = ExtResource("5")
+
+[node name="CodexButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/ButtonsLeft" unique_id=1802354453]
+unique_name_in_owner = true
+layout_mode = 2
+focus_neighbor_left = NodePath("../../ButtonsRight/NewsletterButton")
+focus_neighbor_right = NodePath("../../ButtonsRight/NewsletterButton")
+text = "MENU_CODEX"
+expand_icon = true
+script = ExtResource("5")
+
+[node name="OptionsButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/ButtonsLeft" unique_id=1986596471]
+unique_name_in_owner = true
+layout_mode = 2
+focus_neighbor_left = NodePath("../../ButtonsRight/CommunityButton")
+focus_neighbor_right = NodePath("../../ButtonsRight/CommunityButton")
+text = "MENU_OPTIONS"
+expand_icon = true
+script = ExtResource("5")
+
+[node name="QuitButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/ButtonsLeft" unique_id=1160666070]
+unique_name_in_owner = true
+layout_mode = 2
+focus_neighbor_left = NodePath("../../ButtonsRight/CreditsButton")
+focus_neighbor_right = NodePath("../../ButtonsRight/CreditsButton")
+focus_neighbor_bottom = NodePath("../StartButton")
+text = "MENU_QUIT"
+expand_icon = true
+script = ExtResource("5")
+
+[node name="EmptySpace" type="ColorRect" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1941494561]
+layout_mode = 2
+size_flags_vertical = 3
+color = Color(1, 1, 1, 0)
+
+[node name="ButtonsRight" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=710914517]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/separation = 25
+alignment = 2
+
+[node name="ModsButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/ButtonsRight" unique_id=1639005118]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+focus_neighbor_left = NodePath("../../ButtonsLeft/StartButton")
+focus_neighbor_top = NodePath("../CreditsButton")
+focus_neighbor_right = NodePath("../../ButtonsLeft/StartButton")
+text = "MENU_MODS"
+script = ExtResource("5")
+
+[node name="MoreGamesButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/ButtonsRight" unique_id=847469799]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+focus_neighbor_left = NodePath("../../ButtonsLeft/ProfileButton")
+focus_neighbor_right = NodePath("../../ButtonsLeft/ProfileButton")
+theme = ExtResource("7")
+text = "MENU_DLC_AVAILABLE_STANDARD"
+icon_alignment = 2
+script = ExtResource("5")
+
+[node name="NewsletterButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/ButtonsRight" unique_id=167970530]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+focus_neighbor_left = NodePath("../../ButtonsLeft/CodexButton")
+focus_neighbor_right = NodePath("../../ButtonsLeft/CodexButton")
+text = "MENU_NEWSLETTER"
+script = ExtResource("5")
+
+[node name="CommunityButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/ButtonsRight" unique_id=1764810409]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+focus_neighbor_left = NodePath("../../ButtonsLeft/OptionsButton")
+focus_neighbor_right = NodePath("../../ButtonsLeft/OptionsButton")
+text = "MENU_COMMUNITY"
+script = ExtResource("5")
+
+[node name="CreditsButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/ButtonsRight" unique_id=71640621]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+focus_neighbor_left = NodePath("../../ButtonsLeft/QuitButton")
+focus_neighbor_right = NodePath("../../ButtonsLeft/QuitButton")
+focus_neighbor_bottom = NodePath("../ModsButton")
+text = "MENU_CREDITS"
+script = ExtResource("5")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=799150040]
+layout_mode = 2
+
+[node name="ErrorLabel" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=443736098]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(1200, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6")
+text = "(!)"
+
+[node name="EmptySpace" type="Control" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1617443583]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VersionLabel" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=2083924401]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4")
+text = "early access version x.x.x"
+horizontal_alignment = 2
+
+[node name="XboxGamerTag" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=137945882]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4")
+horizontal_alignment = 2
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/ButtonsLeft/ContinueButton" to="." method="_on_ContinueButton_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/ButtonsLeft/StartButton" to="." method="_on_StartButton_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/ButtonsLeft/ItemSetButton" to="." method="_on_ItemSetButton_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/ButtonsLeft/ProfileButton" to="." method="_on_ProfileButton_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/ButtonsLeft/CodexButton" to="." method="_on_CodexButton_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/ButtonsLeft/OptionsButton" to="." method="_on_OptionsButton_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/ButtonsLeft/QuitButton" to="." method="_on_QuitButton_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/ButtonsRight/ModsButton" to="." method="_on_ModsButton_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/ButtonsRight/MoreGamesButton" to="." method="_on_MoreGamesButton_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/ButtonsRight/NewsletterButton" to="." method="_on_NewsletterButton_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/ButtonsRight/CommunityButton" to="." method="_on_CommunityButton_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/ButtonsRight/CreditsButton" to="." method="_on_CreditsButton_pressed"]

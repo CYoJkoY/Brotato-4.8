@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://b28wkuca7ouaw"]
+
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bnx77hxnuuun5" path="res://items/stats/range.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://fodxu7lkajnm" path="res://items/upgrades/range/range_screen.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+name = "STAT_RANGE"
+subtitle = "PRIMARY"
+all_texts = Array[String](["MECHANISM_STAT_RANGE_DESC0"])
+all_images = Array[Texture2D]([ExtResource("3")])

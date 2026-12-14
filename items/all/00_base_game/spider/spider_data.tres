@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ceyysg24fkkq1"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/spider/spider_effect_3.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/spider/spider_effect_4.tres" id="2"]
+[ext_resource type="Resource" uid="uid://daqv2md0qkowf" path="res://items/all/00_base_game/spider/spider_appearance.tres" id="3"]
+[ext_resource type="Resource" uid="uid://mfgpww4ge3l8" path="res://items/all/00_base_game/spider/spider_effect_2.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/spider/spider_effect_1.tres" id="5"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="6"]
+[ext_resource type="Texture2D" uid="uid://b1m188kixbfnu" path="res://items/all/00_base_game/spider/spider_icon.png" id="7"]
+
+[resource]
+script = ExtResource("6")
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_percent_damage", "stat_attack_speed"])
+my_id = "item_spider"
+icon = ExtResource("7")
+name = "ITEM_SPIDER"
+tier = 3
+value = 110
+effects = Array[Resource]([ExtResource("5"), ExtResource("4"), ExtResource("1"), ExtResource("2")])

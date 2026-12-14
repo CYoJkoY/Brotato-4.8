@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://v1wmtr12kymj"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cglxftdbgtvc1" path="res://entities/units/enemies/crash_zone/basic/lamprey/lamprey_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 30
+health_increase_each_wave = 15.0
+speed = 350
+damage_increase_each_wave = 0.75
+knockback_resistance = 0.95

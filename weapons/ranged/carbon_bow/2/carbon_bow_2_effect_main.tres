@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CarbonBowStatEffect" format=3 uid="uid://c4kmdi73yqg7e"]
+
+[ext_resource type="Script" uid="uid://boeadkjin7pug" path="res://effects/weapons/carbon_bow_stat_effect.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://d1eriytlglk6r" path="res://weapons/ranged/carbon_bow/carbon_bow_scaling_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+scaling_icon = ExtResource("2")
+hides_damage_scaling = true
+text_key = "EFFECT_CARBON_BOW_RANDOM_SCALING"

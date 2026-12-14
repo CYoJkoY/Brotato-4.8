@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="WaveGroupData" format=3]
+
+[ext_resource type="Script" path="res://zones/wave_group_data.gd" id="1"]
+[ext_resource type="Resource" path="res://zones/zone_3_jungle/020/d2_unit_alamosaurus.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+spawn_timing = 50
+repeating_interval = 6
+min_repeating_interval = 0
+area = 150
+spawn_edge_of_map = true
+wave_units_data = Array[Resource]([ExtResource("2")])
+min_difficulty = 2
+max_wave = 99999

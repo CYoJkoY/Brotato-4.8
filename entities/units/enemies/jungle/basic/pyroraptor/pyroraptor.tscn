@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://cp7lyan1a5sce"]
+
+[ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="1"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/pyroraptor/pyroraptor_stats.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://e1otbq7twirc" path="res://entities/units/enemies/jungle/basic/pyroraptor/pyroraptor.png" id="3"]
+[ext_resource type="Script" uid="uid://6tyepn15pqpy" path="res://entities/units/enemies/attack_behaviors/charging_attack_behavior.gd" id="4"]
+[ext_resource type="Shader" uid="uid://bwibfb5clqjev" path="res://resources/shaders/outline.gdshader" id="5"]
+[ext_resource type="Texture2D" uid="uid://nmukxlxsml5t" path="res://entities/units/enemies/jungle/basic/pyroraptor/pyroraptor_meca.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://j57df3pnbuvx" path="res://entities/units/enemies/jungle/basic/pyroraptor/pyroraptor_mutant.png" id="7"]
+
+[sub_resource type="PhysicsMaterial" id="6"]
+friction = 0.0
+
+[sub_resource type="ShaderMaterial" id="7"]
+shader = ExtResource("5")
+shader_parameter/width = 3.0
+shader_parameter/alpha = 1.0
+shader_parameter/desaturation = 0.0
+shader_parameter/texture_size = Vector2(0, 0)
+shader_parameter/outline_color_0 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_1 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_2 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_3 = Color(0, 0, 0, 0)
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 15.0
+
+[node name="Enemy2" unique_id=1917077220 instance=ExtResource("1")]
+physics_material_override = SubResource("6")
+enemy_id = "pyroraptor"
+to_be_removed_in_priority = true
+evolution_meca = ExtResource("6")
+evolution_mutant = ExtResource("7")
+stats = ExtResource("2")
+outline_material = SubResource("7")
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+position = Vector2(-1, -5.1252)
+texture = ExtResource("3")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+shape = SubResource("2")
+
+[node name="AttackBehavior_Normal" type="Node2D" parent="AttackBehavior" parent_id_path=PackedInt32Array(1548665345) index="0" unique_id=479473201]
+script = ExtResource("4")
+cooldown = 40.0
+max_cd_randomization = 5
+max_range = 500
+charge_speed = 400.0
+
+[node name="AttackBehavior_Meca" type="Node2D" parent="AttackBehavior" parent_id_path=PackedInt32Array(1548665345) index="1" unique_id=31397163]
+script = ExtResource("4")
+cooldown = 40.0
+max_cd_randomization = 5
+max_range = 500
+attack_anim_speed = 0.75
+charge_duration = 0.75
+charge_speed = 300.0
+
+[node name="AttackBehavior_Mutant" type="Node2D" parent="AttackBehavior" parent_id_path=PackedInt32Array(1548665345) index="2" unique_id=1433810933]
+script = ExtResource("4")
+cooldown = 40.0
+max_cd_randomization = 5
+max_range = 500
+attack_anim_speed = 1.5
+charge_duration = 1.5
+charge_speed = 700.0
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

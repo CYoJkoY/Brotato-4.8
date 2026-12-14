@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://reythy51fkyj"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://sggbjcmr62c" path="res://entities/units/enemies/abyss/basic/cool_walrus/cool_walrus_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 60
+health_increase_each_wave = 35.0
+speed = 200
+damage_increase_each_wave = 1.5
+value = 3
+knockback_resistance = 0.9
+gold_spread = 100
+base_drop_chance = 0.03
+item_drop_chance = 0.03

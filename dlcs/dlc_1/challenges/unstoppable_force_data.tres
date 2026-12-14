@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://bc2snp6lmjbif"]
+
+[ext_resource type="Resource" path="res://dlcs/dlc_1/characters/dwarf/dwarf_data.tres" id="1"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://lbdyka8swyc0" path="res://items/all/00_base_game/wolf_helmet/wolf_helmet_icon.png" id="3"]
+
+[resource]
+script = ExtResource("2")
+description = "CHAL_UNSTOPPABLE_FORCE_DESC"
+reward_type = 6
+reward = ExtResource("1")
+my_id = "chal_unstoppable_force"
+icon = ExtResource("3")
+name = "CHAL_UNSTOPPABLE_FORCE"
+value = 25

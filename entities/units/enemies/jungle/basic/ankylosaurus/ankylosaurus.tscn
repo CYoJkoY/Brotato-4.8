@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://bovnc0w6n0xjw"]
+
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/ankylosaurus/ankylosaurus_stats.tres" id="1"]
+[ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://jfhc6nxyaiel" path="res://entities/units/enemies/jungle/basic/ankylosaurus/ankylosaurus.png" id="3"]
+[ext_resource type="Script" uid="uid://6tyepn15pqpy" path="res://entities/units/enemies/attack_behaviors/charging_attack_behavior.gd" id="4"]
+[ext_resource type="Script" uid="uid://duvu3md3lo4pb" path="res://entities/units/movement_behaviors/target_rand_pos_movement_behavior.gd" id="5"]
+[ext_resource type="Script" uid="uid://don0dgqtwbuyt" path="res://entities/units/enemies/jungle/basic/ankylosaurus/ankylosaurus.gd" id="6"]
+[ext_resource type="Texture2D" uid="uid://d4dgtebkyj5xk" path="res://entities/units/enemies/jungle/basic/ankylosaurus/ankylosaurus_mutant.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://f5skjepgdp04" path="res://entities/units/enemies/jungle/basic/ankylosaurus/ankylosaurus_mecha.png" id="8"]
+[ext_resource type="Script" uid="uid://pua08tv50new" path="res://entities/units/movement_behaviors/detect_evolution_attack_behavior.gd" id="9"]
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 45.0
+
+[sub_resource type="CircleShape2D" id="3"]
+radius = 40.0
+
+[sub_resource type="CircleShape2D" id="4"]
+radius = 35.0571
+
+[node name="Enemy2" unique_id=506174751 instance=ExtResource("2")]
+script = ExtResource("6")
+_is_during_deflect_charge = false
+enemy_id = "ankylosaurus"
+evolution_meca = ExtResource("8")
+evolution_mutant = ExtResource("7")
+stats = ExtResource("1")
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+position = Vector2(8, -34.1252)
+texture = ExtResource("3")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+position = Vector2(0, -36)
+shape = SubResource("2")
+
+[node name="Collision" parent="Hurtbox" index="0"]
+position = Vector2(0, -13)
+shape = SubResource("3")
+
+[node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(37693228) index="0"]
+position = Vector2(0, -17)
+shape = SubResource("4")
+
+[node name="MovementBehavior" parent="." index="6" unique_id=1369972738]
+script = ExtResource("5")
+
+[node name="AttackBehavior" parent="." index="7" unique_id=1548665345]
+script = ExtResource("9")
+
+[node name="AttackBehaviorNormal" type="Node2D" parent="AttackBehavior" index="0" unique_id=1420400113]
+script = ExtResource("4")
+cooldown = 40.0
+max_cd_randomization = 20
+max_range = 600
+attack_anim_speed = 1.5
+charge_duration = 0.75
+charge_speed = 450.0
+target_calculation_timing = 1
+target = 1
+only_positions_in_target_direction = true
+
+[node name="AttackBehaviorMutant" type="Node2D" parent="AttackBehavior" index="1" unique_id=1714694107]
+script = ExtResource("4")
+cooldown = 30.0
+max_cd_randomization = 20
+max_range = 600
+attack_anim_speed = 1.5
+charge_duration = 0.75
+charge_speed = 450.0
+target_calculation_timing = 1
+target = 1
+only_positions_in_target_direction = true
+
+[node name="AttackBehaviorMeca" type="Node2D" parent="AttackBehavior" index="2" unique_id=999155510]
+script = ExtResource("4")
+cooldown = 40.0
+max_cd_randomization = 20
+max_range = 600
+attack_anim_speed = 1.5
+charge_duration = 0.75
+charge_speed = 450.0
+target_calculation_timing = 1
+target = 1
+only_positions_in_target_direction = true
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://jakaujwk84mg"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://brfdgvc8nh4a1" path="res://entities/units/enemies/crash_zone/basic/horned_spitter/horned_spitter_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 14
+health_increase_each_wave = 10.0
+speed = 200
+knockback_resistance = 0.95
+base_drop_chance = 0.03
+item_drop_chance = 0.1

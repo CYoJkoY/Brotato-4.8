@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ProjectilesOnHitEffect" format=3 uid="uid://c7tkx42sufi5o"]
+
+[ext_resource type="Resource" uid="uid://crdhj33cvv563" path="res://weapons/melee/thunder_sword/thunder_sword_projectile_stats.tres" id="1"]
+[ext_resource type="Script" uid="uid://begf7ilx6sxod" path="res://effects/weapons/projectiles_on_hit_effect.gd" id="2"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="3"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("3")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("2")
+weapon_stats = ExtResource("1")
+key = "EFFECT_SLOW_PROJECTILES_ON_HIT"
+value = 2
+custom_args = Array[Resource]([SubResource("1")])

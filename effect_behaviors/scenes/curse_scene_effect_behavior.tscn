@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bt52nxbanj7ac"]
+
+[ext_resource type="Script" uid="uid://bbc4oau03f0m0" path="res://effect_behaviors/scenes/curse_scene_effect_behavior.gd" id="1"]
+[ext_resource type="Resource" path="res://effect_behaviors/enemies/curse_enemy_effect_behavior_data.tres" id="2"]
+
+[node name="CurseSceneEffectBehavior" type="Node" unique_id=58286653]
+script = ExtResource("1")
+hp_boost = 150
+damage_boost = 25
+speed_boost = 15
+curse_enemy_effect_behavior_data = ExtResource("2")

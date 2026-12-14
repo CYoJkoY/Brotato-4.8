@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://hrfhsi805top"]
+
+[ext_resource type="Texture2D" uid="uid://c3lfyvffq2cab" path="res://ui/menus/title_screen/title_screen_background/ui_logo.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cjk6y55t2n13d" path="res://ui/menus/title_screen/title_screen_u31_newDawn/keyart_u31_LOGO.PNG" id="2"]
+
+[node name="Logo" type="Control" unique_id=1391431813]
+custom_minimum_size = Vector2(1000, 200)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 4
+
+[node name="Brotato" type="TextureRect" parent="." unique_id=1608307914]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -969.0
+offset_top = 42.0
+offset_right = -94.0
+offset_bottom = 325.0
+texture = ExtResource("1")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="NewDawn" type="TextureRect" parent="." unique_id=1456646212]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -899.0
+offset_top = 289.0
+offset_right = -168.0
+offset_bottom = 428.0
+texture = ExtResource("2")

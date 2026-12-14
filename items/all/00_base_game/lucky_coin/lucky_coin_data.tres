@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cnp36oavuu8se"]
+
+[ext_resource type="Resource" uid="uid://dvoa6ybcgcqsu" path="res://items/all/00_base_game/lucky_coin/lucky_coin_effect_1.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/lucky_coin/lucky_coin_effect_2.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://dim5dx0f6ikq3" path="res://items/all/00_base_game/lucky_coin/lucky_coin_icon.png" id="3"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="4"]
+
+[resource]
+script = ExtResource("4")
+max_nb = 1
+tags = Array[String](["stat_crit_chance", "stat_luck"])
+my_id = "item_lucky_coin"
+unlocked_by_default = true
+icon = ExtResource("3")
+name = "ITEM_LUCKY_COIN"
+tier = 3
+value = 105
+effects = Array[Resource]([ExtResource("1"), ExtResource("2")])

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://cejllmpc3x0bi"]
+
+[ext_resource type="Script" uid="uid://bxquaptypwqtl" path="res://items/characters/character_data.gd" id="1"]
+[ext_resource type="Resource" path="res://weapons/ranged/taser/1/taser_data.tres" id="2"]
+[ext_resource type="Resource" path="res://items/characters/pacifist/pacifist_effect_3.tres" id="3"]
+[ext_resource type="Resource" path="res://items/characters/pacifist/pacifist_mouth_appearance.tres" id="4"]
+[ext_resource type="Resource" path="res://weapons/melee/pruner/1/pruner_data.tres" id="5"]
+[ext_resource type="Resource" uid="uid://4ku8i363f4ht" path="res://items/characters/pacifist/pacifist_effect_2.tres" id="6"]
+[ext_resource type="Resource" path="res://items/characters/pacifist/pacifist_eyes_appearance.tres" id="7"]
+[ext_resource type="Resource" path="res://weapons/melee/hand/1/hand_data.tres" id="8"]
+[ext_resource type="Texture2D" uid="uid://du577to7wbogp" path="res://items/characters/pacifist/pacifist_icon.png" id="9"]
+[ext_resource type="Resource" path="res://items/characters/pacifist/pacifist_effect_5.tres" id="11"]
+[ext_resource type="Resource" path="res://items/characters/pacifist/pacifist_effect_4.tres" id="12"]
+
+[resource]
+script = ExtResource("1")
+wanted_tags = Array[String](["stat_max_hp", "stat_hp_regeneration", "stat_armor"])
+banned_item_groups = Array[String](["engineering"])
+starting_weapons = Array[Resource]([ExtResource("8"), ExtResource("2"), ExtResource("5")])
+item_appearances = Array[Resource]([ExtResource("7"), ExtResource("4")])
+my_id = "character_pacifist"
+icon = ExtResource("9")
+name = "CHARACTER_PACIFIST"
+effects = Array[Resource]([ExtResource("6"), ExtResource("3"), ExtResource("12"), ExtResource("11")])

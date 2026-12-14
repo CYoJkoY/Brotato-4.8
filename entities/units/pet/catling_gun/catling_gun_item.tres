@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemPet" format=3 uid="uid://cfr6c5flwp17s"]
+
+[ext_resource type="Script" uid="uid://c8g1j0u8hf5xr" path="res://entities/units/pet/ItemPet.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bhs8rvl2qarl8" path="res://entities/units/pet/catling_gun/catling_gun_icon.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/pet/catling_gun/catling_gun_stats.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/03_paws_n_claws/catling_gun/catling_gun.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://dmoobvyinxvnq" path="res://entities/units/pet/catling_gun/catling_gun_screen.png" id="5"]
+
+[resource]
+script = ExtResource("1")
+item_drop = ExtResource("4")
+stats = ExtResource("3")
+behaviour_description = "CATLING_GUN_BEHAVIOUR_DESCRIPTION"
+show_hp = false
+show_dammage = false
+show_knoback_resistance = false
+show_material_dropped = false
+screen_example = ExtResource("5")
+my_id = "catling_gun"
+icon = ExtResource("2")
+name = "CATLING_GUN_NAME"

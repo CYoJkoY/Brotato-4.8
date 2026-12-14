@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://k2d6jwypem8r"]
+
+[ext_resource type="Script" uid="uid://ccfs1lwbvvg1p" path="res://ui/menus/title_screen/title_screen.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://yx5153ox50va" path="res://ui/menus/menus.tscn" id="2"]
+[ext_resource type="Script" uid="uid://j7yg1fsdw78f" path="res://ui/menus/title_screen/title_screen_menus.gd" id="3"]
+[ext_resource type="PackedScene" uid="uid://cm2jwc1xuwe27" path="res://ui/menus/pages/main_menu.tscn" id="4"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="5"]
+[ext_resource type="PackedScene" uid="uid://bjxkfqitsmom6" path="res://ui/menus/pages/menu_profile.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://ui/popups/popup_anouncement_modupdatewarning.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://ui/popups/popup_beta_save_warning.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://ddybdyjwn2bkj" path="res://ui/menus/pages/menu_item_sets.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://cnc383jwmrkcf" path="res://ui/menus/pages/menu_credits.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://cvhf6mtc0vg78" path="res://ui/menus/pages/mods/menu_mods.tscn" id="15"]
+
+[node name="TitleScreen" type="Control" unique_id=472915983]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("5")
+script = ExtResource("1")
+
+[node name="AnimatedBackgroundContainer" type="Control" parent="." unique_id=1566040176]
+unique_name_in_owner = true
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="AttenuateBackground" type="ColorRect" parent="." unique_id=1184011390]
+unique_name_in_owner = true
+visible = false
+modulate = Color(1, 1, 1, 0.666667)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 1)
+
+[node name="Menus" parent="." unique_id=190735864 instance=ExtResource("2")]
+unique_name_in_owner = true
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3")
+
+[node name="MenuOptions" parent="Menus" index="0" unique_id=1542309368]
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+
+[node name="MenuProfile" parent="Menus" unique_id=1805992743 instance=ExtResource("6")]
+visible = false
+layout_mode = 1
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MenuItemSets" parent="Menus" unique_id=204777812 instance=ExtResource("9")]
+visible = false
+layout_mode = 1
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainMenu" parent="Menus" unique_id=132685260 instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 0
+anchors_preset = 0
+offset_top = 47.0
+
+[node name="MenuCredits" parent="Menus" unique_id=1713488159 instance=ExtResource("10")]
+visible = false
+layout_mode = 1
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MenuMods" parent="Menus" unique_id=1776040118 instance=ExtResource("15")]
+visible = false
+layout_mode = 0
+anchors_preset = 0
+
+[node name="popup_mods_update_warning" parent="." unique_id=1264704703 instance=ExtResource("7")]
+unique_name_in_owner = true
+
+[node name="popup_beta_save_warning" parent="." unique_id=350893358 instance=ExtResource("8")]
+unique_name_in_owner = true
+
+[connection signal="back_button_pressed" from="Menus/MenuProfile" to="Menus" method="_on_MenuProfile_back_button_pressed"]
+[connection signal="back_button_pressed" from="Menus/MenuItemSets" to="Menus" method="_on_MenuItemSets_back_button_pressed"]
+[connection signal="credits_button_pressed" from="Menus/MainMenu" to="Menus" method="_on_MainMenu_credits_button_pressed"]
+[connection signal="item_sets_pressed" from="Menus/MainMenu" to="Menus" method="_on_MainMenu_item_sets_pressed"]
+[connection signal="mods_button_pressed" from="Menus/MainMenu" to="Menus" method="_on_MainMenu_mods_button_pressed"]
+[connection signal="profile_button_pressed" from="Menus/MainMenu" to="Menus" method="_on_MainMenu_profile_button_pressed"]
+[connection signal="back_button_pressed" from="Menus/MenuCredits" to="Menus" method="_on_MenuCredits_back_button_pressed"]
+[connection signal="back_button_pressed" from="Menus/MenuMods" to="Menus" method="_on_MenuMods_back_button_pressed"]
+
+[editable path="Menus"]

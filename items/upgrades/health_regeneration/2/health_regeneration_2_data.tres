@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://s8fql204lcqp"]
+
+[ext_resource type="Script" uid="uid://d2sk03v7y7qib" path="res://items/upgrades/upgrade_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://0i5auw8y2y75" path="res://items/upgrades/health_regeneration/health_regen.png" id="2"]
+[ext_resource type="Resource" path="res://items/upgrades/health_regeneration/2/health_regeneration_2_effect.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+upgrade_id = "upgrade_hp_regeneration"
+my_id = "upgrade_hp_regeneration_2"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "UPGRADE_HP_REGENERATION"
+tier = 1
+effects = Array[Resource]([ExtResource("3")])

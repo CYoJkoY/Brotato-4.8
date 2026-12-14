@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://b0gdtuapxf5tl"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bfbecwxil2ade" path="res://entities/units/enemies/jungle/basic/pachyrhinosaurus/pachyrhinosaurus_icon.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/pachyrhinosaurus/pachyrhinosaurus_stats.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("3")
+behaviour_description = "PACHYRHINOSAURUS_BEHAVIOUR_DESCRIPTION"
+my_id = "pachyrhinosaurus"
+icon = ExtResource("2")
+name = "PACHYRHINOSAURUS_NAME"

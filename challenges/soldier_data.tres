@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://cwurpuv2sb7x4"]
+
+[ext_resource type="Texture2D" uid="uid://bbrt4to34bvqk" path="res://items/characters/soldier/soldier_icon.png" id="1"]
+[ext_resource type="Resource" path="res://weapons/ranged/nuclear_launcher/3/nuclear_launcher_3_data.tres" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_CHARACTER_DESC"
+reward_type = 1
+reward = ExtResource("2")
+my_id = "chal_soldier"
+icon = ExtResource("1")
+name = "CHARACTER_SOLDIER"

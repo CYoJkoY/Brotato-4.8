@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://dy2o8oyvuqjfv"]
+
+[ext_resource type="Texture2D" uid="uid://c3lfyvffq2cab" path="res://ui/menus/title_screen/title_screen_background/ui_logo.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bimruiarnlq7t" path="res://ui/menus/title_screen/title_screen_u32_pawsAndClaws/keyart_u31_paws_n_claws_LOGO.PNG" id="2"]
+
+[node name="Logo" type="Control" unique_id=1477992000]
+custom_minimum_size = Vector2(1000, 200)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 4
+
+[node name="paws_claws_subtitle" type="TextureRect" parent="." unique_id=539692148]
+layout_mode = 0
+offset_left = -5.0
+offset_top = 187.0
+offset_right = 1015.0
+offset_bottom = 487.0
+texture = ExtResource("2")
+stretch_mode = 3
+
+[node name="brotato_logo" type="TextureRect" parent="." unique_id=736885463]
+layout_mode = 0
+offset_left = 64.0
+offset_top = -15.0
+offset_right = 928.0
+offset_bottom = 239.0
+texture = ExtResource("1")
+expand_mode = 1
+stretch_mode = 6

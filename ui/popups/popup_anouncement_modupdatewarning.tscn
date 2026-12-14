@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://q3cour8o0s3n"]
+
+[ext_resource type="PackedScene" uid="uid://dtmyo0nuf7gip" path="res://ui/popups/popup_anouncement.tscn" id="1"]
+[ext_resource type="Material" path="res://ui/popups/warning_panel_material.tres" id="2"]
+
+[sub_resource type="StyleBoxFlat" id="1"]
+bg_color = Color(0.109804, 0, 0, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[node name="popup_mods_update_warning" unique_id=217478898 instance=ExtResource("1")]
+size = Vector2i(502, 262)
+
+[node name="PanelContainer" parent="." index="1" unique_id=1477686688]
+material = ExtResource("2")
+theme_override_styles/panel = SubResource("1")
+
+[node name="title_label" parent="PanelContainer/MarginContainer/VBoxContainer" parent_id_path=PackedInt32Array(982239672) index="0" unique_id=782392924]
+theme_override_colors/font_color = Color(1, 0.509804, 0.509804, 1)
+text = "POPUP-MODSUPDATE"
+
+[node name="image_text" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Control" parent_id_path=PackedInt32Array(2065883004) index="0" unique_id=133796594]
+scale = Vector2(1.02, 0.98)
+
+[node name="ScrollContainer" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" parent_id_path=PackedInt32Array(1531231940) index="1" unique_id=152547704]
+focus_neighbor_left = NodePath(".")
+focus_neighbor_top = NodePath(".")
+focus_neighbor_right = NodePath(".")
+focus_neighbor_bottom = NodePath("../../../../../validation_button")
+focus_next = NodePath("../../../../../validation_button")
+focus_previous = NodePath(".")
+
+[node name="rich_text_description" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer" parent_id_path=PackedInt32Array(14869446) index="0" unique_id=1759941203]
+text = "POPUP-MODSUPDATE-DESCRIPTION"
+
+[node name="validation_button" parent="." index="2" unique_id=1250419868]
+focus_neighbor_left = NodePath(".")
+focus_neighbor_top = NodePath("../PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/ScrollContainer")
+focus_neighbor_right = NodePath(".")
+focus_neighbor_bottom = NodePath(".")
+focus_next = NodePath(".")
+focus_previous = NodePath("../PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/ScrollContainer")
+text = "OK_BUTTON"

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://bkdubg4iiv6b2"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dx2c57xehs1b1" path="res://entities/units/enemies/jungle/basic/dimetrodon/dimetrodon_screen.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dnqyc5q2y8tlh" path="res://entities/units/enemies/jungle/basic/dimetrodon/dimetrodon_icon.png" id="3"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/dimetrodon/dimetrodon_stats.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("4")
+behaviour_description = "DIMETRODON_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("2")
+my_id = "dimetrodon"
+icon = ExtResource("3")
+name = "DIMETRODON_NAME"

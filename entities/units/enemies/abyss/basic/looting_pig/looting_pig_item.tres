@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://mt007mkdnpk1"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bots3jmwdjndj" path="res://entities/units/enemies/abyss/basic/looting_pig/looting_pig_icon.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/looting_pig/looting_pig_stats.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("3")
+behaviour_description = "LOOTING_PIG_BEHAVIOUR_DESCRIPTION"
+my_id = "looting_pig"
+icon = ExtResource("2")
+name = "LOOTING_PIG_NAME"

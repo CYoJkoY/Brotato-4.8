@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://cwqknp5iupydc"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://cinetkny2wrv1" path="res://items/sets/gun/gun_set_data.tres" id="2"]
+[ext_resource type="Resource" uid="uid://bbpbl780ujohl" path="res://items/sets/heavy/heavy_set_data.tres" id="3"]
+[ext_resource type="Resource" path="res://weapons/ranged/machinegun/4/machinegun_4_data.tres" id="4"]
+[ext_resource type="Resource" path="res://weapons/ranged/machinegun/3/machinegun_3_stats.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://gy2eu0j6mv27" path="res://weapons/ranged/machinegun/machinegun_icon.png" id="6"]
+[ext_resource type="PackedScene" uid="uid://b4vhe6wq1uqe0" path="res://weapons/ranged/machinegun/machinegun.tscn" id="7"]
+[ext_resource type="Resource" path="res://weapons/ranged/machinegun/3/machinegun_3_effect_0.tres" id="8"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_machinegun"
+type = 1
+sets = Array[Resource]([ExtResource("3"), ExtResource("2")])
+scene = ExtResource("7")
+stats = ExtResource("5")
+upgrades_into = ExtResource("4")
+my_id = "weapon_machinegun_3"
+unlocked_by_default = true
+icon = ExtResource("6")
+name = "WEAPON_MACHINEGUN"
+tier = 2
+value = 120
+effects = Array[Resource]([ExtResource("8")])

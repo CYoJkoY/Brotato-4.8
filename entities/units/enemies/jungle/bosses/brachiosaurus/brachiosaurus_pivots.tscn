@@ -1,0 +1,249 @@
+[gd_scene format=3 uid="uid://cus6n4kriwph8"]
+
+[ext_resource type="PackedScene" path="res://projectiles/bullet_enemy/enemy_projectile.tscn" id="1"]
+[ext_resource type="Script" uid="uid://d0rnefkgn57my" path="res://entities/units/enemies/corrupted_tree/pivot.gd" id="2"]
+[ext_resource type="Script" uid="uid://d1bcttlewpw86" path="res://projectiles/bullet_enemy/enemy_projectile_rotating.gd" id="3"]
+[ext_resource type="Script" uid="uid://cgpn7t0ibwik6" path="res://entities/units/enemies/jungle/bosses/tyrannosaurus/tyranosaurus_pivots.gd" id="4"]
+
+[node name="Pivots" type="Node2D" unique_id=1039761121]
+script = ExtResource("4")
+
+[node name="BulletsFar" type="Node2D" parent="." unique_id=2062125750]
+
+[node name="Pivot" type="Node2D" parent="BulletsFar" unique_id=703807091]
+script = ExtResource("2")
+rotation_speed = 1.2
+
+[node name="EnemyProjectile" parent="BulletsFar/Pivot" unique_id=1058154904 instance=ExtResource("1")]
+script = ExtResource("3")
+min_target_distance = 500
+max_target_distance = 500
+speed = 200
+destroy_on_hit = false
+damage = 1.0
+damage_increase_each_wave = 1.15
+destroy_on_leaving_screen = false
+
+[node name="Pivot2" type="Node2D" parent="BulletsFar" unique_id=197840564]
+script = ExtResource("2")
+rotation_speed = 1.2
+
+[node name="EnemyProjectile" parent="BulletsFar/Pivot2" unique_id=1181267257 instance=ExtResource("1")]
+script = ExtResource("3")
+min_target_distance = 550
+max_target_distance = 550
+speed = 200
+destroy_on_hit = false
+damage = 1.0
+damage_increase_each_wave = 1.15
+destroy_on_leaving_screen = false
+
+[node name="Pivot3" type="Node2D" parent="BulletsFar" unique_id=262344575]
+script = ExtResource("2")
+rotation_speed = 1.2
+
+[node name="EnemyProjectile" parent="BulletsFar/Pivot3" unique_id=907818238 instance=ExtResource("1")]
+script = ExtResource("3")
+min_target_distance = 600
+max_target_distance = 600
+speed = 200
+destroy_on_hit = false
+damage = 1.0
+damage_increase_each_wave = 1.15
+destroy_on_leaving_screen = false
+
+[node name="Pivot4" type="Node2D" parent="BulletsFar" unique_id=1328116836]
+script = ExtResource("2")
+rotation_speed = 1.2
+
+[node name="EnemyProjectile" parent="BulletsFar/Pivot4" unique_id=1753917604 instance=ExtResource("1")]
+script = ExtResource("3")
+min_target_distance = 650
+max_target_distance = 650
+speed = 200
+destroy_on_hit = false
+damage = 1.0
+damage_increase_each_wave = 1.15
+destroy_on_leaving_screen = false
+
+[node name="Pivot7" type="Node2D" parent="BulletsFar" unique_id=318572549]
+script = ExtResource("2")
+rotation_speed = 1.2
+start_rotation = 180.0
+
+[node name="EnemyProjectile" parent="BulletsFar/Pivot7" unique_id=130844997 instance=ExtResource("1")]
+script = ExtResource("3")
+min_target_distance = 500
+max_target_distance = 500
+speed = 200
+destroy_on_hit = false
+damage = 1.0
+damage_increase_each_wave = 1.15
+destroy_on_leaving_screen = false
+
+[node name="Pivot8" type="Node2D" parent="BulletsFar" unique_id=94176357]
+script = ExtResource("2")
+rotation_speed = 1.2
+start_rotation = 180.0
+
+[node name="EnemyProjectile" parent="BulletsFar/Pivot8" unique_id=1805495799 instance=ExtResource("1")]
+script = ExtResource("3")
+min_target_distance = 550
+max_target_distance = 550
+speed = 200
+destroy_on_hit = false
+damage = 1.0
+damage_increase_each_wave = 1.15
+destroy_on_leaving_screen = false
+
+[node name="Pivot9" type="Node2D" parent="BulletsFar" unique_id=1404531755]
+script = ExtResource("2")
+rotation_speed = 1.2
+start_rotation = 180.0
+
+[node name="EnemyProjectile" parent="BulletsFar/Pivot9" unique_id=867362333 instance=ExtResource("1")]
+script = ExtResource("3")
+min_target_distance = 600
+max_target_distance = 600
+speed = 200
+destroy_on_hit = false
+damage = 1.0
+damage_increase_each_wave = 1.15
+destroy_on_leaving_screen = false
+
+[node name="Pivot10" type="Node2D" parent="BulletsFar" unique_id=1314873701]
+script = ExtResource("2")
+rotation_speed = 1.2
+start_rotation = 180.0
+
+[node name="EnemyProjectile" parent="BulletsFar/Pivot10" unique_id=1415860597 instance=ExtResource("1")]
+script = ExtResource("3")
+min_target_distance = 650
+max_target_distance = 650
+speed = 200
+destroy_on_hit = false
+damage = 1.0
+damage_increase_each_wave = 1.15
+destroy_on_leaving_screen = false
+
+[node name="BulletsClose" type="Node2D" parent="." unique_id=870688198]
+
+[node name="Pivot" type="Node2D" parent="BulletsClose" unique_id=632106098]
+script = ExtResource("2")
+rotation_speed = 1.2
+start_rotation = 90.0
+
+[node name="EnemyProjectile" parent="BulletsClose/Pivot" unique_id=1438187027 instance=ExtResource("1")]
+script = ExtResource("3")
+min_target_distance = 250
+max_target_distance = 250
+speed = 200
+destroy_on_hit = false
+damage = 1.0
+damage_increase_each_wave = 1.15
+destroy_on_leaving_screen = false
+
+[node name="Pivot2" type="Node2D" parent="BulletsClose" unique_id=776375882]
+script = ExtResource("2")
+rotation_speed = 1.2
+start_rotation = 90.0
+
+[node name="EnemyProjectile" parent="BulletsClose/Pivot2" unique_id=1928533852 instance=ExtResource("1")]
+script = ExtResource("3")
+min_target_distance = 300
+max_target_distance = 300
+speed = 200
+destroy_on_hit = false
+damage = 1.0
+damage_increase_each_wave = 1.15
+destroy_on_leaving_screen = false
+
+[node name="Pivot3" type="Node2D" parent="BulletsClose" unique_id=1861677146]
+script = ExtResource("2")
+rotation_speed = 1.2
+start_rotation = 90.0
+
+[node name="EnemyProjectile" parent="BulletsClose/Pivot3" unique_id=1377391791 instance=ExtResource("1")]
+script = ExtResource("3")
+min_target_distance = 350
+max_target_distance = 350
+speed = 200
+destroy_on_hit = false
+damage = 1.0
+damage_increase_each_wave = 1.15
+destroy_on_leaving_screen = false
+
+[node name="Pivot4" type="Node2D" parent="BulletsClose" unique_id=1886632731]
+script = ExtResource("2")
+rotation_speed = 1.2
+start_rotation = 90.0
+
+[node name="EnemyProjectile" parent="BulletsClose/Pivot4" unique_id=209440477 instance=ExtResource("1")]
+script = ExtResource("3")
+min_target_distance = 400
+max_target_distance = 400
+speed = 200
+destroy_on_hit = false
+damage = 1.0
+damage_increase_each_wave = 1.15
+destroy_on_leaving_screen = false
+
+[node name="Pivot7" type="Node2D" parent="BulletsClose" unique_id=1244323645]
+script = ExtResource("2")
+rotation_speed = 1.2
+start_rotation = 270.0
+
+[node name="EnemyProjectile" parent="BulletsClose/Pivot7" unique_id=971192415 instance=ExtResource("1")]
+script = ExtResource("3")
+min_target_distance = 250
+max_target_distance = 250
+speed = 200
+destroy_on_hit = false
+damage = 1.0
+damage_increase_each_wave = 1.15
+destroy_on_leaving_screen = false
+
+[node name="Pivot8" type="Node2D" parent="BulletsClose" unique_id=1644761545]
+script = ExtResource("2")
+rotation_speed = 1.2
+start_rotation = 270.0
+
+[node name="EnemyProjectile" parent="BulletsClose/Pivot8" unique_id=1756173533 instance=ExtResource("1")]
+script = ExtResource("3")
+min_target_distance = 300
+max_target_distance = 300
+speed = 200
+destroy_on_hit = false
+damage = 1.0
+damage_increase_each_wave = 1.15
+destroy_on_leaving_screen = false
+
+[node name="Pivot9" type="Node2D" parent="BulletsClose" unique_id=1778837392]
+script = ExtResource("2")
+rotation_speed = 1.2
+start_rotation = 270.0
+
+[node name="EnemyProjectile" parent="BulletsClose/Pivot9" unique_id=692735454 instance=ExtResource("1")]
+script = ExtResource("3")
+min_target_distance = 350
+max_target_distance = 350
+speed = 200
+destroy_on_hit = false
+damage = 1.0
+damage_increase_each_wave = 1.15
+destroy_on_leaving_screen = false
+
+[node name="Pivot10" type="Node2D" parent="BulletsClose" unique_id=1896073785]
+script = ExtResource("2")
+rotation_speed = 1.2
+start_rotation = 270.0
+
+[node name="EnemyProjectile" parent="BulletsClose/Pivot10" unique_id=208195103 instance=ExtResource("1")]
+script = ExtResource("3")
+min_target_distance = 400
+max_target_distance = 400
+speed = 200
+destroy_on_hit = false
+damage = 1.0
+damage_increase_each_wave = 1.15
+destroy_on_leaving_screen = false

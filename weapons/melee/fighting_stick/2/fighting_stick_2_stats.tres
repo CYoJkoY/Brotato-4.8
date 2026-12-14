@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="MeleeWeaponStats" format=3 uid="uid://cwxf0ockb8oo3"]
+
+[ext_resource type="Script" uid="uid://demjjfnbhyj1j" path="res://weapons/weapon_stats/melee_weapon_stats.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://beeim0626gtpl" path="res://weapons/melee_sounds/whoosh_weapon_knife_swing_03.wav" id="2"]
+[ext_resource type="AudioStream" uid="uid://do7es78mbdk1r" path="res://weapons/melee_sounds/whoosh_weapon_knife_swing_01.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://d4nkmqbx0k2jp" path="res://weapons/melee_sounds/whoosh_weapon_knife_swing_02.wav" id="4"]
+
+[resource]
+script = ExtResource("1")
+alternate_attack_type = true
+cooldown = 40
+damage = 15
+max_range = 175
+scaling_stats = Array[Array]([["stat_levels", 0.85], ["stat_melee_damage", 0.65]])
+shooting_sounds = Array[Resource]([ExtResource("3"), ExtResource("4"), ExtResource("2")])

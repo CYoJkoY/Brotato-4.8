@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="EffectBehaviorData" format=3 uid="uid://ctxk18pgijdn7"]
+
+[ext_resource type="Script" uid="uid://cjxy7xurxdd1w" path="res://items/global/effect_behavior_data.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://c8biutsvk4b64" path="res://effect_behaviors/enemies/mutant_enemy_effect_behavior.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+scene = ExtResource("2")

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemAppearanceData" format=3 uid="uid://bvcyte7jayov4"]
+
+[ext_resource type="Texture2D" uid="uid://sp8g1v80e7s3" path="res://items/all/00_base_game/boxing_glove/boxing_glove.png" id="1"]
+[ext_resource type="Script" uid="uid://uud3k6ym61f1" path="res://items/global/item_appearance_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+sprite = ExtResource("1")
+position = 3
+depth = 1200.0

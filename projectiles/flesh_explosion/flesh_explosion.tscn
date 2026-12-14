@@ -1,0 +1,112 @@
+[gd_scene format=3 uid="uid://cu3wbi6t5f8pd"]
+
+[ext_resource type="PackedScene" uid="uid://cxj7vs3iifv" path="res://overlap/hitbox.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://3b3irhdvvqb1" path="res://projectiles/rocket/explosion.png" id="2"]
+[ext_resource type="Script" uid="uid://ca23lr2j83v2h" path="res://projectiles/player_explosion.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://dmq4xrow8pgl" path="res://particles/sprites/particle_1.png" id="4"]
+[ext_resource type="AudioStream" uid="uid://pl7vpymqybw6" path="res://projectiles/flesh_explosion/bullet_impact_body_flesh_01.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://diyca81edjkbu" path="res://projectiles/flesh_explosion/bullet_impact_body_flesh_02.wav" id="7"]
+[ext_resource type="PackedScene" uid="uid://biui0jm0hc2cj" path="res://particles/explosion_smoke.tscn" id="9"]
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 147.34
+
+[sub_resource type="Animation" id="2"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [ExtResource("2")]
+}
+
+[sub_resource type="Animation" id="3"]
+resource_name = "explode"
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("2"), null]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.05),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"emit_smoke"
+}]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Hitbox")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.05),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"disable"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xrbtb"]
+_data = {
+&"RESET": SubResource("2"),
+&"explode": SubResource("3")
+}
+
+[node name="PlayerExplosion" type="Node2D" unique_id=1397352390]
+script = ExtResource("3")
+explosion_sounds = Array[Resource]([ExtResource("5"), ExtResource("7")])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1401662561]
+unique_name_in_owner = true
+self_modulate = Color(0.788235, 0.788235, 0.788235, 0.392157)
+scale = Vector2(1.36719, 1.36719)
+texture = ExtResource("2")
+
+[node name="Hitbox" parent="." unique_id=116277904 instance=ExtResource("1")]
+unique_name_in_owner = true
+visible = false
+collision_layer = 8
+
+[node name="Collision" parent="Hitbox" index="0" unique_id=1139598001]
+position = Vector2(0, 3)
+shape = SubResource("1")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=674460114]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_xrbtb")
+
+[node name="ExplosionSmoke" parent="." unique_id=1219608743 instance=ExtResource("9")]
+unique_name_in_owner = true
+amount = 10
+texture = ExtResource("4")
+color = Color(0.607843, 0.266667, 0.266667, 1)
+take_background_color = false
+
+[connection signal="hit_something" from="Hitbox" to="." method="_on_Hitbox_hit_something"]
+[connection signal="killed_something" from="Hitbox" to="." method="_on_Hitbox_killed_something"]
+
+[editable path="Hitbox"]

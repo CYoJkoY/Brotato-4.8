@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://cqxnk3n5ncy7q"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "item_goldfish"
+text_key = "EFFECT_INCREASE_TIER_ON_REROLL"
+value = 1
+custom_key = "increase_tier_on_reroll"
+storage_method = 4

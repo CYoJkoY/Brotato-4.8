@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bttstpyp2h3gf"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://c6pj6ul6fvt6q" path="res://items/all/04_primal_dread/dino_egg/dino_egg_icon_2.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/dino_egg/dino_egg_2_effect_0.tres" id="3"]
+[ext_resource type="Resource" uid="uid://bxehwei4q28a" path="res://items/all/04_primal_dread/dino_egg/dino_egg_1.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+tags = Array[String](["pet"])
+replaced_by = ExtResource("4")
+my_id = "item_dino_egg_2"
+unlocked_by_default = true
+can_be_looted = false
+icon = ExtResource("2")
+name = "ITEM_DINO_EGG"
+tier = 2
+value = 65
+effects = Array[Resource]([ExtResource("3")])
+is_lockable = false

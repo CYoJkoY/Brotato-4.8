@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dohc44b4qb0sc"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cmt6b5jjp2l1g" path="res://items/all/04_primal_dread/pocket_watch/pocket_watch_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/pocket_watch/pocket_watch_effect_0.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/pocket_watch/pocket_watch_effect_1.tres" id="4"]
+[ext_resource type="Resource" uid="uid://dbt1gqsgpinat" path="res://items/all/04_primal_dread/pocket_watch/pocket_appearance.tres" id="5"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("5")])
+my_id = "item_pocket_watch"
+icon = ExtResource("2")
+name = "ITEM_POCKET_WATCH"
+tier = 2
+value = 60
+effects = Array[Resource]([ExtResource("3"), ExtResource("4")])

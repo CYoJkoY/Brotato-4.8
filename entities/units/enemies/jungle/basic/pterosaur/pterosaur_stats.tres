@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://chx40qg845iig"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cg7mcrtjkx5y6" path="res://entities/units/enemies/jungle/basic/pterosaur/pterosaur_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 8
+health_increase_each_wave = 6.0
+speed_randomization = 50
+damage_increase_each_wave = 0.85
+value = 2
+gold_spread = 30

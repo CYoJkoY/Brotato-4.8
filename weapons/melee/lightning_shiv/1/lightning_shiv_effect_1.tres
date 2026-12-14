@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ProjectilesOnHitEffect" format=3 uid="uid://ba2ca3555mc45"]
+
+[ext_resource type="Script" uid="uid://begf7ilx6sxod" path="res://effects/weapons/projectiles_on_hit_effect.gd" id="1"]
+[ext_resource type="Resource" path="res://weapons/melee/lightning_shiv/1/lightning_shiv_projectile.tres" id="2"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="3"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("3")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("1")
+weapon_stats = ExtResource("2")
+auto_target_enemy = true
+key = "effect_lightning_on_hit"
+value = 1
+custom_args = Array[Resource]([SubResource("1")])

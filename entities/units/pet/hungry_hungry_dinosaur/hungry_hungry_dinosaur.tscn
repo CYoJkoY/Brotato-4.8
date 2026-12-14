@@ -1,0 +1,190 @@
+[gd_scene format=3 uid="uid://eu2bij5kve5p"]
+
+[ext_resource type="PackedScene" uid="uid://cq76xj2fjfx68" path="res://entities/units/pet/pet.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cg8owd4plmy62" path="res://entities/units/pet/hungry_hungry_dinosaur/hungry_hungry_dinosaur.gd" id="2"]
+[ext_resource type="Script" uid="uid://bie3esgvvd8ib" path="res://entities/units/target_behavior/hungry_hungry_dinosaur_target_behavior.gd" id="3"]
+[ext_resource type="Resource" path="res://entities/units/pet/hungry_hungry_dinosaur/hungry_hungry_dinosaur_stats.tres" id="4"]
+[ext_resource type="Script" uid="uid://ga5ns7i6aupx" path="res://overlap/hitbox.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://c6pd0cwy35gw2" path="res://entities/units/pet/hungry_hungry_dinosaur/hhd_sp_jaw.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://b602rbs63od1a" path="res://entities/units/pet/hungry_hungry_dinosaur/hhd_sp_body.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://ekl4jihx1i7u" path="res://entities/units/pet/hungry_hungry_dinosaur/hhd_sp_napkin.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://busqrsw62swvk" path="res://entities/units/pet/hungry_hungry_dinosaur/hhd_sp_hand_l.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://df5eqqp5p3j06" path="res://entities/units/pet/hungry_hungry_dinosaur/hhd_sp_head.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://5dixc3ktktxv" path="res://entities/units/pet/ammosaurus/ammosaurus_shadow.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://cceiu4gkj5056" path="res://entities/units/pet/hand_pet.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://bfuve2rv2ego0" path="res://entities/units/pet/hungry_hungry_dinosaur/hhd_sp_tail.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://cx2jmw0gwedwo" path="res://entities/units/pet/hungry_hungry_dinosaur/hhd_sp_napkin_tail.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://0f84am8yarbc" path="res://entities/units/pet/hungry_hungry_dinosaur/hhd_sp_hand_r.png" id="15"]
+[ext_resource type="AudioStream" uid="uid://csnpwytu63hug" path="res://entities/units/pet/hungry_hungry_dinosaur/hhd_pet_sound.wav" id="17"]
+
+[sub_resource type="ViewportTexture" id="1"]
+viewport_path = NodePath("Animation/SubViewport")
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 20.0
+
+[sub_resource type="CircleShape2D" id="3"]
+radius = 22.0
+
+[sub_resource type="CircleShape2D" id="4"]
+radius = 600.0
+
+[sub_resource type="CircleShape2D" id="5"]
+radius = 40.0
+
+[sub_resource type="CircleShape2D" id="6"]
+resource_local_to_scene = true
+radius = 150.0
+
+[sub_resource type="CircleShape2D" id="7"]
+radius = 34.0
+
+[node name="HungryHungryDinosaur" unique_id=999016317 instance=ExtResource("1")]
+script = ExtResource("2")
+bonus_damage_per_fruit = 2
+damage_tracking_id = "item_hungry_hungry_dinosaur"
+pet_sound = ExtResource("17")
+max_size_scale = 2.0
+fruits_for_max_size = 20
+ground_offset_from_shadow = Vector2(0, 47.5)
+stats = ExtResource("4")
+
+[node name="Animation" parent="." index="0" unique_id=13954443]
+position = Vector2(0, -19.8171)
+
+[node name="shadow" type="Sprite2D" parent="Animation" index="0" unique_id=1856516875]
+position = Vector2(0, -26.656)
+texture = ExtResource("11")
+
+[node name="SubViewport" type="SubViewport" parent="Animation" index="1" unique_id=981498722]
+disable_3d = true
+transparent_bg = true
+size = Vector2i(200, 200)
+render_target_update_mode = 3
+
+[node name="offset" type="Node2D" parent="Animation/SubViewport" index="0" unique_id=935117541]
+position = Vector2(98.158, 104.786)
+
+[node name="body" type="Sprite2D" parent="Animation/SubViewport/offset" index="0" unique_id=1512196306]
+position = Vector2(0, 16.7946)
+texture = ExtResource("7")
+offset = Vector2(6.689, -40.328)
+
+[node name="hand_r" type="Sprite2D" parent="Animation/SubViewport/offset/body" index="0" unique_id=95962551]
+position = Vector2(19, -19)
+texture = ExtResource("15")
+offset = Vector2(-12.311, -21.328)
+
+[node name="tail" type="Sprite2D" parent="Animation/SubViewport/offset/body" index="1" unique_id=1629576033]
+position = Vector2(-9.157, -7.388)
+texture = ExtResource("13")
+offset = Vector2(17.689, -33.328)
+
+[node name="head" type="Sprite2D" parent="Animation/SubViewport/offset/body" index="2" unique_id=1816644441]
+position = Vector2(-11, -30)
+scale = Vector2(1.023, 0.975)
+texture = ExtResource("10")
+offset = Vector2(17.689, -10.328)
+
+[node name="jaw" type="Sprite2D" parent="Animation/SubViewport/offset/body/head" index="0" unique_id=1493655897]
+position = Vector2(0, -6)
+texture = ExtResource("6")
+offset = Vector2(17.689, -4.328)
+
+[node name="napkin" type="Sprite2D" parent="Animation/SubViewport/offset/body" index="3" unique_id=1195288330]
+position = Vector2(-11, -28.957)
+texture = ExtResource("8")
+offset = Vector2(17.689, -10.328)
+
+[node name="napkin_tail" type="Sprite2D" parent="Animation/SubViewport/offset/body/napkin" index="0" unique_id=504515010]
+position = Vector2(-4, -1)
+texture = ExtResource("14")
+offset = Vector2(21.689, -9.328)
+
+[node name="hand_l" type="Sprite2D" parent="Animation/SubViewport/offset/body" index="4" unique_id=1120551800]
+position = Vector2(-9, -21)
+texture = ExtResource("9")
+offset = Vector2(15.689, -19.328)
+
+[node name="Sprite2D" parent="Animation" index="2" unique_id=2072580014]
+texture = SubResource("1")
+offset = Vector2(0, -23.9166)
+
+[node name="hand_pet" type="Sprite2D" parent="Animation" index="3" unique_id=381431862]
+visible = false
+position = Vector2(67.2862, -82.5688)
+rotation = 0.39619
+texture = ExtResource("12")
+offset = Vector2(-14.2688, 31.621)
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+visible = false
+position = Vector2(0, -18)
+shape = SubResource("2")
+
+[node name="Hurtbox" parent="." index="2"]
+visible = false
+position = Vector2(0, -19)
+
+[node name="Collision" parent="Hurtbox" index="0"]
+shape = SubResource("3")
+
+[node name="AnimationPlayer" parent="." index="3" unique_id=1385912510]
+
+[node name="MovementBehavior" parent="." index="5" unique_id=1463225823]
+stop_close_to_target = true
+distance_to_target = 40.0
+
+[node name="TargetBehavior" parent="." index="6" unique_id=311572106]
+visible = false
+script = ExtResource("3")
+target_player_if_no_target = false
+pet_id = "hungry_hungry_dinosaur"
+exclude_elite_and_boss_target = false
+
+[node name="Range" type="Area2D" parent="TargetBehavior" index="0" unique_id=730172510]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TargetBehavior/Range" index="0" unique_id=1299715540]
+shape = SubResource("4")
+
+[node name="Hitbox" type="Area2D" parent="." index="10" unique_id=1580676059]
+unique_name_in_owner = true
+visible = false
+position = Vector2(0, -18)
+collision_layer = 1024
+collision_mask = 0
+script = ExtResource("5")
+
+[node name="Collision" type="CollisionShape2D" parent="Hitbox" index="0" unique_id=32698837]
+shape = SubResource("5")
+
+[node name="FruitArea" type="Area2D" parent="." index="11" unique_id=1240797203]
+visible = false
+position = Vector2(0, -18)
+collision_layer = 0
+collision_mask = 32
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FruitArea" index="0" unique_id=142441158]
+shape = SubResource("6")
+
+[node name="FruitEatArea" type="Area2D" parent="." index="12" unique_id=2008645172]
+visible = false
+position = Vector2(0, -18)
+collision_layer = 0
+collision_mask = 32
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FruitEatArea" index="0" unique_id=1350451163]
+shape = SubResource("7")
+
+[connection signal="target_found" from="TargetBehavior" to="MovementBehavior" method="_on_TargetBehavior_target_found"]
+[connection signal="target_player" from="TargetBehavior" to="MovementBehavior" method="_on_TargetBehavior_target_player"]
+[connection signal="body_entered" from="TargetBehavior/Range" to="TargetBehavior" method="_on_Range_body_entered"]
+[connection signal="body_exited" from="TargetBehavior/Range" to="TargetBehavior" method="_on_Range_body_exited"]
+[connection signal="hit_something" from="Hitbox" to="." method="_on_Hitbox_hit_something"]
+[connection signal="area_entered" from="FruitArea" to="." method="_on_FruitArea_area_entered"]
+[connection signal="area_exited" from="FruitArea" to="." method="_on_FruitArea_area_exited"]
+[connection signal="area_entered" from="FruitEatArea" to="." method="_on_FruitEatArea_area_entered"]
+
+[editable path="Hurtbox"]

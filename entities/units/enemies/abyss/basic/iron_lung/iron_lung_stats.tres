@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://d2ueaibrsisr"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cigl8mihxno5k" path="res://entities/units/enemies/abyss/basic/iron_lung/iron_lung_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 5
+health_increase_each_wave = 4.0
+speed = 0
+damage_increase_each_wave = 0.25
+knockback_resistance = 1.0
+can_drop_consumables = false
+base_drop_chance = 0.0
+item_drop_chance = 0.0
+armor = 3
+armor_increase_each_wave = 0.5

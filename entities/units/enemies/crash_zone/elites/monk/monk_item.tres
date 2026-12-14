@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://bm6t6vvlwhnt2"]
+
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/elites/monk/monk_stats.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://dru6rkmq3dy38" path="res://entities/units/enemies/crash_zone/elites/monk/monk_icon.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cyuhe1kv5sf5o" path="res://entities/units/enemies/crash_zone/elites/monk/monk_screen.png" id="3"]
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="4"]
+
+[resource]
+script = ExtResource("4")
+is_elite = true
+stats = ExtResource("1")
+behaviour_description = "MONK_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("3")
+my_id = "monk"
+icon = ExtResource("2")
+name = "MONK_NAME"

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="WaveGroupData" format=3 uid="uid://bew5i6ermba07"]
+
+[ext_resource type="Script" uid="uid://bqcw4jrsw3ww8" path="res://zones/wave_group_data.gd" id="1"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/zones/abyss/017/d6_unit_2.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+spawn_timing = 15
+repeating_interval = 10
+spawn_edge_of_map = true
+wave_units_data = Array[Resource]([ExtResource("2")])
+min_difficulty = 6

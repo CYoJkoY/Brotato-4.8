@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://8ibhddiv6acb"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://dcakvod6qvkti" path="res://weapons/ranged/double_barrel_shotgun/gun_shotgun_sawed_off_shot_03.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://dakfxg0sl0i4w" path="res://weapons/ranged/double_barrel_shotgun/gun_shotgun_sawed_off_shot_02.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://di1astfquiqqv" path="res://weapons/ranged/double_barrel_shotgun/gun_shotgun_sawed_off_shot_01.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://cqlsq2q8ypc3p" path="res://weapons/ranged/double_barrel_shotgun/gun_shotgun_sawed_off_shot_04.wav" id="6"]
+
+[resource]
+script = ExtResource("1")
+nb_projectiles = 4
+projectile_spread = 0.5
+piercing = 2
+piercing_dmg_reduction = 0.3
+damage = 9
+crit_damage = 2.0
+max_range = 350
+knockback = 8
+scaling_stats = Array[Array]([["stat_ranged_damage", 0.9]])
+shooting_sounds = Array[Resource]([ExtResource("5"), ExtResource("4"), ExtResource("3"), ExtResource("6")])
+sound_db_mod = -15

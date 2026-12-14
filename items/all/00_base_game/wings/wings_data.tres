@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dg2tg35ros7sa"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/wings/wings_effect_3.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/wings/wings_effect_2.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/wings/wings_effect_1.tres" id="3"]
+[ext_resource type="Resource" uid="uid://xd40xrimwdq0" path="res://items/all/00_base_game/wings/wings_appearance.tres" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://6r4mm1xqk8u7" path="res://items/all/00_base_game/wings/wings_icon.png" id="6"]
+
+[resource]
+script = ExtResource("5")
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["stat_speed", "stat_range"])
+my_id = "item_wings"
+unlocked_by_default = true
+icon = ExtResource("6")
+name = "ITEM_WINGS"
+tier = 2
+value = 85
+effects = Array[Resource]([ExtResource("3"), ExtResource("2"), ExtResource("1")])

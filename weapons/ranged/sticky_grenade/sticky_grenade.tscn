@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://c8r4n2hn5htad"]
+
+[ext_resource type="PackedScene" uid="uid://b4ekb1ag6e3jy" path="res://dlcs/dlc_1/weapons/ranged/grenade_launcher/grenade_launcher.tscn" id="1"]
+[ext_resource type="Shader" uid="uid://bwibfb5clqjev" path="res://resources/shaders/outline.gdshader" id="2"]
+[ext_resource type="Texture2D" uid="uid://bp1eue3ppdb4j" path="res://weapons/ranged/sticky_grenade/sticky_grenade.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dmlue866v3u7f" path="res://weapons/ranged/sticky_grenade/sticky_grenade_thrown.png" id="5"]
+
+[sub_resource type="ShaderMaterial" id="1"]
+resource_local_to_scene = true
+shader = ExtResource("2")
+shader_parameter/width = 2.0
+shader_parameter/alpha = 1.0
+shader_parameter/desaturation = 0.0
+shader_parameter/texture_size = Vector2(0, 0)
+shader_parameter/outline_color_0 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_1 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_2 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_3 = Color(0, 0, 0, 0)
+
+[sub_resource type="RectangleShape2D" id="2"]
+size = Vector2(64, 74.6086)
+
+[sub_resource type="CircleShape2D" id="3"]
+resource_local_to_scene = true
+radius = 72.4431
+
+[node name="Grenade" unique_id=2024845058 instance=ExtResource("1")]
+throwned_projectile_texture = ExtResource("5")
+outline_shader_mat = SubResource("1")
+
+[node name="Sprite2D" parent="." index="0" unique_id=2142352091]
+position = Vector2(6, -6)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3")
+
+[node name="Collision" parent="Sprite2D/Hitbox" parent_id_path=PackedInt32Array(1982303982) index="0" unique_id=1139598001]
+position = Vector2(0, 2.86956)
+shape = SubResource("2")
+
+[node name="CollisionShape2D" parent="Range" parent_id_path=PackedInt32Array(988966627) index="0" unique_id=140108034]
+shape = SubResource("3")
+
+[editable path="Sprite2D/Hitbox"]

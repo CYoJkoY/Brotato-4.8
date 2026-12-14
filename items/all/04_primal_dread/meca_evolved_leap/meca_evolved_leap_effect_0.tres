@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="MultiplyValueEffect" format=3 uid="uid://du6s1d4gqg571"]
+
+[ext_resource type="Script" uid="uid://dd2pfr3t2dqms" path="res://effects/items/multiply_value_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+tracking_text = "item_meca_evolved_leap"
+key = "stat_evolution"
+text_key = "EFFECT_MULTIPLY_VALUE"
+value = 2
+effect_sign = 6

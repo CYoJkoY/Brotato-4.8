@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://bbcxxmbaeel84"]
+
+[ext_resource type="Script" uid="uid://d2sk03v7y7qib" path="res://items/upgrades/upgrade_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bnaitl8b2hbsi" path="res://items/upgrades/crit_damage/crit_dmg.png" id="2"]
+[ext_resource type="Resource" path="res://items/upgrades/crit_damage/3/crit_damage_3_effect.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "UPGRADE_CRIT_DAMAGE"
+tier = 2
+effects = Array[Resource]([ExtResource("3")])

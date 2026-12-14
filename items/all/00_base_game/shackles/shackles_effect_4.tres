@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="StatCapEffect" format=3 uid="uid://bjpn8rypt4274"]
+
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="1"]
+[ext_resource type="Script" uid="uid://pom3w7jpofeb" path="res://effects/items/stat_cap_effect.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("1")
+
+[resource]
+script = ExtResource("2")
+set_cap_to_current_stat = "stat_speed"
+key = "speed_cap"
+text_key = "EFFECT_SPEED_CAP_AT_CURRENT_VALUE"
+custom_args = Array[Resource]([SubResource("1")])

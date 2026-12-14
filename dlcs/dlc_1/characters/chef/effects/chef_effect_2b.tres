@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="ItemExplodingAndBurnEffect" format=3 uid="uid://bfkmj5j1u01ub"]
+
+[ext_resource type="Script" uid="uid://5e5d3bywe51g" path="res://effects/items/item_exploding_and_burn_effect.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://ut3ocute5w" path="res://projectiles/explosion.tscn" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/characters/chef/effects/chef_explosion_stats.tres" id="3"]
+[ext_resource type="Resource" uid="uid://cbv571kcbfef6" path="res://dlcs/dlc_1/characters/chef/effects/chef_burning_data.tres" id="4"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="5"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("5")
+arg_index = 4
+arg_sign = 2
+
+[resource]
+script = ExtResource("1")
+burning_data = ExtResource("4")
+stats = ExtResource("3")
+tracking_key = "character_chef"
+explosion_scene = ExtResource("2")
+scale = 2.5
+base_smoke_amount = 20
+sound_db_mod = -13
+key = "explode_on_consumable_burning"
+text_key = "EFFECT_EXPLODE_AND_BURN_ON_CONSUMABLE"
+value = 1
+custom_args = Array[Resource]([SubResource("1")])

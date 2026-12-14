@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bu0re3ruweuph"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://4cpuul7iudti" path="res://items/all/00_base_game/tree/tree_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/tree/tree_effect_1.tres" id="3"]
+[ext_resource type="Resource" uid="uid://c7fx453h8nq1f" path="res://items/all/00_base_game/tree/tree_appearance.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["exploration"])
+my_id = "item_tree"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_TREE"
+value = 15
+effects = Array[Resource]([ExtResource("3")])

@@ -1,0 +1,281 @@
+[gd_scene format=3 uid="uid://dcg036k10ck7m"]
+
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
+[ext_resource type="PackedScene" path="res://ui/menus/ingame/upgrades_ui_player_container.tscn" id="2"]
+[ext_resource type="Script" uid="uid://ucgc0qh5fhig" path="res://ui/menus/ingame/upgrades_ui.gd" id="3"]
+[ext_resource type="AudioStream" uid="uid://6ngakfx50jps" path="res://items/consumables/meca_parts/dismantle_weapon.wav" id="4"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/stats_container.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/stat_popup.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://c88gvdc0lbxco" path="res://ui/menus/global/popup_manager.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/inventory_container.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/item_popup.tscn" id="9"]
+[ext_resource type="AudioStream" uid="uid://c4l63ridia7gw" path="res://resources/sounds/metal_small_movement_03.wav" id="10"]
+[ext_resource type="AudioStream" uid="uid://ccqvkmm5gwsbj" path="res://resources/sounds/metal_small_movement_06.wav" id="11"]
+[ext_resource type="AudioStream" uid="uid://bnmnhba8igc3o" path="res://items/consumables/meca_parts/mechanize_weapon.wav" id="12"]
+
+[node name="UpgradesUI" type="Control" unique_id=2086279926]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+pivot_offset = Vector2(-312, -488)
+theme = ExtResource("1")
+script = ExtResource("3")
+combine_sounds = Array[Resource]([ExtResource("10")])
+recycle_sounds = Array[Resource]([ExtResource("11")])
+mechanize_weapons_sounds = Array[AudioStream]([ExtResource("12")])
+dismantle_weapons_sounds = Array[AudioStream]([ExtResource("4")])
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=709589749]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1908141483]
+layout_mode = 2
+alignment = 1
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=430530976]
+layout_mode = 2
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="WeaponsColumn" type="MarginContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=667226711]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_constants/margin_top = 100
+
+[node name="WeaponsContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/WeaponsColumn" unique_id=1470952681 instance=ExtResource("8")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+set_neighbour_right = true
+display_recently_mutated_icon = true
+reserve_column_count = 3
+
+[node name="UpgradesUIPlayerContainer1" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=214920661 instance=ExtResource("2")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(600, 780)
+layout_mode = 2
+
+[node name="UpgradesContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1" index="1"]
+layout_mode = 2
+
+[node name="Title" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer" index="0"]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="HBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer" index="1"]
+layout_mode = 2
+
+[node name="UpgradeUI" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="MarginContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI" index="0"]
+layout_mode = 2
+
+[node name="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI/MarginContainer" index="0"]
+layout_mode = 2
+
+[node name="UpgradeDescription" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI/MarginContainer/VBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="EmptySpace" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI/MarginContainer/VBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="ChooseButton" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI/MarginContainer/VBoxContainer" index="2"]
+layout_mode = 2
+
+[node name="UpgradeUI2" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="MarginContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI2" index="0"]
+layout_mode = 2
+
+[node name="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI2/MarginContainer" index="0"]
+layout_mode = 2
+
+[node name="UpgradeDescription" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI2/MarginContainer/VBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="EmptySpace" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI2/MarginContainer/VBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="ChooseButton" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI2/MarginContainer/VBoxContainer" index="2"]
+layout_mode = 2
+
+[node name="UpgradeUI3" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer" index="2"]
+layout_mode = 2
+
+[node name="MarginContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI3" index="0"]
+layout_mode = 2
+
+[node name="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI3/MarginContainer" index="0"]
+layout_mode = 2
+
+[node name="UpgradeDescription" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI3/MarginContainer/VBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="EmptySpace" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI3/MarginContainer/VBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="ChooseButton" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI3/MarginContainer/VBoxContainer" index="2"]
+layout_mode = 2
+
+[node name="UpgradeUI4" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer" index="3"]
+layout_mode = 2
+
+[node name="MarginContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI4" index="0"]
+layout_mode = 2
+
+[node name="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI4/MarginContainer" index="0"]
+layout_mode = 2
+
+[node name="UpgradeDescription" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI4/MarginContainer/VBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="EmptySpace" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI4/MarginContainer/VBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="ChooseButton" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI4/MarginContainer/VBoxContainer" index="2"]
+layout_mode = 2
+focus_neighbor_right = NodePath("../../../../../../../MarginContainer/StatsContainer/MarginContainer/VBoxContainer2/HBoxContainer/Primary")
+
+[node name="HBoxContainer2" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer" index="2"]
+layout_mode = 2
+
+[node name="Control2" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer2" index="0"]
+layout_mode = 2
+
+[node name="RerollButton" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer2" index="1"]
+layout_mode = 2
+
+[node name="progress_reroll" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer2/RerollButton" index="1"]
+layout_mode = 0
+
+[node name="AdditionalIcon" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer2/RerollButton" index="2"]
+layout_mode = 0
+expand_mode = 1
+
+[node name="Control" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer2" index="2"]
+layout_mode = 2
+
+[node name="ItemsContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1" index="2"]
+layout_mode = 2
+
+[node name="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer" index="0"]
+layout_mode = 2
+
+[node name="Title" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer" index="0"]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="ItemPanelContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="MarginContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer/ItemPanelContainer" index="0"]
+layout_mode = 2
+
+[node name="ItemDescriptionScroll" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer/ItemPanelContainer/MarginContainer" index="0"]
+layout_mode = 2
+
+[node name="ItemDescription" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer/ItemPanelContainer/MarginContainer/ItemDescriptionScroll" index="0"]
+layout_mode = 2
+
+[node name="HBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer" index="2"]
+layout_mode = 2
+
+[node name="MecaEffectContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer/HBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="MecaEffectButton0" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer/HBoxContainer/MecaEffectContainer" index="0"]
+layout_mode = 2
+
+[node name="MecaEffectButton1" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer/HBoxContainer/MecaEffectContainer" index="1"]
+layout_mode = 2
+
+[node name="TakeButton" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer/HBoxContainer" index="1"]
+layout_mode = 2
+focus_neighbor_left = NodePath("../../../../../MarginContainer/StatsContainer/MarginContainer/VBoxContainer2/HBoxContainer/Primary")
+icon_alignment = 2
+
+[node name="DiscardButton" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer/HBoxContainer" index="2"]
+layout_mode = 2
+focus_neighbor_right = NodePath("../../../../../MarginContainer/StatsContainer/MarginContainer/VBoxContainer2/HBoxContainer/Primary")
+
+[node name="button_y_icon" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer/HBoxContainer/DiscardButton" index="0"]
+layout_mode = 0
+expand_mode = 1
+
+[node name="RecycleValueDisplay" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer/HBoxContainer/DiscardButton" index="1"]
+layout_mode = 0
+
+[node name="BanButton" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer/HBoxContainer" index="3"]
+layout_mode = 2
+
+[node name="progress_ban" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer/HBoxContainer/BanButton" index="0"]
+layout_mode = 0
+
+[node name="HBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer/HBoxContainer/BanButton" index="1"]
+layout_mode = 0
+
+[node name="button_b_icon" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer/HBoxContainer/BanButton/HBoxContainer" index="0"]
+layout_mode = 2
+expand_mode = 1
+
+[node name="label_banitem" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer/HBoxContainer/BanButton/HBoxContainer" index="1"]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="icon_ban" parent="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/ItemsContainer/VBoxContainer/HBoxContainer/BanButton/HBoxContainer" index="2"]
+layout_mode = 2
+expand_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=163662419]
+layout_mode = 2
+theme_override_constants/margin_top = 100
+
+[node name="StatsContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/MarginContainer" unique_id=1900887737 instance=ExtResource("5")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(384, 740)
+layout_mode = 2
+size_flags_vertical = 0
+loop_focus_top = true
+loop_focus_bottom = true
+
+[node name="StatPopup1" parent="." unique_id=244862975 instance=ExtResource("6")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 32.0
+offset_top = 1029.0
+offset_right = 1888.0
+offset_bottom = 1039.0
+
+[node name="PopupManager" parent="." unique_id=1117166584 instance=ExtResource("7")]
+
+[node name="BlockBackground" type="ColorRect" parent="." unique_id=1058898234]
+unique_name_in_owner = true
+visible = false
+modulate = Color(1, 1, 1, 0.686275)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 1)
+
+[node name="ItemPopup" parent="." unique_id=1019594845 instance=ExtResource("9")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+buttons_enabled = true
+
+[editable path="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1"]
+[editable path="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI"]
+[editable path="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI2"]
+[editable path="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI3"]
+[editable path="MarginContainer/VBoxContainer/HBoxContainer2/UpgradesUIPlayerContainer1/UpgradesContainer/HBoxContainer/UpgradeUI4"]

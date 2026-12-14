@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="SetData" format=3 uid="uid://cim41l2p4ulrl"]
+
+[ext_resource type="Script" uid="uid://chxkxc8wyshbo" path="res://items/sets/set_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/sets/medical/2/set_2_effect_1.tres" id="2"]
+[ext_resource type="Resource" path="res://items/sets/medical/3/set_3_effect_1.tres" id="3"]
+[ext_resource type="Resource" path="res://items/sets/medical/4/set_4_effect_1.tres" id="4"]
+[ext_resource type="Resource" path="res://items/sets/medical/5/set_5_effect_1.tres" id="5"]
+[ext_resource type="Resource" path="res://items/sets/medical/6/set_6_effect_1.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+my_id = "set_medical"
+name = "WEAPON_CLASS_MEDICAL"
+set_bonuses = [[ExtResource("2")], [ExtResource("3")], [ExtResource("4")], [ExtResource("5")], [ExtResource("6")]]

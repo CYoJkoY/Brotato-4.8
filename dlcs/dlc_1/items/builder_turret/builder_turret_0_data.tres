@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bi0edg2pkgiab"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://bvep17o6oune5" path="res://dlcs/dlc_1/items/builder_turret/effects/builder_turret_effect_1.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://d28q1a4vku11j" path="res://dlcs/dlc_1/items/builder_turret/builder_turret_0_icon.png" id="3"]
+[ext_resource type="Resource" uid="uid://d1nl2xupl4eux" path="res://dlcs/dlc_1/items/builder_turret/effects/builder_turret_effect_0.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+my_id = "item_builder_turret_0"
+unlocked_by_default = true
+can_be_looted = false
+icon = ExtResource("3")
+name = "ITEM_BUILDER_TURRET"
+effects = Array[Resource]([ExtResource("4"), ExtResource("2")])
+tracking_text = "[EMPTY]"

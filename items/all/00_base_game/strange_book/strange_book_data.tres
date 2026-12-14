@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://2pig2gtohhcf"]
+
+[ext_resource type="Texture2D" uid="uid://5bf3qjnttyyl" path="res://items/all/00_base_game/strange_book/strange_book_icon.png" id="1"]
+[ext_resource type="Resource" uid="uid://c3v32sefbo5sh" path="res://items/all/00_base_game/strange_book/strange_book_effect_1.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/strange_book/strange_book_effect_3.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/strange_book/strange_book_effect_2.tres" id="4"]
+[ext_resource type="Resource" uid="uid://cggqxipvwv0y5" path="res://items/all/00_base_game/strange_book/strange_book_appearance.tres" id="5"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="6"]
+
+[resource]
+script = ExtResource("6")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("5")])
+tags = Array[String](["stat_engineering", "stat_elemental_damage"])
+my_id = "item_strange_book"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_STRANGE_BOOK"
+tier = 2
+value = 70
+effects = Array[Resource]([ExtResource("2"), ExtResource("4"), ExtResource("3")])

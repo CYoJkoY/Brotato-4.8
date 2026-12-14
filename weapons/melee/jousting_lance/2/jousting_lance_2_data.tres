@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://dv4xvg1kth32c"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://djhn675jngkfv" path="res://weapons/melee/jousting_lance/jousting_lance_icon.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://b1xng73qw7f0i" path="res://weapons/melee/jousting_lance/jousting_lance.tscn" id="3"]
+[ext_resource type="Resource" path="res://weapons/melee/jousting_lance/2/jousting_lance_2_stats.tres" id="4"]
+[ext_resource type="Resource" path="res://weapons/melee/jousting_lance/3/jousting_lance_3_data.tres" id="5"]
+[ext_resource type="Resource" path="res://weapons/melee/jousting_lance/2/jousting_lance_2_effect_1.tres" id="6"]
+[ext_resource type="Resource" path="res://weapons/melee/jousting_lance/2/jousting_lance_2_effect_2.tres" id="7"]
+[ext_resource type="Resource" uid="uid://8rhj7drxfwrq" path="res://items/sets/medieval/medieval_set_data.tres" id="8"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_jousting_lance"
+sets = Array[Resource]([ExtResource("8")])
+scene = ExtResource("3")
+stats = ExtResource("4")
+upgrades_into = ExtResource("5")
+my_id = "weapon_jousting_lance_2"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "WEAPON_JOUSTING_LANCE"
+tier = 1
+value = 36
+effects = Array[Resource]([ExtResource("6"), ExtResource("7")])

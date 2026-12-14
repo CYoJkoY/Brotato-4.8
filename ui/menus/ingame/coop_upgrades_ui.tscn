@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://c04k3foj2wjyh"]
+
+[ext_resource type="PackedScene" path="res://ui/menus/shop/coop_stat_popup.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://c88gvdc0lbxco" path="res://ui/menus/global/popup_manager.tscn" id="2"]
+[ext_resource type="AudioStream" uid="uid://c4l63ridia7gw" path="res://resources/sounds/metal_small_movement_03.wav" id="3"]
+[ext_resource type="PackedScene" path="res://ui/menus/ingame/coop_upgrades_ui_player_container.tscn" id="4"]
+[ext_resource type="Script" uid="uid://ucgc0qh5fhig" path="res://ui/menus/ingame/upgrades_ui.gd" id="5"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="6"]
+[ext_resource type="Script" uid="uid://cx7yo8tx8grt2" path="res://ui/menus/global/focus_emulator_base_data.gd" id="7"]
+[ext_resource type="Script" uid="uid://b1mu4a36fvks3" path="res://ui/menus/global/focus_emulator.gd" id="8"]
+[ext_resource type="AudioStream" uid="uid://6ngakfx50jps" path="res://items/consumables/meca_parts/dismantle_weapon.wav" id="9"]
+[ext_resource type="AudioStream" uid="uid://bnmnhba8igc3o" path="res://items/consumables/meca_parts/mechanize_weapon.wav" id="10"]
+[ext_resource type="AudioStream" uid="uid://ccqvkmm5gwsbj" path="res://resources/sounds/metal_small_movement_06.wav" id="11"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("7")
+path = NodePath("../Content/HBoxContainer2/UpgradesUIPlayerContainer1")
+apply_player_color = true
+
+[sub_resource type="Resource" id="2"]
+script = ExtResource("7")
+path = NodePath("../Content/HBoxContainer2/UpgradesUIPlayerContainer2")
+apply_player_color = true
+
+[sub_resource type="Resource" id="3"]
+script = ExtResource("7")
+path = NodePath("../Content/HBoxContainer2/UpgradesUIPlayerContainer3")
+apply_player_color = true
+
+[sub_resource type="Resource" id="4"]
+script = ExtResource("7")
+path = NodePath("../Content/HBoxContainer2/UpgradesUIPlayerContainer4")
+apply_player_color = true
+
+[node name="CoopUpgradesUI" type="Control" unique_id=810538647]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+pivot_offset = Vector2(-312, -488)
+theme = ExtResource("6")
+script = ExtResource("5")
+is_coop_ui = true
+combine_sounds = Array[Resource]([ExtResource("3")])
+recycle_sounds = Array[Resource]([ExtResource("11")])
+mechanize_weapons_sounds = Array[AudioStream]([ExtResource("10")])
+dismantle_weapons_sounds = Array[AudioStream]([ExtResource("9")])
+
+[node name="Content" type="Control" parent="." unique_id=676638678]
+anchors_preset = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Content" unique_id=1332885359]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 0
+
+[node name="UpgradesUIPlayerContainer1" parent="Content/HBoxContainer2" unique_id=1072715852 instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="UpgradesUIPlayerContainer2" parent="Content/HBoxContainer2" unique_id=1690860628 instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+player_index = 1
+
+[node name="UpgradesUIPlayerContainer3" parent="Content/HBoxContainer2" unique_id=1231670535 instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+player_index = 2
+
+[node name="UpgradesUIPlayerContainer4" parent="Content/HBoxContainer2" unique_id=916953074 instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+player_index = 3
+
+[node name="StatPopup1" parent="Content" unique_id=1161127769 instance=ExtResource("1")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+
+[node name="StatPopup2" parent="Content" unique_id=2112320659 instance=ExtResource("1")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+
+[node name="StatPopup3" parent="Content" unique_id=273476230 instance=ExtResource("1")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+
+[node name="StatPopup4" parent="Content" unique_id=695321678 instance=ExtResource("1")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+
+[node name="PopupManager" parent="." unique_id=399004241 instance=ExtResource("2")]
+
+[node name="FocusEmulator1" type="Node2D" parent="." unique_id=1778623758]
+script = ExtResource("8")
+focus_base_data = Array[Resource]([SubResource("1")])
+player_index = 0
+
+[node name="FocusEmulator2" type="Node2D" parent="." unique_id=2105560082]
+script = ExtResource("8")
+focus_base_data = Array[Resource]([SubResource("2")])
+player_index = 1
+
+[node name="FocusEmulator3" type="Node2D" parent="." unique_id=792593322]
+script = ExtResource("8")
+focus_base_data = Array[Resource]([SubResource("3")])
+player_index = 2
+
+[node name="FocusEmulator4" type="Node2D" parent="." unique_id=1361598898]
+script = ExtResource("8")
+focus_base_data = Array[Resource]([SubResource("4")])
+player_index = 3

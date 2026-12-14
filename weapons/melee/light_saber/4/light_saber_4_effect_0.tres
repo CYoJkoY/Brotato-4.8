@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DeflectProjectilesEffect" format=3 uid="uid://d4maudsws27jy"]
+
+[ext_resource type="Script" uid="uid://ojxtu5paa3v8" path="res://effects/weapons/deflect_projectiles_effect.gd" id="1"]
+[ext_resource type="Resource" uid="uid://gne6rauwb34b" path="res://weapons/melee/light_saber/4/light_saber_4_deflect_stats.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+weapon_stats = ExtResource("2")
+text_key = "EFFECT_DEFLECT_PROJECTILES"

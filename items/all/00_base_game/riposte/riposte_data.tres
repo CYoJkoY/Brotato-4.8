@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://df51rq7i4wbaf"]
+
+[ext_resource type="Texture2D" uid="uid://b20kxmm3vbw2d" path="res://items/all/00_base_game/riposte/riposte_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/riposte/riposte_effect_0.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/riposte/riposte_effect_1.tres" id="3"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="4"]
+
+[resource]
+script = ExtResource("4")
+tags = Array[String](["stat_dodge", "stat_melee_damage"])
+my_id = "item_riposte"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_RIPOSTE"
+tier = 1
+value = 40
+effects = Array[Resource]([ExtResource("2"), ExtResource("3")])
+tracking_text = "DAMAGE_DEALT"

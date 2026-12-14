@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="MeleeWeaponStats" format=3 uid="uid://drulwb7qjt4j8"]
+
+[ext_resource type="Script" uid="uid://demjjfnbhyj1j" path="res://weapons/weapon_stats/melee_weapon_stats.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://cb2g1pfo4c3vc" path="res://dlcs/dlc_1/items/sunken_bell/bell_large_ringing_01.wav" id="2"]
+
+[resource]
+script = ExtResource("1")
+damage = 100
+scaling_stats = Array[Array]([["stat_melee_damage", 5.0], ["stat_ranged_damage", 5.0], ["stat_elemental_damage", 5.0], ["stat_engineering", 5.0]])
+shooting_sounds = Array[Resource]([ExtResource("2")])

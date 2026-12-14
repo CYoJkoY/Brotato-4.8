@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bmf30rogfumqa"]
+
+[ext_resource type="Script" uid="uid://vlxylfa28omy" path="res://singletons/sound_service.gd" id="1"]
+
+[node name="sound_service" type="Node" unique_id=931870460]
+script = ExtResource("1")

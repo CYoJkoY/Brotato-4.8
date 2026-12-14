@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://cma5twam43c1j"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/basic/dire_junkie/dire_junkie_stats.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://ccs4k6m7dsm4v" path="res://entities/units/enemies/crash_zone/basic/dire_junkie/dire_junkie_icon.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("2")
+behaviour_description = "DIRE_JUNKIE_BEHAVIOUR_DESCRIPTION"
+my_id = "dire_junkie"
+icon = ExtResource("3")
+name = "DIRE_JUNKIE_NAME"

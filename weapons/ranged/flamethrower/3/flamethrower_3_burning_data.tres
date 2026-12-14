@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="BurningData" format=3 uid="uid://bojdyvndsa6tg"]
+
+[ext_resource type="Script" uid="uid://d2wxx5ffoxfju" path="res://effects/burning_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+chance = 1.0
+damage = 3
+duration = 5

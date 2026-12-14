@@ -1,0 +1,245 @@
+[gd_scene format=3 uid="uid://nom7wxf37wdr"]
+
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_26_outline.tres" id="1"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_22.tres" id="2"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://dhsromw8i8vm1" path="res://ui/menus/shop/icon_panel.tscn" id="4"]
+[ext_resource type="Script" uid="uid://bg7px2qqdwjuk" path="res://ui/menus/shop/item_description.gd" id="5"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="6"]
+[ext_resource type="StyleBox" path="res://resources/themes/button_styles/button_invisible.tres" id="7"]
+[ext_resource type="Theme" uid="uid://cggsv8kcecwap" path="res://resources/themes/no_scrollbar_theme.tres" id="8"]
+[ext_resource type="FontFile" uid="uid://c1qjbvueubpuj" path="res://resources/fonts/raw/NotoSansTC-Medium.otf" id="9"]
+[ext_resource type="FontFile" uid="uid://d3amx4vj2ocw7" path="res://resources/fonts/raw/Anybody-Medium.ttf" id="10"]
+[ext_resource type="FontFile" uid="uid://dqlb2dlr0jbtc" path="res://resources/fonts/raw/NotoSansJP-Medium.otf" id="11"]
+[ext_resource type="FontFile" uid="uid://nb182flga0ay" path="res://resources/fonts/raw/NotoSansSC-Medium.otf" id="12"]
+[ext_resource type="FontFile" uid="uid://b66hsgpiruadx" path="res://resources/fonts/raw/NotoSansKR-Medium.otf" id="13"]
+[ext_resource type="PackedScene" uid="uid://bkuc7336q7jd1" path="res://items/global/effect_line.tscn" id="14"]
+[ext_resource type="Texture2D" uid="uid://dxw6opqvo84mf" path="res://updates/item_sets_art/u14_paws_n_claws_icon.png" id="15"]
+
+[sub_resource type="FontFile" id="1"]
+fallbacks = Array[Font]([ExtResource("10"), ExtResource("11"), ExtResource("13"), ExtResource("12"), ExtResource("9")])
+subpixel_positioning = 0
+msdf_pixel_range = 14
+msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+
+[sub_resource type="FontFile" id="2"]
+fallbacks = Array[Font]([ExtResource("10"), ExtResource("11"), ExtResource("13"), ExtResource("12"), ExtResource("9")])
+subpixel_positioning = 0
+msdf_pixel_range = 14
+msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+
+[node name="ItemDescription" type="VBoxContainer" unique_id=1250711485]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -960.0
+offset_top = -540.0
+offset_right = -639.0
+offset_bottom = -149.0
+size_flags_vertical = 3
+theme = ExtResource("3")
+theme_override_constants/separation = 30
+script = ExtResource("5")
+effect_line = ExtResource("14")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=403478681]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="IconPanel" parent="HBoxContainer" unique_id=1159076116 instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HBoxContainer" unique_id=1952451417]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("8")
+follow_focus = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/ScrollContainer" unique_id=628518611]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Name" type="Label" parent="HBoxContainer/ScrollContainer/VBoxContainer" unique_id=63037659]
+unique_name_in_owner = true
+modulate = Color(0.0784314, 0.164706, 0.219608, 1)
+custom_minimum_size = Vector2(210, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1")
+text = "ITEM_NAME"
+
+[node name="Category" type="Button" parent="HBoxContainer/ScrollContainer/VBoxContainer" unique_id=1847695315]
+unique_name_in_owner = true
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(0.917647, 0.886275, 0.690196, 1)
+theme_override_colors/font_focus_color = Color(0.980392, 0.956863, 0.8, 1)
+theme_override_colors/font_pressed_color = Color(0.980392, 0.956863, 0.8, 1)
+theme_override_colors/font_hover_color = Color(0.980392, 0.956863, 0.8, 1)
+theme_override_colors/font_disabled_color = Color(0.980392, 0.956863, 0.8, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_styles/normal = ExtResource("7")
+theme_override_styles/pressed = ExtResource("7")
+theme_override_styles/hover = ExtResource("7")
+theme_override_styles/disabled = ExtResource("7")
+theme_override_styles/focus = ExtResource("7")
+text = "ITEM_CATEGORY"
+flat = true
+clip_text = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=187531227]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PlayerStatsDescr" type="MarginContainer" parent="VBoxContainer" unique_id=1097823047]
+visible = false
+layout_mode = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_right = 40
+
+[node name="PlayerStatsDescr_left" type="RichTextLabel" parent="VBoxContainer/PlayerStatsDescr" unique_id=1492485834]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_fonts/normal_font = SubResource("1")
+bbcode_enabled = true
+text = "Bought :"
+scroll_active = false
+
+[node name="PlayerStatsDescr_right" type="RichTextLabel" parent="VBoxContainer/PlayerStatsDescr" unique_id=1211614548]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_fonts/normal_font = SubResource("1")
+bbcode_enabled = true
+text = "%s"
+scroll_active = false
+
+[node name="WeaponStats" type="RichTextLabel" parent="VBoxContainer" unique_id=1343352144]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_fonts/normal_font = ExtResource("6")
+bbcode_enabled = true
+text = "BBCode blue
+qsdsqd
+qsdqsd"
+scroll_active = false
+
+[node name="Effects" type="VBoxContainer" parent="VBoxContainer" unique_id=1823653890]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 7
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=291036718]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 265)
+layout_mode = 2
+size_flags_vertical = 3
+follow_focus = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=2089266772]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="PlayerStatsDescr_scrolled" type="MarginContainer" parent="ScrollContainer/VBoxContainer" unique_id=1056709602]
+visible = false
+layout_mode = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_right = 40
+
+[node name="PlayerStatsDescr_scrolled_left" type="RichTextLabel" parent="ScrollContainer/VBoxContainer/PlayerStatsDescr_scrolled" unique_id=387361641]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/normal_font = SubResource("2")
+bbcode_enabled = true
+text = "Bought :"
+scroll_active = false
+
+[node name="PlayerStatsDescr_scrolled_right" type="RichTextLabel" parent="ScrollContainer/VBoxContainer/PlayerStatsDescr_scrolled" unique_id=1430916543]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/normal_font = SubResource("2")
+bbcode_enabled = true
+text = "%s"
+scroll_active = false
+
+[node name="WeaponStats_scrolled" type="RichTextLabel" parent="ScrollContainer/VBoxContainer" unique_id=375173435]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/normal_font = ExtResource("6")
+bbcode_enabled = true
+text = "BBCode blue
+qsdsqd
+qsdqsd"
+scroll_active = false
+
+[node name="Effects_scrolled" type="VBoxContainer" parent="ScrollContainer/VBoxContainer" unique_id=1566199286]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+
+[node name="effect_line" parent="ScrollContainer/VBoxContainer/Effects_scrolled" unique_id=1686181497 instance=ExtResource("14")]
+layout_mode = 2
+
+[node name="bottom_container" type="Control" parent="." unique_id=1539894334]
+layout_mode = 2
+
+[node name="icon_item_set" type="TextureRect" parent="bottom_container" unique_id=1976900649]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0.12549)
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -65.0
+offset_right = 65.0
+texture = ExtResource("15")
+expand_mode = 1
+stretch_mode = 6
+
+[connection signal="mouse_entered" from="HBoxContainer/ScrollContainer/VBoxContainer/Category" to="." method="_on_Category_mouse_entered"]
+[connection signal="mouse_exited" from="HBoxContainer/ScrollContainer/VBoxContainer/Category" to="." method="_on_Category_mouse_exited"]

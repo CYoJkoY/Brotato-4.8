@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://oqjydyupxvrk"]
+
+[ext_resource type="Resource" path="res://items/all/03_paws_n_claws/blazemander/blazemander.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://gtjj1kpn86xr" path="res://entities/units/pet/blazemander/blazemander_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_BLAZEMANDER_DESC"
+reward = ExtResource("1")
+my_id = "chal_blazemander"
+icon = ExtResource("2")
+name = "CHAL_BLAZEMANDER"
+value = 6

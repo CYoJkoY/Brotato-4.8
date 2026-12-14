@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bheb02wl7n1g1"]
+
+[ext_resource type="PackedScene" path="res://projectiles/player_projectile.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b2dc8tjg57a50" path="res://items/all/00_base_game/alien_eyes/alien_eye_projectile.png" id="2"]
+[ext_resource type="Script" uid="uid://cnm5qt3cwj3mr" path="res://projectiles/delayed_player_projectile.gd" id="3"]
+
+[sub_resource type="CircleShape2D" id="3"]
+radius = 20.0
+
+[node name="AlienEyesProjectile" unique_id=2113146906 instance=ExtResource("1")]
+script = ExtResource("3")
+rotation_speed = 1
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(0, 0)
+texture = ExtResource("2")
+
+[node name="Collision" parent="Hitbox" index="0"]
+position = Vector2(0, 0)
+shape = SubResource("3")
+
+[editable path="Hitbox"]

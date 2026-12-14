@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://cyp2rrm7wd0ru"]
+
+[ext_resource type="Texture2D" uid="uid://bxly7gd2fylou" path="res://items/all/00_base_game/alien_tongue/alien_tongue_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/characters/multitasker/multitasker_data.tres" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_GATHERER_DESC"
+reward_type = 6
+reward = ExtResource("2")
+number = 3
+my_id = "chal_gatherer_3"
+icon = ExtResource("1")
+name = "CHAL_GATHERER"
+value = 5000

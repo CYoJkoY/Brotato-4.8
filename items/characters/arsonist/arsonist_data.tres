@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://dt6gp2xe8ulwx"]
+
+[ext_resource type="Texture2D" uid="uid://c5tccsv308y5p" path="res://items/characters/arsonist/arsonist_icon.png" id="1"]
+[ext_resource type="Script" uid="uid://bxquaptypwqtl" path="res://items/characters/character_data.gd" id="2"]
+[ext_resource type="Resource" path="res://items/characters/arsonist/appearance/arsonist_app_skin.tres" id="3"]
+[ext_resource type="Resource" path="res://items/characters/arsonist/appearance/arsonist_app_eyes.tres" id="4"]
+[ext_resource type="Resource" path="res://items/characters/arsonist/appearance/arsonist_app_mouth.tres" id="5"]
+[ext_resource type="Resource" path="res://items/characters/arsonist/appearance/arsonist_app_back.tres" id="6"]
+[ext_resource type="Resource" path="res://weapons/melee/screwdriver/1/screwdriver_data.tres" id="7"]
+[ext_resource type="Resource" path="res://weapons/melee/torch/1/torch_data.tres" id="9"]
+[ext_resource type="Resource" path="res://weapons/ranged/molotov/1/molotov_data.tres" id="13"]
+[ext_resource type="Resource" path="res://items/characters/arsonist/arsonist_effect_explosion_fire.tres" id="14"]
+[ext_resource type="Resource" path="res://weapons/ranged/shredder/1/shredder_data.tres" id="15"]
+[ext_resource type="Resource" path="res://weapons/ranged/sticky_grenade/1/sticky_grenade_data.tres" id="16"]
+[ext_resource type="Resource" path="res://weapons/melee/plank/1/plank_data.tres" id="17"]
+[ext_resource type="Resource" path="res://items/characters/arsonist/arsonist_effect_burning_death_puddle.tres" id="18"]
+[ext_resource type="Resource" path="res://items/characters/arsonist/arsonist_effect_melee_gains.tres" id="19"]
+[ext_resource type="Resource" path="res://items/characters/arsonist/arsonist_effect_ranged_gains.tres" id="20"]
+[ext_resource type="Resource" path="res://items/characters/arsonist/arsonist_effect_engineering_gains.tres" id="21"]
+[ext_resource type="Resource" path="res://weapons/melee/lightning_shiv/1/lightning_shiv_data.tres" id="22"]
+[ext_resource type="Resource" path="res://weapons/ranged/wand/1/wand_data.tres" id="23"]
+[ext_resource type="Resource" path="res://items/characters/arsonist/arsonist_effect_speed.tres" id="24"]
+
+[resource]
+script = ExtResource("2")
+wanted_tags = Array[String](["stat_elemental_damage", "explosive"])
+banned_item_groups = Array[String](["melee_damage", "ranged_damage", "melee_and_ranged_damage"])
+banned_items = Array[String](["item_reinforced_steel", "item_strange_book", "item_nail", "item_toolbox", "item_pencil"])
+banned_upgrades = Array[String](["upgrade_melee_damage", "upgrade_ranged_damage", "upgrade_engineering"])
+banned_meca_stats = Array[String](["stat_melee_damage", "stat_ranged_damage", "stat_engineering"])
+starting_weapons = Array[Resource]([ExtResource("9"), ExtResource("13"), ExtResource("15"), ExtResource("16"), ExtResource("17"), ExtResource("22"), ExtResource("23"), ExtResource("7")])
+item_appearances = Array[Resource]([ExtResource("6"), ExtResource("4"), ExtResource("5"), ExtResource("3")])
+my_id = "character_arsonist"
+icon = ExtResource("1")
+name = "CHARACTER_ARSONIST"
+effects = Array[Resource]([ExtResource("14"), ExtResource("18"), ExtResource("24"), ExtResource("19"), ExtResource("20"), ExtResource("21")])

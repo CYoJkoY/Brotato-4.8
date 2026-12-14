@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ccdkfqgus72j3"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://clvguysscp3hb" path="res://dlcs/dlc_1/items/sunken_bell/sunken_bell_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/sunken_bell/appearances/sunken_bell_app_0.tres" id="3"]
+[ext_resource type="Resource" uid="uid://oagor1gneoo3" path="res://dlcs/dlc_1/items/sunken_bell/effects/sunken_bell_effect_0.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["explosive"])
+my_id = "item_sunken_bell"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_SUNKEN_BELL"
+tier = 2
+value = 50
+effects = Array[Resource]([ExtResource("4")])
+tracking_text = "DAMAGE_DEALT"

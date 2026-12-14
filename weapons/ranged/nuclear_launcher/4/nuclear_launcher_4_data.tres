@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://cwfhf8sitbpii"]
+
+[ext_resource type="Resource" uid="uid://cc8m6j6c0n82d" path="res://weapons/ranged/nuclear_launcher/4/nuclear_launcher_4_effect.tres" id="1"]
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://c4oh4eps5fkt6" path="res://weapons/ranged/nuclear_launcher/nuclear_launcher.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://ce0uclxi688m5" path="res://weapons/ranged/nuclear_launcher/nuclear_launcher_icon.png" id="4"]
+[ext_resource type="Resource" path="res://weapons/ranged/nuclear_launcher/4/nuclear_launcher_4_stats.tres" id="5"]
+[ext_resource type="Resource" uid="uid://bbpbl780ujohl" path="res://items/sets/heavy/heavy_set_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://dutfkmyq5uh6f" path="res://items/sets/explosive/explosive_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("2")
+weapon_id = "weapon_nuclear_launcher"
+type = 1
+sets = Array[Resource]([ExtResource("6"), ExtResource("7")])
+scene = ExtResource("3")
+stats = ExtResource("5")
+my_id = "weapon_nuclear_launcher_4"
+icon = ExtResource("4")
+name = "WEAPON_NUCLEAR_LAUNCHER"
+tier = 3
+value = 289
+effects = Array[Resource]([ExtResource("1")])

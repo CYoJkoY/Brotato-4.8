@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="WeaponTimedSlowOnHitEffect" format=3 uid="uid://badkbypebo1lg"]
+
+[ext_resource type="Script" uid="uid://drdx7q5af47rr" path="res://effects/weapons/weapon_timed_slow_on_hit_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+duration = 1.5
+key = "timed_slow_on_hit"
+text_key = "EFFECT_TIMED_SLOW_ON_HIT"
+value = 50

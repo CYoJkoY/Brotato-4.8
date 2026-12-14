@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ChanceStatDamageEffect" format=3 uid="uid://cxkyt7u31xaic"]
+
+[ext_resource type="Script" uid="uid://ddtmyne6tyvk1" path="res://effects/items/chance_stat_damage_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+chance = 100
+tracking_text = "character_lich"
+key = "stat_max_hp"
+text_key = "EFFECT_DEAL_DMG_WHEN_HEAL"
+value = 100
+custom_key = "dmg_when_heal"
+storage_method = 1

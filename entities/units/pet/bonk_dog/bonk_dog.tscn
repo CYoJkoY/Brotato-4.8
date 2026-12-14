@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://bwnmpke71fmjd"]
+
+[ext_resource type="PackedScene" uid="uid://cq76xj2fjfx68" path="res://entities/units/pet/pet.tscn" id="1"]
+[ext_resource type="Resource" path="res://entities/units/pet/bonk_dog/bonk_dog_stats.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://ch4v3c3l5t6ng" path="res://entities/units/pet/bonk_dog/shadow.png" id="3"]
+[ext_resource type="Script" uid="uid://dkuyhjlmulow4" path="res://entities/units/target_behavior/closest_enemy_target_behavior.gd" id="4"]
+[ext_resource type="Script" uid="uid://c0s4v04f81ro2" path="res://entities/units/pet/bonk_dog/bonk_dog.gd" id="5"]
+[ext_resource type="Script" uid="uid://ga5ns7i6aupx" path="res://overlap/hitbox.gd" id="6"]
+[ext_resource type="AudioStream" uid="uid://cqj4k6dp2mbj3" path="res://entities/units/pet/bonk_dog/bonk_dog_attack_0.wav" id="7"]
+[ext_resource type="Texture2D" uid="uid://cak8pp8fgem66" path="res://entities/units/pet/bonk_dog/head_top_2.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://bnc1uh0tghhfk" path="res://entities/units/pet/bonk_dog/head_down.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://dsri7xcso12ap" path="res://entities/units/pet/bonk_dog/tongue.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://bgels7um2vw7g" path="res://entities/units/pet/bonk_dog/body.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://b1qgfapyvkmvt" path="res://entities/units/pet/bonk_dog/collar.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://cceiu4gkj5056" path="res://entities/units/pet/hand_pet.png" id="17"]
+[ext_resource type="AudioStream" uid="uid://dnxwntlmo0vnv" path="res://entities/units/pet/bonk_dog/bonk_dog_attack_1.wav" id="20"]
+
+[sub_resource type="ViewportTexture" id="7"]
+viewport_path = NodePath("Animation/SubViewport")
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 600.0
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 49.8
+
+[node name="BonkDog" unique_id=422446387 instance=ExtResource("1")]
+script = ExtResource("5")
+charge_duration = 0.5
+min_squared_distance_for_jump_attack = 2000.0
+sound_attack = Array[Resource]([ExtResource("7"), ExtResource("20")])
+stats = ExtResource("2")
+
+[node name="Animation" parent="." index="0" unique_id=13954443]
+position = Vector2(0, -24)
+
+[node name="SubViewport" type="SubViewport" parent="Animation" index="0" unique_id=1988587791]
+disable_3d = true
+transparent_bg = true
+size = Vector2i(200, 200)
+render_target_update_mode = 3
+
+[node name="offset" type="Node2D" parent="Animation/SubViewport" index="0" unique_id=1940243602]
+position = Vector2(100, 128.987)
+
+[node name="body" type="Sprite2D" parent="Animation/SubViewport/offset" index="0" unique_id=310800228]
+position = Vector2(0, -33.778)
+texture = ExtResource("13")
+
+[node name="shadow" type="Sprite2D" parent="Animation/SubViewport/offset" index="1" unique_id=893433616]
+show_behind_parent = true
+position = Vector2(0, 5)
+texture = ExtResource("3")
+offset = Vector2(-1, -37.375)
+
+[node name="collar" type="Sprite2D" parent="Animation/SubViewport/offset" index="2" unique_id=1951469786]
+position = Vector2(2, -27)
+texture = ExtResource("14")
+offset = Vector2(-3, -12)
+
+[node name="head_down" type="Sprite2D" parent="Animation/SubViewport/offset/collar" index="0" unique_id=359330646]
+position = Vector2(0, -1.046)
+texture = ExtResource("10")
+offset = Vector2(-3, -11)
+
+[node name="tongue" type="Sprite2D" parent="Animation/SubViewport/offset/collar/head_down" index="0" unique_id=104882648]
+position = Vector2(6, -1)
+texture = ExtResource("11")
+offset = Vector2(-9, -10)
+
+[node name="head_top" type="Sprite2D" parent="Animation/SubViewport/offset/collar/head_down" index="1" unique_id=735184409]
+position = Vector2(-1, -4)
+texture = ExtResource("9")
+offset = Vector2(-2, -7)
+
+[node name="Sprite2D" parent="Animation" index="1" unique_id=2072580014]
+position = Vector2(1, 39.046)
+texture = SubResource("7")
+offset = Vector2(-1, -39.046)
+
+[node name="hand_pet" type="Sprite2D" parent="Animation" index="2" unique_id=29509308]
+visible = false
+position = Vector2(30, -67.645)
+rotation = 0.39619
+texture = ExtResource("17")
+offset = Vector2(-14.2688, 31.621)
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+visible = false
+
+[node name="Hurtbox" parent="." index="2"]
+visible = false
+
+[node name="AnimationPlayer" parent="." index="3" unique_id=1385912510]
+
+[node name="MovementBehavior" parent="." index="5" unique_id=1463225823]
+stop_close_to_target = true
+distance_to_target = 100.0
+
+[node name="TargetBehavior" parent="." index="6" unique_id=311572106]
+script = ExtResource("4")
+target_player_if_no_target = false
+pet_id = "bonk_dog"
+exclude_elite_and_boss_target = false
+
+[node name="Range" type="Area2D" parent="TargetBehavior" index="0" unique_id=1349481407]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TargetBehavior/Range" index="0" unique_id=1981981256]
+shape = SubResource("1")
+
+[node name="Hitbox" type="Area2D" parent="." index="10" unique_id=831112220]
+unique_name_in_owner = true
+visible = false
+position = Vector2(0, -20)
+collision_layer = 1024
+collision_mask = 0
+script = ExtResource("6")
+
+[node name="Collision" type="CollisionShape2D" parent="Hitbox" index="0" unique_id=1909297122]
+unique_name_in_owner = true
+shape = SubResource("2")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." index="11" unique_id=968488378]
+unique_name_in_owner = true
+volume_db = -5.0
+panning_strength = 1.62
+bus = &"Sound"
+
+[connection signal="target_found" from="TargetBehavior" to="MovementBehavior" method="_on_TargetBehavior_target_found"]
+[connection signal="target_player" from="TargetBehavior" to="MovementBehavior" method="_on_TargetBehavior_target_player"]
+[connection signal="body_entered" from="TargetBehavior/Range" to="TargetBehavior" method="_on_Range_body_entered"]
+[connection signal="body_exited" from="TargetBehavior/Range" to="TargetBehavior" method="_on_Range_body_exited"]
+[connection signal="hit_something" from="Hitbox" to="." method="_on_Hitbox_hit_something"]

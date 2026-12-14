@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dldflydub0gnn"]
+
+[ext_resource type="Texture2D" uid="uid://1rk3xxapjhfv" path="res://particles/sprites/particle_27.png" id="1"]
+[ext_resource type="Script" uid="uid://cartormquckhp" path="res://particles/pooled_particles.gd" id="2"]
+
+[sub_resource type="Curve" id="2"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[node name="SpeedBoostParticles" type="CPUParticles2D" unique_id=1571455323]
+emitting = false
+amount = 3
+texture = ExtResource("1")
+lifetime = 0.25
+one_shot = true
+explosiveness = 1.0
+emission_shape = 1
+emission_sphere_radius = 24.9
+direction = Vector2(0, -1)
+spread = 180.0
+gravity = Vector2(0, 0)
+scale_amount_curve = SubResource("2")
+color = Color(0.878431, 0.811765, 0.258824, 1)
+script = ExtResource("2")
+
+[node name="FinishedTimer" type="Timer" parent="." unique_id=1421430330]
+unique_name_in_owner = true
+one_shot = true
+autostart = true

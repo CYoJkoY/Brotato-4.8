@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://dlyp4148lqxcj"]
+
+[ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://ck3ykum1aqtnr" path="res://entities/units/enemies/corrupted_tree/corrupted_tree.png" id="3"]
+[ext_resource type="Script" uid="uid://cgltmhvyg7h7b" path="res://entities/units/movement_behaviors/stay_in_range_from_player_movement_behavior.gd" id="4"]
+[ext_resource type="PackedScene" path="res://projectiles/bullet_enemy/enemy_projectile.tscn" id="5"]
+[ext_resource type="Script" uid="uid://d1bcttlewpw86" path="res://projectiles/bullet_enemy/enemy_projectile_rotating.gd" id="6"]
+[ext_resource type="Resource" path="res://entities/units/enemies/corrupted_tree/corrupted_tree_stats.tres" id="7"]
+[ext_resource type="Script" uid="uid://d0rnefkgn57my" path="res://entities/units/enemies/corrupted_tree/pivot.gd" id="9"]
+
+[sub_resource type="CircleShape2D" id="4"]
+radius = 5.0
+
+[sub_resource type="CircleShape2D" id="5"]
+radius = 18.0
+
+[node name="Enemy" unique_id=1798506482 instance=ExtResource("1")]
+stats = ExtResource("7")
+mirror_sprite_with_movement = false
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+texture = ExtResource("3")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+position = Vector2(0, 1)
+shape = SubResource("4")
+
+[node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(37693228) index="0"]
+shape = SubResource("5")
+
+[node name="MovementBehavior" parent="." index="6" unique_id=1369972738]
+script = ExtResource("4")
+target_range = 400
+target_range_randomization = 50
+
+[node name="Pivot" type="Node2D" parent="." index="10" unique_id=950534532]
+position = Vector2(0, -32)
+script = ExtResource("9")
+
+[node name="EnemyProjectile" parent="Pivot" index="0" unique_id=769919953 instance=ExtResource("5")]
+script = ExtResource("6")
+min_target_distance = 100
+max_target_distance = 150
+speed = 50
+destroy_on_hit = false
+damage = 1.0
+damage_increase_each_wave = 1.0
+destroy_on_leaving_screen = false
+
+[connection signal="died" from="." to="Pivot" method="_on_Enemy_died"]
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

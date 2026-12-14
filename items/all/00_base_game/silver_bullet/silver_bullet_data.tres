@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b10pfckx2yutb"]
+
+[ext_resource type="Texture2D" uid="uid://dlhpq1hgctf3p" path="res://items/all/00_base_game/silver_bullet/silver_bullet_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/silver_bullet/silver_bullet_effect_1.tres" id="2"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+tags = Array[String](["stat_percent_damage"])
+my_id = "item_silver_bullet"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_SILVER_BULLET"
+tier = 2
+value = 70
+effects = Array[Resource]([ExtResource("2")])

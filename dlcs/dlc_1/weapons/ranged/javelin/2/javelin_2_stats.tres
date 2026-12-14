@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://b7nx4ohe7043i"]
+
+[ext_resource type="PackedScene" uid="uid://bw0g1l04p2pto" path="res://dlcs/dlc_1/weapons/ranged/javelin/javelin_projectile.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="2"]
+[ext_resource type="AudioStream" uid="uid://dkddlfvoxb50k" path="res://weapons/melee_sounds/whoosh_swish_high_fast_01.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://gwo6wm2b5tu8" path="res://weapons/melee_sounds/whoosh_swish_high_fast_04.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://deklfyrls8opj" path="res://weapons/melee_sounds/whoosh_swish_high_fast_03.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://bihfgpa2ag8ln" path="res://weapons/melee_sounds/whoosh_swish_high_fast_02.wav" id="6"]
+[ext_resource type="Texture2D" uid="uid://64smwx23taal" path="res://dlcs/dlc_1/weapons/ranged/javelin/javelin_reloading.png" id="7"]
+
+[resource]
+script = ExtResource("2")
+piercing = 3
+piercing_dmg_reduction = 0.25
+projectile_speed = 2000
+projectile_scene = ExtResource("1")
+cooldown = 55
+damage = 12
+crit_chance = 0.0
+crit_damage = 2.75
+max_range = 375
+shooting_sounds = Array[Resource]([ExtResource("3"), ExtResource("6"), ExtResource("5"), ExtResource("4")])
+custom_on_cooldown_sprite = ExtResource("7")

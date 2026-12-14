@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ccogas4grql7p"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/ashes/effects/ashes_effect_0.tres" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/ashes/appearances/ashes_app_0.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://cks7aajgwhx6s" path="res://dlcs/dlc_1/items/ashes/ashes_icon.png" id="4"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/ashes/effects/ashes_effect_1.tres" id="5"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/ashes/effects/ashes_effect_3.tres" id="6"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/ashes/effects/ashes_effect_2.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_attack_speed", "stat_percent_damage", "stat_range"])
+my_id = "item_ashes"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "ITEM_ASHES"
+tier = 3
+value = 100
+effects = Array[Resource]([ExtResource("2"), ExtResource("5"), ExtResource("7"), ExtResource("6")])
+tracking_text = "stats_lost"

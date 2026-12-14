@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://bfxnn22cwbiuj"]
+
+[ext_resource type="PackedScene" uid="uid://d3i6i3hediua0" path="res://projectiles/projectile.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://nths3q2m6rgm" path="res://projectiles/bullet_hells/bullet_environment.png" id="2"]
+[ext_resource type="Script" uid="uid://fdfi3ctrusne" path="res://projectiles/bullet_hells/bullet_hell_projectile.gd" id="3"]
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 17.0294
+
+[node name="BulletHellProjectile" unique_id=1387814489 instance=ExtResource("1")]
+script = ExtResource("3")
+destroy_on_leaving_screen = false
+
+[node name="Sprite2D" parent="." index="0" unique_id=1267947452]
+position = Vector2(0, 0)
+texture = ExtResource("2")
+
+[node name="Hitbox" parent="." index="1" unique_id=1520452848]
+collision_layer = 16
+
+[node name="Collision" parent="Hitbox" index="0" unique_id=1139598001]
+position = Vector2(0, 0)
+shape = SubResource("1")
+
+[connection signal="hit_something" from="Hitbox" to="." method="_on_Hitbox_hit_something"]
+
+[editable path="Hitbox"]

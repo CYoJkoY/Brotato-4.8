@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://c6e3icit2ynml"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/elites/spinosaurus/spinosaurus_stats.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://dpourmgjssylp" path="res://entities/units/enemies/jungle/elites/spinosaurus/spinosaurus_meca.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://gblv8u6ptqvo" path="res://entities/units/enemies/jungle/elites/spinosaurus/spinosaurus_screen.png" id="4"]
+
+[resource]
+script = ExtResource("1")
+is_elite = true
+stats = ExtResource("2")
+behaviour_description = "SPINOSAURUS_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("4")
+my_id = "spinosaurus"
+icon = ExtResource("3")
+name = "SPINOSAURUS_NAME"
+is_meca = true

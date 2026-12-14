@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://dqks10rkc7j26"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+arg_index = 1
+arg_sign = 2
+arg_value = 8
+
+[resource]
+script = ExtResource("1")
+key = "gain_pct_gold_start_wave"
+text_key = "effect_gain_pct_gold_start_wave_limited"
+value = 20
+custom_args = Array[Resource]([SubResource("1")])

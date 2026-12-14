@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://dwm2iqylfqau8"]
+
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://clojty2457ggj" path="res://items/stats/empty.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bbl25tg33efsk" path="res://ui/menus/pages/menu_codex/codex_mechanisms/piercing_screen.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+name = "PIERCING"
+subtitle = "SECONDARY"
+all_texts = Array[String](["MECHANISM_STAT_PIERCING_DESC0"])
+all_images = Array[Texture2D]([ExtResource("3")])

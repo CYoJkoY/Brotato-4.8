@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StatData" format=3 uid="uid://cvapiylyydl7i"]
+
+[ext_resource type="Script" uid="uid://dw8fb32cvrhyk" path="res://items/upgrades/stat_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cqospklh3ri6a" path="res://items/upgrades/attack_speed/attack_speed.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bdhh4s3s04e4l" path="res://items/stats/attack_speed.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+stat_name = "stat_attack_speed"
+icon = ExtResource("2")
+small_icon = ExtResource("3")
+is_primary_stat = true

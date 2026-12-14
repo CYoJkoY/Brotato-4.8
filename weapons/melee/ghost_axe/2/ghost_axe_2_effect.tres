@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="GainStatEveryKilledEnemiesEffect" format=3 uid="uid://dw6bcho5jwyvh"]
+
+[ext_resource type="Script" uid="uid://byg8773tctkwa" path="res://effects/weapons/gain_stat_every_killed_enemies_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("1")
+stat = "stat_percent_damage"
+key = "effect_gain_stat_every_killed_enemies"
+value = 18
+custom_args = Array[Resource]([SubResource("1")])

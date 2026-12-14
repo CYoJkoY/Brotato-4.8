@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemExplodingEffect" format=3 uid="uid://drn1l8mfkeiad"]
+
+[ext_resource type="PackedScene" uid="uid://ut3ocute5w" path="res://projectiles/explosion.tscn" id="1"]
+[ext_resource type="Script" uid="uid://bw226tit85fvd" path="res://effects/items/item_exploding_effect.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+tracking_key = "item_landmines"
+explosion_scene = ExtResource("1")
+scale = 1.75

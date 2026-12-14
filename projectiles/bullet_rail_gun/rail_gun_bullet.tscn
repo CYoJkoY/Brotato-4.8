@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://dy8nt2ak2uypk"]
+
+[ext_resource type="PackedScene" uid="uid://c7mp3hvum4bey" path="res://projectiles/player_projectile.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cl7aks6a6ti2h" path="res://projectiles/bullet_rail_gun/rail_gun_bullet.png" id="2"]
+[ext_resource type="Shader" uid="uid://bt02pxqrb4hpc" path="res://resources/shaders/shader_double_color.gdshader" id="3"]
+[ext_resource type="Texture2D" uid="uid://bl3tnxl3ab2fs" path="res://particles/sprites/particle_28.png" id="4"]
+[ext_resource type="Script" uid="uid://gmjvi7t5jwtb" path="res://projectiles/bullet_rail_gun/rail_gun_projectile.gd" id="5"]
+
+[sub_resource type="CanvasItemMaterial" id="10"]
+blend_mode = 1
+
+[sub_resource type="Gradient" id="11"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="ShaderMaterial" id="9"]
+shader = ExtResource("3")
+shader_parameter/color_A = Color(0.101961, 0.454902, 0.737255, 1)
+shader_parameter/color_B = Color(0.992157, 0.992157, 0.992157, 1)
+
+[node name="BulletProjectile" unique_id=1232034674 instance=ExtResource("1")]
+script = ExtResource("5")
+clear_material_when_pooled = false
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." index="0" unique_id=2060897227]
+unique_name_in_owner = true
+material = SubResource("10")
+position = Vector2(1, 1)
+amount = 16
+texture = ExtResource("4")
+lifetime = 0.2
+emission_shape = 1
+emission_sphere_radius = 8.09
+gravity = Vector2(0, 0)
+color = Color(0.298039, 0.298039, 0.298039, 1)
+color_ramp = SubResource("11")
+
+[node name="Sprite2D" parent="." index="1" unique_id=1267947452]
+material = SubResource("9")
+position = Vector2(1, 1)
+texture = ExtResource("2")
+
+[node name="Hitbox" parent="." index="2" unique_id=1520452848]
+visible = false
+position = Vector2(-23, 1)
+
+[editable path="Hitbox"]

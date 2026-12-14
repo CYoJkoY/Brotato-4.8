@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://dgvuija7xsjnv"]
+
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/melee/war_hammer/4/war_hammer_4_data.tres" id="1"]
+[ext_resource type="PackedScene" uid="uid://cmmwbjnrovwaw" path="res://dlcs/dlc_1/weapons/melee/war_hammer/war_hammer.tscn" id="2"]
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://b2h1vc4no7q2v" path="res://dlcs/dlc_1/weapons/melee/war_hammer/war_hammer_icon.png" id="4"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/melee/war_hammer/3/war_hammer_3_stats.tres" id="5"]
+[ext_resource type="Resource" uid="uid://bplg42eeoe3ap" path="res://dlcs/dlc_1/weapons/melee/war_hammer/war_hammer_effect.tres" id="6"]
+[ext_resource type="Resource" path="res://items/sets/tool/tool_set_data.tres" id="7"]
+[ext_resource type="Resource" path="res://items/sets/blunt/blunt_set_data.tres" id="8"]
+
+[resource]
+script = ExtResource("3")
+weapon_id = "weapon_war_hammer"
+sets = Array[Resource]([ExtResource("7"), ExtResource("8")])
+scene = ExtResource("2")
+stats = ExtResource("5")
+upgrades_into = ExtResource("1")
+my_id = "weapon_war_hammer_3"
+icon = ExtResource("4")
+name = "WEAPON_WAR_HAMMER"
+tier = 2
+value = 130
+effects = Array[Resource]([ExtResource("6")])

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WaveData" format=3]
+
+[ext_resource type="Script" path="res://zones/wave_data.gd" id="1"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/019/group_4.tres" id="2"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/019/group_5.tres" id="3"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/019/group_8.tres" id="4"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/019/d1_group_1b.tres" id="5"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/019/group_9.tres" id="6"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/019/group_2.tres" id="7"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/019/group_3.tres" id="8"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/019/d5_group_1b.tres" id="9"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/019/group_6.tres" id="10"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/019/group_10.tres" id="11"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/019/d3_group_1b.tres" id="12"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/019/group_11.tres" id="13"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/019/group_1.tres" id="14"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/019/d2_group_narwhal.tres" id="15"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/019/d4_group_anglerfish.tres" id="16"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/019/d6_group_scaled_goblin_shark.tres" id="17"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/019/d6_group_1.tres" id="18"]
+
+[resource]
+script = ExtResource("1")
+groups_data = Array[Resource]([ExtResource("14"), ExtResource("7"), ExtResource("8"), ExtResource("2"), ExtResource("3"), ExtResource("10"), ExtResource("15"), ExtResource("4"), ExtResource("6"), ExtResource("11"), ExtResource("13"), ExtResource("5"), ExtResource("12"), ExtResource("9"), ExtResource("16"), ExtResource("18"), ExtResource("17")])

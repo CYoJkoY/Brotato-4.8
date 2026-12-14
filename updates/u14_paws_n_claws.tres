@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="UpdateData" format=3 uid="uid://bkkujiqyay531"]
+
+[ext_resource type="Script" uid="uid://0gwa755qrpcj" path="res://global/update_data.gd" id="1"]
+[ext_resource type="Resource" path="res://updates/item_sets/u14_paws_n_claws_set.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://5fw2uvs1foga" path="res://updates/item_sets_art/u14_paws_n_claws_baner.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bimruiarnlq7t" path="res://ui/menus/title_screen/title_screen_u32_pawsAndClaws/keyart_u31_paws_n_claws_LOGO.PNG" id="4"]
+[ext_resource type="Resource" uid="uid://b8883g2er2i33" path="res://ui/menus/title_screen/title_screen_u32_pawsAndClaws/keyart_u32_data.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://dxw6opqvo84mf" path="res://updates/item_sets_art/u14_paws_n_claws_icon.png" id="6"]
+
+[resource]
+script = ExtResource("1")
+id = "paws_n_claws"
+name = "ITEM_SET_PAWS_N_CLAWS"
+item_set = ExtResource("2")
+icon = ExtResource("6")
+color = Color(0.952941, 0.611765, 0.572549, 1)
+baner_logo = ExtResource("4")
+baner_illu = ExtResource("3")
+title_screen_background_data = ExtResource("5")

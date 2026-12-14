@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://lftwgtawmcdq"]
+
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
+[ext_resource type="Script" uid="uid://d02ats87xmqrp" path="res://ui/menus/pages/mods/mod_container.gd" id="2"]
+[ext_resource type="StyleBox" path="res://resources/themes/button_styles/button_normal.tres" id="3"]
+
+[node name="ModContainer" type="PanelContainer" unique_id=1512775429]
+offset_right = 807.0
+offset_bottom = 75.0
+theme = ExtResource("1")
+script = ExtResource("2")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=128610190]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1478451550]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ModName" type="Button" parent="MarginContainer/HBoxContainer" unique_id=1536481301]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "mod_name"
+clip_text = true
+
+[node name="BlankSpace" type="Control" parent="MarginContainer/HBoxContainer" unique_id=1679145051]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ModToggle" type="CheckButton" parent="MarginContainer/HBoxContainer" unique_id=316645279]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_styles/hover_pressed = ExtResource("3")
+
+[connection signal="focus_entered" from="MarginContainer/HBoxContainer/ModName" to="." method="_on_ModName_focus_entered"]
+[connection signal="focus_exited" from="MarginContainer/HBoxContainer/ModName" to="." method="_on_ModName_focus_exited"]
+[connection signal="mouse_entered" from="MarginContainer/HBoxContainer/ModName" to="." method="_on_ModName_mouse_entered"]
+[connection signal="mouse_exited" from="MarginContainer/HBoxContainer/ModName" to="." method="_on_ModName_mouse_exited"]
+[connection signal="toggled" from="MarginContainer/HBoxContainer/ModToggle" to="." method="_on_ModToggle_toggled"]

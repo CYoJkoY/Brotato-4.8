@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://p4d6jvjf4tql"]
+
+[ext_resource type="Script" uid="uid://d2sk03v7y7qib" path="res://items/upgrades/upgrade_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cxc4as4cxh4jv" path="res://items/upgrades/harvesting/harvesting.png" id="2"]
+[ext_resource type="Resource" path="res://items/upgrades/harvesting/4/harvesting_4_effect.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+upgrade_id = "upgrade_harvesting"
+my_id = "upgrade_harvesting_4"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "UPGRADE_HARVESTING"
+tier = 3
+effects = Array[Resource]([ExtResource("3")])

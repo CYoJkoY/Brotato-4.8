@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://d0megfh0h06hx"]
+
+[ext_resource type="Texture2D" uid="uid://brd7l6cu7j6ye" path="res://items/all/00_base_game/jetpack/jetpack_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/characters/speedy/speedy_data.tres" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_STAT_DESC"
+reward_type = 6
+reward = ExtResource("2")
+stat = "stat_speed"
+my_id = "chal_fast"
+icon = ExtResource("1")
+name = "CHAL_FAST"
+value = 50

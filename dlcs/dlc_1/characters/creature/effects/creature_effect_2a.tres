@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://bo5hrisqx4t7a"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "item_fish_hook"
+text_key = "effect_cursed_starting_item"
+value = 1
+custom_key = "cursed_starting_item"
+storage_method = 1

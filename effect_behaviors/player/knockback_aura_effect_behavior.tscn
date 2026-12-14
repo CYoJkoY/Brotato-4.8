@@ -1,0 +1,127 @@
+[gd_scene format=3 uid="uid://bsayi71scd1ma"]
+
+[ext_resource type="Script" uid="uid://co83mp22kljt" path="res://effect_behaviors/player/knockback_aura_effect_behavior.gd" id="1"]
+[ext_resource type="PackedScene" path="res://overlap/hitbox.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://byb14q51jj0ns" path="res://dlcs/dlc_1/items/lantern/effects/lantern_effect_4.png" id="3"]
+[ext_resource type="AudioStream" uid="uid://d1ycew6lg3gs7" path="res://dlcs/dlc_1/items/lantern/lantern.wav" id="4"]
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 200.0
+
+[sub_resource type="Animation" id="3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite2D:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="2"]
+resource_name = "knockback"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 0.5),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(3.5, 3.5)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.5),
+"transitions": PackedFloat32Array(1, 1, 5),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite2D:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fb3lw"]
+_data = {
+&"RESET": SubResource("3"),
+&"knockback": SubResource("2")
+}
+
+[node name="KnockBackAuraEffectBehavior" type="Node2D" unique_id=636697117]
+script = ExtResource("1")
+sound_effect = ExtResource("4")
+
+[node name="KnockbackTimer" type="Timer" parent="." unique_id=1353727830]
+unique_name_in_owner = true
+
+[node name="Hitbox" parent="." unique_id=1237053368 instance=ExtResource("2")]
+unique_name_in_owner = true
+collision_mask = 4
+monitoring = true
+monitorable = false
+deals_damage = false
+
+[node name="Collision" parent="Hitbox" index="0"]
+shape = SubResource("1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=344306839]
+visible = false
+self_modulate = Color(1, 1, 1, 0.392157)
+texture = ExtResource("3")
+offset = Vector2(0, -10)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1723415869]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_fb3lw")
+
+[connection signal="timeout" from="KnockbackTimer" to="." method="_on_KnockbackTimer_timeout"]
+[connection signal="body_entered" from="Hitbox" to="." method="_on_Hitbox_body_entered"]
+[connection signal="body_exited" from="Hitbox" to="." method="_on_Hitbox_body_exited"]
+
+[editable path="Hitbox"]

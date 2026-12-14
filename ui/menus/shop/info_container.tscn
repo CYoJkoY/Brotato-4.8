@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://dfoff82xqiq07"]
+
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="1"]
+[ext_resource type="Script" uid="uid://diks6d32jrvmv" path="res://ui/menus/shop/info_container.gd" id="2"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="3"]
+
+[sub_resource type="StyleBoxFlat" id="1"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="LastWaveInfoContainer" type="VBoxContainer" unique_id=205291976]
+unique_name_in_owner = true
+offset_top = 294.0
+offset_right = 300.0
+offset_bottom = 387.0
+theme = ExtResource("3")
+script = ExtResource("2")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=2059333064]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("1")
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=568474938]
+layout_mode = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="Description" type="RichTextLabel" parent="PanelContainer/MarginContainer" unique_id=804504541]
+layout_mode = 2
+theme_override_fonts/normal_font = ExtResource("1")
+bbcode_enabled = true
+text = "DAMAGE_DEALT_LAST_WAVE"
+scroll_active = false

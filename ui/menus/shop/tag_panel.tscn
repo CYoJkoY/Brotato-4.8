@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://b2gjxglsexndl"]
+
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="2"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_22.tres" id="3"]
+[ext_resource type="Script" uid="uid://klq7edyhol63" path="res://ui/menus/shop/tag_panel.gd" id="4"]
+
+[node name="TagPanel" type="PanelContainer" unique_id=337058622]
+custom_minimum_size = Vector2(350, 0)
+offset_right = 14.0
+offset_bottom = 14.0
+theme = ExtResource("1")
+script = ExtResource("4")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1284758182]
+layout_mode = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=973579984]
+layout_mode = 2
+
+[node name="TagName" type="Label" parent="MarginContainer/VBoxContainer" unique_id=78370863]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.917647, 0.886275, 0.690196, 1)
+theme_override_fonts/font = ExtResource("3")
+text = "TAG_NAME"
+
+[node name="TagEffects" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=1644004568]
+layout_mode = 2
+theme_override_fonts/normal_font = ExtResource("2")
+bbcode_enabled = true
+text = "dsdsfdsfdsf"

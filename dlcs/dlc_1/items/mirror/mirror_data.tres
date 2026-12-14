@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cc275ehcnmtn0"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://d3ec4bp1lub1u" path="res://dlcs/dlc_1/items/mirror/mirror_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/mirror/appearances/mirror_app_0.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/mirror/effects/mirror_effect_0.tres" id="4"]
+[ext_resource type="Resource" uid="uid://dlg7j58l3tlla" path="res://dlcs/dlc_1/items/broken_mirror/broken_mirror_data.tres" id="5"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("3")])
+replaced_by = ExtResource("5")
+my_id = "item_mirror"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_MIRROR"
+tier = 2
+value = 60
+effects = Array[Resource]([ExtResource("4")])

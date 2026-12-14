@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://ht3nut68qkfe"]
+
+[ext_resource type="Texture2D" uid="uid://cssm0821msaqt" path="res://weapons/melee/plank/plank_icon.png" id="1"]
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://d1uewssc0md5x" path="res://weapons/melee/plank/plank.tscn" id="3"]
+[ext_resource type="Resource" path="res://weapons/melee/plank/1/plank_stats.tres" id="4"]
+[ext_resource type="Resource" uid="uid://cl1qpn3r4dt4d" path="res://weapons/melee/plank/1/plank_exploding_effect.tres" id="5"]
+[ext_resource type="Resource" path="res://weapons/melee/plank/2/plank_2_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://d2eyqiiqffa48" path="res://items/sets/fire/fire_set_data.tres" id="7"]
+[ext_resource type="Resource" uid="uid://dutfkmyq5uh6f" path="res://items/sets/explosive/explosive_set_data.tres" id="8"]
+
+[resource]
+script = ExtResource("2")
+weapon_id = "weapon_plank"
+sets = Array[Resource]([ExtResource("8"), ExtResource("7")])
+scene = ExtResource("3")
+stats = ExtResource("4")
+upgrades_into = ExtResource("6")
+my_id = "weapon_plank_1"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "WEAPON_PLANK"
+value = 15
+effects = Array[Resource]([ExtResource("5")])

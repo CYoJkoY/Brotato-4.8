@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="WaveUnitData" format=3 uid="uid://bh8t38c4pyo5i"]
+
+[ext_resource type="Script" uid="uid://bbgm0fuhok6xd" path="res://zones/wave_unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")

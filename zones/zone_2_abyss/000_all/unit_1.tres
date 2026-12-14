@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="WaveUnitData" format=3]
+
+[ext_resource type="Script" path="res://zones/wave_unit_data.gd" id="1"]
+[ext_resource type="PackedScene" path="res://dlcs/dlc_1/neutrals/tree/tree.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+type = 2
+unit_scene = ExtResource("2")
+unit_scene_name = "tree.tscn"
+max_number = 2
+spawn_chance = 0.33

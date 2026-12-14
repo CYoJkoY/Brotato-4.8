@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DoubleValueEffect" format=3 uid="uid://c7kw3uookihrr"]
+
+[ext_resource type="Script" uid="uid://1dgon1a0l5uf" path="res://effects/items/double_value_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value2 = 100
+sum_strategy = 1
+key = "hp_regen_bonus"
+text_key = "effect_hp_regen_bonus_double"
+value = 1

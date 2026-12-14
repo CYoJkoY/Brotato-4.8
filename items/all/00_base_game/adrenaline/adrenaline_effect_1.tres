@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ChanceStatDamageEffect" format=3 uid="uid://cue8okbcric0f"]
+
+[ext_resource type="Script" uid="uid://ddtmyne6tyvk1" path="res://effects/items/chance_stat_damage_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+chance = 50
+text_key = "EFFECT_HEAL_WHEN_DODGE"
+value = 5
+custom_key = "heal_on_dodge"
+storage_method = 1

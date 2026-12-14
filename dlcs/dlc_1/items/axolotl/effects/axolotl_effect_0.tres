@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="SwapMaxMinStatEffect" format=3 uid="uid://ie0rs73msba"]
+
+[ext_resource type="Script" uid="uid://dppliwmcp1y08" path="res://effects/items/swap_max_min_stat_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("1")
+text_key = "EFFECT_SWAP_MAX_MIN_STAT_POS"
+storage_method = 3
+effect_sign = 0
+custom_args = Array[Resource]([SubResource("1")])

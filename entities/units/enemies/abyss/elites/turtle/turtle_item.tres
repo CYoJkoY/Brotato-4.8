@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://di37jljbw3rcs"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://byvqftsa3ukkg" path="res://entities/units/enemies/abyss/elites/turtle/turtle_icon.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://ks0jb4g15erg" path="res://entities/units/enemies/abyss/elites/turtle/turtle_screen.png" id="3"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/elites/turtle/turtle_stats.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+is_elite = true
+stats = ExtResource("4")
+behaviour_description = "TURTLE_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("3")
+my_id = "turtle"
+icon = ExtResource("2")
+name = "TURTLE_NAME"

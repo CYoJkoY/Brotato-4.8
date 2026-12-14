@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://chj6yhle5y7ok"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dk656vgwtt4hw" path="res://weapons/melee/power_fist/power_fist_icon.png" id="2"]
+[ext_resource type="Resource" path="res://weapons/melee/power_fist/4/power_fist_4_stats.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://c6yp10mml7po8" path="res://weapons/melee/power_fist/power_fist.tscn" id="4"]
+[ext_resource type="Resource" uid="uid://cjkqvwnl58byw" path="res://weapons/melee/power_fist/4/power_fist_4_exploding_effect.tres" id="5"]
+[ext_resource type="Resource" uid="uid://dk1xgyeflyy58" path="res://items/sets/unarmed/unarmed_set_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://dutfkmyq5uh6f" path="res://items/sets/explosive/explosive_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_power_fist"
+sets = Array[Resource]([ExtResource("6"), ExtResource("7")])
+scene = ExtResource("4")
+stats = ExtResource("3")
+my_id = "weapon_power_fist_4"
+icon = ExtResource("2")
+name = "WEAPON_POWER_FIST"
+tier = 3
+value = 221
+effects = Array[Resource]([ExtResource("5")])

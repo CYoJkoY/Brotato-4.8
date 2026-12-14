@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://hbqi5gq4o5jt"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://dqks10rkc7j26" path="res://items/all/00_base_game/piggy_bank/piggy_bank_effect_1.tres" id="2"]
+[ext_resource type="Resource" uid="uid://f8lit0qw36qx" path="res://items/all/00_base_game/piggy_bank/piggy_bank_appearance.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://cbgn5u6gvcgsm" path="res://items/all/00_base_game/piggy_bank/piggy_bank_icon.png" id="4"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("3")])
+my_id = "item_piggy_bank"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "ITEM_PIGGY_BANK"
+tier = 1
+value = 40
+effects = Array[Resource]([ExtResource("2")])
+tracking_text = "MATERIALS_GAINED"

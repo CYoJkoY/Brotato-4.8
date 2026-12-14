@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="RatzillaEffect" format=3 uid="uid://calp5h4il8y7o"]
+
+[ext_resource type="Script" uid="uid://u1x50kgo4wb" path="res://effects/items/ratzilla_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://bgku6k2p13m15" path="res://entities/units/pet/ratzilla/ratzilla.tscn" id="3"]
+[ext_resource type="Resource" uid="uid://dcslhabxw1na5" path="res://entities/units/pet/ratzilla/ratzilla_weapon_stats.tres" id="4"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("1")
+weapon_stats = ExtResource("4")
+scene = ExtResource("3")
+text_key = "EFFECT_PET_RATZILLA"
+value = 1
+custom_args = Array[Resource]([SubResource("1")])

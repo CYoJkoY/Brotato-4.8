@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://blb86of75s1j5"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://w16hcprirs2j" path="res://entities/units/enemies/abyss/basic/brainy_squid/brainy_squid_icon.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dqrciclh0og47" path="res://entities/units/enemies/abyss/basic/brainy_squid/brainy_squid_screen.png" id="3"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/brainy_squid/brainy_squid_stats.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("4")
+behaviour_description = "BRAINY_SQUID_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("3")
+my_id = "brainy_squid"
+icon = ExtResource("2")
+name = "BRAINY_SQUID_NAME"

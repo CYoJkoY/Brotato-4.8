@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ba6dgl61vm7e4"]
+
+[ext_resource type="PackedScene" uid="uid://c7mp3hvum4bey" path="res://projectiles/player_projectile.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://dfy5ixv0phc8o" path="res://projectiles/bullet_flute/flute_projectile.png" id="2"]
+
+[node name="BulletProjectile" unique_id=1061759494 instance=ExtResource("1")]
+position = Vector2(16, 0)
+
+[node name="Sprite2D" parent="." index="0" unique_id=1267947452]
+position = Vector2(2, 1)
+texture = ExtResource("2")
+
+[node name="Hitbox" parent="." index="1" unique_id=1520452848]
+position = Vector2(-23, 1)
+
+[editable path="Hitbox"]

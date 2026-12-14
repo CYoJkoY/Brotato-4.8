@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://dm2ajv33wf0im"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://ycsqy2unsy6s" path="res://weapons/ranged/medical_gun/weapon_fun_small_zapper_02.wav" id="2"]
+[ext_resource type="PackedScene" uid="uid://borpbpfpu5ntg" path="res://projectiles/bullet_ghost_scepter/bullet_ghost_scepter.tscn" id="5"]
+
+[resource]
+script = ExtResource("1")
+projectile_scene = ExtResource("5")
+cooldown = 44
+damage = 15
+crit_damage = 2.0
+max_range = 350
+knockback = 2
+scaling_stats = Array[Array]([["stat_ranged_damage", 1.0]])
+shooting_sounds = Array[Resource]([ExtResource("2")])

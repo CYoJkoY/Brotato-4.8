@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://brhwky0lf3k1o"]
+
+[ext_resource type="Texture2D" uid="uid://dfvmag5f18kv2" path="res://items/all/00_base_game/frozen_heart/frozen_heart_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/frozen_heart/effects/frozen_heart_effect_2.tres" id="2"]
+[ext_resource type="Resource" uid="uid://dsh26kaqvajj8" path="res://items/all/00_base_game/frozen_heart/effects/frozen_heart_effect_3.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/frozen_heart/effects/frozen_heart_effect_1.tres" id="4"]
+[ext_resource type="Resource" uid="uid://3f2p742rujue" path="res://items/all/00_base_game/frozen_heart/effects/frozen_heart_effect_0.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/frozen_heart/appearances/frozen_heart_app_0.tres" id="6"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="7"]
+
+[resource]
+script = ExtResource("7")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("6")])
+tags = Array[String](["stat_elemental_damage", "stat_crit_chance"])
+my_id = "item_frozen_heart"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_FROZEN_HEART"
+tier = 2
+value = 90
+effects = Array[Resource]([ExtResource("4"), ExtResource("2"), ExtResource("5"), ExtResource("3")])

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://t5inlbcr6gae"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cvkr3lsjc767m" path="res://dlcs/dlc_1/weapons/melee/mace/mace_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/melee/mace/3/mace_3_data.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/melee/mace/2/mace_2_stats.tres" id="4"]
+[ext_resource type="PackedScene" uid="uid://c44kl0pdmc50k" path="res://dlcs/dlc_1/weapons/melee/mace/mace.tscn" id="5"]
+[ext_resource type="Resource" path="res://items/sets/heavy/heavy_set_data.tres" id="6"]
+[ext_resource type="Resource" path="res://items/sets/medieval/medieval_set_data.tres" id="7"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/melee/mace/2/mace_2_effect_0.tres" id="8"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_mace"
+sets = Array[Resource]([ExtResource("6"), ExtResource("7")])
+scene = ExtResource("5")
+stats = ExtResource("4")
+upgrades_into = ExtResource("3")
+my_id = "weapon_mace_2"
+icon = ExtResource("2")
+name = "WEAPON_MACE"
+tier = 1
+value = 46
+effects = Array[Resource]([ExtResource("8")])

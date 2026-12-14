@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://b6napuefo4pox"]
+
+[ext_resource type="Script" uid="uid://d2sk03v7y7qib" path="res://items/upgrades/upgrade_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/upgrades/armor/3/armor_3_effect.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://snmlm46sl4fu" path="res://items/upgrades/armor/flat_dmg_reduction.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+upgrade_id = "upgrade_armor"
+my_id = "upgrade_armor_3"
+unlocked_by_default = true
+icon = ExtResource("3")
+name = "UPGRADE_ARMOR"
+tier = 2
+effects = Array[Resource]([ExtResource("2")])

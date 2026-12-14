@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ProjectileEffect" format=3 uid="uid://mmwmlh4pyvls"]
+
+[ext_resource type="Script" uid="uid://ctbrs5o75kv3w" path="res://effects/items/projectile_effect.gd" id="1"]
+[ext_resource type="Resource" path="res://weapons/ranged/base_ranged_weapon_stats.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+weapon_stats = ExtResource("2")
+key = "projectiles_on_death"
+text_key = "effect_projectiles_on_death"
+value = 1

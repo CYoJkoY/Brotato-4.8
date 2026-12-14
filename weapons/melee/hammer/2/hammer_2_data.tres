@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://du1mcj2pdfcai"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://buroygfjgdt80" path="res://weapons/melee/hammer/hammer_icon.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://d4l6mxrh7onus" path="res://weapons/melee/hammer/hammer.tscn" id="3"]
+[ext_resource type="Resource" path="res://weapons/melee/hammer/2/hammer_2_stats.tres" id="4"]
+[ext_resource type="Resource" path="res://weapons/melee/hammer/3/hammer_3_data.tres" id="5"]
+[ext_resource type="Resource" uid="uid://bcvhgk08nyt5o" path="res://items/sets/blunt/blunt_set_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://bbpbl780ujohl" path="res://items/sets/heavy/heavy_set_data.tres" id="7"]
+[ext_resource type="Resource" path="res://weapons/melee/hammer/2/hammer_2_effect_0.tres" id="8"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_hammer"
+sets = Array[Resource]([ExtResource("6"), ExtResource("7")])
+scene = ExtResource("3")
+stats = ExtResource("4")
+upgrades_into = ExtResource("5")
+my_id = "weapon_hammer_2"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "WEAPON_HAMMER"
+tier = 1
+value = 46
+effects = Array[Resource]([ExtResource("8")])

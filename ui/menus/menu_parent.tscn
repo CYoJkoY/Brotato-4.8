@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://c1f3dv0egg6ox"]
+
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
+
+[sub_resource type="GDScript" id="1"]
+script/source = "extends Control
+
+
+func _on_BackButton_pressed() -> void:
+	get_tree().change_scene_to_file(\"res://ui/menus/title_screen.tscn\")
+"
+
+[node name="MenuParent" type="Control" unique_id=1329439839]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1")
+script = SubResource("1")
+
+[node name="Background" type="ColorRect" parent="." unique_id=680417875]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.368627, 0.337255, 0.247059, 1)
+
+[node name="Margins" type="MarginContainer" parent="." unique_id=1683707266]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Buttons" type="VBoxContainer" parent="Margins" unique_id=105562325]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 25
+alignment = 1

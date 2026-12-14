@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://fkkyloscy4sv"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b62w8fpvtjiad" path="res://items/all/04_primal_dread/lifeform_scanner/lifeform_scanner_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/lifeform_scanner/lifeform_scanner_effect_2.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/lifeform_scanner/used_lifeform_scanner.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/lifeform_scanner/lifeform_scanner_effect_knockback.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+replaced_by = ExtResource("5")
+minimum_difficulty = 2
+my_id = "item_lifeform_scanner"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_LIFEFORM_SCANNER"
+tier = 2
+value = 50
+effects = Array[Resource]([ExtResource("4"), ExtResource("6")])

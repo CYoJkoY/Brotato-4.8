@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dkqbor6ui8jn1"]
+
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/will_o_the_wisp/will_o_the_wisp_effect_1.tres" id="1"]
+[ext_resource type="Resource" uid="uid://cw6hotkwdsy8n" path="res://items/all/02_new_dawn/will_o_the_wisp/will_o_the_wisp_effect_0.tres" id="2"]
+[ext_resource type="Resource" uid="uid://bbcfnl0o2784k" path="res://items/all/02_new_dawn/will_o_the_wisp/will_o_the_wisp_appearance_0.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://dhvyq1c545wmq" path="res://items/all/02_new_dawn/will_o_the_wisp/will_o_the_wisp_icon.png" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+
+[resource]
+script = ExtResource("5")
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_elemental_damage"])
+my_id = "item_will_o_the_wisp"
+icon = ExtResource("4")
+name = "ITEM_WILL_O_THE_WISP"
+tier = 2
+value = 80
+effects = Array[Resource]([ExtResource("2"), ExtResource("1")])
+tracking_text = "stats_gained"

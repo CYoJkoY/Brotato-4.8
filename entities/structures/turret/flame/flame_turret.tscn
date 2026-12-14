@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cygxixbvite3y"]
+
+[ext_resource type="PackedScene" uid="uid://vqpqm7hcjmky" path="res://entities/structures/turret/turret.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://d2qhy0bd2sc28" path="res://entities/structures/turret/flame/flame_turret.png" id="2"]
+[ext_resource type="Script" uid="uid://c4gkdpd2w3ej3" path="res://entities/structures/turret/flame/flame_turret.gd" id="3"]
+
+[sub_resource type="CircleShape2D" id="1"]
+resource_local_to_scene = true
+radius = 169.706
+
+[node name="FlameTurret" unique_id=341840030 instance=ExtResource("1")]
+script = ExtResource("3")
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+texture = ExtResource("2")
+
+[node name="CollisionShape2D" parent="Range" parent_id_path=PackedInt32Array(829011392) index="0" unique_id=1063549663]
+shape = SubResource("1")

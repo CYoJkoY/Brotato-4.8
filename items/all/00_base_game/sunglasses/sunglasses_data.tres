@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://clrfg07yanj5y"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/sunglasses/sunglasses_effect_1.tres" id="2"]
+[ext_resource type="Resource" uid="uid://bid7osl48h1o0" path="res://items/all/00_base_game/sunglasses/sunglasses_appearance.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/sunglasses/sunglasses_effect_2.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://cr73qwocgcv0a" path="res://items/all/00_base_game/sunglasses/sunglasses_icon.png" id="5"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_crit_chance"])
+my_id = "item_sunglasses"
+unlocked_by_default = true
+icon = ExtResource("5")
+name = "ITEM_SUNGLASSES"
+tier = 1
+value = 50
+effects = Array[Resource]([ExtResource("2"), ExtResource("4")])

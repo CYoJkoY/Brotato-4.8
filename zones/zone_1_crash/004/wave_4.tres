@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="WaveData" format=3 uid="uid://b70ut707l22na"]
+
+[ext_resource type="Script" uid="uid://bicu71u5tnwqk" path="res://zones/wave_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://bimlkyqmx6kct" path="res://zones/zone_1_crash/004/d5_group_1.tres" id="2"]
+[ext_resource type="Resource" uid="uid://cauaritww1jic" path="res://zones/zone_1_crash/004/d6_group_horned_fly.tres" id="3"]
+[ext_resource type="Resource" uid="uid://bx2li6dqs78yv" path="res://zones/zone_1_crash/004/group_1.tres" id="4"]
+[ext_resource type="Resource" uid="uid://56uergvvqxlx" path="res://zones/zone_1_crash/004/group_2.tres" id="5"]
+[ext_resource type="Resource" uid="uid://bqqjciq3bpsau" path="res://zones/zone_1_crash/004/group_3.tres" id="6"]
+[ext_resource type="Resource" uid="uid://dikera2xjn6av" path="res://zones/zone_1_crash/004/d1_group_1.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+wave_duration = 35
+groups_data = Array[Resource]([ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("2"), ExtResource("3")])

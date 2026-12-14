@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://diawhi51hnk7s"]
+
+[ext_resource type="Resource" uid="uid://coicn8ei0iyic" path="res://weapons/melee/lightning_shiv/4/lightning_shiv_4_effect_1.tres" id="1"]
+[ext_resource type="Resource" path="res://weapons/melee/lightning_shiv/4/lightning_shiv_4_stats.tres" id="2"]
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="3"]
+[ext_resource type="PackedScene" uid="uid://dghimpacdai80" path="res://weapons/melee/lightning_shiv/lightning_shiv.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://wf0aairsihe1" path="res://weapons/melee/lightning_shiv/lightning_shiv_icon.png" id="5"]
+[ext_resource type="Resource" uid="uid://d2eyqiiqffa48" path="res://items/sets/fire/fire_set_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://b1vac4dj6j7vi" path="res://items/sets/precise/precise_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("3")
+weapon_id = "weapon_lightning_shiv"
+sets = Array[Resource]([ExtResource("7"), ExtResource("6")])
+scene = ExtResource("4")
+stats = ExtResource("2")
+my_id = "weapon_lightning_shiv_4"
+unlocked_by_default = true
+icon = ExtResource("5")
+name = "WEAPON_LIGHTNING_SHIV"
+tier = 3
+value = 142
+effects = Array[Resource]([ExtResource("1")])

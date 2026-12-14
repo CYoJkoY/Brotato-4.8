@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://oyue0nwdwlpc"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Resource" path="res://weapons/melee/ghost_flint/3/ghost_flint_3_stats.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://cgn8rayw62occ" path="res://weapons/melee/ghost_flint/ghost_flint.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://carhpg4bfghxu" path="res://weapons/melee/ghost_flint/ghost_flint_icon.png" id="4"]
+[ext_resource type="Resource" path="res://weapons/melee/ghost_flint/4/ghost_flint_4_data.tres" id="5"]
+[ext_resource type="Resource" uid="uid://dw8xq82vocrr1" path="res://weapons/melee/ghost_flint/3/ghost_flint_3_effect.tres" id="6"]
+[ext_resource type="Resource" uid="uid://cj6i2a6usex46" path="res://items/sets/ethereal/ethereal_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_ghost_flint"
+sets = Array[Resource]([ExtResource("7")])
+scene = ExtResource("3")
+stats = ExtResource("2")
+upgrades_into = ExtResource("5")
+my_id = "weapon_ghost_flint_3"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "WEAPON_GHOST_FLINT"
+tier = 2
+value = 52
+effects = Array[Resource]([ExtResource("6")])
+tracking_text = "stats_gained"

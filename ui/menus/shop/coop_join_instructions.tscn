@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://b0g6mh1iun803"]
+
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://cjsoq2o1smix6" path="res://ui/menus/global/key_positional_down.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://ber66q2f7t2x2" path="res://ui/menus/global/key_space.png" id="3"]
+[ext_resource type="Script" uid="uid://8ve428gk6d6v" path="res://ui/menus/shop/coop_join_instructions.gd" id="4"]
+
+[node name="CoopJoinInstructions" type="HBoxContainer" unique_id=989469273]
+unique_name_in_owner = true
+theme = ExtResource("1")
+theme_override_constants/separation = 13
+alignment = 1
+script = ExtResource("4")
+
+[node name="Label1" type="Label" parent="." unique_id=1406572038]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Hold"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1781273800]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2")
+expand_mode = 1
+
+[node name="Label2" type="Label" parent="." unique_id=991936054]
+unique_name_in_owner = true
+layout_mode = 2
+text = "or"
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=1689635535]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("3")
+expand_mode = 1
+
+[node name="Label3" type="Label" parent="." unique_id=1218058186]
+unique_name_in_owner = true
+layout_mode = 2
+text = "to join"

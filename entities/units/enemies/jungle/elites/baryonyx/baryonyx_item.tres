@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://dvdmmekw2r3d8"]
+
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/elites/baryonyx/baryonyx_stats.tres" id="1"]
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://qnalcsdba35w" path="res://entities/units/enemies/jungle/elites/baryonyx/baryonyx_meca.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://oo8wk8jtfegi" path="res://entities/units/enemies/jungle/elites/baryonyx/baryonyx_screen.png" id="4"]
+
+[resource]
+script = ExtResource("2")
+is_elite = true
+stats = ExtResource("1")
+behaviour_description = "BARYONYX_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("4")
+my_id = "baryonyx"
+icon = ExtResource("3")
+name = "BARYONYX_NAME"
+is_meca = true

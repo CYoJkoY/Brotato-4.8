@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cfffkt4odao3l"]
+
+[ext_resource type="Texture2D" uid="uid://w8reycfqnvcq" path="res://particles/sprites/particle_10.png" id="1"]
+[ext_resource type="Script" uid="uid://cartormquckhp" path="res://particles/pooled_particles.gd" id="2"]
+
+[sub_resource type="Curve" id="2"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[node name="PickupMaterialParticles" type="CPUParticles2D" unique_id=576946331]
+emitting = false
+amount = 6
+texture = ExtResource("1")
+lifetime = 0.3
+one_shot = true
+explosiveness = 1.0
+emission_shape = 1
+emission_sphere_radius = 15.0
+spread = 180.0
+gravity = Vector2(0, 0)
+scale_amount_curve = SubResource("2")
+color = Color(0.462745, 1, 0.462745, 1)
+script = ExtResource("2")
+
+[node name="FinishedTimer" type="Timer" parent="." unique_id=1287764639]
+unique_name_in_owner = true
+one_shot = true
+autostart = true

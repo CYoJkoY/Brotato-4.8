@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bg1xtve45x1p7"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://yot4kem4fmhg" path="res://items/all/04_primal_dread/infected_skin/infected_skin_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/infected_skin/infected_skin_effect_0.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/infected_skin/infected_skin_effect_1.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/infected_skin/infected_skin_effect_2.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/infected_skin/infected_skin_appearance.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 3
+item_appearances = Array[Resource]([ExtResource("6")])
+tags = Array[String](["stat_armor"])
+my_id = "item_infected_skin"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_INFECTED_SKIN"
+tier = 2
+value = 80
+effects = Array[Resource]([ExtResource("3"), ExtResource("4"), ExtResource("5")])
+tracking_text = "DAMAGE_DEALT"

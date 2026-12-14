@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="SlowInZoneEffect" format=3 uid="uid://v5dwupoog5qm"]
+
+[ext_resource type="Script" uid="uid://c6qqih4n58dgr" path="res://effects/weapons/slow_in_zone_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "effect_slow_in_zone"
+value = 1

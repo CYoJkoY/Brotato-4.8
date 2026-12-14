@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CarbonBowStatEffect" format=3 uid="uid://dua5aurgc2jg7"]
+
+[ext_resource type="Script" uid="uid://boeadkjin7pug" path="res://effects/weapons/carbon_bow_stat_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+stat_name = "stat_melee_damage"
+duration = 0.5
+text_key = "EFFECT_CARBON_BOW_MELEE"
+value = 50
