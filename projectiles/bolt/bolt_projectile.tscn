@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cydnxjevb5wxf"]
+
+[ext_resource type="PackedScene" uid="uid://c7mp3hvum4bey" path="res://projectiles/player_projectile.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://bcngo2ti7js1k" path="res://weapons/ranged/crossbow/crossbow_projectile.png" id="2"]
+
+[node name="BoltProjectile" unique_id=1718169806 instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=1267947452]
+position = Vector2(20, 0)
+texture = ExtResource("2")
+
+[node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(1520452848) index="0" unique_id=1139598001]
+position = Vector2(21, 0)
+
+[editable path="Hitbox"]

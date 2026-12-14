@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://l7rrojllq7gb"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Resource" path="res://weapons/melee/scissors/4/scissors_4_stats.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://cxcj4ku0ntmk7" path="res://weapons/melee/scissors/scissors.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://54ij4lmw6mkq" path="res://weapons/melee/scissors/scissors_icon.png" id="4"]
+[ext_resource type="Resource" uid="uid://b1vac4dj6j7vi" path="res://items/sets/precise/precise_set_data.tres" id="5"]
+[ext_resource type="Resource" uid="uid://cim41l2p4ulrl" path="res://items/sets/medical/medical_set_data.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_scissors"
+sets = Array[Resource]([ExtResource("6"), ExtResource("5")])
+scene = ExtResource("3")
+stats = ExtResource("2")
+my_id = "weapon_scissors_4"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "WEAPON_SCISSORS"
+tier = 3
+value = 122

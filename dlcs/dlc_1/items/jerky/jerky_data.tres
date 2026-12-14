@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ubprcgexctum"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bhrpvmmaqicjp" path="res://dlcs/dlc_1/items/jerky/jerky_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/jerky/appearances/jerky_app_0.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/jerky/effects/jerky_effect_0.tres" id="4"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/jerky/effects/jerky_effect_1.tres" id="5"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["consumable"])
+my_id = "item_jerky"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_JERKY"
+tier = 1
+value = 50
+effects = Array[Resource]([ExtResource("4"), ExtResource("5")])

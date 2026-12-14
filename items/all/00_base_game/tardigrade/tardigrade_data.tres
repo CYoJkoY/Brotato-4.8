@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b4ylvojfg8rg1"]
+
+[ext_resource type="Texture2D" uid="uid://clj7trceoyghi" path="res://items/all/00_base_game/tardigrade/tardigrade_icon.png" id="1"]
+[ext_resource type="Resource" uid="uid://2oitqcrjdmtr" path="res://items/all/00_base_game/tardigrade/tardigrade_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/tardigrade/tardigrade_effect_1.tres" id="3"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="4"]
+
+[resource]
+script = ExtResource("4")
+item_appearances = Array[Resource]([ExtResource("2")])
+my_id = "item_tardigrade"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_TARDIGRADE"
+tier = 2
+value = 50
+effects = Array[Resource]([ExtResource("3")])

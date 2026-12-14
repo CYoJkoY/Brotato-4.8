@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://bobl8lxo75k14"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Resource" path="res://weapons/ranged/obliterator/3/obliterator_3_stats.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://5e63qxc6y0bs" path="res://weapons/ranged/obliterator/obliterator.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://dpqf33w4c2d61" path="res://weapons/ranged/obliterator/obliterator_icon.png" id="4"]
+[ext_resource type="Resource" path="res://weapons/ranged/obliterator/4/obliterator_4_data.tres" id="5"]
+[ext_resource type="Resource" uid="uid://bbpbl780ujohl" path="res://items/sets/heavy/heavy_set_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://cinetkny2wrv1" path="res://items/sets/gun/gun_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_obliterator"
+type = 1
+sets = Array[Resource]([ExtResource("6"), ExtResource("7")])
+scene = ExtResource("3")
+stats = ExtResource("2")
+upgrades_into = ExtResource("5")
+my_id = "weapon_obliterator_3"
+icon = ExtResource("4")
+name = "WEAPON_OBLITERATOR"
+tier = 2
+value = 127

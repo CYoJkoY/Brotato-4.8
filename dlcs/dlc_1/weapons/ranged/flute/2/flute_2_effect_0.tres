@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="NullCharmEffect" format=3 uid="uid://igvk5tn1mnx4"]
+
+[ext_resource type="Script" uid="uid://cnkog7jelfpbq" path="res://effects/weapons/null_charm_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value2 = 65
+text_key = "EFFECT_CHARM_BELOW_HP_NO_SCALING"
+value = 15
+custom_key = "charm_on_hit"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://bkm38vlv0kvnc"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "lock"
+text_key = "[EMPTY]"
+custom_key = "remove_shop_items"
+storage_method = 3

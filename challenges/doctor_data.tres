@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://cfmrfse5708i0"]
+
+[ext_resource type="Texture2D" uid="uid://46xklbjmkiw7" path="res://items/characters/doctor/doctor_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/medikit/medikit_data.tres" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_CHARACTER_DESC"
+reward = ExtResource("2")
+my_id = "chal_doctor"
+icon = ExtResource("1")
+name = "CHARACTER_DOCTOR"

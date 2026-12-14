@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://bt4xsxilugfcl"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://djhmvlnjfanvx" path="res://weapons/ranged/machinegun/gun_machinegun_auto_heavy_shot_01.wav" id="2"]
+[ext_resource type="AudioStream" uid="uid://bjt483le4k0ny" path="res://weapons/ranged/machinegun/gun_machinegun_auto_heavy_shot_02.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://5v54uj87a6xf" path="res://weapons/ranged/machinegun/gun_machinegun_auto_heavy_shot_03.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://cf1td4wcuf45j" path="res://weapons/ranged/machinegun/gun_machinegun_auto_heavy_shot_04.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://hgquoupbiif0" path="res://weapons/ranged/machinegun/gun_machinegun_auto_heavy_shot_05.wav" id="6"]
+[ext_resource type="AudioStream" uid="uid://73o5b2x1o5pj" path="res://weapons/ranged/machinegun/gun_machinegun_auto_heavy_shot_06.wav" id="7"]
+[ext_resource type="AudioStream" uid="uid://df7exb6k0jknc" path="res://weapons/ranged/machinegun/gun_machinegun_auto_heavy_shot_07.wav" id="8"]
+[ext_resource type="AudioStream" uid="uid://daro7upivrovl" path="res://weapons/ranged/machinegun/gun_machinegun_auto_heavy_shot_08.wav" id="9"]
+
+[resource]
+script = ExtResource("1")
+piercing = 2
+cooldown = 2
+damage = 6
+accuracy = 0.9
+crit_chance = 0.01
+max_range = 450
+knockback = 3
+effect_scale = 0.1
+scaling_stats = Array[Array]([["stat_ranged_damage", 0.75]])
+shooting_sounds = Array[Resource]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9")])
+sound_db_mod = -15
+recoil = 10
+recoil_duration = 0.02
+additional_cooldown_every_x_shots = 90
+additional_cooldown_multiplier = 42.0
+can_shoot_without_target = true

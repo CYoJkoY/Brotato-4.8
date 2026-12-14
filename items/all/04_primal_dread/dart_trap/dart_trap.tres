@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ko4cbyd8t3b1"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://kgw8k42hjk7k" path="res://items/all/04_primal_dread/dart_trap/dart_trap_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/dart_trap/dart_trap_effect_0.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+tags = Array[String](["stat_engineering", "structure"])
+my_id = "item_dart_trap"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_DART_TRAP"
+value = 15
+effects = Array[Resource]([ExtResource("3")])
+tracking_text = "DAMAGE_DEALT"

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://qs3iqhr5kb3t"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://d25uu2r8njb2f" path="res://dlcs/dlc_1/weapons/melee/brick/brick_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/melee/brick/3/brick_3_data.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/melee/brick/2/brick_2_stats.tres" id="4"]
+[ext_resource type="PackedScene" uid="uid://d3pq3pgq5ig8b" path="res://dlcs/dlc_1/weapons/melee/brick/brick.tscn" id="5"]
+[ext_resource type="Resource" uid="uid://b54hae43y35yn" path="res://dlcs/dlc_1/weapons/melee/brick/2/brick_2_effect_0.tres" id="6"]
+[ext_resource type="Resource" path="res://items/sets/blunt/blunt_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_brick"
+sets = Array[Resource]([ExtResource("7")])
+scene = ExtResource("5")
+stats = ExtResource("4")
+upgrades_into = ExtResource("3")
+my_id = "weapon_brick_2"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "WEAPON_BRICK"
+tier = 1
+value = 14
+effects = Array[Resource]([ExtResource("6")])

@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://bn6sqr3ouaedh"]
+
+[ext_resource type="Texture2D" uid="uid://dssyfpijrw2fo" path="res://ui/menus/global/key_xbox_y.png" id="1"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_22.tres" id="2"]
+[ext_resource type="Script" uid="uid://bf1g177cbwwe2" path="res://ui/menus/run/coop_show_character_hint.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://dg303n47dvd6q" path="res://ui/menus/global/key_ps_triangle.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://dt7mfswivlchl" path="res://ui/menus/global/key_switch_x.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://vc4lmj6ktg6n" path="res://ui/menus/global/key_e.png" id="6"]
+
+[node name="CoopShowCharacterHint" type="HBoxContainer" unique_id=29906464]
+offset_right = 308.0
+offset_bottom = 40.0
+theme_override_constants/separation = 5
+alignment = 1
+script = ExtResource("3")
+
+[node name="Label1" type="Label" parent="." unique_id=801981423]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2")
+text = "Hold"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="KeyboardIcon" type="TextureRect" parent="." unique_id=1858403692]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("6")
+expand_mode = 1
+
+[node name="LabelSlash" type="Label" parent="." unique_id=1698713678]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2")
+text = "/"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="XboxIcon" type="TextureRect" parent="." unique_id=176496926]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("1")
+expand_mode = 1
+
+[node name="PlaystationIcon" type="TextureRect" parent="." unique_id=368007147]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4")
+expand_mode = 1
+
+[node name="SwitchIcon" type="TextureRect" parent="." unique_id=1214295714]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("5")
+expand_mode = 1
+
+[node name="Label2" type="Label" parent="." unique_id=1928123547]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2")
+text = "to show character"
+vertical_alignment = 1

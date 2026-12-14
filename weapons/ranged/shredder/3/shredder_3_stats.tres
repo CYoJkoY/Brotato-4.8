@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://c45pex4qgrbwg"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://xw7dcotwlil1" path="res://projectiles/bullet_shredder/bullet_shredder.tscn" id="2"]
+[ext_resource type="AudioStream" uid="uid://b8l5d88yqmknb" path="res://weapons/ranged/shredder/gun_silenced_AR_sniper_shot_03.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://guydjrmdaagf" path="res://weapons/ranged/shredder/gun_silenced_AR_sniper_shot_01.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://cls1p6nedd78p" path="res://weapons/ranged/shredder/gun_silenced_AR_sniper_shot_04.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://de0g8vldtqsin" path="res://weapons/ranged/shredder/gun_silenced_AR_sniper_shot_02.wav" id="6"]
+
+[resource]
+script = ExtResource("1")
+piercing = 3
+piercing_dmg_reduction = 0.0
+projectile_scene = ExtResource("2")
+cooldown = 50
+damage = 15
+crit_damage = 2.0
+max_range = 450
+effect_scale = 0.5
+scaling_stats = Array[Array]([["stat_ranged_damage", 0.5]])
+shooting_sounds = Array[Resource]([ExtResource("4"), ExtResource("6"), ExtResource("3"), ExtResource("5")])
+sound_db_mod = -8
+recoil = 40
+recoil_duration = 0.15

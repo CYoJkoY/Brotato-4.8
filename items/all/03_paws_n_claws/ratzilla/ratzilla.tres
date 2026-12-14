@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ddsur1otjbh64"]
+
+[ext_resource type="Texture2D" uid="uid://c8gfny2a2kpd" path="res://items/all/03_paws_n_claws/ratzilla/ratzilla_icon.png" id="1"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="2"]
+[ext_resource type="Resource" uid="uid://calp5h4il8y7o" path="res://items/all/03_paws_n_claws/ratzilla/ratzilla_effect_0.tres" id="3"]
+
+[resource]
+script = ExtResource("2")
+tags = Array[String](["stat_max_hp", "pet"])
+my_id = "item_ratzilla"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_RATZILLA"
+value = 30
+effects = Array[Resource]([ExtResource("3")])
+tracking_text = "DAMAGE_DEALT"

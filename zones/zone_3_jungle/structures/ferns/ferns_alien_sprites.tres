@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="SpritesWithRandomParameters" format=3 uid="uid://ljpg10r2ronk"]
+
+[ext_resource type="Script" uid="uid://cld7ulp5t1kxq" path="res://zones/generation_elements/sprite_with_random_parameters.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://csbnvhyiv3g0" path="res://zones/zone_3_jungle/structures/ferns/ferns_alien_02.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dgv8ebqm1v0bt" path="res://zones/zone_3_jungle/structures/ferns/ferns_alien_04.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c077eakxq5x3a" path="res://zones/zone_3_jungle/structures/ferns/ferns_alien_00.png" id="4"]
+[ext_resource type="Shader" path="res://visual_effects/shader_noise_displacement.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://c0do078huuje0" path="res://zones/zone_3_jungle/structures/ferns/ferns_alien_01.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://c0v6l7ce2wj7b" path="res://zones/zone_3_jungle/structures/ferns/ferns_alien_03.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://drf6slir0k6fh" path="res://zones/zone_3_jungle/structures/ferns/ferns_alien_05.png" id="8"]
+
+[sub_resource type="ShaderMaterial" id="4"]
+resource_local_to_scene = true
+shader = ExtResource("5")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[resource]
+script = ExtResource("1")
+all_sprites = [ExtResource("4"), ExtResource("6"), ExtResource("2"), ExtResource("7"), ExtResource("3"), ExtResource("8")]
+custom_material = SubResource("4")
+pivot = Vector2(0.5, 0.9)

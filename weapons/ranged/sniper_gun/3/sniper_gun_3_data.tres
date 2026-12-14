@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://bgd6lk705u2qa"]
+
+[ext_resource type="Resource" path="res://weapons/ranged/sniper_gun/4/sniper_gun_4_data.tres" id="1"]
+[ext_resource type="Resource" path="res://weapons/ranged/sniper_gun/3/sniper_gun_3_stats.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://dhsuxgsvhmpy" path="res://weapons/ranged/sniper_gun/sniper_gun.tscn" id="3"]
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="4"]
+[ext_resource type="Resource" uid="uid://sbdum3gy1phw" path="res://weapons/ranged/sniper_gun/3/sniper_gun_3_effect.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://c5bnwctjpaw0i" path="res://weapons/ranged/sniper_gun/sniper_gun_icon.png" id="6"]
+[ext_resource type="Resource" uid="uid://cinetkny2wrv1" path="res://items/sets/gun/gun_set_data.tres" id="7"]
+[ext_resource type="Resource" uid="uid://b1vac4dj6j7vi" path="res://items/sets/precise/precise_set_data.tres" id="8"]
+
+[resource]
+script = ExtResource("4")
+weapon_id = "weapon_sniper_gun"
+type = 1
+sets = Array[Resource]([ExtResource("7"), ExtResource("8")])
+scene = ExtResource("3")
+stats = ExtResource("2")
+upgrades_into = ExtResource("1")
+my_id = "weapon_sniper_gun_3"
+icon = ExtResource("6")
+name = "WEAPON_SNIPER_GUN"
+tier = 2
+value = 115
+effects = Array[Resource]([ExtResource("5")])

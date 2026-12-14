@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://l46kqq78ktrm"]
+
+[ext_resource type="Resource" path="res://weapons/ranged/flamethrower/4/flamethrower_4_data.tres" id="1"]
+[ext_resource type="PackedScene" uid="uid://0g6uoquu2j0s" path="res://weapons/ranged/flamethrower/flamethrower.tscn" id="2"]
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="3"]
+[ext_resource type="Resource" path="res://weapons/ranged/flamethrower/3/flamethrower_3_stats.tres" id="4"]
+[ext_resource type="Resource" path="res://weapons/ranged/flamethrower/3/flamethrower_3_effect_1.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://boodhauoijw01" path="res://weapons/ranged/flamethrower/flamethrower_icon.png" id="6"]
+[ext_resource type="Resource" uid="uid://d2eyqiiqffa48" path="res://items/sets/fire/fire_set_data.tres" id="7"]
+[ext_resource type="Resource" uid="uid://bbpbl780ujohl" path="res://items/sets/heavy/heavy_set_data.tres" id="8"]
+
+[resource]
+script = ExtResource("3")
+weapon_id = "weapon_flamethrower"
+type = 1
+sets = Array[Resource]([ExtResource("7"), ExtResource("8")])
+scene = ExtResource("2")
+stats = ExtResource("4")
+upgrades_into = ExtResource("1")
+my_id = "weapon_flamethrower_3"
+unlocked_by_default = true
+icon = ExtResource("6")
+name = "WEAPON_FLAMETHROWER"
+tier = 2
+value = 103
+effects = Array[Resource]([ExtResource("5")])

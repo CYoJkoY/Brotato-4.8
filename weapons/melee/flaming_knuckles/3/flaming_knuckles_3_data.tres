@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://dgobtqlrx0oas"]
+
+[ext_resource type="Resource" path="res://weapons/melee/flaming_knuckles/4/flaming_knuckles_4_data.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://ct4ht3ile64lf" path="res://weapons/melee/flaming_knuckles/flaming_knuckles_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="3"]
+[ext_resource type="PackedScene" uid="uid://w1ut4rdnyn7u" path="res://weapons/melee/flaming_knuckles/flaming_knuckles.tscn" id="4"]
+[ext_resource type="Resource" path="res://weapons/melee/flaming_knuckles/3/flaming_knuckles_3_stats.tres" id="5"]
+[ext_resource type="Resource" path="res://weapons/melee/flaming_knuckles/3/flaming_knuckles_3_effect_1.tres" id="6"]
+[ext_resource type="Resource" uid="uid://d2eyqiiqffa48" path="res://items/sets/fire/fire_set_data.tres" id="7"]
+[ext_resource type="Resource" uid="uid://dk1xgyeflyy58" path="res://items/sets/unarmed/unarmed_set_data.tres" id="8"]
+
+[resource]
+script = ExtResource("3")
+weapon_id = "weapon_flaming_brass_knuckles"
+sets = Array[Resource]([ExtResource("8"), ExtResource("7")])
+scene = ExtResource("4")
+stats = ExtResource("5")
+upgrades_into = ExtResource("1")
+my_id = "weapon_flaming_brass_knuckles_3"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "WEAPON_FLAMING_BRASS_KNUCKLES"
+tier = 2
+value = 86
+effects = Array[Resource]([ExtResource("6")])

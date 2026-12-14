@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://dlbi3wg3u6q8q"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://bcvhgk08nyt5o" path="res://items/sets/blunt/blunt_set_data.tres" id="2"]
+[ext_resource type="Resource" uid="uid://dk1xgyeflyy58" path="res://items/sets/unarmed/unarmed_set_data.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://5iwtc17uj1c3" path="res://weapons/melee/cestus/cestus.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://chk0qt04vklsf" path="res://weapons/melee/cestus/cestus_icon.png" id="5"]
+[ext_resource type="Resource" path="res://weapons/melee/cestus/4/cestus_4_effect_0.tres" id="6"]
+[ext_resource type="Resource" path="res://weapons/melee/cestus/4/cestus_4_stats.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_cestus"
+sets = Array[Resource]([ExtResource("3"), ExtResource("2")])
+scene = ExtResource("4")
+stats = ExtResource("7")
+my_id = "weapon_cestus_4"
+unlocked_by_default = true
+icon = ExtResource("5")
+name = "WEAPON_CESTUS"
+tier = 3
+value = 134
+effects = Array[Resource]([ExtResource("6")])

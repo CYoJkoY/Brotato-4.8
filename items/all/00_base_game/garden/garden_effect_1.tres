@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="TurretEffect" format=3 uid="uid://b70xfrnknhsbi"]
+
+[ext_resource type="Script" uid="uid://dyyj04i50r8xv" path="res://effects/items/turret_effect.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://bxbm0ds0hw8xo" path="res://entities/structures/turret/garden/garden.tscn" id="2"]
+[ext_resource type="Resource" uid="uid://bkru1tn8rvy5j" path="res://entities/structures/turret/garden/garden_stats.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+shooting_animation_speed = 0.5
+is_spawning = true
+scene = ExtResource("2")
+stats = ExtResource("3")
+text_key = "effect_garden"
+value = 1

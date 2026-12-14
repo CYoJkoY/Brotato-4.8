@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="TempStatsPerIntervalEffect" format=3 uid="uid://k2bgq0222uce"]
+
+[ext_resource type="Script" uid="uid://csbdx0akdekko" path="res://effects/items/temp_stats_per_interval_effect.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+interval = 5
+key = "stat_hp_regeneration"
+text_key = "EFFECT_TEMP_STATS_PER_INTERVAL"
+value = 2
+custom_key = "temp_stats_per_interval"
+storage_method = 1

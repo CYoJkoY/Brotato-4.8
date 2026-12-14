@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c6vjahbhc0i77"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ci34b6p8erlnv" path="res://items/all/00_base_game/mammoth/mammoth_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/mammoth/mammoth_effect_4.tres" id="3"]
+[ext_resource type="Resource" uid="uid://x0fh4ajm5367" path="res://items/all/00_base_game/mammoth/mammoth_appearance.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/mammoth/mammoth_effect_2b.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/mammoth/mammoth_effect_2.tres" id="6"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/mammoth/mammoth_effect_3.tres" id="7"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/mammoth/mammoth_effect_1.tres" id="8"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["stat_melee_damage", "stat_hp_regeneration", "knockback"])
+my_id = "item_mammoth"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_MAMMOTH"
+tier = 3
+value = 110
+effects = Array[Resource]([ExtResource("8"), ExtResource("6"), ExtResource("5"), ExtResource("7"), ExtResource("3")])

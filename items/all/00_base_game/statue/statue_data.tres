@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b86m4c8cvlnvs"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/statue/statue_effect_2.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/statue/statue_effect_1.tres" id="3"]
+[ext_resource type="Resource" uid="uid://cv1fgasbrrprf" path="res://items/all/00_base_game/statue/statue_appearance.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://be1nh5hmm8vp8" path="res://items/all/00_base_game/statue/statue_icon.png" id="5"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["stat_attack_speed", "stand_still"])
+my_id = "item_statue"
+unlocked_by_default = true
+icon = ExtResource("5")
+name = "ITEM_STATUE"
+tier = 2
+value = 60
+effects = Array[Resource]([ExtResource("3"), ExtResource("2")])

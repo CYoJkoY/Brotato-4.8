@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://dvlrmqnx8dxwp"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "stat_hp_regeneration"
+text_key = "effect_stat_while_not_moving"
+value = 10
+custom_key = "temp_stats_while_not_moving"
+storage_method = 1

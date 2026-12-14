@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cv2mm62skn1mi"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/barnacle/appearances/barnacle_app_0.tres" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/barnacle/effects/barnacle_effect_0.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://bed6w822byr37" path="res://dlcs/dlc_1/items/barnacle/barnacle_icon.png" id="4"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/barnacle/effects/barnacle_effect_1.tres" id="5"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_curse", "xp_gain"])
+my_id = "item_barnacle"
+icon = ExtResource("4")
+name = "ITEM_BARNACLE"
+tier = 2
+value = 80
+effects = Array[Resource]([ExtResource("3"), ExtResource("5")])
+tracking_text = "levels_affected"
+required_dlc_stat = "curse"

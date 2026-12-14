@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://b55qapr208fg6"]
+
+[ext_resource type="PackedScene" uid="uid://djcpy773gvrhp" path="res://entities/structures/structure.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b81ocj7otxjv2" path="res://entities/structures/dart_trap/dart_trap.png" id="2"]
+[ext_resource type="Script" uid="uid://cri6sh8cv0gxd" path="res://entities/structures/dart_trap/dart_trap.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://f2bh5mqua262" path="res://entities/structures/dart_trap/dart_trap_activated.png" id="4"]
+[ext_resource type="AudioStream" uid="uid://mh6aas3o0et4" path="res://entities/structures/landmine/ui_button_simple_click_05.wav" id="6"]
+
+[sub_resource type="CapsuleShape2D" id="1"]
+radius = 16.0
+height = 32.0
+
+[node name="DartTrap" unique_id=388546327 instance=ExtResource("1")]
+script = ExtResource("3")
+nb_projectiles = 6
+pressed_sprite = ExtResource("4")
+pressed_sounds = Array[Resource]([ExtResource("6")])
+to_be_removed_in_priority = true
+can_be_boosted = true
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+position = Vector2(0, 40)
+texture = ExtResource("2")
+
+[node name="Muzzle" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="1" unique_id=1276350911]
+position = Vector2(0, 31)
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+visible = false
+position = Vector2(0, -8)
+
+[node name="Area2D" type="Area2D" parent="." index="3" unique_id=479176436]
+collision_layer = 0
+collision_mask = 6
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" index="0" unique_id=700678209]
+position = Vector2(0, 16)
+rotation = 1.5708
+shape = SubResource("1")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_Area2D_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_Area2D_body_exited"]

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://mpqweap015jr"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://ba6dgl61vm7e4" path="res://projectiles/bullet_flute/bullet_flute.tscn" id="2"]
+[ext_resource type="AudioStream" uid="uid://b8o8dnpaybg2k" path="res://dlcs/dlc_1/weapons/ranged/flute/flute_1.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://du4fapyeawsf2" path="res://dlcs/dlc_1/weapons/ranged/flute/flute_2.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://bjwwy3tf2phm8" path="res://dlcs/dlc_1/weapons/ranged/flute/flute_3.wav" id="5"]
+
+[resource]
+script = ExtResource("1")
+projectile_speed = 2000
+projectile_scene = ExtResource("2")
+cooldown = 45
+damage = 8
+max_range = 325
+scaling_stats = Array[Array]([["stat_ranged_damage", 0.5], ["stat_luck", 0.15]])
+shooting_sounds = Array[Resource]([ExtResource("3"), ExtResource("4"), ExtResource("5")])
+sound_db_mod = 0

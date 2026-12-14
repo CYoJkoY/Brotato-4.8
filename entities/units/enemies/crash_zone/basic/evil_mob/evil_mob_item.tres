@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://comp5jetgn5ol"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://c83bqktana4si" path="res://entities/units/enemies/crash_zone/basic/evil_mob/evil_mob_icon.png" id="2"]
+[ext_resource type="Resource" uid="uid://c1px6ueuwemwn" path="res://entities/units/enemies/crash_zone/basic/evil_mob/evil_mob.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://dff7mfvr0y2ir" path="res://entities/units/enemies/crash_zone/basic/evil_mob/evil_mob_screen.png" id="4"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("3")
+behaviour_description = "EVIL_MOB_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("4")
+my_id = "evil_mob"
+icon = ExtResource("2")
+name = "EVIL_MOB_NAME"

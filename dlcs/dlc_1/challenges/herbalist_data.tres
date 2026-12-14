@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://px5idsx0tok4"]
+
+[ext_resource type="Texture2D" uid="uid://b1ujgrbrgk62d" path="res://items/all/00_base_game/clover/clover_icon.png" id="1"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/characters/druid/druid_data.tres" id="3"]
+
+[resource]
+script = ExtResource("2")
+description = "CHAL_HERBALIST_DESC"
+reward_type = 6
+reward = ExtResource("3")
+my_id = "chal_herbalist"
+icon = ExtResource("1")
+name = "CHAL_HERBALIST"
+value = 250

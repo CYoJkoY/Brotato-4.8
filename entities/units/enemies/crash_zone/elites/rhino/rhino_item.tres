@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://gevjxcccg6cv"]
+
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/elites/rhino/rhino_stats.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://crqb5l0g0vm7v" path="res://entities/units/enemies/crash_zone/elites/rhino/rhino_icon.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://coq32ivpj7rw0" path="res://entities/units/enemies/crash_zone/elites/rhino/rhino_screen.png" id="3"]
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="4"]
+
+[resource]
+script = ExtResource("4")
+is_elite = true
+stats = ExtResource("1")
+behaviour_description = "RHINO_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("3")
+my_id = "rhino"
+icon = ExtResource("2")
+name = "RHINO_NAME"

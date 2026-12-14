@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://7gx60j826cm5"]
+
+[ext_resource type="Texture2D" uid="uid://bn2yi00nawjru" path="res://items/all/00_base_game/community_support/community_support_icon.png" id="1"]
+[ext_resource type="Resource" uid="uid://cn3lfla5obl0v" path="res://items/all/00_base_game/community_support/community_support_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/community_support/community_support_effect_2.tres" id="3"]
+[ext_resource type="Resource" uid="uid://bad6fkpw11epf" path="res://items/all/00_base_game/community_support/community_support_effect_1.tres" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+
+[resource]
+script = ExtResource("5")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_attack_speed"])
+my_id = "item_community_support"
+icon = ExtResource("1")
+name = "ITEM_COMMUNITY_SUPPORT"
+tier = 2
+value = 75
+effects = Array[Resource]([ExtResource("4"), ExtResource("3")])

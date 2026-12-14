@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ItemExplodingWhenBelowHPEffect" format=3 uid="uid://oagor1gneoo3"]
+
+[ext_resource type="Script" uid="uid://d07e6h4bgms68" path="res://effects/items/item_exploding_when_below_hp_effect.gd" id="1"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/sunken_bell/effects/sunken_bell_explosion_stats.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://ut3ocute5w" path="res://projectiles/explosion.tscn" id="3"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="4"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("4")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("1")
+hp_threshold = 40
+stats = ExtResource("2")
+tracking_key = "item_sunken_bell"
+explosion_scene = ExtResource("3")
+scale = 6.0
+key = "explode_when_below_hp"
+text_key = "effect_explode_when_below_hp"
+value = 1
+custom_args = Array[Resource]([SubResource("1")])

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://byncvfjo80p3e"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/cyclops_worm/cyclops_worm_effect_1.tres" id="2"]
+[ext_resource type="Resource" uid="uid://b2ih2ec45xnce" path="res://items/all/00_base_game/cyclops_worm/cyclops_worm_appearance.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/cyclops_worm/cyclops_worm_effect_2.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://dtip83t772ooc" path="res://items/all/00_base_game/cyclops_worm/cyclops_worm_icon.png" id="5"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_percent_damage"])
+my_id = "item_cyclops_worm"
+unlocked_by_default = true
+icon = ExtResource("5")
+name = "ITEM_CYCLOPS_WORM"
+tier = 1
+value = 45
+effects = Array[Resource]([ExtResource("2"), ExtResource("4")])

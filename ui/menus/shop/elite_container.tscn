@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://uwif56ufud1h"]
+
+[ext_resource type="Theme" uid="uid://bdtv7tl5xjho6" path="res://resources/themes/inventory_button_theme.tres" id="1"]
+[ext_resource type="PackedScene" uid="uid://dwaucgsjwh1a7" path="res://items/global/inventory_element.tscn" id="2"]
+[ext_resource type="Script" uid="uid://dosvc04f8y75v" path="res://ui/menus/shop/elite_container.gd" id="7"]
+
+[node name="EliteContainer" type="GridContainer" unique_id=2105559252]
+offset_right = 396.0
+offset_bottom = 96.0
+theme = ExtResource("1")
+theme_override_constants/h_separation = 10
+columns = 4
+script = ExtResource("7")
+
+[node name="EliteElement" parent="." unique_id=336319854 instance=ExtResource("2")]
+layout_mode = 2
+focus_mode = 0
+
+[node name="EliteElement2" parent="." unique_id=1577706853 instance=ExtResource("2")]
+layout_mode = 2
+focus_mode = 0
+
+[node name="EliteElement3" parent="." unique_id=2142401847 instance=ExtResource("2")]
+layout_mode = 2
+focus_mode = 0
+
+[node name="EliteElement4" parent="." unique_id=1804105850 instance=ExtResource("2")]
+layout_mode = 2
+focus_mode = 0

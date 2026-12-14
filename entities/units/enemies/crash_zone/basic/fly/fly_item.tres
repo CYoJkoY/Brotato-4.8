@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://c1q08md3t1sxc"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://c0im38l7m28s2" path="res://entities/units/enemies/crash_zone/basic/fly/fly_icon.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/basic/fly/fly_stats.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://ci56e16552tmo" path="res://entities/units/enemies/crash_zone/basic/fly/fly_screen.png" id="4"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("3")
+behaviour_description = "FLY_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("4")
+my_id = "fly"
+icon = ExtResource("2")
+name = "FLY_NAME"

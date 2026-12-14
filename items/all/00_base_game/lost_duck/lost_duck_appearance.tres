@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemAppearanceData" format=3 uid="uid://dvyyxrix30ra4"]
+
+[ext_resource type="Script" uid="uid://uud3k6ym61f1" path="res://items/global/item_appearance_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://defgblwuur63g" path="res://items/all/00_base_game/lost_duck/lost_duck.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+sprite = ExtResource("2")
+position = 8
+depth = 500.0

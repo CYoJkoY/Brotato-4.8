@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dg1ik12idy4rg"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://6q2phk56ddgf" path="res://items/all/04_primal_dread/flare/flare_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/flare/flare_effect_0.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/flare/flare_effect_1.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/flare/flare_effect_2.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/flare/flare_appearance.tres" id="6"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/flare/flare_effect_3.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("6")])
+tags = Array[String](["stat_evolution", "more_enemies", "stat_lifesteal"])
+my_id = "item_flare"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_FLARE"
+tier = 2
+value = 65
+effects = Array[Resource]([ExtResource("3"), ExtResource("4"), ExtResource("7"), ExtResource("5")])
+tracking_text = "MATERIALS_GAINED"
+required_dlc_stat = "evolution"

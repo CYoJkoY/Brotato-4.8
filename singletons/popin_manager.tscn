@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dg3rvkx17qio7"]
+
+[ext_resource type="Script" uid="uid://bsde53tlvuprk" path="res://singletons/popin_manager.gd" id="1"]
+
+[node name="InfoPopinManager" type="Node" unique_id=765877329]
+script = ExtResource("1")

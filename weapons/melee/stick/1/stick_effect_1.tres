@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="WeaponStackEffect" format=3 uid="uid://b4iscpeep4i6t"]
+
+[ext_resource type="Script" uid="uid://o6ysjrm2ial0" path="res://effects/weapons/weapon_stack_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+arg_index = 3
+
+[resource]
+script = ExtResource("1")
+weapon_stacked_name = "weapon_stick"
+weapon_stacked_id = "weapon_stick"
+key = "EFFECT_WEAPON_STACK"
+value = 4
+custom_args = Array[Resource]([SubResource("1")])

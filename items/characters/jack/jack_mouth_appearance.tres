@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemAppearanceData" format=3 uid="uid://cp764et1ia20n"]
+
+[ext_resource type="Script" uid="uid://uud3k6ym61f1" path="res://items/global/item_appearance_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://evqpo55btnb5" path="res://items/characters/jack/jack_mouth.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+sprite = ExtResource("2")
+position = 8
+display_priority = 1
+depth = 250.0
+is_character_appearance = true

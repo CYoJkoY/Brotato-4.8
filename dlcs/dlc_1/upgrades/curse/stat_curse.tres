@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="StatData" format=3 uid="uid://da4kcvw1cxcl8"]
+
+[ext_resource type="Script" uid="uid://dw8fb32cvrhyk" path="res://items/upgrades/stat_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://wwaq81fbm3rh" path="res://dlcs/dlc_1/resources/graphics/curse_icon.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cyl74jsmqfap8" path="res://dlcs/dlc_1/items/krakens_eye/krakens_eye_icon.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+stat_name = "stat_curse"
+icon = ExtResource("3")
+small_icon = ExtResource("2")
+is_primary_stat = true
+is_dlc_stat = true
+color_override = Color(0.792157, 0.380392, 1, 1)

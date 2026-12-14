@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ctgqketwn0pd1"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://yy6j4aqaayp4" path="res://items/all/00_base_game/retromations_hoodie/retromations_hoodie_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/retromations_hoodie/retromations_hoodie_effect_1.tres" id="3"]
+[ext_resource type="Resource" uid="uid://dm2p8vowj5mid" path="res://items/all/00_base_game/retromations_hoodie/retromations_hoodie_effect_0.tres" id="4"]
+[ext_resource type="Resource" uid="uid://d24su5f0uqjx3" path="res://items/all/00_base_game/retromations_hoodie/retromations_hoodie_appearance.tres" id="5"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("5")])
+tags = Array[String](["stat_dodge"])
+my_id = "item_retromations_hoodie"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_RETROMATIONS_HOODIE"
+tier = 3
+value = 110
+effects = Array[Resource]([ExtResource("4"), ExtResource("3")])

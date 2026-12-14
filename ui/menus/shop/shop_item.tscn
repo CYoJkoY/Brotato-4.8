@@ -1,0 +1,289 @@
+[gd_scene format=3 uid="uid://82cpqa4fx7vy"]
+
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
+[ext_resource type="PackedScene" uid="uid://nom7wxf37wdr" path="res://ui/menus/shop/item_description.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://dam45lp6qp2hk" path="res://ui/menus/shop/button_with_icon.tscn" id="3"]
+[ext_resource type="Script" uid="uid://b1j40i5mjdl25" path="res://ui/menus/shop/shop_item.gd" id="4"]
+[ext_resource type="Theme" uid="uid://cc5bllhkg7ysn" path="res://resources/themes/panel_button_theme.tres" id="5"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_26.tres" id="6"]
+[ext_resource type="Script" uid="uid://d7mml4q2ujix" path="res://ui/menus/global/my_menu_button.gd" id="7"]
+[ext_resource type="Texture2D" uid="uid://buviixebrlll8" path="res://items/global/locked_icon.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://brd73j6w4xqkk" path="res://ui/icons/misc/elite_icon_small.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://dukx5jx7r05fl" path="res://ui/menus/global/key_xbox_b.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://c5ubxa36nb1qa" path="res://ui/menus/global/key_xbox_x.png" id="11"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="12"]
+[ext_resource type="Script" uid="uid://cvgjhntodeqt7" path="res://ui/hud/ui_input_icon.gd" id="13"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_22.tres" id="14"]
+[ext_resource type="AudioStream" uid="uid://bnmnhba8igc3o" path="res://items/consumables/meca_parts/mechanize_weapon.wav" id="15"]
+
+[node name="ShopItem" type="VBoxContainer" unique_id=1032133877]
+custom_minimum_size = Vector2(300, 0)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -271.0
+offset_top = -328.0
+offset_right = 70.0
+offset_bottom = 76.0
+theme = ExtResource("1")
+theme_override_constants/separation = 10
+script = ExtResource("4")
+mechanize_weapons_sounds = Array[AudioStream]([ExtResource("15")])
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=97443013]
+custom_minimum_size = Vector2(0, 475)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=635266427]
+clip_contents = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=2101528351]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="ItemDescription" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=128689183 instance=ExtResource("2")]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 15
+
+[node name="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription" index="0" unique_id=403478681]
+mouse_filter = 2
+
+[node name="IconPanel" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription/HBoxContainer" index="0" unique_id=1159076116]
+mouse_filter = 2
+
+[node name="ScrollContainer" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription/HBoxContainer" index="1" unique_id=1952451417]
+mouse_filter = 2
+
+[node name="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription/HBoxContainer/ScrollContainer" index="0" unique_id=628518611]
+mouse_filter = 2
+
+[node name="Category" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription/HBoxContainer/ScrollContainer/VBoxContainer" index="1" unique_id=1847695315]
+mouse_filter = 1
+
+[node name="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription" index="1" unique_id=187531227]
+mouse_filter = 2
+
+[node name="PlayerStatsDescr" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription/VBoxContainer" index="0" unique_id=1097823047]
+mouse_filter = 2
+
+[node name="PlayerStatsDescr_left" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription/VBoxContainer/PlayerStatsDescr" index="0" unique_id=1492485834]
+mouse_filter = 2
+
+[node name="PlayerStatsDescr_right" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription/VBoxContainer/PlayerStatsDescr" index="1" unique_id=1211614548]
+mouse_filter = 2
+
+[node name="WeaponStats" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription/VBoxContainer" index="1" unique_id=1343352144]
+mouse_filter = 2
+
+[node name="Effects" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription/VBoxContainer" index="2" unique_id=1823653890]
+mouse_filter = 2
+
+[node name="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription/ScrollContainer" parent_id_path=PackedInt32Array(128689183, 291036718) index="0" unique_id=2089266772]
+mouse_filter = 2
+
+[node name="PlayerStatsDescr_scrolled" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription/ScrollContainer/VBoxContainer" index="0" unique_id=1056709602]
+mouse_filter = 2
+
+[node name="PlayerStatsDescr_scrolled_left" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription/ScrollContainer/VBoxContainer/PlayerStatsDescr_scrolled" index="0" unique_id=387361641]
+mouse_filter = 2
+
+[node name="PlayerStatsDescr_scrolled_right" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription/ScrollContainer/VBoxContainer/PlayerStatsDescr_scrolled" index="1" unique_id=1430916543]
+mouse_filter = 2
+
+[node name="WeaponStats_scrolled" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription/ScrollContainer/VBoxContainer" index="1" unique_id=375173435]
+mouse_filter = 2
+
+[node name="Effects_scrolled" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription/ScrollContainer/VBoxContainer" index="2" unique_id=1566199286]
+mouse_filter = 2
+
+[node name="icon_item_set" parent="PanelContainer/MarginContainer/VBoxContainer/ItemDescription/bottom_container" parent_id_path=PackedInt32Array(128689183, 1539894334) index="0" unique_id=1976900649]
+anchor_top = 0.0
+anchor_bottom = 0.0
+offset_top = 12.0
+offset_bottom = 77.0
+
+[node name="EmptySpace" type="ColorRect" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=2025933302]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="EffectChoiceContainer" type="CenterContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1207036529]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/EffectChoiceContainer" unique_id=1151704400]
+layout_mode = 2
+
+[node name="EffectButton0" parent="PanelContainer/MarginContainer/VBoxContainer/EffectChoiceContainer/HBoxContainer" unique_id=1194578850 instance=ExtResource("3")]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("14")
+
+[node name="EffectButton1" parent="PanelContainer/MarginContainer/VBoxContainer/EffectChoiceContainer/HBoxContainer" unique_id=533387437 instance=ExtResource("3")]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("14")
+
+[node name="BuyButton" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1774589570 instance=ExtResource("3")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("5")
+
+[node name="TopButtonsContainer" type="HBoxContainer" parent="." unique_id=2038385394]
+unique_name_in_owner = true
+layout_mode = 2
+alignment = 1
+
+[node name="empty_space_l" type="Control" parent="TopButtonsContainer" unique_id=1476704651]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="StealButton" type="Button" parent="TopButtonsContainer" unique_id=1109405879]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("6")
+toggle_mode = true
+text = "MENU_STEAL"
+icon = ExtResource("9")
+icon_alignment = 2
+script = ExtResource("7")
+
+[node name="LockButton" type="Button" parent="TopButtonsContainer" unique_id=1439055676]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 7
+focus_mode = 0
+theme_override_fonts/font = ExtResource("6")
+toggle_mode = true
+text = "MENU_LOCK"
+expand_icon = true
+script = ExtResource("7")
+
+[node name="AdditionalIcon" type="TextureRect" parent="TopButtonsContainer/LockButton" unique_id=997222634]
+custom_minimum_size = Vector2(51, 0)
+layout_mode = 0
+offset_right = 51.0
+offset_bottom = 51.0
+texture = ExtResource("11")
+expand_mode = 1
+script = ExtResource("13")
+input_string = "ui_select"
+
+[node name="LockIcon" type="TextureRect" parent="TopButtonsContainer/LockButton" unique_id=1394524575]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -64.0
+texture = ExtResource("8")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="empty_space_r" type="Control" parent="TopButtonsContainer" unique_id=1336309128]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="BottomButtonsContainer" type="HBoxContainer" parent="." unique_id=1405234773]
+unique_name_in_owner = true
+layout_mode = 2
+alignment = 1
+
+[node name="empty_space_l" type="Control" parent="BottomButtonsContainer" unique_id=725945107]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="BanButton" type="Button" parent="BottomButtonsContainer" unique_id=1737112041]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("12")
+text = "BAN_SHOP"
+expand_icon = true
+script = ExtResource("7")
+
+[node name="progress_ban" type="ProgressBar" parent="BottomButtonsContainer/BanButton" unique_id=2029490389]
+unique_name_in_owner = true
+modulate = Color(1, 0, 0, 1)
+self_modulate = Color(1, 1, 1, 0.407843)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+max_value = 1.0
+step = 0.001
+
+[node name="AdditionalIcon" type="TextureRect" parent="BottomButtonsContainer/BanButton" unique_id=71265962]
+custom_minimum_size = Vector2(51, 0)
+layout_mode = 0
+offset_right = 51.0
+offset_bottom = 44.0
+texture = ExtResource("10")
+expand_mode = 1
+stretch_mode = 6
+script = ExtResource("13")
+input_string = "ui_coop_ban"
+
+[node name="DismantleButton" parent="BottomButtonsContainer" unique_id=1804271528 instance=ExtResource("3")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("12")
+resize_y = false
+
+[node name="ShortcutIcon" type="TextureRect" parent="BottomButtonsContainer/DismantleButton" unique_id=688224435]
+custom_minimum_size = Vector2(51, 0)
+layout_mode = 0
+offset_right = 51.0
+offset_bottom = 44.0
+texture = ExtResource("10")
+expand_mode = 1
+stretch_mode = 6
+script = ExtResource("13")
+input_string = "ui_coop_ban"
+
+[node name="empty_space_r" type="Control" parent="BottomButtonsContainer" unique_id=598216067]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[connection signal="mouse_entered" from="PanelContainer" to="." method="_on_BuyButton_focus_entered"]
+[connection signal="mouse_exited" from="PanelContainer" to="." method="_on_BuyButton_focus_exited"]
+[connection signal="mouse_exited_category" from="PanelContainer/MarginContainer/VBoxContainer/ItemDescription" to="." method="_on_ItemDescription_mouse_exited_category"]
+[connection signal="mouse_hovered_category" from="PanelContainer/MarginContainer/VBoxContainer/ItemDescription" to="." method="_on_ItemDescription_mouse_hovered_category"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/EffectChoiceContainer/HBoxContainer/EffectButton0" to="." method="_on_EffectButton0_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/EffectChoiceContainer/HBoxContainer/EffectButton1" to="." method="_on_EffectButton1_pressed"]
+[connection signal="focus_entered" from="PanelContainer/MarginContainer/VBoxContainer/BuyButton" to="." method="_on_BuyButton_focus_entered"]
+[connection signal="focus_exited" from="PanelContainer/MarginContainer/VBoxContainer/BuyButton" to="." method="_on_BuyButton_focus_exited"]
+[connection signal="mouse_entered" from="PanelContainer/MarginContainer/VBoxContainer/BuyButton" to="." method="_on_BuyButton_mouse_entered"]
+[connection signal="mouse_exited" from="PanelContainer/MarginContainer/VBoxContainer/BuyButton" to="." method="_on_BuyButton_mouse_exited"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/BuyButton" to="." method="_on_BuyButton_pressed" flags=3]
+[connection signal="focus_entered" from="TopButtonsContainer/StealButton" to="." method="_on_BuyButton_focus_entered"]
+[connection signal="focus_exited" from="TopButtonsContainer/StealButton" to="." method="_on_BuyButton_focus_exited"]
+[connection signal="pressed" from="TopButtonsContainer/StealButton" to="." method="_on_StealButton_pressed" flags=3]
+[connection signal="focus_entered" from="TopButtonsContainer/LockButton" to="." method="_on_BuyButton_focus_entered"]
+[connection signal="focus_exited" from="TopButtonsContainer/LockButton" to="." method="_on_BuyButton_focus_exited"]
+[connection signal="toggled" from="TopButtonsContainer/LockButton" to="." method="_on_LockButton_toggled"]
+[connection signal="button_down" from="BottomButtonsContainer/BanButton" to="." method="_on_BanButton_button_down"]
+[connection signal="focus_entered" from="BottomButtonsContainer/BanButton" to="." method="_on_BuyButton_focus_entered"]
+[connection signal="focus_exited" from="BottomButtonsContainer/BanButton" to="." method="_on_BuyButton_focus_exited"]
+[connection signal="pressed" from="BottomButtonsContainer/BanButton" to="." method="_on_BanButton_pressed"]
+[connection signal="focus_entered" from="BottomButtonsContainer/DismantleButton" to="." method="_on_BuyButton_focus_entered"]
+[connection signal="focus_exited" from="BottomButtonsContainer/DismantleButton" to="." method="_on_BuyButton_focus_exited"]
+[connection signal="pressed" from="BottomButtonsContainer/DismantleButton" to="." method="_on_DismantleButton_pressed"]
+
+[editable path="PanelContainer/MarginContainer/VBoxContainer/ItemDescription"]

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemAppearanceData" format=3 uid="uid://ga1jdjpo7lj0"]
+
+[ext_resource type="Script" uid="uid://uud3k6ym61f1" path="res://items/global/item_appearance_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://rgj4wv146c2y" path="res://items/all/00_base_game/goat_skull/goat_skull_a.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+sprite = ExtResource("2")
+position = 2
+depth = 1100.0

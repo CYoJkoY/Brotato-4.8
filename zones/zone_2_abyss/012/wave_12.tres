@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WaveData" format=3]
+
+[ext_resource type="Script" path="res://zones/wave_data.gd" id="1"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/012/group_2.tres" id="2"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/012/group_3.tres" id="3"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/012/group_1.tres" id="4"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/012/d5_group_1b.tres" id="5"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/012/d0_group_shrimp.tres" id="6"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/012/d1_group_1.tres" id="7"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/012/group_5.tres" id="8"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/012/d6_group_1b.tres" id="9"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/012/group_4.tres" id="10"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/012/d3_group_clam.tres" id="11"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/012/d6_group_shielded_diplocaulus.tres" id="12"]
+
+[resource]
+script = ExtResource("1")
+groups_data = Array[Resource]([ExtResource("4"), ExtResource("2"), ExtResource("3"), ExtResource("10"), ExtResource("8"), ExtResource("7"), ExtResource("6"), ExtResource("11"), ExtResource("5"), ExtResource("9"), ExtResource("12")])

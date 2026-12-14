@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cjdxoa2hdyhir"]
+
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
+[ext_resource type="Script" uid="uid://cee5jqwcpawgq" path="res://ui/menus/ingame/coop_player_label.gd" id="2"]
+
+[node name="CoopPlayerLabel" type="Label" unique_id=463381407]
+unique_name_in_owner = true
+offset_right = 191.0
+offset_bottom = 45.0
+theme = ExtResource("1")
+text = "Player {0}"
+script = ExtResource("2")

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="UpdateData" format=3 uid="uid://ccyqkirdidh5m"]
+
+[ext_resource type="Script" uid="uid://0gwa755qrpcj" path="res://global/update_data.gd" id="1"]
+[ext_resource type="Resource" path="res://updates/item_sets/dlc1_abyssal_terrors_set.tres" id="2"]
+[ext_resource type="Resource" uid="uid://h1yws1o13t2n" path="res://dlcs/dlc_1/title_screen_background/abyssal_terrors_title_screen_data.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://csx817c2h5xjm" path="res://updates/item_sets_art/dlc1_abyssal_terror_baner.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://d4hv4wwrs4vbi" path="res://dlcs/dlc_1/title_screen_background/logo_abyssal_terrors.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://daj52idnvxltd" path="res://updates/item_sets_art/dlc1_abyssal_terror_icon.png" id="6"]
+[ext_resource type="Resource" uid="uid://c04x0bq615nco" path="res://dlcs/dlc_1/dlc_data.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+id = "abyssal_terrors"
+name = "ITEM_SET_ABYSSAL_TERRORS"
+item_set = ExtResource("2")
+update_type = 0
+icon = ExtResource("6")
+color = Color(0.352941, 0.466667, 0.698039, 1)
+baner_logo = ExtResource("5")
+baner_illu = ExtResource("4")
+title_screen_background_data = ExtResource("3")
+dlc_data = ExtResource("7")

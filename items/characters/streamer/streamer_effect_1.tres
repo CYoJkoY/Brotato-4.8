@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DoubleValueEffect" format=3 uid="uid://bjtg1le50jyox"]
+
+[ext_resource type="Script" uid="uid://1dgon1a0l5uf" path="res://effects/items/double_value_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value2 = 25
+key = "percent_materials"
+text_key = "EFFECT_GOLD_WHILE_NOT_MOVING"
+value = 3
+custom_key = "temp_stats_while_not_moving"
+storage_method = 1

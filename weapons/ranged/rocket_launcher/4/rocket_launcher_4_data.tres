@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://cfdjt8kpr4kgr"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://c80gb15isleyk" path="res://weapons/ranged/rocket_launcher/rocket_launcher_icon.png" id="2"]
+[ext_resource type="Resource" path="res://weapons/ranged/rocket_launcher/4/rocket_launcher_4_stats.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://br38m8l47w6g5" path="res://weapons/ranged/rocket_launcher/rocket_launcher.tscn" id="4"]
+[ext_resource type="Resource" uid="uid://c540pgq8s0asr" path="res://weapons/ranged/rocket_launcher/rocket_launcher_effect.tres" id="5"]
+[ext_resource type="Resource" uid="uid://bbpbl780ujohl" path="res://items/sets/heavy/heavy_set_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://dutfkmyq5uh6f" path="res://items/sets/explosive/explosive_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_rocket_launcher"
+type = 1
+sets = Array[Resource]([ExtResource("6"), ExtResource("7")])
+scene = ExtResource("4")
+stats = ExtResource("3")
+my_id = "weapon_rocket_launcher_4"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "WEAPON_ROCKET_LAUNCHER"
+tier = 3
+value = 207
+effects = Array[Resource]([ExtResource("5")])

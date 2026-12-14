@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="MobProjectileStats" format=3 uid="uid://cp1bbmfqme7yc"]
+
+[ext_resource type="Script" uid="uid://b8d2xexyx55bb" path="res://projectiles/mob_projectile_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+projectile_speed = 2000

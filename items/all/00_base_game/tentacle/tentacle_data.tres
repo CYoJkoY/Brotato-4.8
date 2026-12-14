@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bi1t423snkx0f"]
+
+[ext_resource type="Texture2D" uid="uid://caoolx1p7wn86" path="res://items/all/00_base_game/tentacle/tentacle_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/tentacle/tentacle_effect_0.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/tentacle/tentacle_effect_1.tres" id="3"]
+[ext_resource type="Resource" uid="uid://ci6q1m1s6y61a" path="res://items/all/00_base_game/tentacle/tentacle_appearance.tres" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+
+[resource]
+script = ExtResource("5")
+max_nb = 5
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["stat_crit_chance"])
+my_id = "item_tentacle"
+icon = ExtResource("1")
+name = "ITEM_TENTACLE"
+tier = 1
+value = 35
+effects = Array[Resource]([ExtResource("2"), ExtResource("3")])
+tracking_text = "HEALTH_RECOVERED"

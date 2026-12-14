@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://b5ofeuxpaqkh0"]
+
+[ext_resource type="Texture2D" uid="uid://bbbqj1qkogsma" path="res://particles/sprites/particle_32.png" id="1"]
+
+[sub_resource type="Gradient" id="1"]
+offsets = PackedFloat32Array(0.360294, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="Gradient" id="2"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0, 0.253676, 0.525735, 0.786765)
+colors = PackedColorArray(1, 0.521569, 0.894118, 1, 1, 0.74902, 0.517647, 1, 0.639216, 0.886275, 0.392157, 1, 0.415686, 0.623529, 0.894118, 1)
+
+[node name="CPUParticles2D" type="CPUParticles2D" unique_id=1905290212]
+texture = ExtResource("1")
+one_shot = true
+explosiveness = 0.92
+lifetime_randomness = 0.41
+direction = Vector2(0, -1)
+spread = 56.61
+gravity = Vector2(0, 800)
+color_ramp = SubResource("1")
+color_initial_ramp = SubResource("2")

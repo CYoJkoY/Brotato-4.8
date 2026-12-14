@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DoubleValueEffect" format=3 uid="uid://c50ruvah77xmb"]
+
+[ext_resource type="Script" uid="uid://1dgon1a0l5uf" path="res://effects/items/double_value_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value2 = 5
+key = "stat_engineering"
+text_key = "EFFECT_GAIN_STAT_WHEN_ATTACK_KILLED_ENEMIES"
+value = 1
+custom_key = "gain_stat_when_attack_killed_enemies"
+storage_method = 1

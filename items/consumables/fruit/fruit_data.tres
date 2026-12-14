@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ConsumableData" format=3 uid="uid://b8t8jcwyqcv7o"]
+
+[ext_resource type="Script" uid="uid://cqeypk3vqfddh" path="res://items/consumables/consumable_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://d2l7v1g8mynm" path="res://items/consumables/fruit/fruit.png" id="2"]
+[ext_resource type="AudioStream" uid="uid://cwmm40fq1r4u3" path="res://items/consumables/fruit/comedy_bite_chew_01.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://b21ngj4mu74ft" path="res://items/consumables/fruit/comedy_bite_chew_02.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://ceyai1dwbwhgk" path="res://items/consumables/fruit/comedy_bite_chew_03.wav" id="5"]
+[ext_resource type="Resource" path="res://items/consumables/fruit/fruit_effect.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+pickup_sounds = Array[Resource]([ExtResource("3"), ExtResource("4"), ExtResource("5")])
+my_id = "consumable_fruit"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "CONSUMABLE_FRUIT"
+effects = Array[Resource]([ExtResource("6")])
+unlock_codex_descr_after_get_it = 5

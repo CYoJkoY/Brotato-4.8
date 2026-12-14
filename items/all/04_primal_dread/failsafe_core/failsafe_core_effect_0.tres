@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://kwunsqsiakwn"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "damage_taken_on_materials"
+text_key = "EFFECT_DAMAGE_TAKEN_ON_MATERIALS"
+value = 1
+effect_sign = 2

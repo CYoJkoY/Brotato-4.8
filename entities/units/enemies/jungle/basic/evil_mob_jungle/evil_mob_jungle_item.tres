@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://dw7wy8nu14rgx"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Resource" uid="uid://dbomwmwpj6m5b" path="res://entities/units/enemies/jungle/basic/evil_mob_jungle/evil_mob_jungle.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://cjtp8fjmibisn" path="res://entities/units/enemies/jungle/basic/evil_mob_jungle/evil_mob_jungle_0.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("2")
+behaviour_description = "EVIL_MOB_JUNGLE_BEHAVIOUR_DESCRIPTION"
+my_id = "evil_mob"
+icon = ExtResource("3")
+name = "EVIL_MOB_JUNGLE_NAME"

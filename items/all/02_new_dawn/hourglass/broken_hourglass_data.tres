@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://7knql41s370l"]
+
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/hourglass/broken_hourglass_effect_1.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/hourglass/broken_hourglass_effect_2.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/hourglass/hourglass_appearance_0.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://b4f4kqiywk6ut" path="res://items/all/02_new_dawn/hourglass/hourglass_broken_icon.png" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+
+[resource]
+script = ExtResource("5")
+max_nb = 0
+item_appearances = Array[Resource]([ExtResource("3")])
+my_id = "item_broken_hourglass"
+unlocked_by_default = true
+can_be_looted = false
+icon = ExtResource("4")
+name = "ITEM_BROKEN_HOURGLASS"
+tier = 3
+effects = Array[Resource]([ExtResource("1"), ExtResource("2")])
+is_lockable = false

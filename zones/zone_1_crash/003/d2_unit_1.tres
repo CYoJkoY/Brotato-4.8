@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="WaveUnitData" format=3 uid="uid://j30ma6ymp5f4"]
+
+[ext_resource type="Script" uid="uid://bbgm0fuhok6xd" path="res://zones/wave_unit_data.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://c0a7xlqplntjk" path="res://entities/units/enemies/crash_zone/basic/fly/fly.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+unit_scene = ExtResource("2")
+unit_scene_name = "fly.tscn"

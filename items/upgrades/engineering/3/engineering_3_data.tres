@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://cyfs5cub6ypsi"]
+
+[ext_resource type="Texture2D" uid="uid://bv4xyw8604dpf" path="res://items/upgrades/engineering/engineering.png" id="1"]
+[ext_resource type="Script" uid="uid://d2sk03v7y7qib" path="res://items/upgrades/upgrade_data.gd" id="2"]
+[ext_resource type="Resource" path="res://items/upgrades/engineering/3/engineering_3_effect.tres" id="3"]
+
+[resource]
+script = ExtResource("2")
+upgrade_id = "upgrade_engineering"
+my_id = "upgrade_engineering_3"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "UPGRADE_ENGINEERING"
+tier = 2
+effects = Array[Resource]([ExtResource("3")])

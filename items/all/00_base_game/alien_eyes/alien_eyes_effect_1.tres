@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ProjectileEffect" format=3 uid="uid://bdgapjsm101vk"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/alien_eyes/alien_eyes_stats.tres" id="1"]
+[ext_resource type="Script" uid="uid://ctbrs5o75kv3w" path="res://effects/items/projectile_effect.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+weapon_stats = ExtResource("1")
+cooldown = 3
+key = "alien_eyes"
+text_key = "effect_alien_eyes"
+value = 6

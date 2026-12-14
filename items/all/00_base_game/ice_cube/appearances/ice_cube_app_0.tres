@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemAppearanceData" format=3 uid="uid://b8y0mxyypepwd"]
+
+[ext_resource type="Texture2D" uid="uid://dxgy5klj7avab" path="res://items/all/00_base_game/ice_cube/appearances/ice_cube_app_0.png" id="1"]
+[ext_resource type="Script" uid="uid://uud3k6ym61f1" path="res://items/global/item_appearance_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+sprite = ExtResource("1")
+position = 10
+depth = 401.0

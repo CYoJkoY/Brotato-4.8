@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://bmyspa28lxqai"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bw7q6uymff568" path="res://weapons/melee/drill/drill_icon.png" id="2"]
+[ext_resource type="Resource" path="res://weapons/melee/drill/4/drill_4_stats.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://c5c0xoi7r7y8y" path="res://weapons/melee/drill/drill.tscn" id="4"]
+[ext_resource type="Resource" uid="uid://bs3eggi1o7x8p" path="res://weapons/melee/drill/4/drill_effect.tres" id="5"]
+[ext_resource type="Resource" uid="uid://bnflarbnnb8la" path="res://items/sets/legendary/legendary_set_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://b1vac4dj6j7vi" path="res://items/sets/precise/precise_set_data.tres" id="7"]
+[ext_resource type="Resource" uid="uid://e66e8a0sr3kr" path="res://weapons/melee/drill/4/drill_effect_2.tres" id="8"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_drill"
+sets = Array[Resource]([ExtResource("6"), ExtResource("7")])
+scene = ExtResource("4")
+stats = ExtResource("3")
+my_id = "weapon_drill_4"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "WEAPON_DRILL"
+tier = 3
+value = 250
+effects = Array[Resource]([ExtResource("5"), ExtResource("8")])
+tracking_text = "MATERIALS_GAINED"

@@ -1,0 +1,197 @@
+[gd_scene format=3 uid="uid://bsef4xnru8mly"]
+
+[ext_resource type="PackedScene" uid="uid://cavvhou8tppnv" path="res://ui/menus/ingame/challenge_completed_ui.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://csivd0g4iali1" path="res://ui/menus/ingame/pause_menu.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://c88gvdc0lbxco" path="res://ui/menus/global/popup_manager.tscn" id="3"]
+[ext_resource type="Script" uid="uid://c0ee3p0nycxlk" path="res://visual_effects/floating_text/floating_text_manager_shop.gd" id="4"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/coop_stat_popup.tscn" id="5"]
+[ext_resource type="Script" uid="uid://nidd2xe5wb5j" path="res://ui/menus/shop/coop_shop.gd" id="6"]
+[ext_resource type="AudioStream" uid="uid://ccqvkmm5gwsbj" path="res://resources/sounds/metal_small_movement_06.wav" id="7"]
+[ext_resource type="PackedScene" path="res://visual_effects/floating_text/floating_text.tscn" id="8"]
+[ext_resource type="AudioStream" uid="uid://c8rsmsdsaogan" path="res://ui/sounds/diceroll.wav" id="9"]
+[ext_resource type="AudioStream" uid="uid://bt5f08edg5keo" path="res://resources/sounds/zombie_voice_attack_grunt_01.wav" id="10"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/tags_container.tscn" id="11"]
+[ext_resource type="AudioStream" uid="uid://6ngakfx50jps" path="res://items/consumables/meca_parts/dismantle_weapon.wav" id="12"]
+[ext_resource type="AudioStream" uid="uid://bnmnhba8igc3o" path="res://items/consumables/meca_parts/mechanize_weapon.wav" id="13"]
+[ext_resource type="AudioStream" uid="uid://c4l63ridia7gw" path="res://resources/sounds/metal_small_movement_03.wav" id="18"]
+[ext_resource type="Script" uid="uid://cx7yo8tx8grt2" path="res://ui/menus/global/focus_emulator_base_data.gd" id="22"]
+[ext_resource type="Texture2D" uid="uid://b4s1flhtj3a8l" path="res://ui/menus/shop/shop_background.png" id="24"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/synergy_container.tscn" id="25"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="26"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/coop_shop_player_container.tscn" id="28"]
+[ext_resource type="Script" uid="uid://b1mu4a36fvks3" path="res://ui/menus/global/focus_emulator.gd" id="29"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("22")
+path = NodePath("../Content/HBoxContainer2/CoopShopPlayerContainer1")
+apply_player_color = true
+contain_vertical_focus = true
+
+[sub_resource type="Resource" id="2"]
+script = ExtResource("22")
+path = NodePath("../Content/HBoxContainer2/CoopShopPlayerContainer2")
+apply_player_color = true
+contain_vertical_focus = true
+
+[sub_resource type="Resource" id="3"]
+script = ExtResource("22")
+path = NodePath("../Content/HBoxContainer2/CoopShopPlayerContainer3")
+apply_player_color = true
+contain_vertical_focus = true
+
+[sub_resource type="Resource" id="9"]
+script = ExtResource("22")
+path = NodePath("../Content/HBoxContainer2/CoopShopPlayerContainer4")
+apply_player_color = true
+contain_vertical_focus = true
+
+[node name="CoopShop" type="Control" unique_id=719135608]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("26")
+script = ExtResource("6")
+combine_sounds = Array[Resource]([ExtResource("18")])
+recycle_sounds = Array[Resource]([ExtResource("7")])
+dismantle_weapons_sounds = Array[AudioStream]([ExtResource("12")])
+mechanize_weapons_sounds = Array[AudioStream]([ExtResource("13")])
+go_text = "MENU_READY"
+
+[node name="PopupManager" parent="." unique_id=681974802 instance=ExtResource("3")]
+
+[node name="FloatingTextManagerShop" type="Node2D" parent="." unique_id=499403944]
+unique_name_in_owner = true
+script = ExtResource("4")
+caught_sound = ExtResource("10")
+_floating_text = ExtResource("8")
+stat_pos_sounds = [ExtResource("9")]
+stat_neg_sounds = [ExtResource("9")]
+direction = Vector2(0, -30)
+
+[node name="Background" type="TextureRect" parent="." unique_id=1303283232]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("24")
+expand_mode = 1
+
+[node name="PauseMenu" parent="." unique_id=774691697 instance=ExtResource("2")]
+process_mode = 3
+visible = false
+layout_mode = 0
+anchors_preset = 0
+focus_mode = 2
+
+[node name="Content" type="Control" parent="." unique_id=1844828158]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Content" unique_id=1245934063]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 0
+
+[node name="CoopShopPlayerContainer1" parent="Content/HBoxContainer2" unique_id=2012118195 instance=ExtResource("28")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="CoopShopPlayerContainer2" parent="Content/HBoxContainer2" unique_id=1048272982 instance=ExtResource("28")]
+unique_name_in_owner = true
+layout_mode = 2
+player_index = 1
+
+[node name="CoopShopPlayerContainer3" parent="Content/HBoxContainer2" unique_id=811047079 instance=ExtResource("28")]
+unique_name_in_owner = true
+layout_mode = 2
+player_index = 2
+
+[node name="CoopShopPlayerContainer4" parent="Content/HBoxContainer2" unique_id=103266070 instance=ExtResource("28")]
+unique_name_in_owner = true
+layout_mode = 2
+player_index = 3
+
+[node name="StatPopup1" parent="Content" unique_id=782129739 instance=ExtResource("5")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 1403.0
+offset_top = 50.0
+offset_right = 1413.0
+offset_bottom = 1030.0
+
+[node name="StatPopup2" parent="Content" unique_id=1662684208 instance=ExtResource("5")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 1403.0
+offset_top = 50.0
+offset_right = 1413.0
+offset_bottom = 1030.0
+
+[node name="StatPopup3" parent="Content" unique_id=231513463 instance=ExtResource("5")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 1403.0
+offset_top = 50.0
+offset_right = 1413.0
+offset_bottom = 1030.0
+
+[node name="StatPopup4" parent="Content" unique_id=1918145841 instance=ExtResource("5")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 1403.0
+offset_top = 50.0
+offset_right = 1413.0
+offset_bottom = 1030.0
+
+[node name="BlockBackground" type="ColorRect" parent="Content" unique_id=1532904390]
+visible = false
+modulate = Color(1, 1, 1, 0.686275)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 1)
+
+[node name="TagsContainer" parent="Content" unique_id=1972415664 instance=ExtResource("11")]
+visible = false
+layout_mode = 0
+offset_right = 350.0
+
+[node name="SynergyPopup" parent="Content" unique_id=1165563180 instance=ExtResource("25")]
+visible = false
+layout_mode = 0
+
+[node name="ChallengeCompletedUI" parent="Content" unique_id=2030318724 instance=ExtResource("1")]
+visible = false
+layout_mode = 1
+grow_vertical = 0
+
+[node name="FocusEmulator1" type="Node2D" parent="." unique_id=343838186]
+script = ExtResource("29")
+focus_base_data = Array[Resource]([SubResource("1")])
+player_index = 0
+
+[node name="FocusEmulator2" type="Node2D" parent="." unique_id=1410749031]
+script = ExtResource("29")
+focus_base_data = Array[Resource]([SubResource("2")])
+player_index = 1
+
+[node name="FocusEmulator3" type="Node2D" parent="." unique_id=3303326]
+script = ExtResource("29")
+focus_base_data = Array[Resource]([SubResource("3")])
+player_index = 2
+
+[node name="FocusEmulator4" type="Node2D" parent="." unique_id=447033597]
+script = ExtResource("29")
+focus_base_data = Array[Resource]([SubResource("9")])
+player_index = 3
+
+[node name="FloatingTexts" type="Node2D" parent="." unique_id=101253028]
+unique_name_in_owner = true

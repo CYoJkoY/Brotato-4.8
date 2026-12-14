@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="ConsumableHealingEffect" format=3 uid="uid://dfwdtbx1cnnco"]
+
+[ext_resource type="Script" uid="uid://bpjpb4u13o6yn" path="res://effects/consumables/consumable_healing_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value = 100

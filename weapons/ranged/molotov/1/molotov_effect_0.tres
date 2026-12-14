@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FirePuddleOnHitEffect" format=3 uid="uid://nddbs360n1ly"]
+
+[ext_resource type="Script" uid="uid://bgqlqri8cvp3l" path="res://effects/weapons/fire_puddle_on_hit_effect.gd" id="1"]
+[ext_resource type="Resource" uid="uid://dk0xuaiqidebm" path="res://weapons/ranged/molotov/1/molotov_burning_data.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+burning_data = ExtResource("2")
+puddle_scale = Vector2(2.8, 2.8)
+key = "fire_puddle_on_hit"
+text_key = "EFFECT_FIRE_PUDDLE_ON_HIT"
+effect_sign = 0

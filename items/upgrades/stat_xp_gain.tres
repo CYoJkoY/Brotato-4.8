@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StatData" format=3 uid="uid://bqdgqdgh5obx7"]
+
+[ext_resource type="Script" uid="uid://dw8fb32cvrhyk" path="res://items/upgrades/stat_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cdhv1imcffjsw" path="res://items/all/00_base_game/celery_tea/celery_tea_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+stat_name = "xp_gain"
+icon = ExtResource("2")
+small_icon = ExtResource("2")

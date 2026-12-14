@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://k8v6kvmwf7ju"]
+
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
+[ext_resource type="Script" uid="uid://btg06xhvbmrmy" path="res://ui/menus/global/slider_option.gd" id="2"]
+[ext_resource type="Script" uid="uid://cm5ktlt1xuw58" path="res://ui/menus/global/my_h_slider.gd" id="3"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_menus.tres" id="4"]
+
+[node name="SliderOption" type="HBoxContainer" unique_id=2032565176]
+offset_top = 107.0
+offset_right = 600.0
+offset_bottom = 169.0
+size_flags_horizontal = 3
+theme = ExtResource("1")
+theme_override_constants/separation = 50
+script = ExtResource("2")
+
+[node name="Label" type="Label" parent="." unique_id=41494264]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("4")
+text = "LABEL"
+
+[node name="HSlider" type="HSlider" parent="." unique_id=156165034]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_vertical = 1
+max_value = 1.0
+step = 0.05
+value = 0.5
+script = ExtResource("3")
+
+[node name="Value" type="Label" parent="." unique_id=384455325]
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4")
+text = "100"
+horizontal_alignment = 2
+
+[connection signal="value_changed" from="HSlider" to="." method="_on_HSlider_value_changed"]
+[connection signal="value_changed" from="HSlider" to="HSlider" method="_on_HSlider_value_changed"]

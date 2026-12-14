@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://r88hcbw8m4wv"]
+
+[ext_resource type="PackedScene" uid="uid://c7mp3hvum4bey" path="res://projectiles/player_projectile.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://dtq5k3de2epy8" path="res://projectiles/molotov/molotov.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://c05vmnwyqcm1a" path="res://particles/burning/torch_burning_particles.tscn" id="3"]
+[ext_resource type="Script" uid="uid://iraky058s5vc" path="res://projectiles/molotov/molotov_projectile.gd" id="4"]
+[ext_resource type="AudioStream" uid="uid://bmxhn5pamhtko" path="res://projectiles/molotov/molotov_impact_0.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://b54ikcgbl1ow" path="res://projectiles/molotov/molotov_impact_1.wav" id="6"]
+[ext_resource type="AudioStream" uid="uid://crrh4cnqbysil" path="res://projectiles/molotov/molotov_impact_2.wav" id="7"]
+
+[sub_resource type="Animation" id="1"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("BurningParticles:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(28, 17)]
+}
+
+[sub_resource type="Animation" id="2"]
+resource_name = "idle"
+length = 0.5
+loop_mode = 1
+step = 0.013
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, -360.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("BurningParticles:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.065, 0.125, 0.195, 0.25, 0.312, 0.375, 0.442, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(28, 17), Vector2(32, -10), Vector2(12, -34), Vector2(-18, -29), Vector2(-30, -14), Vector2(-29, 14), Vector2(-10, 34), Vector2(17, 34), Vector2(28, 17)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_sowdr"]
+_data = {
+&"RESET": SubResource("1"),
+&"idle": SubResource("2")
+}
+
+[node name="MolotovProjectile" unique_id=405089804 instance=ExtResource("1")]
+script = ExtResource("4")
+impacts_sounds = Array[Resource]([ExtResource("5"), ExtResource("6"), ExtResource("7")])
+
+[node name="Sprite2D" parent="." index="0" unique_id=1267947452]
+position = Vector2(1, 0)
+texture = ExtResource("2")
+
+[node name="Hitbox" parent="." index="1" unique_id=1520452848]
+position = Vector2(-18, 1)
+
+[node name="Collision" parent="Hitbox" index="0" unique_id=1139598001]
+position = Vector2(19, -2)
+
+[node name="BurningParticles" parent="." index="2" unique_id=936063242 instance=ExtResource("3")]
+unique_name_in_owner = true
+position = Vector2(28, 17)
+amount = 8
+
+[node name="idle_animation" type="AnimationPlayer" parent="." index="4" unique_id=2109756959]
+libraries/ = SubResource("AnimationLibrary_sowdr")
+autoplay = &"idle"
+
+[editable path="Hitbox"]

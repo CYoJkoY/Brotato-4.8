@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="NullDoubleValueEffect" format=3 uid="uid://3mosn8baruwa"]
+
+[ext_resource type="Script" uid="uid://brkbfid1x8i3j" path="res://effects/weapons/null_double_value_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("1")
+value2 = 30.0
+key = "bonus_damage_against_targets_below_hp"
+text_key = "EFFECT_BONUS_DAMAGE_AGAINST_TARGETS_BELOW_HP"
+value = 30
+custom_args = Array[Resource]([SubResource("1")])

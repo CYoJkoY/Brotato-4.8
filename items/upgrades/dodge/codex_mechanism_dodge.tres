@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://dx4v7hynuno6i"]
+
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dhr7mxmichjj1" path="res://items/stats/dodge.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://br66g4mi3keg8" path="res://items/upgrades/dodge/dodge_screen.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+name = "STAT_DODGE"
+subtitle = "PRIMARY"
+all_texts = Array[String](["MECHANISM_STAT_DODGE_DESC0"])
+all_images = Array[Texture2D]([ExtResource("3")])

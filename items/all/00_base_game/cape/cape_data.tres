@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bcpfseufl1sqd"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://di0sr2gt0wftk" path="res://items/all/00_base_game/cape/cape_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/cape/cape_effect_2.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/cape/cape_effect_1.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/cape/cape_effect_3.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/cape/cape_effect_4.tres" id="6"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/cape/cape_effect_0.tres" id="7"]
+[ext_resource type="Texture2D" uid="uid://ci4s3im45m36g" path="res://items/all/00_base_game/cape/cape_icon.png" id="8"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_lifesteal", "stat_dodge"])
+my_id = "item_cape"
+unlocked_by_default = true
+icon = ExtResource("8")
+name = "ITEM_CAPE"
+tier = 3
+value = 110
+effects = Array[Resource]([ExtResource("7"), ExtResource("4"), ExtResource("3"), ExtResource("5"), ExtResource("6")])

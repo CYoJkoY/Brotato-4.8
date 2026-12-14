@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StatData" format=3 uid="uid://eanwrvrjt7m5"]
+
+[ext_resource type="Script" uid="uid://dw8fb32cvrhyk" path="res://items/upgrades/stat_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bhulvae085yy8" path="res://items/all/00_base_game/dynamite/dynamite_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+stat_name = "explosion_damage"
+icon = ExtResource("2")
+small_icon = ExtResource("2")

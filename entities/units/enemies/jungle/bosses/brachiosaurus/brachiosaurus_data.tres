@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://do6rpdi2n4bj6"]
+
+[ext_resource type="Script" uid="uid://dt18kj81ahbrc" path="res://entities/units/enemies/enemy_data.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dl5nlbj4opbjd" path="res://entities/units/enemies/jungle/bosses/brachiosaurus/brachiosaurus.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+my_id = "boss_brachiosaurus"
+zone_id = 2
+scene = ExtResource("2")

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://c2ibh0qxm7acg"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ce42402v5al6t" path="res://dlcs/dlc_1/weapons/melee/captains_sword/captains_sword_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/melee/captains_sword/4/captains_sword_4_data.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/melee/captains_sword/3/captains_sword_3_stats.tres" id="4"]
+[ext_resource type="PackedScene" uid="uid://d1oxuxfydmipt" path="res://dlcs/dlc_1/weapons/melee/captains_sword/captains_sword.tscn" id="5"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/melee/captains_sword/3/captains_sword_3_effect_0.tres" id="6"]
+[ext_resource type="Resource" path="res://items/sets/blade/blade_set_data.tres" id="7"]
+[ext_resource type="Resource" path="res://items/sets/naval/naval_set_data.tres" id="8"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_captains_sword"
+sets = Array[Resource]([ExtResource("8"), ExtResource("7")])
+scene = ExtResource("5")
+stats = ExtResource("4")
+upgrades_into = ExtResource("3")
+my_id = "weapon_captains_sword_3"
+icon = ExtResource("2")
+name = "WEAPON_CAPTAINS_SWORD"
+tier = 2
+value = 110
+effects = Array[Resource]([ExtResource("6")])
+required_dlc_stat = "curse"

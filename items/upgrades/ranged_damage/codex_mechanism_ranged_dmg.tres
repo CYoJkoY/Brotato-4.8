@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://blgwfbfah6jt8"]
+
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b3m5rq381q2l" path="res://items/stats/ranged_damage.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cdeypjie7vvgy" path="res://items/upgrades/ranged_damage/consumable_ranged_dmg_screen.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+name = "STAT_RANGED_DAMAGE"
+subtitle = "PRIMARY"
+all_texts = Array[String](["MECHANISM_STAT_RANGED_DAMAGE_DESC0"])
+all_images = Array[Texture2D]([ExtResource("3")])

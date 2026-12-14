@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://dqxiqkm85ivr8"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://c8e5ouife33qb" path="res://entities/units/enemies/crash_zone/elites/mantis/mantis_icon.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/elites/mantis/mantis_stats.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://d1s26gu2kaef5" path="res://entities/units/enemies/crash_zone/elites/mantis/mantis_screen.png" id="4"]
+
+[resource]
+script = ExtResource("1")
+is_elite = true
+stats = ExtResource("3")
+behaviour_description = "MANTIS_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("4")
+my_id = "mantis"
+icon = ExtResource("2")
+name = "MANTIS_NAME"

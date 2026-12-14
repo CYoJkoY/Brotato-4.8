@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b7381snp14u7q"]
+
+[ext_resource type="PackedScene" uid="uid://c7mp3hvum4bey" path="res://projectiles/player_projectile.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://bv3uk1uee7opa" path="res://projectiles/shuriken/shuriken.png" id="2"]
+
+[node name="ShurikenProjectile" unique_id=47787135 instance=ExtResource("1")]
+rotation_speed = 25
+
+[node name="Sprite2D" parent="." index="0" unique_id=1267947452]
+position = Vector2(1, 0)
+texture = ExtResource("2")
+
+[node name="Hitbox" parent="." index="1" unique_id=1520452848]
+position = Vector2(-18, 1)
+
+[node name="Collision" parent="Hitbox" index="0" unique_id=1139598001]
+position = Vector2(19, -2)
+
+[editable path="Hitbox"]

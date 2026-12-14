@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://blmcniongw237"]
+
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/barnacle/barnacle_data.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://cyeqqxcowkft5" path="res://dlcs/dlc_1/characters/creature/creature_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_CHARACTER_DESC"
+reward = ExtResource("1")
+my_id = "chal_creature"
+icon = ExtResource("2")
+name = "CHARACTER_CREATURE"

@@ -1,0 +1,120 @@
+[gd_scene format=3 uid="uid://dui42q7xj4hif"]
+
+[ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="1"]
+[ext_resource type="Script" uid="uid://nvxavefflqot" path="res://entities/units/enemies/attack_behaviors/shooting_attack_behavior.gd" id="3"]
+[ext_resource type="PackedScene" path="res://projectiles/pillar_enemy/pillar_projectile.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://ggf7f0sqpie1" path="res://entities/units/enemies/jungle/basic/enigmacursor/enigmacursor.png" id="5"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/enigmacursor/enigmacursor_stats.tres" id="6"]
+[ext_resource type="Script" uid="uid://cgltmhvyg7h7b" path="res://entities/units/movement_behaviors/stay_in_range_from_player_movement_behavior.gd" id="7"]
+[ext_resource type="Texture2D" uid="uid://cm5hn2tn8x6ta" path="res://entities/units/enemies/jungle/basic/enigmacursor/enigmacursor_meca.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://ffutve425gnp" path="res://entities/units/enemies/jungle/basic/enigmacursor/enigmacursor_mutant.png" id="9"]
+[ext_resource type="Script" uid="uid://pua08tv50new" path="res://entities/units/movement_behaviors/detect_evolution_attack_behavior.gd" id="10"]
+[ext_resource type="PackedScene" path="res://projectiles/acid_projectile/acid_projectile.tscn" id="11"]
+
+[sub_resource type="CircleShape2D" id="4"]
+radius = 19.0263
+
+[sub_resource type="CircleShape2D" id="5"]
+radius = 48.0104
+
+[sub_resource type="CircleShape2D" id="6"]
+radius = 29.0172
+
+[node name="Enemy2" unique_id=118704650 instance=ExtResource("1")]
+enemy_id = "enigmacursor"
+evolution_meca = ExtResource("8")
+evolution_mutant = ExtResource("9")
+stats = ExtResource("6")
+mirror_sprite_with_movement = false
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+texture = ExtResource("5")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+position = Vector2(0, 10)
+shape = SubResource("4")
+
+[node name="Hurtbox" parent="." index="2"]
+position = Vector2(0, -19)
+
+[node name="Collision" parent="Hurtbox" index="0"]
+shape = SubResource("5")
+
+[node name="Hitbox" parent="." index="3" unique_id=37693228]
+position = Vector2(0, 9)
+
+[node name="Collision" parent="Hitbox" index="0"]
+position = Vector2(1, -9)
+shape = SubResource("6")
+
+[node name="MovementBehavior" parent="." index="6" unique_id=1369972738]
+script = ExtResource("7")
+target_range = 300
+target_range_randomization = 50
+should_turn_to_player_side = true
+
+[node name="AttackBehavior" parent="." index="7" unique_id=1548665345]
+script = ExtResource("10")
+
+[node name="AttackBehaviorNormal" type="Node2D" parent="AttackBehavior" index="0" unique_id=1077708715]
+position = Vector2(20, -30)
+script = ExtResource("3")
+projectile_scene = ExtResource("4")
+projectile_speed = 600
+speed_change_after_each_projectile = -20
+cooldown = 0.0
+initial_cooldown = 15
+max_cd_randomization = 0
+long_cooldown_every_x_shoots = 2
+long_cooldown = 200
+min_range = 50
+attack_anim_speed = 3.0
+number_projectiles = 2
+projectile_spread = 0.1
+constant_spread = true
+min_projectile_scale = 0.7
+forward_spawn_offset = 10.0
+use_transform_offset = true
+
+[node name="AttackBehaviorMutant" type="Node2D" parent="AttackBehavior" index="1" unique_id=260406171]
+position = Vector2(20, -30)
+script = ExtResource("3")
+projectile_scene = ExtResource("11")
+projectile_speed = 600
+speed_change_after_each_projectile = -20
+cooldown = 0.0
+initial_cooldown = 15
+max_cd_randomization = 0
+long_cooldown_every_x_shoots = 2
+long_cooldown = 150
+damage = 2
+min_range = 50
+attack_anim_speed = 3.0
+projectile_spread = 0.1
+constant_spread = true
+min_projectile_scale = 0.7
+forward_spawn_offset = 10.0
+use_transform_offset = true
+
+[node name="AttackBehaviorMeca" type="Node2D" parent="AttackBehavior" index="2" unique_id=1643386503]
+position = Vector2(20, -30)
+script = ExtResource("3")
+projectile_scene = ExtResource("4")
+projectile_speed = 600
+speed_change_after_each_projectile = -20
+cooldown = 0.0
+initial_cooldown = 15
+max_cd_randomization = 0
+long_cooldown_every_x_shoots = 2
+long_cooldown = 250
+min_range = 50
+attack_anim_speed = 3.0
+number_projectiles = 3
+projectile_spread = 0.1
+constant_spread = true
+min_projectile_scale = 0.7
+forward_spawn_offset = 10.0
+use_transform_offset = true
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

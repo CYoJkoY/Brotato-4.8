@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c2biml3huyfkn"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://ua7jue3b8bkb" path="res://items/all/00_base_game/lumberjack_shirt/lumberjack_shirt_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/lumberjack_shirt/lumberjack_shirt_effect_1.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://c3ird4j0aih4w" path="res://items/all/00_base_game/lumberjack_shirt/lumberjack_shirt_icon.png" id="4"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["exploration"])
+my_id = "item_lumberjack_shirt"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "ITEM_LUMBERJACK_SHIRT"
+value = 15
+effects = Array[Resource]([ExtResource("3")])

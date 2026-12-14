@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://8rk8wcco0nfv"]
+
+[ext_resource type="PackedScene" uid="uid://vqpqm7hcjmky" path="res://entities/structures/turret/turret.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cx5rsrvy0w2i1" path="res://entities/structures/turret/builder/builder_turret_1.png" id="2"]
+[ext_resource type="Script" uid="uid://b3apop7pnituh" path="res://entities/structures/turret/builder/builder_turret.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://cyk5wnse7qtwf" path="res://entities/structures/turret/builder/builder_turret_2.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://dgdo6vidn6fsf" path="res://entities/structures/turret/builder/builder_turret_3.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://dbyx8cg3tnhv0" path="res://entities/structures/turret/builder/builder_turret_4.png" id="6"]
+[ext_resource type="AudioStream" uid="uid://c4l63ridia7gw" path="res://resources/sounds/metal_small_movement_03.wav" id="7"]
+
+[sub_resource type="Gradient" id="3"]
+offsets = PackedFloat32Array(0, 0.34632, 0.714286, 1)
+colors = PackedColorArray(1, 0.445313, 0, 1, 1, 0.367188, 0.67865, 1, 0.464844, 0.548462, 1, 1, 0.504329, 0.921991, 0.990336, 1)
+
+[sub_resource type="CircleShape2D" id="1"]
+resource_local_to_scene = true
+radius = 169.706
+
+[node name="BuilderTurret" unique_id=1669913136 instance=ExtResource("1")]
+script = ExtResource("3")
+bullet_color_gradient = SubResource("3")
+turret_sprites = Array[Resource]([ExtResource("2"), ExtResource("4"), ExtResource("5"), ExtResource("6")])
+upgrade_sounds = Array[Resource]([ExtResource("7")])
+get_entity_spawner_ref_on_spawn = true
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+texture = ExtResource("2")
+
+[node name="Muzzle" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="1" unique_id=1276350911]
+position = Vector2(0, 2)
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+visible = true
+
+[node name="CollisionShape2D" parent="Range" parent_id_path=PackedInt32Array(829011392) index="0" unique_id=1063549663]
+shape = SubResource("1")
+
+[node name="OneSecondTimer" type="Timer" parent="." index="5" unique_id=1438401350]
+
+[connection signal="timeout" from="OneSecondTimer" to="." method="_on_OneSecondTimer_timeout"]

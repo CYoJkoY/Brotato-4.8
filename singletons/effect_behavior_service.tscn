@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://b6es7qpth1oqx"]
+
+[ext_resource type="Script" uid="uid://r44aq5p5ahqy" path="res://singletons/effect_behavior_service.gd" id="1"]
+[ext_resource type="Resource" path="res://effect_behaviors/enemies/percent_damage_taken_enemy_behavior_data.tres" id="2"]
+[ext_resource type="Resource" path="res://effect_behaviors/enemies/charm_enemy_effect_behavior_data.tres" id="3"]
+[ext_resource type="Resource" path="res://effect_behaviors/player/for_every_step_effect_behavior.tres" id="4"]
+[ext_resource type="Resource" path="res://effect_behaviors/player/knockback_aura_effect_behavior.tres" id="5"]
+[ext_resource type="Resource" path="res://effect_behaviors/scenes/curse_scene_effect_behavior_data.tres" id="6"]
+[ext_resource type="Resource" path="res://effect_behaviors/scenes/evolution_scene_effect_behavior_data.tres" id="7"]
+[ext_resource type="Resource" path="res://effect_behaviors/player/fire_trail_effect_behavior.tres" id="9"]
+[ext_resource type="Resource" path="res://effect_behaviors/scenes/dig_site_scene_effect_behavior_data.tres" id="10"]
+[ext_resource type="Resource" path="res://effect_behaviors/scenes/poacher_zone_scene_effect_behavior_data.tres" id="11"]
+
+[node name="EffectBehaviorService" type="Node" unique_id=1839228575]
+script = ExtResource("1")
+scene_effect_behaviors = Array[Resource]([ExtResource("6"), ExtResource("7"), ExtResource("10"), ExtResource("11")])
+enemy_effect_behaviors = Array[Resource]([ExtResource("2"), ExtResource("3")])
+player_effect_behaviors = Array[Resource]([ExtResource("5"), ExtResource("4"), ExtResource("9")])

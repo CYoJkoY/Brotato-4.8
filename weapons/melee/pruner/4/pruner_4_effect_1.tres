@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="TurretEffect" format=3 uid="uid://cv26klq5ilnlw"]
+
+[ext_resource type="PackedScene" uid="uid://bxbm0ds0hw8xo" path="res://entities/structures/turret/garden/garden.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dyyj04i50r8xv" path="res://effects/items/turret_effect.gd" id="2"]
+[ext_resource type="Resource" path="res://weapons/melee/pruner/4/pruner_4_garden_stats.tres" id="3"]
+
+[resource]
+script = ExtResource("2")
+is_spawning = true
+scene = ExtResource("1")
+stats = ExtResource("3")
+text_key = "effect_garden"
+value = 1

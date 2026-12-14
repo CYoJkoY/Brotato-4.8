@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://b178xl4i7t8f3"]
+
+[ext_resource type="PackedScene" uid="uid://bb3i1y1jpxg1f" path="res://weapons/weapon.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://bw2rpoduu2luw" path="res://weapons/ranged/ghost_scepter/ghost_scepter.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://gt30j7o6r67g" path="res://particles/ghost_scepter_particles.tscn" id="3"]
+[ext_resource type="Shader" uid="uid://bwibfb5clqjev" path="res://resources/shaders/outline.gdshader" id="4"]
+[ext_resource type="Shader" path="res://visual_effects/shader_noise_displacement.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://dld0w8ejerwhe" path="res://weapons/ranged/ghost_scepter/ghost_scepter_aura.png" id="6"]
+[ext_resource type="Script" uid="uid://can5q3g1062ed" path="res://visual_effects/sprite_following_weapon.gd" id="7"]
+[ext_resource type="Texture2D" uid="uid://da7ofc64ukvc7" path="res://weapons/ranged/ghost_scepter/ghost_scepter_aura_icon.png" id="8"]
+[ext_resource type="Script" uid="uid://bir7kda6fj5ab" path="res://weapons/ranged/ranged_weapon.gd" id="13"]
+
+[sub_resource type="ShaderMaterial" id="2"]
+resource_local_to_scene = true
+shader = ExtResource("4")
+shader_parameter/width = 2.0
+shader_parameter/alpha = 1.0
+shader_parameter/desaturation = 0.0
+shader_parameter/texture_size = Vector2(0, 0)
+shader_parameter/outline_color_0 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_1 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_2 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_3 = Color(0, 0, 0, 0)
+
+[sub_resource type="ShaderMaterial" id="3"]
+shader = ExtResource("5")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[sub_resource type="ShaderMaterial" id="4"]
+shader = ExtResource("5")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[sub_resource type="CircleShape2D" id="1"]
+resource_local_to_scene = true
+radius = 72.4431
+
+[node name="GhostScepter" unique_id=2115947421 instance=ExtResource("1")]
+position = Vector2(9, -1)
+script = ExtResource("13")
+throwned_projectile_texture = null
+throwned_projectile_hide = Array[NodePath]([])
+throwned_texture_duration = 0.5
+outline_shader_mat = SubResource("2")
+
+[node name="Sprite2D" parent="." index="0" unique_id=2142352091]
+position = Vector2(26, -2)
+texture = ExtResource("2")
+
+[node name="Muzzle" parent="Sprite2D" index="1" unique_id=1210862146]
+position = Vector2(38, 7)
+
+[node name="GhostScepterParticles" parent="Sprite2D/Muzzle" index="0" unique_id=322551112 instance=ExtResource("3")]
+scale = Vector2(0.75, 0.75)
+
+[node name="aura" type="Sprite2D" parent="Sprite2D" index="3" unique_id=1561990259]
+show_behind_parent = true
+material = SubResource("3")
+texture = ExtResource("6")
+script = ExtResource("7")
+
+[node name="outline_sprite" type="Sprite2D" parent="Sprite2D" index="4" unique_id=491580745]
+unique_name_in_owner = true
+visible = false
+show_behind_parent = true
+material = SubResource("4")
+position = Vector2(1, 0)
+texture = ExtResource("8")
+script = ExtResource("7")
+
+[node name="CollisionShape2D" parent="Range" parent_id_path=PackedInt32Array(988966627) index="0" unique_id=140108034]
+shape = SubResource("1")
+
+[editable path="Sprite2D/Hitbox"]

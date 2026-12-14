@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bw6islqi5th0l"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dpglkoqljq8y4" path="res://items/all/00_base_game/triangle_of_power/triangle_of_power_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/triangle_of_power/triangle_of_power_effect_2.tres" id="3"]
+[ext_resource type="Resource" uid="uid://buwm821ihig1r" path="res://items/all/00_base_game/triangle_of_power/triangle_of_power_appearance.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/triangle_of_power/triangle_of_power_effect_1.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/triangle_of_power/triangle_of_power_effect_3.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["stat_percent_damage"])
+my_id = "item_triangle_of_power"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_TRIANGLE_OF_POWER"
+tier = 2
+value = 65
+effects = Array[Resource]([ExtResource("5"), ExtResource("3"), ExtResource("6")])

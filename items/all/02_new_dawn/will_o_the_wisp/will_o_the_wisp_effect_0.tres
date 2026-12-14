@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="GainStatForKilledEnemiesWhileBurning" format=3 uid="uid://cw6hotkwdsy8n"]
+
+[ext_resource type="Script" uid="uid://6fxpygslngq1" path="res://effects/items/gain_stat_for_killed_enemies_while_burning.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("1")
+value3 = 4
+value2 = 1
+key = "stat_elemental_damage"
+text_key = "EFFECT_GAIN_STAT_FOR_KILLED_ENEMIES_WHILE_BURNING"
+value = 30
+custom_key = "gain_stat_for_killed_enemies_while_burning"
+storage_method = 1
+custom_args = Array[Resource]([SubResource("1")])

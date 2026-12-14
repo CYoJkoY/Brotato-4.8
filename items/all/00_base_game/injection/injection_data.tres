@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cmnjv2dt2nixj"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dkc2ui6b7i0iw" path="res://items/all/00_base_game/injection/injection_icon.png" id="2"]
+[ext_resource type="Resource" uid="uid://bh5flpeennksc" path="res://items/all/00_base_game/injection/injection_appearance.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/injection/injection_effect_2.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/injection/injection_effect_1.tres" id="5"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_percent_damage"])
+my_id = "item_injection"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_INJECTION"
+value = 20
+effects = Array[Resource]([ExtResource("5"), ExtResource("4")])

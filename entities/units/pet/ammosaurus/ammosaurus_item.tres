@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemPet" format=3 uid="uid://d3b1hw62cii7p"]
+
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/ammosaurus/ammosaurus.tres" id="1"]
+[ext_resource type="Script" uid="uid://c8g1j0u8hf5xr" path="res://entities/units/pet/ItemPet.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://d0h2smsbb5mna" path="res://entities/units/pet/ammosaurus/ammosaurus_icon.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c5iug512flg1t" path="res://entities/units/pet/ammosaurus/ammosaurus_screen.png" id="4"]
+
+[resource]
+script = ExtResource("2")
+item_drop = ExtResource("1")
+behaviour_description = "AMMOSAURUS_BEHAVIOUR_DESCRIPTION"
+show_hp = false
+show_dammage = false
+show_knoback_resistance = false
+show_material_dropped = false
+screen_example = ExtResource("4")
+my_id = "ammosaurus"
+icon = ExtResource("3")
+name = "AMMOSAURUS_NAME"

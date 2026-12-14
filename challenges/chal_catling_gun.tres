@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://dr5wvmfjag1g1"]
+
+[ext_resource type="Resource" path="res://items/all/03_paws_n_claws/catling_gun/catling_gun.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://bhs8rvl2qarl8" path="res://entities/units/pet/catling_gun/catling_gun_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_CATLING_GUN_DESC"
+reward = ExtResource("1")
+my_id = "chal_catling_gun"
+icon = ExtResource("2")
+name = "CHAL_CATLING_GUN"
+value = 6

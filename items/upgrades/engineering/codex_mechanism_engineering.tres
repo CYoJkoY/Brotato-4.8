@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://ci0r37l3xydu"]
+
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://de2uo4uv1msqa" path="res://items/stats/engineering.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://ckoeab8lwj32g" path="res://items/upgrades/engineering/engineering_screen.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+name = "STAT_ENGINEERING"
+subtitle = "PRIMARY"
+all_texts = Array[String](["MECHANISM_STAT_ENGINEERING_DESC0"])
+all_images = Array[Texture2D]([ExtResource("3")])

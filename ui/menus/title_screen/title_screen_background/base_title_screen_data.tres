@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="TitleScreenBackgroundData" format=3 uid="uid://bds6f7234dw25"]
+
+[ext_resource type="PackedScene" uid="uid://ca1l6gxix2cb5" path="res://ui/menus/title_screen/title_screen_background/base_title_screen_background.tscn" id="1"]
+[ext_resource type="Script" uid="uid://bhumuti31dao" path="res://ui/menus/title_screen/title_screen_background/title_screen_background_data.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://vwdu5j4xnvhn" path="res://ui/menus/title_screen/title_screen_background/base_title_screen_logo.tscn" id="3"]
+
+[resource]
+script = ExtResource("2")
+my_id = "KEYART_BASE"
+scene = ExtResource("1")
+logo_scene = ExtResource("3")
+start_date = {
+"day": 1,
+"month": 1,
+"year": 2023
+}
+end_date = {
+"day": 1,
+"month": 1,
+"year": 9999
+}

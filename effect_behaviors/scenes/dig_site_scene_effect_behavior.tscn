@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dchcayisns457"]
+
+[ext_resource type="Script" uid="uid://dej7h0in61ceh" path="res://effect_behaviors/scenes/dig_site_scene_effect_behavior.gd" id="1"]
+[ext_resource type="PackedScene" path="res://entities/gpe/dig_site/dig_site.tscn" id="2"]
+
+[node name="DigSiteSceneEffectBehavior" type="Node" unique_id=1333517728]
+script = ExtResource("1")
+dig_site_scene = ExtResource("2")

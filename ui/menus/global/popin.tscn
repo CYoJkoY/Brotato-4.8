@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bwr3k0kw1c7qc"]
+
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
+[ext_resource type="Script" uid="uid://d7mml4q2ujix" path="res://ui/menus/global/my_menu_button.gd" id="2"]
+[ext_resource type="Script" uid="uid://b8ogm6d58psnw" path="res://ui/menus/global/popin.gd" id="3"]
+[ext_resource type="Script" uid="uid://b1mu4a36fvks3" path="res://ui/menus/global/focus_emulator.gd" id="4"]
+[ext_resource type="Script" uid="uid://cx7yo8tx8grt2" path="res://ui/menus/global/focus_emulator_base_data.gd" id="5"]
+
+[sub_resource type="StyleBoxFlat" id="1"]
+bg_color = Color(0, 0, 0, 0.862745)
+
+[sub_resource type="Resource" id="5"]
+script = ExtResource("5")
+path = NodePath("../Container/Content")
+apply_player_color = true
+
+[node name="InfoPopin" type="PanelContainer" unique_id=1904659469]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_styles/panel = SubResource("1")
+script = ExtResource("3")
+
+[node name="Container" type="VBoxContainer" parent="." unique_id=1493062695]
+layout_mode = 2
+theme = ExtResource("1")
+alignment = 1
+
+[node name="Content" type="VBoxContainer" parent="Container" unique_id=840080060]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 25
+alignment = 1
+
+[node name="Description" type="Label" parent="Container/Content" unique_id=1785093452]
+layout_mode = 2
+text = "POPIN_DESCRIPTION"
+horizontal_alignment = 1
+
+[node name="ConfirmButton" type="Button" parent="Container/Content" unique_id=1655548864]
+layout_mode = 2
+text = "POPIN_YES"
+script = ExtResource("2")
+
+[node name="FocusEmulator" type="Node2D" parent="." unique_id=1240533959]
+script = ExtResource("4")
+focus_base_data = Array[Resource]([SubResource("5")])
+player_index = 0

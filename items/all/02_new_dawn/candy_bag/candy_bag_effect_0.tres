@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DoubleValueEffect" format=3 uid="uid://bayfnbyou07o7"]
+
+[ext_resource type="Script" uid="uid://1dgon1a0l5uf" path="res://effects/items/double_value_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value2 = 100
+key = "gain_random_primary_stats_on_go_to_next_wave"
+text_key = "EFFECT_CANDY_BAG_BONUS"
+value = 8
+storage_method = 2

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://c5yqnltuorjny"]
+
+[ext_resource type="PackedScene" path="res://particles/curse/curse_particles.tscn" id="1"]
+[ext_resource type="Script" uid="uid://byiatl0i7h4lf" path="res://effect_behaviors/enemies/curse_enemy_effect_behavior.gd" id="2"]
+
+[sub_resource type="CanvasItemMaterial" id="1"]
+blend_mode = 1
+particles_animation = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 6
+particles_anim_loop = true
+
+[node name="CurseEnemyEffectBehavior" type="Node2D" unique_id=343428980]
+script = ExtResource("2")
+
+[node name="CurseParticles" parent="." unique_id=860023688 instance=ExtResource("1")]
+material = SubResource("1")
+color = Color(1, 1, 1, 1)
+
+[node name="CPUParticles2D" parent="CurseParticles" index="0"]
+lifetime = 0.5
+color = Color(0.27, 0.27, 0.27, 1)
+
+[editable path="CurseParticles"]

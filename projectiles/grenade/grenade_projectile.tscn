@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bua2r645bpxec"]
+
+[ext_resource type="Texture2D" uid="uid://yru06rrgiv3t" path="res://projectiles/grenade/grenade_projectile_C.png" id="1"]
+[ext_resource type="PackedScene" uid="uid://c7mp3hvum4bey" path="res://projectiles/player_projectile.tscn" id="2"]
+
+[node name="GrenadeProjectile" unique_id=1892920717 instance=ExtResource("2")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=1267947452]
+position = Vector2(0, 0)
+texture = ExtResource("1")
+
+[node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(1520452848) index="0" unique_id=1139598001]
+position = Vector2(0, 0)
+
+[editable path="Hitbox"]

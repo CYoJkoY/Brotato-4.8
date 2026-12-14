@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="NullEffect" format=3 uid="uid://b1shlai8kfkew"]
+
+[ext_resource type="Script" uid="uid://b5q146chbx78j" path="res://effects/weapons/null_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+text_key = "EFFECT_BOOMERANG_RETURN"

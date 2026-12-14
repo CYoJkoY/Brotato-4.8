@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bslsbgb5mhkti"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://k2kb3xpmvq3l" path="res://items/all/04_primal_dread/magma_boots/magma_boots_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/magma_boots/magma_boots_effect_0.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/magma_boots/magma_boots_effect_1.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/magma_boots/magma_boots_effect_2.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/magma_boots/magma_boots_app_leg_r.tres" id="6"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/magma_boots/magma_boots_app_leg_l.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("7"), ExtResource("6")])
+tags = Array[String](["stat_elemental_damage"])
+my_id = "item_magma_boots"
+icon = ExtResource("2")
+name = "ITEM_MAGMA_BOOTS"
+tier = 3
+value = 100
+effects = Array[Resource]([ExtResource("3"), ExtResource("4"), ExtResource("5")])
+tracking_text = "DAMAGE_DEALT"

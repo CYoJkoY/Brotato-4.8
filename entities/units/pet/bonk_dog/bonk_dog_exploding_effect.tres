@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemExplodingEffect" format=3 uid="uid://bp28hth21ym4l"]
+
+[ext_resource type="Script" uid="uid://bw226tit85fvd" path="res://effects/items/item_exploding_effect.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://ut3ocute5w" path="res://projectiles/explosion.tscn" id="2"]
+[ext_resource type="Resource" path="res://entities/units/pet/bonk_dog/bonk_dog_explosion_stats.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("3")
+tracking_key = "item_bonk_dog"
+explosion_scene = ExtResource("2")
+scale = 1.5

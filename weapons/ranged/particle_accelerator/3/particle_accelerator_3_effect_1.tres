@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="BurningEffect" format=3 uid="uid://deeh4tcbr56ft"]
+
+[ext_resource type="Resource" uid="uid://h735pdb5bcu8" path="res://weapons/ranged/particle_accelerator/3/particle_accelerator_3_burning_data.tres" id="1"]
+[ext_resource type="Script" uid="uid://b0dww221bbv47" path="res://effects/weapons/burning_effect.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+burning_data = ExtResource("1")
+key = "effect_burning"
+effect_sign = 0

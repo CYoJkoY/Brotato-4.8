@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ItemAppearanceData" format=3 uid="uid://c6myi2kg8kuy8"]
+
+[ext_resource type="Script" uid="uid://uud3k6ym61f1" path="res://items/global/item_appearance_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://co6pemo1ban52" path="res://items/all/00_base_game/head_injury/head_injury.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+sprite = ExtResource("2")
+depth = 150.0

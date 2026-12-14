@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://cduk55nnolslx"]
+
+[ext_resource type="Texture2D" uid="uid://dl3ol0neumqgp" path="res://particles/sprites/aura_effect.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cdtop072o4i3p" path="res://particles/sprites/particle_ray.png" id="2"]
+[ext_resource type="Shader" path="res://visual_effects/shader_noise_displacement_add.tres" id="3"]
+[ext_resource type="Script" uid="uid://cmkwcapukk6mn" path="res://visual_effects/ShiftTimeVisualEffect.gd" id="4"]
+[ext_resource type="AudioStream" uid="uid://dk717agjeitl0" path="res://resources/sounds/time_shift_loop.wav" id="5"]
+
+[sub_resource type="CanvasItemMaterial" id="1"]
+blend_mode = 1
+
+[sub_resource type="Gradient" id="2"]
+offsets = PackedFloat32Array(0.561873, 1)
+colors = PackedColorArray(0.0580815, 0.0533104, 0.209961, 0, 0.0370538, 0.0114441, 0.117188, 1)
+
+[sub_resource type="GradientTexture2D" id="3"]
+gradient = SubResource("2")
+width = 960
+height = 540
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0, 0)
+
+[sub_resource type="Gradient" id="4"]
+offsets = PackedFloat32Array(0.434783, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1)
+
+[sub_resource type="ShaderMaterial" id="5"]
+shader = ExtResource("3")
+shader_parameter/wave_speed = 0.844
+shader_parameter/wave_size = 1.703
+shader_parameter/wave_strenght = 0.473
+
+[sub_resource type="Curve" id="6"]
+_data = [Vector2(0, 0), 0.0, 1.47121, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="7"]
+offsets = PackedFloat32Array(0, 0.45485, 1)
+colors = PackedColorArray(0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 1)
+
+[node name="ShiftTimeVisualEffect" type="TextureRect" unique_id=898775263]
+material = SubResource("1")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = SubResource("3")
+expand_mode = 1
+script = ExtResource("4")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=1842278233]
+modulate = Color(0.945098, 0.454902, 1, 0.415686)
+position = Vector2(960, 540)
+amount = 50
+texture = ExtResource("2")
+lifetime = 1.6
+spread = 180.0
+gravity = Vector2(0, 0)
+color_ramp = SubResource("4")
+
+[node name="CPUParticles2D3" type="CPUParticles2D" parent="." unique_id=1985318353]
+modulate = Color(0.741176, 0.121569, 1, 0.0627451)
+material = SubResource("5")
+position = Vector2(960, 540)
+amount = 4
+texture = ExtResource("1")
+lifetime = 2.0
+scale_amount_curve = SubResource("6")
+color_ramp = SubResource("7")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1665056753]
+unique_name_in_owner = true
+stream = ExtResource("5")
+volume_db = -10.0
+bus = &"Sound"

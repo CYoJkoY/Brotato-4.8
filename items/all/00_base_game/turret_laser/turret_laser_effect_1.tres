@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="TurretEffect" format=3 uid="uid://bwr0qfigl5qid"]
+
+[ext_resource type="Script" uid="uid://dyyj04i50r8xv" path="res://effects/items/turret_effect.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://bfmuj7niy8n7y" path="res://entities/structures/turret/laser/laser_turret.tscn" id="2"]
+[ext_resource type="Resource" uid="uid://b5h600kbnsssl" path="res://entities/structures/turret/laser/laser_turret_stats.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+scene = ExtResource("2")
+stats = ExtResource("3")
+tracking_key = "item_turret_laser"
+text_key = "effect_turret_laser"
+value = 1

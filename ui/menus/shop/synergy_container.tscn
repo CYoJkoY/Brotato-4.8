@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://l7lteojey6gr"]
+
+[ext_resource type="Script" uid="uid://cqr03q0bi85nm" path="res://ui/menus/shop/synergy_container.gd" id="1"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/synergy_panel.tscn" id="2"]
+
+[node name="SynergyContainer" type="VBoxContainer" unique_id=1532910545]
+offset_right = 212.0
+offset_bottom = 284.0
+script = ExtResource("1")
+
+[node name="SynergyPanel" parent="." unique_id=2011968 instance=ExtResource("2")]
+layout_mode = 2
+
+[node name="SynergyPanel2" parent="." unique_id=1580547346 instance=ExtResource("2")]
+layout_mode = 2
+
+[node name="SynergyPanel3" parent="." unique_id=1532332914 instance=ExtResource("2")]
+layout_mode = 2

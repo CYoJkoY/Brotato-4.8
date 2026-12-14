@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://dvu3pvw2fln51"]
+
+[ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://wvfrkwbtcldc" path="res://entities/units/enemies/crash_zone/basic/slasher/slasher.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/basic/slasher/slasher_stats.tres" id="3"]
+[ext_resource type="PackedScene" path="res://projectiles/slash/slash_projectile.tscn" id="4"]
+[ext_resource type="Script" uid="uid://orsvk1yrg08a" path="res://entities/units/movement_behaviors/follow_rand_pos_around_player_movement_behavior.gd" id="5"]
+[ext_resource type="Script" uid="uid://nvxavefflqot" path="res://entities/units/enemies/attack_behaviors/shooting_attack_behavior.gd" id="7"]
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 16.2788
+
+[sub_resource type="CircleShape2D" id="4"]
+radius = 40.0125
+
+[sub_resource type="CircleShape2D" id="3"]
+radius = 31.0
+
+[node name="Enemy" unique_id=2021039180 instance=ExtResource("1")]
+enemy_id = "slasher"
+stats = ExtResource("3")
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+position = Vector2(0, -25)
+texture = ExtResource("2")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+position = Vector2(0, -1)
+shape = SubResource("2")
+
+[node name="Collision" parent="Hurtbox" index="0"]
+shape = SubResource("4")
+
+[node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(37693228) index="0"]
+position = Vector2(-1, -10)
+shape = SubResource("3")
+
+[node name="MovementBehavior" parent="." index="6" unique_id=1369972738]
+script = ExtResource("5")
+range_around_player = 300
+range_randomization = 0
+allow_within = true
+
+[node name="AttackBehavior" parent="." index="7" unique_id=1548665345]
+script = ExtResource("7")
+projectile_scene = ExtResource("4")
+projectile_speed = 0
+projectile_speed_randomization = 0
+speed_change_after_each_projectile = 0
+cooldown = 75.0
+initial_cooldown = 30
+max_cd_randomization = 10
+long_cooldown_every_x_shoots = 0
+long_cooldown = 0
+damage = 1
+damage_increase_each_wave = 1.0
+min_range = 0
+max_range = 500
+attack_anim_speed = 1.0
+base_direction_randomization = 0.0
+base_direction_constant_spread = false
+alternate_between_base_direction_spread = false
+random_direction = true
+number_projectiles = 1
+projectile_spread = 0.0
+spawn_projectiles_on_target = true
+projectile_spawn_spread = 200
+projectile_spawn_only_on_borders = false
+specific_degrees_spawns = []
+use_specific_angle = false
+constant_spread = false
+constant_spread_rand_base_pos = 0.0
+atleast_one_projectile_on_target = false
+shoot_towards_unit = false
+shoot_in_unit_direction = false
+shoot_away_from_unit = false
+shoot_from_proj_pos_towards_player = false
+random_rotation = 0.0
+rotate_projectile = true
+delete_projectile_on_death = true
+parallel_slashes = false
+parallel_spacing = 40.0
+parallel_angle_offset = 0.0
+scale_projectiles_with_count = false
+min_projectile_scale = 0.5
+forward_spawn_offset = 0.0
+use_transform_offset = false
+move_locked = false
+autoturn_on_shoot = false
+aim_from_unit = false
+recovery_cooldown = 0
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

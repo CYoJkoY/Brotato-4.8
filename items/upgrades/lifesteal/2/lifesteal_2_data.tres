@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://dap55frsup6j"]
+
+[ext_resource type="Texture2D" uid="uid://du2pyxb8078eo" path="res://items/upgrades/lifesteal/lifesteal.png" id="1"]
+[ext_resource type="Script" uid="uid://d2sk03v7y7qib" path="res://items/upgrades/upgrade_data.gd" id="2"]
+[ext_resource type="Resource" path="res://items/upgrades/lifesteal/2/lifesteal_2_effect.tres" id="3"]
+
+[resource]
+script = ExtResource("2")
+upgrade_id = "upgrade_lifesteal"
+my_id = "upgrade_lifesteal_2"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "UPGRADE_LIFESTEAL"
+tier = 1
+effects = Array[Resource]([ExtResource("3")])

@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="WaveData" format=3 uid="uid://d25bs1tpmlnss"]
+
+[ext_resource type="Script" uid="uid://bicu71u5tnwqk" path="res://zones/wave_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+wave_duration = 90
+groups_data = Array[Resource]([null, null, null, null, null, null, null, null, null, null, null])

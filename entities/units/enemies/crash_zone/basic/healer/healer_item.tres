@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://djdgsgd43x3fm"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://j8egjaojdh4h" path="res://entities/units/enemies/crash_zone/basic/healer/healer_icon.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/basic/healer/healer_stats.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("3")
+behaviour_description = "HEALER_BEHAVIOUR_DESCRIPTION"
+my_id = "healer"
+icon = ExtResource("2")
+name = "HEALER_NAME"

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://b4n0g453p0r5p"]
+
+[ext_resource type="Texture2D" uid="uid://skav2xvppwiw" path="res://entities/units/enemies/jungle/basic/graciliceratops/graciliceratops_icon.png" id="1"]
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+icon = ExtResource("1")
+health = 2
+health_increase_each_wave = 2.0
+speed_randomization = 75
+damage_increase_each_wave = 0.6

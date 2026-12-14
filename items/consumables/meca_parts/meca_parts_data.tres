@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ConsumableData" format=3 uid="uid://ctyf15i76q7an"]
+
+[ext_resource type="Script" uid="uid://cqeypk3vqfddh" path="res://items/consumables/consumable_data.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://bs500qgo7ni1i" path="res://items/consumables/meca_parts/get_meca_part.wav" id="2"]
+[ext_resource type="Texture2D" uid="uid://m3j2lmn3j6q1" path="res://items/consumables/meca_parts/meca_parts.png" id="3"]
+[ext_resource type="Resource" path="res://items/consumables/meca_parts/meca_parts_effect.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+pickup_sounds = Array[Resource]([ExtResource("2")])
+my_id = "meca_parts_consumable"
+unlocked_by_default = true
+icon = ExtResource("3")
+name = "MECA_PARTS_CONSUMABLE"
+effects = Array[Resource]([ExtResource("4")])
+unlock_codex_descr_after_get_it = 5

@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://cki5c6867pwf8"]
+
+[ext_resource type="PackedScene" uid="uid://cenntfjgb6re4" path="res://entities/gpe/hole/hole.tscn" id="1"]
+
+[node name="holes_scene_01" type="Node2D" unique_id=1391230521]
+
+[node name="hole" parent="." unique_id=580593991 instance=ExtResource("1")]
+position = Vector2(927, 719)
+
+[node name="hole3" parent="." unique_id=1477600929 instance=ExtResource("1")]
+position = Vector2(1271, 1132)
+
+[node name="hole4" parent="." unique_id=440717307 instance=ExtResource("1")]
+position = Vector2(741, 1081)
+
+[node name="hole5" parent="." unique_id=1450824327 instance=ExtResource("1")]
+position = Vector2(505, 1330)
+
+[node name="hole6" parent="." unique_id=1955386812 instance=ExtResource("1")]
+position = Vector2(1584, 576)
+
+[node name="hole7" parent="." unique_id=1077588935 instance=ExtResource("1")]
+position = Vector2(188, 317)
+
+[node name="hole8" parent="." unique_id=568174609 instance=ExtResource("1")]
+position = Vector2(258, 791)
+
+[node name="hole9" parent="." unique_id=465392734 instance=ExtResource("1")]
+position = Vector2(1724, 260)
+
+[node name="hole10" parent="." unique_id=242288265 instance=ExtResource("1")]
+position = Vector2(1669, 917)

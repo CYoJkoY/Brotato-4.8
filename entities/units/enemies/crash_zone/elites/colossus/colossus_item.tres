@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://bl7377thb6yhv"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://c0xefropkibp7" path="res://entities/units/enemies/crash_zone/elites/colossus/colossus_icon.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/elites/colossus/colossus_stats.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://blj1x3frse0kd" path="res://entities/units/enemies/crash_zone/elites/colossus/colossus_screen.png" id="4"]
+
+[resource]
+script = ExtResource("1")
+is_elite = true
+stats = ExtResource("3")
+behaviour_description = "COLOSSUS_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("4")
+my_id = "colossus"
+icon = ExtResource("2")
+name = "COLOSSUS_NAME"

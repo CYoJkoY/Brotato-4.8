@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://dwbq4skvdu4dq"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/carnivorus_plant/carnivorus_plant_stats.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://c5bl730k7ag5x" path="res://entities/units/enemies/jungle/basic/carnivorus_plant/carnivorus_plant_icon.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("2")
+behaviour_description = "CARNIVOROUS_PLANT_BEHAVIOUR_DESCRIPTION"
+my_id = "carnivorus_plant"
+icon = ExtResource("3")
+name = "CARNIVOROUS_PLANT_NAME"

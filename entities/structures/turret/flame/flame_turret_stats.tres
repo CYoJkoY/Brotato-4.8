@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://30auqkt2d4t8"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dl12e0n2pvts8" path="res://projectiles/blue_flames/blue_flame_projectile.tscn" id="2"]
+[ext_resource type="AudioStream" uid="uid://bcp12pakcusgc" path="res://weapons/ranged/flamethrower/gas_small_flame_ignite_02.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://3g054pqp3lq4" path="res://weapons/ranged/flamethrower/lighter_gas_flame_ignite_02.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://bn2mgnkxmuvwk" path="res://weapons/ranged/flamethrower/gas_med_flame_ignite_02.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://dtb811i5p0mwx" path="res://weapons/ranged/flamethrower/gas_small_flame_ignite_01.wav" id="6"]
+[ext_resource type="AudioStream" uid="uid://b1dwgihjns575" path="res://weapons/ranged/flamethrower/gas_med_flame_ignite_01.wav" id="7"]
+
+[resource]
+script = ExtResource("1")
+piercing = 99
+piercing_dmg_reduction = 1.0
+projectile_speed = 1000
+increase_projectile_speed_with_range = true
+projectile_scene = ExtResource("2")
+cooldown = 15
+accuracy = 0.6
+crit_chance = 0.0
+crit_damage = 2.0
+max_range = 300
+effect_scale = 0.1
+scaling_stats = Array[Array]([])
+shooting_sounds = Array[Resource]([ExtResource("7"), ExtResource("5"), ExtResource("6"), ExtResource("3"), ExtResource("4")])

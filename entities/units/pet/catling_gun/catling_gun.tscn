@@ -1,0 +1,168 @@
+[gd_scene format=3 uid="uid://bxyucgsu3tapj"]
+
+[ext_resource type="PackedScene" uid="uid://cq76xj2fjfx68" path="res://entities/units/pet/pet.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://556xb8ingx0r" path="res://entities/units/pet/catling_gun/catling_gun_ear_r.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/pet/catling_gun/catling_gun_stats.tres" id="3"]
+[ext_resource type="Script" uid="uid://duvu3md3lo4pb" path="res://entities/units/movement_behaviors/target_rand_pos_movement_behavior.gd" id="4"]
+[ext_resource type="Script" uid="uid://6837nd2wxkgs" path="res://entities/units/pet/catling_gun/catling_gun.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://ccjfepfq4fk4w" path="res://entities/units/pet/catling_gun/catling_gun_tail.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://crbuf2sclnjat" path="res://entities/units/pet/catling_gun/catling_gun_gun.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://cojtttxyqo54q" path="res://entities/units/pet/catling_gun/catling_gun_ear_l.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://cueynhsobvxca" path="res://entities/units/pet/catling_gun/catling_gun_shadow.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://cw56ul7up52da" path="res://entities/units/pet/catling_gun/catling_gun_body.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://b7sqkw78dvvx1" path="res://entities/units/pet/catling_gun/catling_gun_head_0.png" id="12"]
+[ext_resource type="AudioStream" uid="uid://34r1t8tnkh0h" path="res://entities/units/pet/catling_gun/angry_catling_gun.wav" id="15"]
+[ext_resource type="Texture2D" uid="uid://cceiu4gkj5056" path="res://entities/units/pet/hand_pet.png" id="16"]
+[ext_resource type="AudioStream" uid="uid://bc5ltqv6ltadb" path="res://entities/units/pet/catling_gun/catling_purring.wav" id="17"]
+
+[sub_resource type="ViewportTexture" id="8"]
+viewport_path = NodePath("Animation/SubViewport")
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 150.0
+
+[sub_resource type="CircleShape2D" id="3"]
+radius = 400.0
+
+[node name="CatlingGun" unique_id=245677537 instance=ExtResource("1")]
+script = ExtResource("5")
+boosted_attack_speed_ratio = 0.5
+damage_tracking_id = "item_catling_gun"
+mad_sound = ExtResource("15")
+purring_sound = ExtResource("17")
+shoot_projectiles = true
+stats = ExtResource("3")
+
+[node name="Animation" parent="." index="0" unique_id=13954443]
+position = Vector2(0, -22.0945)
+
+[node name="SubViewport" type="SubViewport" parent="Animation" index="0" unique_id=2041982015]
+disable_3d = true
+transparent_bg = true
+size = Vector2i(250, 250)
+render_target_update_mode = 3
+
+[node name="offset" type="Node2D" parent="Animation/SubViewport" index="0" unique_id=314085099]
+position = Vector2(125, 125)
+
+[node name="sp_shadow" type="Sprite2D" parent="Animation/SubViewport/offset" index="0" unique_id=1841481990]
+position = Vector2(0, -22.393)
+texture = ExtResource("10")
+
+[node name="sp_body" type="Sprite2D" parent="Animation/SubViewport/offset" index="1" unique_id=360352393]
+position = Vector2(0, 13.9166)
+rotation = -0.00527788
+texture = ExtResource("11")
+offset = Vector2(0, -36.9166)
+
+[node name="sp_tail" type="Sprite2D" parent="Animation/SubViewport/offset/sp_body" index="0" unique_id=598516472]
+show_behind_parent = true
+position = Vector2(-24.9101, -3.92106)
+rotation = -0.103608
+scale = Vector2(1.03745, 1)
+texture = ExtResource("7")
+offset = Vector2(27, -32.9166)
+
+[node name="sp_head" type="Sprite2D" parent="Animation/SubViewport/offset/sp_body" index="1" unique_id=1536782954]
+position = Vector2(0, -29.9301)
+rotation = 0.0122173
+scale = Vector2(1.00873, 1.00496)
+texture = ExtResource("12")
+offset = Vector2(0, -6.9166)
+
+[node name="sp_ear_l" type="Sprite2D" parent="Animation/SubViewport/offset/sp_body/sp_head" index="0" unique_id=493248774]
+show_behind_parent = true
+position = Vector2(-13, -26)
+texture = ExtResource("9")
+offset = Vector2(13, 19.0834)
+
+[node name="sp_ear_r" type="Sprite2D" parent="Animation/SubViewport/offset/sp_body/sp_head" index="1" unique_id=253939237]
+show_behind_parent = true
+position = Vector2(11, -25)
+texture = ExtResource("2")
+offset = Vector2(-11, 18.0834)
+
+[node name="Gun_pivot_r" type="Node2D" parent="Animation/SubViewport/offset/sp_body" index="2" unique_id=747240380]
+unique_name_in_owner = true
+position = Vector2(42.0834, -15.6947)
+rotation = 6.28319
+
+[node name="gun_offset" type="Node2D" parent="Animation/SubViewport/offset/sp_body/Gun_pivot_r" index="0" unique_id=1711418972]
+position = Vector2(-18.0209, 3.90495)
+
+[node name="sp_gun" type="Sprite2D" parent="Animation/SubViewport/offset/sp_body/Gun_pivot_r/gun_offset" index="0" unique_id=574846574]
+show_behind_parent = true
+position = Vector2(18, -19.3455)
+rotation = 0.101544
+texture = ExtResource("8")
+offset = Vector2(-18, -17.9166)
+
+[node name="RightMuzzle" type="Marker2D" parent="Animation/SubViewport/offset/sp_body/Gun_pivot_r/gun_offset/sp_gun" index="0" unique_id=1951014005]
+unique_name_in_owner = true
+position = Vector2(35.543, 4.401)
+rotation = -0.0151844
+
+[node name="Gun_pivot_l" type="Node2D" parent="Animation/SubViewport/offset/sp_body" index="3" unique_id=1534788848]
+unique_name_in_owner = true
+position = Vector2(-33.8839, -22.0957)
+
+[node name="gun_offset" type="Node2D" parent="Animation/SubViewport/offset/sp_body/Gun_pivot_l" index="0" unique_id=1098301646]
+position = Vector2(-17.0103, 1.91024)
+
+[node name="sp_gun" type="Sprite2D" parent="Animation/SubViewport/offset/sp_body/Gun_pivot_l/gun_offset" index="0" unique_id=1011319483]
+show_behind_parent = true
+position = Vector2(18, -18.6021)
+rotation = -0.0381554
+texture = ExtResource("8")
+offset = Vector2(-18, -17.9166)
+
+[node name="LeftMuzzle" type="Marker2D" parent="Animation/SubViewport/offset/sp_body/Gun_pivot_l/gun_offset/sp_gun" index="0" unique_id=1605636478]
+unique_name_in_owner = true
+position = Vector2(34.028, 2.506)
+rotation = -0.0151844
+
+[node name="Sprite2D" parent="Animation" index="1" unique_id=2072580014]
+texture = SubResource("8")
+
+[node name="hand_pet" type="Sprite2D" parent="Animation" index="2" unique_id=2012759670]
+visible = false
+position = Vector2(30, -67.645)
+rotation = -0.551524
+scale = Vector2(1.193, 0.676)
+texture = ExtResource("16")
+offset = Vector2(-15.9883, 29.0505)
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+visible = false
+
+[node name="Hurtbox" parent="." index="2"]
+visible = false
+
+[node name="AnimationPlayer" parent="." index="3" unique_id=1385912510]
+next/idle_attack = &"idle_attack"
+next/enter_in_mad_mode = &"idle_attack"
+blend_times = [&"idle_attack", &"idle", 0.1, &"idle_attack", &"idle_pet", 0.15, &"idle_attack", &"move", 0.15, &"idle_pet", &"idle_attack", 0.2, &"idle_pet", &"move", 0.12, &"move", &"idle_attack", 0.15, &"move", &"idle_pet", 0.2]
+
+[node name="MovementBehavior" parent="." index="5" unique_id=1463225823]
+script = ExtResource("4")
+
+[node name="PlayerTriggerZone" type="Area2D" parent="." index="10" unique_id=1669807234]
+visible = false
+collision_layer = 0
+collision_mask = 514
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerTriggerZone" index="0" unique_id=383366554]
+shape = SubResource("2")
+
+[node name="TargetTriggerZone" type="Area2D" parent="." index="11" unique_id=1198438185]
+visible = false
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TargetTriggerZone" index="0" unique_id=2143139341]
+shape = SubResource("3")
+
+[connection signal="body_entered" from="PlayerTriggerZone" to="." method="_on_PlayerTriggerZone_body_entered"]
+[connection signal="body_exited" from="PlayerTriggerZone" to="." method="_on_PlayerTriggerZone_body_exited"]
+[connection signal="body_entered" from="TargetTriggerZone" to="." method="_on_TargetTriggerZone_body_entered"]
+[connection signal="body_exited" from="TargetTriggerZone" to="." method="_on_TargetTriggerZone_body_exited"]

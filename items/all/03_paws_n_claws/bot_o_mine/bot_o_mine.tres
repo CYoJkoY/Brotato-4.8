@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://duguljtcxpuag"]
+
+[ext_resource type="Resource" uid="uid://dvygr2watbj8b" path="res://items/all/03_paws_n_claws/bot_o_mine/bot_o_mine_effect_0.tres" id="1"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://bi21gfy2xdrmr" path="res://items/all/03_paws_n_claws/bot_o_mine/bot_o_mine_remote_icon.png" id="3"]
+
+[resource]
+script = ExtResource("2")
+tags = Array[String](["stat_engineering", "pet", "structure"])
+my_id = "item_bot_o_mine"
+icon = ExtResource("3")
+name = "ITEM_BOT_O_MINE"
+tier = 1
+value = 55
+effects = Array[Resource]([ExtResource("1")])
+tracking_text = "DAMAGE_DEALT"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="BurningEffect" format=3 uid="uid://bqav4f3s23vl7"]
+
+[ext_resource type="Script" uid="uid://b0dww221bbv47" path="res://effects/weapons/burning_effect.gd" id="1"]
+[ext_resource type="Resource" uid="uid://bkwtct20bh0ek" path="res://weapons/melee/flaming_knuckles/4/flaming_knuckles_4_burning_data.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+burning_data = ExtResource("2")
+key = "effect_burning"
+effect_sign = 0

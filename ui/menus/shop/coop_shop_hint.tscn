@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://duelvwvk83gsv"]
+
+[ext_resource type="Texture2D" uid="uid://55u23ukpqrx0" path="res://ui/menus/global/key_xbox_a.png" id="1"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_22.tres" id="2"]
+[ext_resource type="Script" uid="uid://decfudfd8ohv3" path="res://ui/menus/shop/coop_shop_hint.gd" id="3"]
+[ext_resource type="Theme" path="res://resources/themes/actual_no_scrollbar_theme.tres" id="4"]
+
+[node name="CoopShopHint" type="ScrollContainer" unique_id=1702396744]
+size_flags_horizontal = 4
+theme = ExtResource("4")
+script = ExtResource("3")
+
+[node name="progress" type="ProgressBar" parent="." unique_id=1956942849]
+unique_name_in_owner = true
+modulate = Color(1, 0, 0, 0.407843)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+max_value = 1.0
+step = 0.001
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1144343930]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Label1" type="Label" parent="HBoxContainer" unique_id=573615622]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2")
+text = "Press"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="KeyIcon" type="TextureRect" parent="HBoxContainer" unique_id=157143230]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("1")
+expand_mode = 1
+
+[node name="Label2" type="Label" parent="HBoxContainer" unique_id=1777899934]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2")
+text = "to ..."
+vertical_alignment = 1

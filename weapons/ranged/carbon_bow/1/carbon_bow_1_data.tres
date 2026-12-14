@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://1n0yjnv3ntx"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://47ond502jmp7" path="res://weapons/ranged/carbon_bow/carbon_bow_icon.png" id="2"]
+[ext_resource type="Resource" path="res://weapons/ranged/carbon_bow/1/carbon_bow_1_stats.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://du8p8gn013h48" path="res://weapons/ranged/carbon_bow/carbon_bow.tscn" id="4"]
+[ext_resource type="Resource" uid="uid://b1vac4dj6j7vi" path="res://items/sets/precise/precise_set_data.tres" id="5"]
+[ext_resource type="Resource" path="res://weapons/ranged/carbon_bow/1/carbon_bow_1_effect_main.tres" id="7"]
+[ext_resource type="Resource" path="res://weapons/ranged/carbon_bow/1/carbon_bow_1_effect_melee.tres" id="8"]
+[ext_resource type="Resource" path="res://weapons/ranged/carbon_bow/1/carbon_bow_1_effect_ranged.tres" id="9"]
+[ext_resource type="Resource" path="res://weapons/ranged/carbon_bow/1/carbon_bow_1_effect_elemental.tres" id="10"]
+[ext_resource type="Resource" path="res://weapons/ranged/carbon_bow/1/carbon_bow_1_effect_engineering.tres" id="11"]
+[ext_resource type="Resource" path="res://weapons/ranged/carbon_bow/2/carbon_bow_2_data.tres" id="12"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_carbon_bow"
+type = 1
+sets = Array[Resource]([ExtResource("5")])
+scene = ExtResource("4")
+stats = ExtResource("3")
+upgrades_into = ExtResource("12")
+my_id = "weapon_carbon_bow_1"
+icon = ExtResource("2")
+name = "WEAPON_CARBON_BOW"
+value = 18
+effects = Array[Resource]([ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10"), ExtResource("11")])

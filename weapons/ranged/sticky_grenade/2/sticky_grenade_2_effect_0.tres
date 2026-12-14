@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="DelayedExplodingEffect" format=3 uid="uid://clrhqgiqsy630"]
+
+[ext_resource type="PackedScene" uid="uid://ut3ocute5w" path="res://projectiles/explosion.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dbd3uny1lu3nw" path="res://effects/weapons/delayed_exploding_effect.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+fuse_duration = 0.4
+explosion_scene = ExtResource("1")
+scale = 1.2
+key = "effect_explode"
+text_key = "EFFECT_STICKY_GRENADE_EXPLODE"
+effect_sign = 0

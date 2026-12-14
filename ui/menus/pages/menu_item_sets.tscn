@@ -1,0 +1,861 @@
+[gd_scene format=3 uid="uid://ddybdyjwn2bkj"]
+
+[ext_resource type="PackedScene" path="res://ui/menus/shop/item_popup.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dmgyuva8idg8x" path="res://ui/menus/pages/menu_item_sets.gd" id="2"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://5fw2uvs1foga" path="res://updates/item_sets_art/u14_paws_n_claws_baner.png" id="4"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/inventory_container.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://bimruiarnlq7t" path="res://ui/menus/title_screen/title_screen_u32_pawsAndClaws/keyart_u31_paws_n_claws_LOGO.PNG" id="6"]
+[ext_resource type="PackedScene" path="res://ui/menus/pages/menu_item_sets/update_entry_button.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/stat_popup.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://c88gvdc0lbxco" path="res://ui/menus/global/popup_manager.tscn" id="9"]
+[ext_resource type="Texture2D" uid="uid://5gsx6utxe0eh" path="res://ui/menus/global/arrow_left_border.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://dxw6opqvo84mf" path="res://updates/item_sets_art/u14_paws_n_claws_icon.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://cbsolu85weif6" path="res://ui/menus/pages/menu_item_sets/item_set_menu_background.png" id="12"]
+[ext_resource type="Shader" uid="uid://qaxuu44s52sm" path="res://ui/menus/pages/menu_codex/cathode_filterr.tres" id="13"]
+[ext_resource type="Theme" path="res://resources/themes/buttons_physic.tres" id="14"]
+[ext_resource type="Texture2D" uid="uid://b8i8h3mslayi3" path="res://ui/menus/pages/menu_item_sets/electric_cable_2.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://dwayfy5e7b4ex" path="res://ui/menus/pages/menu_item_sets/radar_top.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://dh0wnvomishps" path="res://ui/menus/pages/menu_item_sets/electric_cable_1.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://7dotpqqrcfuy" path="res://ui/menus/pages/menu_item_sets/electric_cable_3.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://day50oqqms1pd" path="res://ui/menus/pages/menu_item_sets/radar_back.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://d1d8nrn2i55l5" path="res://ui/menus/pages/menu_item_sets/electric_cable_0.png" id="20"]
+[ext_resource type="AudioStream" uid="uid://bl6h0uehiwq8q" path="res://ui/menus/pages/menu_item_sets/open_item_set_menu.wav" id="21"]
+[ext_resource type="AudioStream" uid="uid://4d20kgcb1uxp" path="res://ui/menus/pages/menu_item_sets/close_item_set_menu.wav" id="22"]
+
+[sub_resource type="Animation" id="2"]
+resource_name = "New Anim"
+length = 2.5
+loop_mode = 1
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("arrow:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 12.566370614359172]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.35, 0.8, 1.25, 1.65, 2.1, 2.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0.54902), Color(1, 1, 1, 1), Color(1, 1, 1, 0.54902), Color(1, 1, 1, 1), Color(1, 1, 1, 0.54902), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("arrow:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_8i2ku"]
+_data = {
+&"New Anim": SubResource("2"),
+&"RESET": SubResource("3")
+}
+
+[sub_resource type="Animation" id="4"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("root/electric_cables/electric_cable_0:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("root/electric_cables/electric_cable_1:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("root/electric_cables/electric_cable_2:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("root/electric_cables/electric_cable_3:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("root/electric_cables/electric_cable_0:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.2752017711252139]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("root/electric_cables/electric_cable_1:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.22875681440039278]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("root/electric_cables/electric_cable_2:rotation")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.14354250993517123]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("root/electric_cables/electric_cable_3:rotation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.1567865918980798]
+}
+
+[sub_resource type="Animation" id="5"]
+resource_name = "idle"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("root/electric_cables/electric_cable_0:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.8, 1.4, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0.2752017711252139, 0.019754160072847415, -0.2744163729618164, 0.2752017711252139]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("root/electric_cables/electric_cable_1:rotation")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.9, 1.4, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0.22875681440039278, -0.1040326189931496, 0.12907250870566186, 0.22875681440039278]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("root/electric_cables/electric_cable_2:rotation")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5, 1.4, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [-0.14354250993517123, 0.20245819323134223, -0.16879812234322997, -0.14354250993517123]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("root/electric_cables/electric_cable_3:rotation")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.7, 1.6, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [-0.1567865918980798, 0.30599985110590583, -0.3179134685800191, -0.1567865918980798]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_bdxlt"]
+_data = {
+&"RESET": SubResource("4"),
+&"idle": SubResource("5")
+}
+
+[sub_resource type="ShaderMaterial" id="1"]
+shader = ExtResource("13")
+shader_parameter/strenght = 0.012
+shader_parameter/uv_size = 19.654
+shader_parameter/speed = 3.0
+
+[sub_resource type="Animation" id="6"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("root:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.0, 0.0)]
+}
+
+[sub_resource type="Animation" id="7"]
+resource_name = "close"
+length = 0.2
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("root:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0.0, 0.0), Vector2(-2217, 0.0)]
+}
+tracks/1/type = "audio"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AudioStreamPlayer")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("22")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/1/use_blend = true
+
+[sub_resource type="Animation" id="8"]
+resource_name = "opening"
+length = 1.3
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("root:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-2217, 0.0), Vector2(0.0, 0.0)]
+}
+tracks/1/type = "audio"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AudioStreamPlayer")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("21")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/1/use_blend = true
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dgwy2"]
+_data = {
+&"RESET": SubResource("6"),
+&"close": SubResource("7"),
+&"opening": SubResource("8")
+}
+
+[node name="menu_item_sets" type="Control" unique_id=1579506614]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("3")
+script = ExtResource("2")
+update_entry_button_scene = ExtResource("7")
+
+[node name="root" type="Control" parent="." unique_id=560621863]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="BG_right" type="ColorRect" parent="root" unique_id=1570856791]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 808.0
+offset_bottom = -93.0
+pivot_offset = Vector2(-1346, 207)
+color = Color(0.054902, 0.0980392, 0.0705882, 1)
+
+[node name="BG_left" type="ColorRect" parent="root" unique_id=2003869947]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1106.0
+offset_bottom = -136.0
+pivot_offset = Vector2(-1346, 207)
+color = Color(0.490196, 0.533333, 0.533333, 1)
+
+[node name="radar" type="TextureRect" parent="root" unique_id=1541709943]
+self_modulate = Color(0.564706, 0.905882, 0.584314, 1)
+layout_mode = 0
+offset_left = 1776.0
+offset_top = 104.0
+offset_right = 2129.0
+offset_bottom = 452.0
+texture = ExtResource("19")
+
+[node name="arrow" type="TextureRect" parent="root/radar" unique_id=2075024902]
+self_modulate = Color(0.564706, 0.905882, 0.584314, 1)
+layout_mode = 0
+offset_right = 353.0
+offset_bottom = 348.0
+pivot_offset = Vector2(179, 176)
+texture = ExtResource("16")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="root/radar" unique_id=1091467266]
+libraries/ = SubResource("AnimationLibrary_8i2ku")
+autoplay = &"New Anim"
+
+[node name="electric_cables" type="Control" parent="root" unique_id=1144601861]
+anchors_preset = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+offset_right = 40.0
+
+[node name="electric_cable_0" type="TextureRect" parent="root/electric_cables" unique_id=1842828089]
+layout_mode = 0
+offset_left = 42.0
+offset_top = -15.0
+offset_right = 96.0
+offset_bottom = 49.0001
+rotation = 15.7679
+pivot_offset = Vector2(31, 19)
+texture = ExtResource("20")
+
+[node name="electric_cable_1" type="TextureRect" parent="root/electric_cables" unique_id=1222519874]
+layout_mode = 0
+offset_left = 131.0
+offset_top = -21.0
+offset_right = 192.0
+offset_bottom = 46.0
+rotation = 13.1068
+pivot_offset = Vector2(32, 27)
+texture = ExtResource("17")
+
+[node name="electric_cable_2" type="TextureRect" parent="root/electric_cables" unique_id=792350161]
+layout_mode = 0
+offset_left = 212.0
+offset_top = -24.0
+offset_right = 285.0
+offset_bottom = 50.0
+rotation = -8.22438
+pivot_offset = Vector2(40, 21)
+texture = ExtResource("15")
+
+[node name="electric_cable_3" type="TextureRect" parent="root/electric_cables" unique_id=1129680843]
+layout_mode = 0
+offset_left = 306.0
+offset_top = -20.0
+offset_right = 379.0
+offset_bottom = 54.0
+rotation = -8.98321
+pivot_offset = Vector2(42, 24)
+texture = ExtResource("18")
+
+[node name="electric_cables_animation" type="AnimationPlayer" parent="root/electric_cables" unique_id=1112420450]
+root_node = NodePath("../../..")
+libraries/ = SubResource("AnimationLibrary_bdxlt")
+autoplay = &"idle"
+
+[node name="left_layout" type="ScrollContainer" parent="root" unique_id=848090250]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 178.0
+offset_top = 175.0
+offset_right = -1158.0
+offset_bottom = -176.0
+follow_focus = true
+
+[node name="UpdateEntryContainer" type="VBoxContainer" parent="root/left_layout" unique_id=444804961]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("14")
+alignment = 1
+
+[node name="extensions_containers" type="HBoxContainer" parent="root/left_layout/UpdateEntryContainer" unique_id=165553146]
+custom_minimum_size = Vector2(0, 75)
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="root/left_layout/UpdateEntryContainer/extensions_containers" unique_id=242902589]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="root/left_layout/UpdateEntryContainer/extensions_containers" unique_id=1191059573]
+layout_mode = 2
+text = "EXTENSIONS"
+
+[node name="HSeparator2" type="HSeparator" parent="root/left_layout/UpdateEntryContainer/extensions_containers" unique_id=2132342077]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="updates_containers" type="HBoxContainer" parent="root/left_layout/UpdateEntryContainer" unique_id=19417097]
+custom_minimum_size = Vector2(0, 75)
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="root/left_layout/UpdateEntryContainer/updates_containers" unique_id=945630813]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label2" type="Label" parent="root/left_layout/UpdateEntryContainer/updates_containers" unique_id=1213547963]
+layout_mode = 2
+text = "UPDATES"
+
+[node name="HSeparator2" type="HSeparator" parent="root/left_layout/UpdateEntryContainer/updates_containers" unique_id=1702941639]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="right_layout" type="Control" parent="root" unique_id=424540843]
+modulate = Color(0.854902, 1, 0.843137, 1)
+anchors_preset = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+
+[node name="update_banner_texture" type="TextureRect" parent="root/right_layout" unique_id=1267786862]
+unique_name_in_owner = true
+modulate = Color(0.333333, 0.333333, 0.333333, 1)
+layout_mode = 0
+offset_left = -67.0
+offset_top = -435.0
+offset_right = 459.0
+offset_bottom = -253.0
+size_flags_horizontal = 4
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="update_logo_texture" type="TextureRect" parent="root/right_layout" unique_id=368079625]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -41.0
+offset_top = -424.0
+offset_right = 392.0
+offset_bottom = -301.0
+size_flags_horizontal = 3
+texture = ExtResource("6")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="update_icon_texture" type="TextureRect" parent="root/right_layout" unique_id=501628691]
+unique_name_in_owner = true
+modulate = Color(0.952941, 0.611765, 0.572549, 1)
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 528.0
+offset_top = -409.0
+offset_right = 656.0
+offset_bottom = -281.0
+mouse_filter = 2
+texture = ExtResource("11")
+
+[node name="ScrollContainer2" type="ScrollContainer" parent="root/right_layout" unique_id=1894575765]
+custom_minimum_size = Vector2(0, 500)
+layout_mode = 0
+offset_left = -39.0
+offset_top = -190.0
+offset_right = 766.0
+offset_bottom = 431.0
+size_flags_vertical = 3
+follow_focus = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="root/right_layout/ScrollContainer2" unique_id=28689708]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Inventory_characters" parent="root/right_layout/ScrollContainer2/VBoxContainer" unique_id=587916277 instance=ExtResource("5")]
+unique_name_in_owner = true
+layout_mode = 2
+display_locked_icon = true
+reserve_column_count = 8
+auto_resize_by_raws = true
+
+[node name="HBoxContainer" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_characters" index="0"]
+layout_mode = 2
+
+[node name="Label" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_characters/HBoxContainer" index="0"]
+layout_mode = 2
+text = "CHARACTERS"
+
+[node name="HSeparator" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_characters/HBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="Sort_Inventory_button" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_characters/HBoxContainer" index="2"]
+layout_mode = 2
+selected = -1
+sort_by_when_got_it = false
+locked_elements_last = true
+
+[node name="button_reverse_order" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_characters/HBoxContainer" index="3"]
+layout_mode = 2
+
+[node name="ScrollSizeContainer" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_characters" index="1"]
+custom_minimum_size = Vector2(116, 96)
+layout_mode = 2
+
+[node name="ScrollContainer" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_characters/ScrollSizeContainer" index="0"]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 0
+
+[node name="Elements" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_characters/ScrollSizeContainer/ScrollContainer" index="0"]
+layout_mode = 2
+set_neighbour_bottom = true
+element_size = Vector2(85, 85)
+
+[node name="Inventory_weapons" parent="root/right_layout/ScrollContainer2/VBoxContainer" unique_id=2004083611 instance=ExtResource("5")]
+unique_name_in_owner = true
+layout_mode = 2
+display_locked_icon = true
+reserve_column_count = 8
+auto_resize_by_raws = true
+
+[node name="HBoxContainer" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_weapons" index="0"]
+layout_mode = 2
+
+[node name="Label" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_weapons/HBoxContainer" index="0"]
+layout_mode = 2
+text = "WEAPONS"
+
+[node name="HSeparator" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_weapons/HBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="Sort_Inventory_button" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_weapons/HBoxContainer" index="2"]
+layout_mode = 2
+selected = -1
+sort_by_when_got_it = false
+locked_elements_last = true
+
+[node name="button_reverse_order" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_weapons/HBoxContainer" index="3"]
+layout_mode = 2
+
+[node name="ScrollSizeContainer" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_weapons" index="1"]
+custom_minimum_size = Vector2(116, 96)
+layout_mode = 2
+
+[node name="ScrollContainer" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_weapons/ScrollSizeContainer" index="0"]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 0
+
+[node name="Elements" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_weapons/ScrollSizeContainer/ScrollContainer" index="0"]
+layout_mode = 2
+element_size = Vector2(85, 85)
+
+[node name="Inventory_items" parent="root/right_layout/ScrollContainer2/VBoxContainer" unique_id=1028939062 instance=ExtResource("5")]
+unique_name_in_owner = true
+layout_mode = 2
+authorize_sorting = true
+display_locked_icon = true
+reserve_column_count = 8
+auto_resize_by_raws = true
+
+[node name="HBoxContainer" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_items" index="0"]
+layout_mode = 2
+
+[node name="Label" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_items/HBoxContainer" index="0"]
+layout_mode = 2
+text = "ITEMS"
+
+[node name="HSeparator" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_items/HBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="Sort_Inventory_button" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_items/HBoxContainer" index="2"]
+layout_mode = 2
+selected = -1
+by_default = 0
+sort_by_when_got_it = false
+locked_elements_last = true
+
+[node name="button_reverse_order" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_items/HBoxContainer" index="3"]
+layout_mode = 2
+
+[node name="ScrollSizeContainer" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_items" index="1"]
+layout_mode = 2
+
+[node name="ScrollContainer" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_items/ScrollSizeContainer" index="0"]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 0
+
+[node name="Elements" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_items/ScrollSizeContainer/ScrollContainer" index="0"]
+layout_mode = 2
+element_size = Vector2(85, 85)
+
+[node name="Inventory_meca_items" parent="root/right_layout/ScrollContainer2/VBoxContainer" unique_id=1432431833 instance=ExtResource("5")]
+unique_name_in_owner = true
+layout_mode = 2
+display_locked_icon = true
+reserve_column_count = 8
+auto_resize_by_raws = true
+
+[node name="HBoxContainer" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_meca_items" index="0"]
+layout_mode = 2
+
+[node name="Label" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_meca_items/HBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="HSeparator" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_meca_items/HBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="Sort_Inventory_button" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_meca_items/HBoxContainer" index="2"]
+layout_mode = 2
+selected = -1
+by_default = 0
+sort_by_when_got_it = false
+locked_elements_last = true
+
+[node name="button_reverse_order" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_meca_items/HBoxContainer" index="3"]
+layout_mode = 2
+
+[node name="ScrollSizeContainer" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_meca_items" index="1"]
+layout_mode = 2
+
+[node name="ScrollContainer" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_meca_items/ScrollSizeContainer" index="0"]
+layout_mode = 0
+
+[node name="Elements" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_meca_items/ScrollSizeContainer/ScrollContainer" index="0"]
+layout_mode = 2
+element_size = Vector2(85, 85)
+
+[node name="Inventory_mutant_items" parent="root/right_layout/ScrollContainer2/VBoxContainer" unique_id=1683670869 instance=ExtResource("5")]
+unique_name_in_owner = true
+layout_mode = 2
+display_locked_icon = true
+reserve_column_count = 8
+auto_resize_by_raws = true
+
+[node name="HBoxContainer" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_mutant_items" index="0"]
+layout_mode = 2
+
+[node name="Label" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_mutant_items/HBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="HSeparator" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_mutant_items/HBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="Sort_Inventory_button" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_mutant_items/HBoxContainer" index="2"]
+layout_mode = 2
+selected = -1
+by_default = 0
+sort_by_when_got_it = false
+locked_elements_last = true
+
+[node name="button_reverse_order" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_mutant_items/HBoxContainer" index="3"]
+layout_mode = 2
+
+[node name="ScrollSizeContainer" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_mutant_items" index="1"]
+layout_mode = 2
+
+[node name="ScrollContainer" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_mutant_items/ScrollSizeContainer" index="0"]
+layout_mode = 0
+
+[node name="Elements" parent="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_mutant_items/ScrollSizeContainer/ScrollContainer" index="0"]
+layout_mode = 2
+element_size = Vector2(85, 85)
+
+[node name="screen_rays" type="ColorRect" parent="root" unique_id=1498808307]
+modulate = Color(0.458824, 1, 0.517647, 1)
+material = SubResource("1")
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -120.0
+offset_top = -472.0
+offset_right = 1206.0
+offset_bottom = 442.0
+mouse_filter = 2
+
+[node name="ForeGround" type="TextureRect" parent="root" unique_id=111439174]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 281.0
+mouse_filter = 2
+texture = ExtResource("12")
+
+[node name="menu_animation" type="AnimationPlayer" parent="." unique_id=259589747]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_dgwy2")
+
+[node name="BackButton" type="Button" parent="." unique_id=2049253973]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 36.0
+offset_top = 30.0
+offset_right = 338.0
+offset_bottom = 95.0
+text = "MENU_BACK"
+icon = ExtResource("10")
+
+[node name="PopupManager" parent="." unique_id=931355315 instance=ExtResource("9")]
+unique_name_in_owner = true
+
+[node name="ItemPopup" parent="." unique_id=1831478279 instance=ExtResource("1")]
+visible = false
+layout_mode = 0
+offset_top = 970.0
+offset_right = 364.0
+offset_bottom = 1220.0
+
+[node name="ItemPanelUI" parent="ItemPopup" index="0"]
+layout_mode = 2
+
+[node name="ItemDescription" parent="ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer" index="0" unique_id=544187182]
+allow_scroll_when_crowded = false
+
+[node name="EmptySpace" parent="ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="CombineButton" parent="ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer" index="2"]
+layout_mode = 2
+
+[node name="UpgradeButton" parent="ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer" index="3"]
+layout_mode = 2
+
+[node name="MecaUpgradeValueDisplay" parent="ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer/UpgradeButton" index="0"]
+layout_mode = 0
+
+[node name="DiscardButton" parent="ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer" index="4"]
+layout_mode = 2
+
+[node name="RecycleProgress" parent="ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer/DiscardButton" index="0"]
+layout_mode = 0
+
+[node name="RecycleValueDisplay" parent="ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer/DiscardButton" index="1"]
+layout_mode = 0
+
+[node name="EffectChoiceContainer" parent="ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer" index="5"]
+layout_mode = 2
+
+[node name="EffectButton0" parent="ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer" index="0"]
+layout_mode = 2
+
+[node name="EffectButton1" parent="ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer" index="1"]
+layout_mode = 2
+
+[node name="CancelButton" parent="ItemPopup/ItemPanelUI/MarginContainer/VBoxContainer" index="6"]
+layout_mode = 2
+
+[node name="VBoxContainer" parent="ItemPopup" index="1"]
+layout_mode = 2
+
+[node name="SynergyContainer" parent="ItemPopup/VBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="TagsContainer" parent="ItemPopup/VBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="LastWaveInfoContainer" parent="ItemPopup/VBoxContainer" index="2"]
+layout_mode = 2
+
+[node name="StatPopup" parent="." unique_id=988141417 instance=ExtResource("8")]
+visible = false
+layout_mode = 0
+offset_top = 1008.0
+offset_bottom = 1018.0
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1899336663]
+
+[connection signal="pressed" from="BackButton" to="." method="_on_BackButton_pressed"]
+
+[editable path="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_characters"]
+[editable path="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_weapons"]
+[editable path="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_items"]
+[editable path="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_meca_items"]
+[editable path="root/right_layout/ScrollContainer2/VBoxContainer/Inventory_mutant_items"]
+[editable path="ItemPopup"]
+[editable path="ItemPopup/ItemPanelUI"]

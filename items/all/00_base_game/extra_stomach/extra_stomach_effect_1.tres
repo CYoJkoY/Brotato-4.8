@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DoubleValueEffect" format=3 uid="uid://jf3e37ql1x3q"]
+
+[ext_resource type="Script" uid="uid://1dgon1a0l5uf" path="res://effects/items/double_value_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value2 = 8
+key = "stat_max_hp"
+text_key = "EFFECT_CONSUMABLE_STAT_WHILE_MAX_LIMITED"
+value = 1
+custom_key = "consumable_stats_while_max"
+storage_method = 1

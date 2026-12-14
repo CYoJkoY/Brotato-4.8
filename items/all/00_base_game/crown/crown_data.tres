@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://uw88hqljnlkc"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dhljmx17au6uq" path="res://items/all/00_base_game/crown/crown_icon.png" id="2"]
+[ext_resource type="Resource" uid="uid://c7yb0lejnj87a" path="res://items/all/00_base_game/crown/crown_appearance.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/crown/crown_effect_1.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_harvesting"])
+my_id = "item_crown"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_CROWN"
+tier = 2
+value = 70
+effects = Array[Resource]([ExtResource("4")])
+tracking_text = "STATS_GAINED"

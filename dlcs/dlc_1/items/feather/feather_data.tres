@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dc3l8hdacsd2f"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://pp3fmdv2lq81" path="res://dlcs/dlc_1/items/feather/feather_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/feather/effects/feather_effect_0.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/feather/appearances/feather_app_0.tres" id="4"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/feather/effects/feather_effect_2.tres" id="5"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/feather/effects/feather_effect_1.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["stat_ranged_damage", "stat_dodge"])
+my_id = "item_feather"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_FEATHER"
+value = 18
+effects = Array[Resource]([ExtResource("3"), ExtResource("6"), ExtResource("5")])

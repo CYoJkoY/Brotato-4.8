@@ -1,0 +1,82 @@
+name: Godot 4.8
+on:
+  pull_request:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: godot-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      VERSION: 4.8-stable
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install Godot
+        run: |
+          cd "$RUNNER_TEMP"
+          base="https://github.com/godotengine/godot-builds/releases/download/$VERSION"
+          editor="Godot_v${VERSION}_linux.x86_64"
+          curl -fsSL --retry 3 "$base/SHA512-SUMS.txt" -o sums
+          curl -fsSL --retry 3 "$base/$editor.zip" -o "$editor.zip"
+          grep -F "$editor.zip" sums | sha512sum -c -
+          unzip -q "$editor.zip"
+          mv "$editor" godot
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+      - name: Import, load all resources and launch game
+        run: |
+          set -eo pipefail
+          godot --version
+          status=0
+          timeout 360 godot --headless --import > "$RUNNER_TEMP/import-bootstrap.log" 2>&1 || status=1
+          timeout 360 godot --headless --import > "$RUNNER_TEMP/import.log" 2>&1 || status=1
+          timeout 180 godot --headless --script res://tools/check_resources.gd > "$RUNNER_TEMP/resources.log" 2>&1 || status=1
+          timeout 120 godot --headless --fixed-fps 60 --quit-after 360 > "$RUNNER_TEMP/start.log" 2>&1 || status=1
+          for stage in import resources start; do
+            log="$RUNNER_TEMP/$stage.log"
+            echo "::group::$stage"
+            if grep -E 'ERROR:|SCRIPT ERROR|Segmentation fault' "$log" | grep -Ev 'ERROR: [0-9]+ (RID allocations|resources still in use)' | awk '!seen[$0]++' > "$RUNNER_TEMP/$stage.errors"; then
+              status=1
+              head -600 "$RUNNER_TEMP/$stage.errors"
+            fi
+            tail -10 "$log"
+            echo '::endgroup::'
+          done
+          grep -q '^Checked ' "$RUNNER_TEMP/resources.log"
+          exit "$status"
+      - name: Export Windows x64
+        run: |
+          set -eo pipefail
+          templates="Godot_v${VERSION}_export_templates.tpz"
+          curl -fsSL --retry 3 "https://github.com/godotengine/godot-builds/releases/download/$VERSION/$templates" -o "$RUNNER_TEMP/$templates"
+          (cd "$RUNNER_TEMP" && grep -F "$templates" sums | sha512sum -c -)
+          dest="$HOME/.local/share/godot/export_templates/${VERSION/-/.}"
+          mkdir -p "$dest" "$RUNNER_TEMP/build"
+          unzip -qj "$RUNNER_TEMP/$templates" 'templates/windows_*x86_64.exe' -d "$dest"
+          godot --headless --export-release 'Windows Desktop' "$RUNNER_TEMP/build/Brotato.exe" 2>&1 | tee "$RUNNER_TEMP/export.log"
+          if grep -q 'ERROR:' "$RUNNER_TEMP/export.log"; then exit 1; fi
+          test -s "$RUNNER_TEMP/build/Brotato.exe"
+          test -s "$RUNNER_TEMP/build/Brotato.pck"
+      - uses: actions/upload-artifact@v4
+        if: startsWith(github.ref, 'refs/tags/v')
+        with:
+          name: Brotato-${{ github.ref_name }}-windows-x64
+          path: ${{ runner.temp }}/build/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: diagnostics
+          path: |
+            ${{ runner.temp }}/import.log
+            ${{ runner.temp }}/resources.log
+            ${{ runner.temp }}/start.log
+            ${{ runner.temp }}/export.log
+          retention-days: 3

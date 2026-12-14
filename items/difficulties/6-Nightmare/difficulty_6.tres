@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="DifficultyData" format=3 uid="uid://c4nyp4kxil78c"]
+
+[ext_resource type="Script" uid="uid://dns4p37tbnnmw" path="res://items/difficulties/difficulty_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://b7fng3wnqhbkk" path="res://items/difficulties/6-Nightmare/difficulty_6_effect_0.tres" id="2"]
+[ext_resource type="Resource" uid="uid://brxjv3vnjjb0j" path="res://items/difficulties/6-Nightmare/difficulty_6_effect_1.tres" id="3"]
+[ext_resource type="Resource" path="res://items/difficulties/6-Nightmare/difficulty_6_effect_4.tres" id="4"]
+[ext_resource type="Resource" path="res://items/difficulties/6-Nightmare/difficulty_6_effect_5.tres" id="5"]
+[ext_resource type="Resource" path="res://items/difficulties/6-Nightmare/difficulty_6_effect_6.tres" id="6"]
+[ext_resource type="Texture2D" uid="uid://bvwp7v2oj252c" path="res://ui/menus/run/difficulty_selection/difficulty_icons/nightmare.png" id="7"]
+[ext_resource type="Resource" path="res://items/difficulties/6-Nightmare/difficulty_6_effect_2.tres" id="8"]
+[ext_resource type="Resource" uid="uid://bvkgxb5t68kkn" path="res://items/difficulties/6-Nightmare/difficulty_6_effect_3.tres" id="9"]
+[ext_resource type="Resource" path="res://items/difficulties/6-Nightmare/difficulty_6_effect_7.tres" id="10"]
+[ext_resource type="Resource" path="res://items/difficulties/6-Nightmare/difficulty_6_effect_9.tres" id="11"]
+[ext_resource type="Resource" path="res://items/difficulties/6-Nightmare/difficulty_6_effect_8.tres" id="12"]
+
+[resource]
+script = ExtResource("1")
+my_id = "difficulty_6"
+icon = ExtResource("7")
+name = "DIFFICULTY_NIGHTMARE_1"
+tier = 6
+value = 6
+effects = Array[Resource]([ExtResource("5"), ExtResource("8"), ExtResource("6"), ExtResource("11"), ExtResource("2"), ExtResource("3"), ExtResource("9"), ExtResource("4"), ExtResource("10"), ExtResource("12")])

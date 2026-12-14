@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DoubleValueEffect" format=3 uid="uid://fh04rpjtv5x2"]
+
+[ext_resource type="Script" uid="uid://1dgon1a0l5uf" path="res://effects/items/double_value_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value2 = 75
+sum_strategy = 1
+key = "bonus_damage_against_targets_above_hp"
+text_key = "EFFECT_BONUS_DAMAGE_AGAINST_TARGETS_ABOVE_HP"
+value = 10

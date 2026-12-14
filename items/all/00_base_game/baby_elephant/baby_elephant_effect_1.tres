@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ChanceStatDamageEffect" format=3 uid="uid://biybq3682g8ro"]
+
+[ext_resource type="Script" uid="uid://ddtmyne6tyvk1" path="res://effects/items/chance_stat_damage_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+chance = 25
+tracking_text = "item_baby_elephant"
+key = "stat_luck"
+text_key = "EFFECT_DEAL_DMG_WHEN_PICKUP_GOLD"
+value = 25
+custom_key = "dmg_when_pickup_gold"
+storage_method = 1

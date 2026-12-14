@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemAppearanceData" format=3 uid="uid://fdnyjuyc7rbb"]
+
+[ext_resource type="Script" uid="uid://uud3k6ym61f1" path="res://items/global/item_appearance_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://m6qapqitvcpt" path="res://items/all/04_primal_dread/titanium_excess/titanium_excess_appearance.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+sprite = ExtResource("2")
+position = 12
+display_priority = 2
+depth = 650.0

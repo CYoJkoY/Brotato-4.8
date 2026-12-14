@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://c7gqmhicd1818"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dnu4ccojqf7kd" path="res://projectiles/potato/potato_bullet.tscn" id="2"]
+[ext_resource type="AudioStream" uid="uid://djwqo6jpm0nmx" path="res://weapons/ranged/medical_gun/weapon_fun_pea_shooter_01.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://dcxqt603c5qe" path="res://weapons/ranged/medical_gun/weapon_fun_pea_shooter_02.wav" id="4"]
+
+[resource]
+script = ExtResource("1")
+projectile_speed = 2000
+projectile_scene = ExtResource("2")
+cooldown = 5
+damage = 10
+accuracy = 0.9
+max_range = 500
+knockback = 30
+scaling_stats = Array[Array]([["stat_ranged_damage", 0.4], ["stat_max_hp", 0.2]])
+shooting_sounds = Array[Resource]([ExtResource("3"), ExtResource("4")])
+sound_db_mod = -8
+recoil = 10

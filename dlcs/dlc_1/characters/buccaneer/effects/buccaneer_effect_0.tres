@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://b6x3483s8lrac"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "increase_material_value"
+text_key = "EFFECT_INCREASE_MATERIAL_VALUE"
+value = 100

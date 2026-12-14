@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dj117p5u3qbuk"]
+
+[ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="1"]
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/basic/baby_alien/baby_alien_stats.tres" id="2"]
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 22.0
+
+[node name="Enemy" unique_id=2068583486 instance=ExtResource("1")]
+enemy_id = "baby_alien"
+to_be_removed_in_priority = true
+stats = ExtResource("2")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+shape = SubResource("2")
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

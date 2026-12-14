@@ -1,0 +1,163 @@
+[gd_scene format=3 uid="uid://bvoklow3qixti"]
+
+[ext_resource type="PackedScene" uid="uid://cq76xj2fjfx68" path="res://entities/units/pet/pet.tscn" id="1"]
+[ext_resource type="Resource" path="res://entities/units/pet/blazemander/blazemander_stats.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://d0wvmh8u1xt0n" path="res://entities/units/pet/blazemander/blazemander_body.png" id="3"]
+[ext_resource type="Script" uid="uid://j0p73g60k55a" path="res://entities/units/target_behavior/closest_non_burning_enemy_target_behavior.gd" id="4"]
+[ext_resource type="Script" uid="uid://ga5ns7i6aupx" path="res://overlap/hitbox.gd" id="5"]
+[ext_resource type="Script" uid="uid://dk7dv6t6pi6k4" path="res://entities/units/pet/blazemander/blazemander.gd" id="6"]
+[ext_resource type="Texture2D" uid="uid://b005jmrud5hqq" path="res://entities/units/pet/blazemander/blazemander_tail_0.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://b7sft2wetyh1c" path="res://entities/units/pet/blazemander/blazemander_tail_1.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://bnevi6u25488h" path="res://entities/units/pet/blazemander/blazemander_shadow.png" id="12"]
+[ext_resource type="Shader" uid="uid://bwibfb5clqjev" path="res://resources/shaders/outline.gdshader" id="13"]
+[ext_resource type="Texture2D" uid="uid://2vcm1upnfkm7" path="res://entities/units/pet/blazemander/blazemander_head_2.png" id="14"]
+[ext_resource type="Script" uid="uid://c3l8vfd5y54kc" path="res://overlap/hurtbox.gd" id="16"]
+[ext_resource type="Shader" uid="uid://dtl7sypaq6tk5" path="res://resources/shaders/flash.gdshader" id="18"]
+[ext_resource type="Texture2D" uid="uid://cceiu4gkj5056" path="res://entities/units/pet/hand_pet.png" id="20"]
+
+[sub_resource type="PhysicsMaterial" id="6"]
+friction = 0.0
+
+[sub_resource type="ShaderMaterial" id="1"]
+shader = ExtResource("18")
+shader_parameter/flash_color = Color(1, 1, 1, 1)
+shader_parameter/flash_modifier = 1.0
+
+[sub_resource type="ShaderMaterial" id="7"]
+shader = ExtResource("13")
+shader_parameter/width = 3.0
+shader_parameter/alpha = 1.0
+shader_parameter/desaturation = 0.0
+shader_parameter/texture_size = Vector2(0, 0)
+shader_parameter/outline_color_0 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_1 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_2 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_3 = Color(0, 0, 0, 0)
+
+[sub_resource type="ViewportTexture" id="22"]
+viewport_path = NodePath("Animation/SubViewport")
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 40.0
+
+[sub_resource type="CircleShape2D" id="19"]
+radius = 500.0
+
+[sub_resource type="CircleShape2D" id="21"]
+radius = 82.28
+
+[sub_resource type="CircleShape2D" id="20"]
+radius = 49.8
+
+[node name="Blazemander" unique_id=947516803 instance=ExtResource("1")]
+physics_material_override = SubResource("6")
+script = ExtResource("6")
+stats = ExtResource("2")
+flash_mat = SubResource("1")
+outline_material = SubResource("7")
+
+[node name="Animation" parent="." index="0" unique_id=13954443]
+position = Vector2(0, -21.1526)
+
+[node name="SubViewport" type="SubViewport" parent="Animation" index="0" unique_id=563170689]
+disable_3d = true
+transparent_bg = true
+size = Vector2i(200, 200)
+render_target_update_mode = 3
+
+[node name="offset" type="Node2D" parent="Animation/SubViewport" index="0" unique_id=1446357609]
+position = Vector2(100, 100)
+
+[node name="Shadow" type="Sprite2D" parent="Animation/SubViewport/offset" index="0" unique_id=96952545]
+texture = ExtResource("12")
+
+[node name="sp_body" type="Sprite2D" parent="Animation/SubViewport/offset" index="1" unique_id=767506851]
+position = Vector2(0, 42.426)
+scale = Vector2(0.965371, 1.03463)
+texture = ExtResource("3")
+offset = Vector2(0, -44.9166)
+
+[node name="sp_head" type="Sprite2D" parent="Animation/SubViewport/offset/sp_body" index="0" unique_id=272194311]
+position = Vector2(8, -45.744)
+rotation = -0.0592097
+scale = Vector2(1.00389, 0.996111)
+texture = ExtResource("14")
+offset = Vector2(-8, 7.0834)
+
+[node name="sp_tail_0" type="Sprite2D" parent="Animation/SubViewport/offset/sp_body" index="1" unique_id=105829415]
+show_behind_parent = true
+position = Vector2(-10.2943, -11.8013)
+rotation = 0.130243
+texture = ExtResource("9")
+offset = Vector2(15, -30.9166)
+
+[node name="sp_tail_1" type="Sprite2D" parent="Animation/SubViewport/offset/sp_body/sp_tail_0" index="0" unique_id=1243558639]
+show_behind_parent = true
+position = Vector2(-14, -7)
+rotation = -0.298134
+texture = ExtResource("11")
+offset = Vector2(29, -23.9166)
+
+[node name="Sprite2D" parent="Animation" index="1" unique_id=2072580014]
+texture = SubResource("22")
+
+[node name="Sprite2D" type="Sprite2D" parent="Animation/Sprite2D" index="0" unique_id=1176448109]
+position = Vector2(27, -61)
+scale = Vector2(0.645, 1.652)
+texture = ExtResource("20")
+offset = Vector2(-14, 29)
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+visible = false
+shape = SubResource("2")
+
+[node name="Hurtbox" parent="." index="2"]
+visible = false
+
+[node name="MovementBehavior" parent="." index="5" unique_id=1463225823]
+stop_close_to_target = true
+distance_to_target = 100.0
+
+[node name="TargetBehavior" parent="." index="6" unique_id=311572106]
+unique_name_in_owner = true
+script = ExtResource("4")
+target_player_if_no_target = false
+pet_id = "blazemander"
+
+[node name="Range" type="Area2D" parent="TargetBehavior" index="0" unique_id=1255224295]
+visible = false
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TargetBehavior/Range" index="0" unique_id=1696936391]
+shape = SubResource("19")
+
+[node name="Enemy_detection" type="Area2D" parent="." index="10" unique_id=1273485172]
+visible = false
+position = Vector2(0, -20)
+collision_layer = 0
+collision_mask = 4
+monitorable = false
+script = ExtResource("16")
+
+[node name="Collision" type="CollisionShape2D" parent="Enemy_detection" index="0" unique_id=1942507842]
+shape = SubResource("21")
+
+[node name="Hitbox" type="Area2D" parent="." index="11" unique_id=1287942375]
+unique_name_in_owner = true
+visible = false
+position = Vector2(0, -20)
+collision_layer = 1024
+collision_mask = 0
+script = ExtResource("5")
+
+[node name="Collision" type="CollisionShape2D" parent="Hitbox" index="0" unique_id=853200559]
+shape = SubResource("20")
+
+[connection signal="target_found" from="TargetBehavior" to="MovementBehavior" method="_on_TargetBehavior_target_found"]
+[connection signal="target_player" from="TargetBehavior" to="MovementBehavior" method="_on_TargetBehavior_target_player"]
+[connection signal="body_entered" from="TargetBehavior/Range" to="TargetBehavior" method="_on_Range_body_entered"]
+[connection signal="body_exited" from="TargetBehavior/Range" to="TargetBehavior" method="_on_Range_body_exited"]
+[connection signal="body_entered" from="Enemy_detection" to="." method="_on_Enemy_detection_body_entered"]
+[connection signal="body_exited" from="Enemy_detection" to="." method="_on_Enemy_detection_body_exited"]
+[connection signal="hit_something" from="Hitbox" to="." method="_on_Hitbox_hit_something"]

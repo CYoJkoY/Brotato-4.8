@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="BuilderTurretUpgradeEffect" format=3 uid="uid://bvep17o6oune5"]
+
+[ext_resource type="Script" uid="uid://cgc3fxxndo2mt" path="res://effects/items/builder_turret_upgrade_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+arg_index = 1
+arg_sign = 2
+
+[sub_resource type="Resource" id="2"]
+script = ExtResource("2")
+arg_index = 5
+arg_sign = 2
+
+[resource]
+script = ExtResource("1")
+key = "projectile"
+text_key = "effect_builder_turret_upgrade"
+value = 1
+custom_args = Array[Resource]([SubResource("1"), SubResource("2")])

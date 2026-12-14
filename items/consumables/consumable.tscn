@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://c4gxqmq85wtdc"]
+
+[ext_resource type="PackedScene" path="res://items/global/item.tscn" id="1"]
+[ext_resource type="Script" uid="uid://xfxw85phe2ax" path="res://items/consumables/consumable.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://d2l7v1g8mynm" path="res://items/consumables/fruit/fruit.png" id="3"]
+
+[node name="Consumable" unique_id=1898694749 instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("3")

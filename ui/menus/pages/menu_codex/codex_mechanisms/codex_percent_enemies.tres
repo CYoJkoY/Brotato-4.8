@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://dn2b5u2546447"]
+
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://clojty2457ggj" path="res://items/stats/empty.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://g2w0khy12agg" path="res://ui/menus/pages/menu_codex/codex_mechanisms/percent_enemies.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+name = "NUMBER_OF_ENEMIES"
+subtitle = "SECONDARY"
+all_texts = Array[String](["MECHANISM_STAT_PERCENT_ENEMIES_DESC0"])
+all_images = Array[Texture2D]([ExtResource("3")])

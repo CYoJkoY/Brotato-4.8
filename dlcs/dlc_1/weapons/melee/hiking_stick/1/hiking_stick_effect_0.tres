@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="NullDoubleValueEffect" format=3 uid="uid://bqhxuigrlj8j2"]
+
+[ext_resource type="Script" uid="uid://brkbfid1x8i3j" path="res://effects/weapons/null_double_value_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("1")
+value2 = 70.0
+key = "stat_range"
+text_key = "EFFECT_STAT_ON_EVERY_STEP"
+value = 1
+custom_key = "gain_stat_for_every_step_after_equip"
+custom_args = Array[Resource]([SubResource("1")])

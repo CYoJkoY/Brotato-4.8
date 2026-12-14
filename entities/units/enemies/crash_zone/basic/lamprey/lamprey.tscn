@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://crw4uq1ier38e"]
+
+[ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="1"]
+[ext_resource type="Script" uid="uid://nvxavefflqot" path="res://entities/units/enemies/attack_behaviors/shooting_attack_behavior.gd" id="3"]
+[ext_resource type="Script" uid="uid://6tyepn15pqpy" path="res://entities/units/enemies/attack_behaviors/charging_attack_behavior.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://dtomg6002sdt5" path="res://entities/units/enemies/crash_zone/basic/lamprey/lamprey.png" id="5"]
+[ext_resource type="Script" uid="uid://3od61gu6mja" path="res://entities/units/enemies/crash_zone/basic/lamprey/lamprey.gd" id="6"]
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/basic/lamprey/lamprey_stats.tres" id="7"]
+
+[sub_resource type="CircleShape2D" id="4"]
+radius = 19.0263
+
+[sub_resource type="CircleShape2D" id="5"]
+radius = 48.0104
+
+[sub_resource type="CircleShape2D" id="6"]
+radius = 29.0172
+
+[node name="Enemy" unique_id=1514891886 instance=ExtResource("1")]
+script = ExtResource("6")
+enemy_id = "lamprey"
+stats = ExtResource("7")
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+texture = ExtResource("5")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+position = Vector2(0, 10)
+shape = SubResource("4")
+
+[node name="Hurtbox" parent="." index="2"]
+position = Vector2(0, -19)
+
+[node name="Collision" parent="Hurtbox" index="0"]
+shape = SubResource("5")
+
+[node name="Hitbox" parent="." index="3" unique_id=37693228]
+position = Vector2(0, 9)
+
+[node name="Collision" parent="Hitbox" index="0"]
+position = Vector2(1, -9)
+shape = SubResource("6")
+
+[node name="ChargingShootProjectilesBehavior" type="Node2D" parent="." index="6" unique_id=880648311]
+script = ExtResource("3")
+projectile_speed = 600
+cooldown = 30.0
+max_cd_randomization = 0
+damage_increase_each_wave = 0.75
+max_range = 99999
+number_projectiles = 2
+projectile_spread = 1.0
+constant_spread = true
+shoot_in_unit_direction = true
+
+[node name="AttackBehavior" parent="." index="8" unique_id=1548665345]
+script = ExtResource("4")
+cooldown = 90.0
+long_cooldown_every_x_shoots = 0
+long_cooldown = 0.0
+max_cd_randomization = 15
+min_range = 0
+max_range = 400
+range_X = -1
+range_Y = -1
+attack_anim_speed = 2.0
+charge_duration = 0.75
+charge_speed = 500.0
+target_calculation_timing = 0
+target = 1
+rand_target_size = -1
+only_positions_in_target_direction = false
+scale_charge_duration_with_range = false
+recovery_duration = 0.05
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

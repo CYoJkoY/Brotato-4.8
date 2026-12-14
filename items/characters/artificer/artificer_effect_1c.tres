@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ClassBonusEffect" format=3 uid="uid://kqc6qmlk1354"]
+
+[ext_resource type="Script" uid="uid://bqgocl488s75b" path="res://effects/items/class_bonus_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+set_id = "set_tool"
+stat_displayed_name = "stat_percent_damage"
+stat_name = "stat_percent_damage"
+key = "effect_weapon_class_bonus"
+value = 100

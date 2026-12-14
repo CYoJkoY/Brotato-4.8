@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="SpritesWithRandomParameters" format=3 uid="uid://cviq6c5bi5sml"]
+
+[ext_resource type="Script" uid="uid://cld7ulp5t1kxq" path="res://zones/generation_elements/sprite_with_random_parameters.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ddf4e2wxcpbgq" path="res://zones/zone_3_jungle/structures/trees_jungle/alien_tree_1.PNG" id="2"]
+[ext_resource type="Texture2D" uid="uid://c4g77d5gxlvup" path="res://zones/zone_3_jungle/structures/trees_jungle/big_mushrooms_0.PNG" id="3"]
+[ext_resource type="Texture2D" uid="uid://de07qhdmrf7ed" path="res://zones/zone_3_jungle/structures/trees_jungle/big_mushrooms_1.PNG" id="4"]
+[ext_resource type="Texture2D" uid="uid://b5prvfr6t6nh5" path="res://zones/zone_3_jungle/structures/trees_jungle/big_mushrooms_2.PNG" id="5"]
+[ext_resource type="Texture2D" uid="uid://cum5g3e35wwpm" path="res://zones/zone_3_jungle/structures/trees_jungle/alien_tree_0.PNG" id="6"]
+[ext_resource type="Texture2D" uid="uid://vmq0gwo2da2y" path="res://zones/zone_3_jungle/structures/trees_jungle/big_mushrooms_3.PNG" id="7"]
+[ext_resource type="Shader" path="res://visual_effects/shader_noise_displacement.tres" id="8"]
+
+[sub_resource type="ShaderMaterial" id="1"]
+resource_local_to_scene = true
+shader = ExtResource("8")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[resource]
+script = ExtResource("1")
+all_sprites = [ExtResource("6"), ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("7")]
+custom_material = SubResource("1")
+modulate_color = Color(0.333333, 0.364706, 0.470588, 1)
+pivot = Vector2(0.5, 0.85)
+noise_material_random_wave_size = 0.005
+noise_material_random_wave_speed = 0.002

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://ctlf72glaf1b1"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://trhd05ab50eg" path="res://weapons/ranged/taser/taser_icon.png" id="2"]
+[ext_resource type="Resource" path="res://weapons/ranged/taser/3/taser_3_stats.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://cieaieapuc4vy" path="res://weapons/ranged/taser/taser.tscn" id="4"]
+[ext_resource type="Resource" uid="uid://cq8ih16nvne4u" path="res://weapons/ranged/taser/taser_effect_1.tres" id="5"]
+[ext_resource type="Resource" path="res://weapons/ranged/taser/4/taser_4_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://d2eyqiiqffa48" path="res://items/sets/fire/fire_set_data.tres" id="7"]
+[ext_resource type="Resource" uid="uid://brqijaotvf2vg" path="res://items/sets/support/support_set_data.tres" id="8"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_taser"
+type = 1
+sets = Array[Resource]([ExtResource("8"), ExtResource("7")])
+scene = ExtResource("4")
+stats = ExtResource("3")
+upgrades_into = ExtResource("6")
+my_id = "weapon_taser_3"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "WEAPON_TASER"
+tier = 2
+value = 61
+effects = Array[Resource]([ExtResource("5")])

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="OneShotOnHitEffect" format=3 uid="uid://10ky2mjl188k"]
+
+[ext_resource type="Script" uid="uid://du6p5r86wohj3" path="res://effects/weapons/one_shot_on_hit_effect.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://bgb8q2adq8oie" path="res://weapons/melee/vorpal_sword/vorpal_one_shot.mp3" id="2"]
+[ext_resource type="PackedScene" uid="uid://c0fku7t5wclp1" path="res://weapons/melee/vorpal_sword/OneShotParticles.tscn" id="3"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="4"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("4")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("1")
+sound_one_shot = ExtResource("2")
+particles_one_shot = ExtResource("3")
+text_key = "EFFECT_ONE_SHOT_ON_HIT_EFFECT"
+value = 2
+custom_args = Array[Resource]([SubResource("1")])

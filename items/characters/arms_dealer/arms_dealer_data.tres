@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://dxrnj6smd1evm"]
+
+[ext_resource type="Texture2D" uid="uid://b1chrk1p0dm6r" path="res://items/characters/arms_dealer/arms_dealer_icon.png" id="1"]
+[ext_resource type="Script" uid="uid://bxquaptypwqtl" path="res://items/characters/character_data.gd" id="2"]
+[ext_resource type="Resource" path="res://items/characters/arms_dealer/arms_dealer_eyes_appearance.tres" id="3"]
+[ext_resource type="Resource" path="res://items/characters/arms_dealer/arms_dealer_mouth_appearance.tres" id="4"]
+[ext_resource type="Resource" path="res://items/characters/arms_dealer/arms_dealer_effect_1.tres" id="5"]
+[ext_resource type="Resource" path="res://weapons/ranged/pistol/1/pistol_data.tres" id="6"]
+[ext_resource type="Resource" path="res://items/characters/arms_dealer/arms_dealer_effect_2.tres" id="7"]
+[ext_resource type="Resource" path="res://items/characters/arms_dealer/arms_dealer_effect_3.tres" id="8"]
+[ext_resource type="Resource" path="res://items/characters/arms_dealer/arms_dealer_effect_1b.tres" id="9"]
+[ext_resource type="Resource" path="res://items/characters/arms_dealer/arms_dealer_effect_1c.tres" id="10"]
+[ext_resource type="Resource" path="res://items/characters/arms_dealer/arms_dealer_effect_1a.tres" id="11"]
+
+[resource]
+script = ExtResource("2")
+starting_weapons = Array[Resource]([ExtResource("6")])
+item_appearances = Array[Resource]([ExtResource("3"), ExtResource("4")])
+my_id = "character_arms_dealer"
+icon = ExtResource("1")
+name = "CHARACTER_ARMS_DEALER"
+effects = Array[Resource]([ExtResource("5"), ExtResource("11"), ExtResource("9"), ExtResource("10"), ExtResource("7"), ExtResource("8")])

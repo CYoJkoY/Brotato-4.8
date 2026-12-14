@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dauo8qf0p6h1x"]
+
+[ext_resource type="Script" uid="uid://y4s41btxe68t" path="res://projectiles/bullet_hells/bullet_hell.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcs4uunu3xsb3" path="res://projectiles/bullet_hells/bullets_generator.gd" id="2"]
+[ext_resource type="PackedScene" path="res://projectiles/bullet_hells/bullet_hell_projectile.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://nths3q2m6rgm" path="res://projectiles/bullet_hells/bullet_environment.png" id="4"]
+
+[node name="BulletHell_Top_2" type="Node2D" unique_id=1602924353]
+script = ExtResource("1")
+projectile_scene = ExtResource("3")
+projectile_damage = 3
+projectile_damage_increase_each_wave = 1.0
+projectile_speed = 200.0
+spawn_rate = 3.0
+icon = ExtResource("4")
+
+[node name="top_spawn" type="Node2D" parent="." unique_id=181227277]
+script = ExtResource("2")
+anchor_position = 1
+offset_anchor_positon = Vector2(0, -64)
+duplication_constant_along = 1
+duplication_offset_position = Vector2(600, 0)
+direction = Vector2(0, 1)
+sinusoidal_motion = Vector2(-600, 0)
+sinusoidal_motion_speed = Vector2(1, 1)
+
+[node name="top_spawn2" type="Node2D" parent="." unique_id=2096492840]
+script = ExtResource("2")
+anchor_position = 1
+offset_anchor_positon = Vector2(300, -64)
+duplication_constant_along = 1
+duplication_offset_position = Vector2(600, 0)
+direction = Vector2(0, 1)
+sinusoidal_motion = Vector2(600, 0)
+sinusoidal_motion_speed = Vector2(1, 1)

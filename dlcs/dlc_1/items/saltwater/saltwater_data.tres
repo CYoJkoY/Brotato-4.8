@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cruv2aye3ku8k"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bc4ns7l0ygt2c" path="res://dlcs/dlc_1/items/saltwater/saltwater_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/saltwater/effects/saltwater_effect_0.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/saltwater/effects/saltwater_effect_2.tres" id="4"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/saltwater/effects/saltwater_effect_0b.tres" id="5"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/saltwater/effects/saltwater_effect_1.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+tags = Array[String](["stat_melee_damage", "stat_attack_speed", "stat_speed"])
+my_id = "item_saltwater"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_SALTWATER"
+tier = 1
+value = 50
+effects = Array[Resource]([ExtResource("3"), ExtResource("5"), ExtResource("6"), ExtResource("4")])

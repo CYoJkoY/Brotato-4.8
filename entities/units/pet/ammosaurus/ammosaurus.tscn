@@ -1,0 +1,205 @@
+[gd_scene format=3 uid="uid://ddjn1cjrs47n8"]
+
+[ext_resource type="PackedScene" uid="uid://cq76xj2fjfx68" path="res://entities/units/pet/pet.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cl82evejtlesy" path="res://entities/units/pet/ammosaurus/ammosaurus.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://btdefq7vygcpt" path="res://entities/units/pet/ammosaurus/ammosaurus_tail.png" id="3"]
+[ext_resource type="Script" uid="uid://dkuyhjlmulow4" path="res://entities/units/target_behavior/closest_enemy_target_behavior.gd" id="4"]
+[ext_resource type="Resource" path="res://entities/units/pet/ammosaurus/ammosaurus_stats.tres" id="5"]
+[ext_resource type="Script" uid="uid://duvu3md3lo4pb" path="res://entities/units/movement_behaviors/target_rand_pos_movement_behavior.gd" id="6"]
+[ext_resource type="Texture2D" uid="uid://csksqohli6mbw" path="res://entities/units/pet/ammosaurus/ammosaurus_arm_r.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://chmf54m6y6hod" path="res://entities/units/pet/ammosaurus/ammosaurus_body.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://d0vutko4ggork" path="res://entities/units/pet/ammosaurus/ammosaurus_neck.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://t8cps1poi4vr" path="res://entities/units/pet/ammosaurus/ammosaurus_head_0.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://bfq5cu7l16nnl" path="res://entities/units/pet/ammosaurus/ammosaurus_arm_l.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://cceiu4gkj5056" path="res://entities/units/pet/hand_pet.png" id="12"]
+[ext_resource type="Resource" path="res://weapons/ranged/smg/1/smg_data.tres" id="13"]
+[ext_resource type="Texture2D" uid="uid://cyfedsq4pm3c6" path="res://entities/units/pet/ammosaurus/ammosaurus_head_1.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://5dixc3ktktxv" path="res://entities/units/pet/ammosaurus/ammosaurus_shadow.png" id="15"]
+[ext_resource type="Script" uid="uid://djd7xvk4lrt6l" path="res://visual_effects/follow_position.gd" id="16"]
+
+[sub_resource type="ViewportTexture" id="7"]
+viewport_path = NodePath("Animation/SubViewport")
+
+[sub_resource type="CircleShape2D" id="10"]
+radius = 20.0
+
+[sub_resource type="CircleShape2D" id="11"]
+radius = 22.0
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 600.0
+
+[sub_resource type="Animation" id="8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Animation/SubViewport/body/neck/head:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("10")]
+}
+
+[sub_resource type="Animation" id="9"]
+resource_name = "blink_animation"
+length = 1.666
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Animation/SubViewport/body/neck/head:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("10"), ExtResource("14")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_u16yh"]
+_data = {
+&"RESET": SubResource("8"),
+&"blink_animation": SubResource("9")
+}
+
+[node name="Ammosaurus" unique_id=2044208029 instance=ExtResource("1")]
+script = ExtResource("2")
+default_weapon_data = ExtResource("13")
+damage_tracking_id = "item_ammosaurus"
+ranged_speed_factor = 0.5
+shoot_projectiles = true
+stats = ExtResource("5")
+
+[node name="Animation" parent="." index="0" unique_id=13954443]
+position = Vector2(0, -19.2102)
+
+[node name="offset" type="Node2D" parent="Animation" index="0" unique_id=1943605105]
+position = Vector2(0, 7.122)
+
+[node name="shadow" type="Sprite2D" parent="Animation/offset" index="0" unique_id=425047798]
+position = Vector2(0, -33.778)
+texture = ExtResource("15")
+
+[node name="SubViewport" type="SubViewport" parent="Animation" index="1" unique_id=888757966]
+disable_3d = true
+transparent_bg = true
+size = Vector2i(200, 200)
+render_target_update_mode = 3
+
+[node name="body" type="Sprite2D" parent="Animation/SubViewport" index="0" unique_id=1926240473]
+position = Vector2(98.689, 121.463)
+texture = ExtResource("8")
+offset = Vector2(-1, -48.791)
+
+[node name="tail" type="Sprite2D" parent="Animation/SubViewport/body" index="0" unique_id=20660931]
+show_behind_parent = true
+position = Vector2(-9, -10)
+rotation = 0.0136078
+scale = Vector2(1.01027, 0.989732)
+texture = ExtResource("3")
+offset = Vector2(8, -38.791)
+
+[node name="arm_r" type="Sprite2D" parent="Animation/SubViewport/body" index="1" unique_id=2050767273]
+show_behind_parent = true
+position = Vector2(25, -31)
+rotation = -0.120421
+texture = ExtResource("7")
+offset = Vector2(-26, -17.791)
+
+[node name="neck" type="Sprite2D" parent="Animation/SubViewport/body" index="2" unique_id=425707755]
+position = Vector2(22, -41)
+rotation = 0.0112251
+scale = Vector2(0.977567, 1.02243)
+texture = ExtResource("9")
+offset = Vector2(-23, -7.791)
+
+[node name="head" type="Sprite2D" parent="Animation/SubViewport/body/neck" index="0" unique_id=311310650]
+position = Vector2(2, -45)
+rotation = 0.0856429
+texture = ExtResource("10")
+offset = Vector2(-25, 37.209)
+
+[node name="arm_l" type="Sprite2D" parent="Animation/SubViewport/body" index="3" unique_id=1240779365]
+visible = false
+position = Vector2(12, -33)
+rotation = -0.177764
+texture = ExtResource("11")
+offset = Vector2(-13, -15.791)
+
+[node name="Muzzle" type="Marker2D" parent="Animation/SubViewport/body/arm_l" index="0" unique_id=232627971]
+unique_name_in_owner = true
+position = Vector2(4.605, 2.867)
+rotation = -0.0151844
+
+[node name="Sprite2D" parent="Animation" index="2" unique_id=2072580014]
+position = Vector2(1, 39.046)
+texture = SubResource("7")
+offset = Vector2(-1, -39.046)
+
+[node name="hand_pet" type="Sprite2D" parent="Animation" index="3" unique_id=1741313074]
+visible = false
+position = Vector2(67.2862, -82.5688)
+rotation = 0.39619
+texture = ExtResource("12")
+offset = Vector2(-14.2688, 31.621)
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+visible = false
+position = Vector2(0, -18)
+shape = SubResource("10")
+
+[node name="Hurtbox" parent="." index="2"]
+visible = false
+position = Vector2(0, -19)
+
+[node name="Collision" parent="Hurtbox" index="0"]
+shape = SubResource("11")
+
+[node name="AnimationPlayer" parent="." index="3" unique_id=1385912510]
+blend_times = [&"idle_pet", &"move", 0.15, &"move", &"idle_pet", 0.15]
+
+[node name="MovementBehavior" parent="." index="5" unique_id=1463225823]
+stop_close_to_target = true
+distance_to_target = 100.0
+
+[node name="TargetBehavior" parent="." index="6" unique_id=311572106]
+visible = false
+script = ExtResource("4")
+target_player_if_no_target = false
+pet_id = "ammosaurus"
+exclude_elite_and_boss_target = true
+
+[node name="Range" type="Area2D" parent="TargetBehavior" index="0" unique_id=241371835]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TargetBehavior/Range" index="0" unique_id=1395176955]
+shape = SubResource("1")
+
+[node name="blink_animation" type="AnimationPlayer" parent="." index="10" unique_id=970553182]
+libraries/ = SubResource("AnimationLibrary_u16yh")
+autoplay = &"blink_animation"
+
+[node name="WanderMovementBehavior" type="Node2D" parent="." index="11" unique_id=873762038]
+position = Vector2(16, -32)
+script = ExtResource("6")
+
+[node name="WeaponHolder" type="Node2D" parent="." index="12" unique_id=129608324]
+unique_name_in_owner = true
+position = Vector2(9, -36)
+script = ExtResource("16")
+follow_node_path = NodePath("../Animation/SubViewport/body/arm_l/Muzzle")
+follow_node_secondary_path = NodePath("../Animation/Sprite2D")
+offset = Vector2(-99, -121)
+
+[connection signal="target_found" from="TargetBehavior" to="MovementBehavior" method="_on_TargetBehavior_target_found"]
+[connection signal="target_player" from="TargetBehavior" to="MovementBehavior" method="_on_TargetBehavior_target_player"]
+[connection signal="body_entered" from="TargetBehavior/Range" to="TargetBehavior" method="_on_Range_body_entered"]
+[connection signal="body_exited" from="TargetBehavior/Range" to="TargetBehavior" method="_on_Range_body_exited"]
+
+[editable path="Hurtbox"]

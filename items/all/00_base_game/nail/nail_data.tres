@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://vurq6l0xn40q"]
+
+[ext_resource type="Texture2D" uid="uid://bhrr3cob0oj2o" path="res://items/all/00_base_game/nail/nail_icon.png" id="1"]
+[ext_resource type="Resource" uid="uid://sxe02qjopamk" path="res://items/all/00_base_game/nail/effects/nail_effect_0b.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/nail/appearances/nail_app_0.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/nail/effects/nail_effect_2.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/nail/effects/nail_effect_0.tres" id="5"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="6"]
+
+[resource]
+script = ExtResource("6")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_engineering"])
+my_id = "item_nail"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_NAIL"
+tier = 2
+value = 65
+effects = Array[Resource]([ExtResource("5"), ExtResource("2"), ExtResource("4")])

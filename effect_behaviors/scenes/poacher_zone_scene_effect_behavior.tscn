@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://d2l5k1cybm4kr"]
+
+[ext_resource type="Script" uid="uid://dhvc8wuqetteg" path="res://effect_behaviors/scenes/poacher_zone_scene_effect_behavior.gd" id="1"]
+[ext_resource type="PackedScene" path="res://entities/gpe/poacher_zone/poacher_zone.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://entities/gpe/poacher_zone/poacher_mark.tscn" id="3"]
+
+[node name="PoacherZoneSceneEffectBehavior" type="Node" unique_id=2106349189]
+script = ExtResource("1")
+poacher_zone_scene = ExtResource("2")
+poacher_mark = ExtResource("3")

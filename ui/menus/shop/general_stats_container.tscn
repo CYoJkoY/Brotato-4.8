@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://dxwbje6jb80le"]
+
+[ext_resource type="Texture2D" uid="uid://bur1s2cf24pm2" path="res://items/upgrades/upgrade_icon.png" id="1"]
+[ext_resource type="Script" uid="uid://c58mb7vdmlh4v" path="res://ui/menus/shop/level_container.gd" id="2"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/stat_container.tscn" id="3"]
+
+[node name="GeneralStats" type="VBoxContainer" unique_id=243164006]
+unique_name_in_owner = true
+offset_top = 171.0
+offset_right = 500.0
+offset_bottom = 201.0
+
+[node name="LevelContainer" parent="." unique_id=2589518 instance=ExtResource("3")]
+layout_mode = 2
+script = ExtResource("2")
+key = "CURRENT_LEVEL"
+
+[node name="VBoxContainer" parent="LevelContainer" index="0"]
+layout_mode = 2
+
+[node name="HBoxContainer" parent="LevelContainer/VBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="Icon" parent="LevelContainer/VBoxContainer/HBoxContainer" index="0"]
+layout_mode = 2
+texture = ExtResource("1")
+expand_mode = 1
+
+[node name="Label" parent="LevelContainer/VBoxContainer/HBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="Value" parent="LevelContainer/VBoxContainer/HBoxContainer" index="2"]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="dual_container" parent="LevelContainer/VBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="vbox_container" parent="LevelContainer/VBoxContainer/dual_container" index="0"]
+layout_mode = 2
+
+[node name="bar_left" parent="LevelContainer/VBoxContainer/dual_container/vbox_container" index="0"]
+layout_mode = 2
+
+[node name="TextureRect" parent="LevelContainer/VBoxContainer/dual_container/vbox_container" index="1"]
+layout_mode = 2
+expand_mode = 1
+
+[node name="bar_right" parent="LevelContainer/VBoxContainer/dual_container/vbox_container" index="2"]
+layout_mode = 2
+
+[node name="HSeparator" parent="LevelContainer/VBoxContainer/dual_container" index="1"]
+layout_mode = 2
+
+[editable path="LevelContainer"]

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://nnr4pe65tnef"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://dcxqt603c5qe" path="res://weapons/ranged/medical_gun/weapon_fun_pea_shooter_02.wav" id="2"]
+[ext_resource type="AudioStream" uid="uid://djwqo6jpm0nmx" path="res://weapons/ranged/medical_gun/weapon_fun_pea_shooter_01.wav" id="3"]
+[ext_resource type="PackedScene" uid="uid://cht07hfipelre" path="res://projectiles/bullet_harpoon/bullet_harpoon.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://dwjxgismlxl7k" path="res://dlcs/dlc_1/weapons/ranged/harpoon_gun/harpoon_gun_reloading.png" id="5"]
+
+[resource]
+script = ExtResource("1")
+piercing = 3
+piercing_dmg_reduction = 0.25
+projectile_scene = ExtResource("4")
+cooldown = 25
+damage = 5
+min_range = 300
+max_range = 800
+knockback = -30
+knockback_piercing = 0.9
+can_have_positive_knockback = false
+can_have_negative_knockback = true
+scaling_stats = Array[Array]([["stat_ranged_damage", 1.0], ["stat_melee_damage", 1.0]])
+shooting_sounds = Array[Resource]([ExtResource("3"), ExtResource("2")])
+sound_db_mod = -12
+custom_on_cooldown_sprite = ExtResource("5")
+recoil = 40
+recoil_duration = 0.2

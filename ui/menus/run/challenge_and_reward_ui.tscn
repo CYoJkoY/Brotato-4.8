@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://cp5sjeiw2l4jc"]
+
+[ext_resource type="Script" uid="uid://ilrgobnoinyb" path="res://ui/menus/run/zone_panel.gd" id="1"]
+[ext_resource type="Script" uid="uid://d004rrm01p1v4" path="res://ui/menus/run/challenge_and_reward_ui.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://d2l7v1g8mynm" path="res://items/consumables/fruit/fruit.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://b61wp5y3t4wmy" path="res://ui/menus/ingame/item_panel_ui.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://v2bcwl05qye1" path="res://ui/menus/pages/progress_challenge_ui.tscn" id="5"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="6"]
+
+[node name="ChallengeAndRewardUI" type="VBoxContainer" unique_id=1442333761]
+custom_minimum_size = Vector2(0, 600)
+offset_left = 912.0
+offset_right = 1820.0
+offset_bottom = 600.0
+size_flags_horizontal = 3
+theme = ExtResource("6")
+theme_override_constants/separation = 50
+script = ExtResource("2")
+
+[node name="ProgressChallengeUI" parent="." unique_id=1209626681 instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1258534973]
+layout_mode = 2
+theme_override_constants/separation = 25
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1639250424]
+layout_mode = 2
+text = "REWARD"
+horizontal_alignment = 1
+
+[node name="ItemPanelUI" parent="VBoxContainer" unique_id=405239799 instance=ExtResource("4")]
+layout_mode = 2
+
+[node name="ZonePanel" type="PanelContainer" parent="VBoxContainer" unique_id=663286247]
+layout_mode = 2
+size_flags_horizontal = 4
+script = ExtResource("1")
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/ZonePanel" unique_id=270763113]
+layout_mode = 2
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 25
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/ZonePanel/MarginContainer" unique_id=1707422448]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/ZonePanel/MarginContainer/VBoxContainer" unique_id=285472708]
+layout_mode = 2
+text = "ZONE_NAME"
+horizontal_alignment = 1
+
+[node name="Icon" type="TextureRect" parent="VBoxContainer/ZonePanel/MarginContainer/VBoxContainer" unique_id=1494408086]
+layout_mode = 2
+texture = ExtResource("3")
+stretch_mode = 4

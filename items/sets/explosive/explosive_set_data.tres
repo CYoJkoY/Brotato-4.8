@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="SetData" format=3 uid="uid://dutfkmyq5uh6f"]
+
+[ext_resource type="Script" uid="uid://chxkxc8wyshbo" path="res://items/sets/set_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/sets/explosive/5/set_5_effect_2.tres" id="7"]
+[ext_resource type="Resource" path="res://items/sets/explosive/6/set_6_effect_2.tres" id="8"]
+[ext_resource type="Resource" path="res://items/sets/explosive/3/set_3_effect_2.tres" id="9"]
+[ext_resource type="Resource" path="res://items/sets/explosive/2/set_2_effect_2.tres" id="10"]
+[ext_resource type="Resource" path="res://items/sets/explosive/4/set_4_effect_2.tres" id="11"]
+
+[resource]
+script = ExtResource("1")
+my_id = "set_explosive"
+name = "WEAPON_CLASS_EXPLOSIVE"
+set_bonuses = [[ExtResource("10")], [ExtResource("9")], [ExtResource("11")], [ExtResource("7")], [ExtResource("8")]]

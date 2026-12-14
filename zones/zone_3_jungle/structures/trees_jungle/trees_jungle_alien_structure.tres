@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="SpritesAroundTheZone" format=3]
+
+[ext_resource type="Resource" path="res://zones/zone_3_jungle/structures/trees_jungle/trees_jungle_alien_sprites.tres" id="1"]
+[ext_resource type="Script" path="res://zones/generation_elements/outside_entities.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+sprite_with_random_parameter = ExtResource("1")
+spacing_min = 80.0
+spacing_max = 256.0
+random_offset = 64.0

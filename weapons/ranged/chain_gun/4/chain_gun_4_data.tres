@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://dprhlxlpnau7l"]
+
+[ext_resource type="PackedScene" uid="uid://1b83708tg628" path="res://weapons/ranged/chain_gun/chain_gun.tscn" id="1"]
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="2"]
+[ext_resource type="Resource" path="res://weapons/ranged/chain_gun/4/chain_gun_4_stats.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://bt7g1645sfqls" path="res://weapons/ranged/chain_gun/chain_gun_icon.png" id="4"]
+[ext_resource type="Resource" uid="uid://cinetkny2wrv1" path="res://items/sets/gun/gun_set_data.tres" id="5"]
+[ext_resource type="Resource" uid="uid://bnflarbnnb8la" path="res://items/sets/legendary/legendary_set_data.tres" id="6"]
+
+[resource]
+script = ExtResource("2")
+weapon_id = "weapon_chain_gun"
+type = 1
+sets = Array[Resource]([ExtResource("6"), ExtResource("5")])
+scene = ExtResource("1")
+stats = ExtResource("3")
+my_id = "weapon_chain_gun_4"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "WEAPON_CHAIN_GUN"
+tier = 3
+value = 300

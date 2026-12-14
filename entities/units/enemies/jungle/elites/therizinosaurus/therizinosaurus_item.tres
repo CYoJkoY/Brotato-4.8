@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://db8q270k4mkod"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/elites/therizinosaurus/therizinosaurus_stats.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://cqjja0c7ruv13" path="res://entities/units/enemies/jungle/elites/therizinosaurus/therizinosaurus_icon.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://b5kc1b3r1abys" path="res://entities/units/enemies/jungle/elites/therizinosaurus/therizinosaurus_screen.png" id="4"]
+
+[resource]
+script = ExtResource("1")
+is_elite = true
+stats = ExtResource("2")
+behaviour_description = "THERIZINOSAURUS_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("4")
+my_id = "therizinosaurus"
+icon = ExtResource("3")
+name = "THERIZINOSAURUS_NAME"

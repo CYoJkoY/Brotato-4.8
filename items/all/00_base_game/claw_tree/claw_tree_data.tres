@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dlcmuur22d20v"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b8pond8xbynmg" path="res://items/all/00_base_game/claw_tree/claw_tree_icon.png" id="2"]
+[ext_resource type="Resource" uid="uid://b8hv7hdxli0oc" path="res://items/all/00_base_game/claw_tree/claw_tree_appearance.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/claw_tree/claw_tree_effect_1.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/claw_tree/claw_tree_effect_2.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/claw_tree/claw_tree_effect_3.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_melee_damage", "stat_crit_chance"])
+my_id = "item_claw_tree"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_CLAW_TREE"
+value = 20
+effects = Array[Resource]([ExtResource("4"), ExtResource("5"), ExtResource("6")])

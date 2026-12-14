@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://bxylqgrnikquy"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+speed = 450
+can_drop_consumables = false
+base_drop_chance = 0.0
+item_drop_chance = 0.0

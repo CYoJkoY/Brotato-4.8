@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://j5adbauf0ysk"]
+
+[ext_resource type="Resource" uid="uid://bhog1k81kd1qr" path="res://items/all/03_paws_n_claws/scapegoat/scapegoat_effect_0.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://cv66r7ty50u2h" path="res://items/all/03_paws_n_claws/scapegoat/scapegoat_balofhay_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+max_nb = 1
+tags = Array[String](["pet"])
+my_id = "item_scapegoat"
+icon = ExtResource("2")
+name = "ITEM_SCAPEGOAT"
+tier = 3
+value = 110
+effects = Array[Resource]([ExtResource("1")])

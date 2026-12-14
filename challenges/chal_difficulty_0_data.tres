@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://7v0gwysjr8ud"]
+
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/characters/one_arm/one_arm_data.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://c4jkfsfjigpn0" path="res://ui/menus/run/difficulty_selection/difficulty_icons/0.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+description = "CHAL_DIFFICULTY_DESC"
+reward_type = 6
+reward = ExtResource("2")
+my_id = "chal_difficulty_0"
+icon = ExtResource("3")
+name = "DIFFICULTY_NB"
+value = 0

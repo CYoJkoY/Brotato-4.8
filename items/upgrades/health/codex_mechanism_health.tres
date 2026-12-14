@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://dsdgm3ubicmem"]
+
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bmgutj2x12tch" path="res://items/stats/max_hp.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://m4knn1ggepeu" path="res://items/upgrades/health/health_screen.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+name = "STAT_MAX_HP"
+subtitle = "PRIMARY"
+all_texts = Array[String](["MECHANISM_STAT_HEALTH_DESC0"])
+all_images = Array[Texture2D]([ExtResource("3")])

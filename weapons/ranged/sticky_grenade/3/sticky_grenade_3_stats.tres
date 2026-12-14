@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://bgmlj8r58u1gl"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://djwqo6jpm0nmx" path="res://weapons/ranged/medical_gun/weapon_fun_pea_shooter_01.wav" id="2"]
+[ext_resource type="AudioStream" uid="uid://dcxqt603c5qe" path="res://weapons/ranged/medical_gun/weapon_fun_pea_shooter_02.wav" id="3"]
+[ext_resource type="PackedScene" uid="uid://wj08ua8sy5v6" path="res://projectiles/grenade_mine/grenade_mine_projectile.tscn" id="4"]
+
+[resource]
+script = ExtResource("1")
+can_bounce = false
+projectile_speed = 900
+projectile_scene = ExtResource("4")
+cooldown = 80
+damage = 20
+accuracy = 0.9
+crit_damage = 2.0
+max_range = 350
+scaling_stats = Array[Array]([["stat_ranged_damage", 1.3]])
+shooting_sounds = Array[Resource]([ExtResource("2"), ExtResource("3")])
+sound_db_mod = -10

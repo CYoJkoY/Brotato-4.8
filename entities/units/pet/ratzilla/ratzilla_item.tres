@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemPet" format=3 uid="uid://c5jmb4ngi11rr"]
+
+[ext_resource type="Resource" path="res://entities/units/pet/ratzilla/ratzilla_weapon_stats.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/03_paws_n_claws/ratzilla/ratzilla.tres" id="2"]
+[ext_resource type="Script" uid="uid://c8g1j0u8hf5xr" path="res://entities/units/pet/ItemPet.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://bmsnpywfc7ukc" path="res://entities/units/pet/ratzilla/ratzilla_icon.png" id="4"]
+
+[resource]
+script = ExtResource("3")
+item_drop = ExtResource("2")
+stats = ExtResource("1")
+behaviour_description = "RATZILLA_BEHAVIOUR_DESCRIPTION"
+show_hp = false
+show_dammage = false
+show_knoback_resistance = false
+show_material_dropped = false
+my_id = "rocky"
+icon = ExtResource("4")
+name = "RATZILLA_NAME"

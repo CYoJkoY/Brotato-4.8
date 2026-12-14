@@ -1,0 +1,430 @@
+[gd_scene format=3 uid="uid://dvutkg5sflxkc"]
+
+[ext_resource type="PackedScene" uid="uid://b61wp5y3t4wmy" path="res://ui/menus/ingame/item_panel_ui.tscn" id="1"]
+[ext_resource type="Script" uid="uid://d1cbqkkqy8yod" path="res://ui/menus/shop/coop_item_popup.gd" id="2"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/coop_shop_steal_hint.tscn" id="3"]
+[ext_resource type="Script" uid="uid://d7mml4q2ujix" path="res://ui/menus/global/my_menu_button.gd" id="4"]
+[ext_resource type="Theme" uid="uid://cc5bllhkg7ysn" path="res://resources/themes/panel_button_theme.tres" id="5"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_26.tres" id="6"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/synergy_container.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/info_container.tscn" id="8"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="9"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/coop_shop_hint.tscn" id="10"]
+[ext_resource type="Script" uid="uid://cfreiv3w03fh3" path="res://ui/menus/shop/coop_ban_shop_hint.gd" id="11"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/tags_container.tscn" id="12"]
+[ext_resource type="Script" uid="uid://b4s5ukj78qwik" path="res://ui/menus/shop/coop_dismantle_shop_hint.gd" id="13"]
+[ext_resource type="PackedScene" uid="uid://dam45lp6qp2hk" path="res://ui/menus/shop/button_with_icon.tscn" id="14"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/recycle_value_display.tscn" id="15"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/meca_upgrade_value_display.tscn" id="16"]
+
+[node name="CoopItemPopup" type="VBoxContainer" unique_id=1861282065]
+offset_right = 359.0
+offset_bottom = 250.0
+rotation = -0.02388
+theme = ExtResource("9")
+script = ExtResource("2")
+
+[node name="ReplaceableVBoxContainer" type="VBoxContainer" parent="." unique_id=843951275]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ItemPanelUI" parent="ReplaceableVBoxContainer" unique_id=1753359236 instance=ExtResource("1")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 0)
+layout_mode = 2
+size_flags_horizontal = 1
+
+[node name="MarginContainer" parent="ReplaceableVBoxContainer/ItemPanelUI" index="0" unique_id=1693593681]
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer" index="0" unique_id=912012590]
+theme_override_constants/separation = 10
+
+[node name="HBoxContainer" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription" parent_id_path=PackedInt32Array(1753359236, 544187182) index="0"]
+layout_mode = 2
+
+[node name="IconPanel" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/HBoxContainer" index="0"]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+
+[node name="ScrollContainer" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/HBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="VBoxContainer" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/HBoxContainer/ScrollContainer" index="0"]
+layout_mode = 2
+
+[node name="Name" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/HBoxContainer/ScrollContainer/VBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="Category" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/HBoxContainer/ScrollContainer/VBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="VBoxContainer" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription" parent_id_path=PackedInt32Array(1753359236, 544187182) index="1"]
+layout_mode = 2
+
+[node name="PlayerStatsDescr" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/VBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="PlayerStatsDescr_left" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/VBoxContainer/PlayerStatsDescr" index="0"]
+layout_mode = 2
+
+[node name="PlayerStatsDescr_right" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/VBoxContainer/PlayerStatsDescr" index="1"]
+layout_mode = 2
+text = "%s"
+
+[node name="WeaponStats" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/VBoxContainer" index="1"]
+layout_mode = 2
+text = "BBCode blue
+qsdsqd
+qsdqsd"
+
+[node name="Effects" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/VBoxContainer" index="2"]
+layout_mode = 2
+
+[node name="ScrollContainer" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription" parent_id_path=PackedInt32Array(1753359236, 544187182) index="2"]
+layout_mode = 2
+
+[node name="VBoxContainer" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/ScrollContainer" index="0"]
+layout_mode = 2
+
+[node name="PlayerStatsDescr_scrolled" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/ScrollContainer/VBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="PlayerStatsDescr_scrolled_left" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/ScrollContainer/VBoxContainer/PlayerStatsDescr_scrolled" index="0"]
+layout_mode = 2
+
+[node name="PlayerStatsDescr_scrolled_right" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/ScrollContainer/VBoxContainer/PlayerStatsDescr_scrolled" index="1"]
+layout_mode = 2
+text = "%s"
+
+[node name="WeaponStats_scrolled" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/ScrollContainer/VBoxContainer" index="1"]
+layout_mode = 2
+text = "BBCode blue
+qsdsqd
+qsdqsd"
+
+[node name="Effects_scrolled" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/ScrollContainer/VBoxContainer" index="2"]
+layout_mode = 2
+
+[node name="effect_line" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/ScrollContainer/VBoxContainer/Effects_scrolled" index="0"]
+layout_mode = 2
+
+[node name="bottom_container" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription" parent_id_path=PackedInt32Array(1753359236, 544187182) index="3"]
+layout_mode = 2
+
+[node name="icon_item_set" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription/bottom_container" index="0"]
+layout_mode = 0
+expand_mode = 1
+
+[node name="EffectChoiceContainer" type="HBoxContainer" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer" index="1" unique_id=831969465]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+focus_neighbor_top = NodePath("../CancelButton")
+alignment = 1
+
+[node name="EffectButton0" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer" unique_id=1946100319 instance=ExtResource("14")]
+unique_name_in_owner = true
+layout_mode = 2
+focus_neighbor_left = NodePath("../EffectButton1")
+focus_neighbor_top = NodePath(".")
+focus_neighbor_right = NodePath("../EffectButton1")
+focus_neighbor_bottom = NodePath("../../CancelButton")
+theme_override_fonts/font = ExtResource("6")
+
+[node name="EffectButton1" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer" unique_id=1237838402 instance=ExtResource("14")]
+unique_name_in_owner = true
+layout_mode = 2
+focus_neighbor_left = NodePath("../EffectButton0")
+focus_neighbor_top = NodePath(".")
+focus_neighbor_right = NodePath("../EffectButton0")
+focus_neighbor_bottom = NodePath("../../CancelButton")
+theme_override_fonts/font = ExtResource("6")
+
+[node name="CombineButton" type="Button" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer" index="2" unique_id=1579170881]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+focus_neighbor_left = NodePath(".")
+focus_neighbor_top = NodePath(".")
+focus_neighbor_right = NodePath(".")
+focus_neighbor_bottom = NodePath("../DiscardButton")
+focus_mode = 0
+theme = ExtResource("5")
+theme_override_fonts/font = ExtResource("6")
+text = "MENU_COMBINE"
+script = ExtResource("4")
+
+[node name="DiscardButton" type="Button" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer" index="3" unique_id=1652365776]
+unique_name_in_owner = true
+layout_mode = 2
+focus_neighbor_left = NodePath(".")
+focus_neighbor_top = NodePath("../CombineButton")
+focus_neighbor_right = NodePath(".")
+focus_neighbor_bottom = NodePath("../CancelButton")
+focus_mode = 0
+theme = ExtResource("5")
+theme_override_fonts/font = ExtResource("6")
+text = "MENU_RECYCLE"
+expand_icon = true
+script = ExtResource("4")
+
+[node name="RecycleProgress" type="ProgressBar" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/DiscardButton" unique_id=201227836]
+unique_name_in_owner = true
+modulate = Color(1, 0, 0, 1)
+self_modulate = Color(1, 1, 1, 0.407843)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+max_value = 1.0
+step = 0.001
+
+[node name="RecycleValueDisplay" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/DiscardButton" unique_id=421109932 instance=ExtResource("15")]
+unique_name_in_owner = true
+layout_mode = 0
+
+[node name="CancelButton" type="Button" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer" index="4" unique_id=1609852953]
+unique_name_in_owner = true
+layout_mode = 2
+focus_neighbor_left = NodePath(".")
+focus_neighbor_top = NodePath("../DiscardButton")
+focus_neighbor_right = NodePath(".")
+focus_neighbor_bottom = NodePath("../UpgradeButton")
+focus_mode = 0
+theme = ExtResource("5")
+theme_override_fonts/font = ExtResource("6")
+text = "MENU_CANCEL"
+script = ExtResource("4")
+
+[node name="UpgradeButton" type="Button" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer" index="5" unique_id=585614978]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+focus_neighbor_left = NodePath(".")
+focus_neighbor_top = NodePath("../CancelButton")
+focus_neighbor_right = NodePath(".")
+focus_neighbor_bottom = NodePath("../CombineButton")
+theme = ExtResource("5")
+theme_override_fonts/font = ExtResource("6")
+text = "MENU_UPGRADE_MECA"
+script = ExtResource("4")
+
+[node name="MecaUpgradeValueDisplay" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/UpgradeButton" unique_id=167939338 instance=ExtResource("16")]
+unique_name_in_owner = true
+layout_mode = 0
+
+[node name="CoopLockHint" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer" index="6" unique_id=1983598120 instance=ExtResource("10")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "COOP_LOCK_HINT"
+
+[node name="CoopUnlockHint" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer" index="7" unique_id=582178384 instance=ExtResource("10")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "COOP_UNLOCK_HINT"
+
+[node name="CoopStealHint" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer" index="8" unique_id=316668396 instance=ExtResource("3")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "COOP_STEAL_HINT"
+
+[node name="CoopInventoryHint" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer" index="9" unique_id=1565977594 instance=ExtResource("10")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "COOP_INVENTORY_HINT"
+ui_action = "ui_accept"
+
+[node name="CoopBanHint" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer" index="10" unique_id=788500846 instance=ExtResource("10")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+script = ExtResource("11")
+text = "COOP_BAN_HINT"
+ui_action = "ui_coop_ban"
+
+[node name="CoopDismantleHint" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer" index="11" unique_id=160037584 instance=ExtResource("10")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 1
+script = ExtResource("13")
+text = "COOP_DISMANTLE_HINT"
+ui_action = "ui_coop_dismantle"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ReplaceableVBoxContainer" unique_id=277854938]
+layout_mode = 2
+
+[node name="SynergyContainer" parent="ReplaceableVBoxContainer/VBoxContainer" unique_id=1443643133 instance=ExtResource("7")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="SynergyPanel" parent="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer" index="0"]
+layout_mode = 2
+
+[node name="MarginContainer" parent="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer/SynergyPanel" index="0"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" parent="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer/SynergyPanel/MarginContainer" index="0"]
+layout_mode = 2
+
+[node name="SynergyName" parent="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer/SynergyPanel/MarginContainer/VBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="SynergyEffects" parent="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer/SynergyPanel/MarginContainer/VBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="SynergyPanel2" parent="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer" index="1"]
+layout_mode = 2
+
+[node name="MarginContainer" parent="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer/SynergyPanel2" index="0"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" parent="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer/SynergyPanel2/MarginContainer" index="0"]
+layout_mode = 2
+
+[node name="SynergyName" parent="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer/SynergyPanel2/MarginContainer/VBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="SynergyEffects" parent="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer/SynergyPanel2/MarginContainer/VBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="SynergyPanel3" parent="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer" index="2"]
+layout_mode = 2
+
+[node name="MarginContainer" parent="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer/SynergyPanel3" index="0"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" parent="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer/SynergyPanel3/MarginContainer" index="0"]
+layout_mode = 2
+
+[node name="SynergyName" parent="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer/SynergyPanel3/MarginContainer/VBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="SynergyEffects" parent="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer/SynergyPanel3/MarginContainer/VBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="TagsContainer" parent="ReplaceableVBoxContainer/VBoxContainer" unique_id=453270111 instance=ExtResource("12")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="TagPanel" parent="ReplaceableVBoxContainer/VBoxContainer/TagsContainer" index="0"]
+layout_mode = 2
+
+[node name="MarginContainer" parent="ReplaceableVBoxContainer/VBoxContainer/TagsContainer/TagPanel" index="0"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" parent="ReplaceableVBoxContainer/VBoxContainer/TagsContainer/TagPanel/MarginContainer" index="0"]
+layout_mode = 2
+
+[node name="TagName" parent="ReplaceableVBoxContainer/VBoxContainer/TagsContainer/TagPanel/MarginContainer/VBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="TagEffects" parent="ReplaceableVBoxContainer/VBoxContainer/TagsContainer/TagPanel/MarginContainer/VBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="TagPanel2" parent="ReplaceableVBoxContainer/VBoxContainer/TagsContainer" index="1"]
+layout_mode = 2
+
+[node name="MarginContainer" parent="ReplaceableVBoxContainer/VBoxContainer/TagsContainer/TagPanel2" index="0"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" parent="ReplaceableVBoxContainer/VBoxContainer/TagsContainer/TagPanel2/MarginContainer" index="0"]
+layout_mode = 2
+
+[node name="TagName" parent="ReplaceableVBoxContainer/VBoxContainer/TagsContainer/TagPanel2/MarginContainer/VBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="TagEffects" parent="ReplaceableVBoxContainer/VBoxContainer/TagsContainer/TagPanel2/MarginContainer/VBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="TagPanel3" parent="ReplaceableVBoxContainer/VBoxContainer/TagsContainer" index="2"]
+layout_mode = 2
+
+[node name="MarginContainer" parent="ReplaceableVBoxContainer/VBoxContainer/TagsContainer/TagPanel3" index="0"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" parent="ReplaceableVBoxContainer/VBoxContainer/TagsContainer/TagPanel3/MarginContainer" index="0"]
+layout_mode = 2
+
+[node name="TagName" parent="ReplaceableVBoxContainer/VBoxContainer/TagsContainer/TagPanel3/MarginContainer/VBoxContainer" index="0"]
+layout_mode = 2
+
+[node name="TagEffects" parent="ReplaceableVBoxContainer/VBoxContainer/TagsContainer/TagPanel3/MarginContainer/VBoxContainer" index="1"]
+layout_mode = 2
+
+[node name="LastWaveInfoContainer" parent="ReplaceableVBoxContainer/VBoxContainer" unique_id=1903344751 instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="PanelContainer" parent="ReplaceableVBoxContainer/VBoxContainer/LastWaveInfoContainer" index="0"]
+layout_mode = 2
+
+[node name="MarginContainer" parent="ReplaceableVBoxContainer/VBoxContainer/LastWaveInfoContainer/PanelContainer" index="0"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="Description" parent="ReplaceableVBoxContainer/VBoxContainer/LastWaveInfoContainer/PanelContainer/MarginContainer" index="0"]
+layout_mode = 2
+
+[connection signal="focus_entered" from="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer/EffectButton0" to="." method="_on_ButtonWithIcon_focus_entered"]
+[connection signal="focus_exited" from="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer/EffectButton0" to="." method="_on_ButtonWithIcon_focus_exited"]
+[connection signal="mouse_entered" from="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer/EffectButton0" to="." method="_on_ButtonWithIcon_mouse_entered"]
+[connection signal="mouse_exited" from="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer/EffectButton0" to="." method="_on_ButtonWithIcon_mouse_exited"]
+[connection signal="pressed" from="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer/EffectButton0" to="." method="_on_ButtonWithIcon_pressed"]
+[connection signal="pressed" from="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer/EffectButton0" to="." method="_on_EffectButton0_pressed"]
+[connection signal="focus_entered" from="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer/EffectButton1" to="." method="_on_ButtonWithIcon_focus_entered"]
+[connection signal="focus_exited" from="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer/EffectButton1" to="." method="_on_ButtonWithIcon_focus_exited"]
+[connection signal="mouse_entered" from="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer/EffectButton1" to="." method="_on_ButtonWithIcon_mouse_entered"]
+[connection signal="mouse_exited" from="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer/EffectButton1" to="." method="_on_ButtonWithIcon_mouse_exited"]
+[connection signal="pressed" from="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer/EffectButton1" to="." method="_on_ButtonWithIcon_pressed"]
+[connection signal="pressed" from="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer/EffectButton1" to="." method="_on_EffectButton1_pressed"]
+[connection signal="pressed" from="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/CombineButton" to="." method="_on_CombineButton_pressed"]
+[connection signal="pressed" from="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/DiscardButton" to="." method="_on_DiscardButton_pressed"]
+[connection signal="pressed" from="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/CancelButton" to="." method="_on_CancelButton_pressed"]
+[connection signal="pressed" from="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/UpgradeButton" to="." method="_on_UpgradeButton_pressed"]
+
+[editable path="ReplaceableVBoxContainer/ItemPanelUI"]
+[editable path="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/ItemDescription"]
+[editable path="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer"]
+[editable path="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer/SynergyPanel"]
+[editable path="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer/SynergyPanel2"]
+[editable path="ReplaceableVBoxContainer/VBoxContainer/SynergyContainer/SynergyPanel3"]
+[editable path="ReplaceableVBoxContainer/VBoxContainer/TagsContainer"]
+[editable path="ReplaceableVBoxContainer/VBoxContainer/TagsContainer/TagPanel"]
+[editable path="ReplaceableVBoxContainer/VBoxContainer/TagsContainer/TagPanel2"]
+[editable path="ReplaceableVBoxContainer/VBoxContainer/TagsContainer/TagPanel3"]
+[editable path="ReplaceableVBoxContainer/VBoxContainer/LastWaveInfoContainer"]

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://5y88px8x7jcv"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://cy8r8k6gcamw1" path="res://items/all/04_primal_dread/dig_site/dig_appearance_pocket_left.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/dig_site/dig_site_effect_0.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/dig_site/dig_site_effect_1.tres" id="4"]
+[ext_resource type="Resource" uid="uid://df1oo44ojji4d" path="res://items/all/04_primal_dread/dig_site/dig_appearance_back.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://cykfolm0gbhm5" path="res://items/all/04_primal_dread/dig_site/dig_site_icon.png" id="6"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 2
+item_appearances = Array[Resource]([ExtResource("5"), ExtResource("2")])
+tags = Array[String](["stat_luck"])
+my_id = "item_dig_site"
+icon = ExtResource("6")
+name = "ITEM_DIG_SITE"
+tier = 1
+value = 45
+effects = Array[Resource]([ExtResource("3"), ExtResource("4")])

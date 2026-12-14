@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://c7mp3hvum4bey"]
+
+[ext_resource type="PackedScene" path="res://projectiles/projectile.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cx0wra68wmdjf" path="res://projectiles/player_projectile.gd" id="2"]
+
+[node name="PlayerProjectile" unique_id=733729791 instance=ExtResource("1")]
+script = ExtResource("2")
+rotation_speed = 0
+
+[node name="Hitbox" parent="." index="1"]
+collision_layer = 8
+
+[connection signal="critically_hit_something" from="Hitbox" to="." method="_on_Hitbox_critically_hit_something"]
+[connection signal="hit_something" from="Hitbox" to="." method="_on_Hitbox_hit_something"]
+
+[editable path="Hitbox"]

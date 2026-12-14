@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://n2vquwcg6pvt"]
+
+[ext_resource type="Texture2D" uid="uid://b5quuhxhqoqtm" path="res://entities/units/pet/doc_moth/doc_moth_icon.png" id="1"]
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+icon = ExtResource("1")
+health = 10
+health_increase_each_wave = 2.0
+speed = 150
+damage = 0
+damage_increase_each_wave = 0.6

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ca3ujj100wdb7"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/eyes_surgery/eye_surgery_effect_1.tres" id="2"]
+[ext_resource type="Resource" uid="uid://m6tq2jnl3gfj" path="res://items/all/00_base_game/eyes_surgery/eye_surgery_appearance.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/eyes_surgery/eye_surgery_effect_1b.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/eyes_surgery/eye_surgery_effect_2.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://crceqh6e156g7" path="res://items/all/00_base_game/eyes_surgery/eye_surgery_icon.png" id="6"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 2
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_elemental_damage"])
+my_id = "item_eyes_surgery"
+unlocked_by_default = true
+icon = ExtResource("6")
+name = "ITEM_EYES_SURGERY"
+tier = 1
+value = 60
+effects = Array[Resource]([ExtResource("2"), ExtResource("4"), ExtResource("5")])

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="SlowTimeWhenBelowHpEffect" format=3 uid="uid://cw1b83ypgmtut"]
+
+[ext_resource type="Script" uid="uid://crtdphowiki2b" path="res://effects/items/slow_time_when_below_hp_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "slow_time_when_below_hp"
+text_key = "effect_slow_time_when_below_hp"
+value = 75

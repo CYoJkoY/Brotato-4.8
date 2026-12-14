@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="HungryHungryDinosaurEffect" format=3 uid="uid://cwjw4ogcgbi68"]
+
+[ext_resource type="Script" uid="uid://ch7p4lto3es8r" path="res://effects/items/hungry_hungry_dinosaur_effect.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://eu2bij5kve5p" path="res://entities/units/pet/hungry_hungry_dinosaur/hungry_hungry_dinosaur.tscn" id="2"]
+[ext_resource type="Resource" uid="uid://dif5ods4fmidp" path="res://entities/units/pet/hungry_hungry_dinosaur/hungry_hungry_dinosaur_weapon_stats.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+weapon_stats = ExtResource("3")
+scene = ExtResource("2")
+text_key = "EFFECT_PET_HUNGRY_HUNGRY_DINOSAUR"
+value = 1

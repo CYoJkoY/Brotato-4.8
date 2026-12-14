@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://bveit2co2xgii"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cypsuaum7tfva" path="res://weapons/melee/flail/flail_icon.png" id="2"]
+[ext_resource type="Resource" path="res://weapons/melee/flail/2/flail_2_stats.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://b4j0oti58468k" path="res://weapons/melee/flail/flail.tscn" id="4"]
+[ext_resource type="Resource" uid="uid://bbpbl780ujohl" path="res://items/sets/heavy/heavy_set_data.tres" id="5"]
+[ext_resource type="Resource" path="res://weapons/melee/flail/3/flail_3_data.tres" id="6"]
+[ext_resource type="Resource" path="res://weapons/melee/flail/2/flail_2_effect_0.tres" id="7"]
+[ext_resource type="Resource" uid="uid://8rhj7drxfwrq" path="res://items/sets/medieval/medieval_set_data.tres" id="8"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_flail"
+sets = Array[Resource]([ExtResource("5"), ExtResource("8")])
+scene = ExtResource("4")
+stats = ExtResource("3")
+upgrades_into = ExtResource("6")
+my_id = "weapon_flail_2"
+icon = ExtResource("2")
+name = "WEAPON_FLAIL"
+tier = 1
+value = 28
+effects = Array[Resource]([ExtResource("7")])

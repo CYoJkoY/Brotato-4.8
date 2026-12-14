@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://bhxppdomv6fcf"]
+
+[ext_resource type="Script" uid="uid://d2sk03v7y7qib" path="res://items/upgrades/upgrade_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/upgrades/attack_speed/3/attack_speed_3_effect.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://cqospklh3ri6a" path="res://items/upgrades/attack_speed/attack_speed.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+upgrade_id = "upgrade_attack_speed"
+my_id = "upgrade_attack_speed_3"
+unlocked_by_default = true
+icon = ExtResource("3")
+name = "UPGRADE_ATTACK_SPEED"
+tier = 2
+effects = Array[Resource]([ExtResource("2")])

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://cq3sswgcjht2g"]
+
+[ext_resource type="Texture2D" uid="uid://b8vcfbo8mdnus" path="res://items/characters/loud/loud_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/rip_and_tear/rip_and_tear_data.tres" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_CHARACTER_DESC"
+reward = ExtResource("2")
+my_id = "chal_loud"
+icon = ExtResource("1")
+name = "CHARACTER_LOUD"

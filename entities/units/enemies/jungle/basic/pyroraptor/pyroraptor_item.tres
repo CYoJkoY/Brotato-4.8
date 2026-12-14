@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://c03pjf660qx2x"]
+
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/pyroraptor/pyroraptor_stats.tres" id="1"]
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://cqx1xkn1jumlx" path="res://entities/units/enemies/jungle/basic/pyroraptor/pyroraptor_icon.png" id="3"]
+
+[resource]
+script = ExtResource("2")
+stats = ExtResource("1")
+behaviour_description = "PYRORAPTOR_BEHAVIOUR_DESCRIPTION"
+my_id = "pyroraptor"
+icon = ExtResource("3")
+name = "PYRORAPTOR_NAME"

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="RandomSpritesGeneration" format=3]
+
+[ext_resource type="Script" path="res://zones/generation_elements/random_sprites_generation.gd" id="1"]
+[ext_resource type="Resource" path="res://zones/zone_3_jungle/structures/god_rays/god_ray_alien_sprites.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+sprite_with_random_parameter = ExtResource("2")
+density = 1.0
+grid_generation = Vector2(960, 540)
+random_offset = Vector2(250, 200)

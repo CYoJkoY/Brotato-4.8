@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://b8ikj5j1mgjc3"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "item_pearl"
+text_key = "EFFECT_EXTRA_ITEM_IN_CRATE"
+value = 3
+custom_key = "extra_item_in_crate"
+storage_method = 1

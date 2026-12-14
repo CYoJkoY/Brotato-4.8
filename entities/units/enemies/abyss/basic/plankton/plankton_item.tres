@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://b44sqe3d67xf6"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://crrdm1nvlnw1n" path="res://entities/units/enemies/abyss/basic/plankton/plankton_icon.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/plankton/plankton_stats.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("3")
+behaviour_description = "PLANKTON_BEHAVIOUR_DESCRIPTION"
+my_id = "plankton"
+icon = ExtResource("2")
+name = "PLANKTON_NAME"

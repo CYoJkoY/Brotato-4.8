@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://cjk0hai67glbg"]
+
+[ext_resource type="Texture2D" uid="uid://cy2tqyhw0ddud" path="res://weapons/melee/thunder_sword/thunder_sword_icon.png" id="1"]
+[ext_resource type="PackedScene" uid="uid://ovkjgfl5xu7" path="res://weapons/melee/thunder_sword/thunder_sword.tscn" id="2"]
+[ext_resource type="Resource" uid="uid://2r4nexsxkk4s" path="res://weapons/melee/thunder_sword/4/thunder_sword_4_effect.tres" id="3"]
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="4"]
+[ext_resource type="Resource" path="res://weapons/melee/thunder_sword/4/thunder_sword_4_stats.tres" id="5"]
+[ext_resource type="Resource" uid="uid://d2eyqiiqffa48" path="res://items/sets/fire/fire_set_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://bvdlcfktekj4k" path="res://items/sets/blade/blade_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("4")
+weapon_id = "weapon_thunder_sword"
+sets = Array[Resource]([ExtResource("7"), ExtResource("6")])
+scene = ExtResource("2")
+stats = ExtResource("5")
+my_id = "weapon_thunder_sword_4"
+icon = ExtResource("1")
+name = "WEAPON_THUNDER_SWORD"
+tier = 3
+value = 238
+effects = Array[Resource]([ExtResource("3")])

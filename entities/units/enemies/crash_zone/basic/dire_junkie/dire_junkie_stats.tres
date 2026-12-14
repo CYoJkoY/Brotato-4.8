@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://bl77pgijypr2n"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ccs4k6m7dsm4v" path="res://entities/units/enemies/crash_zone/basic/dire_junkie/dire_junkie_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 15
+health_increase_each_wave = 8.0
+speed = 350
+damage_increase_each_wave = 0.85
+knockback_resistance = 0.5
+can_drop_consumables = false

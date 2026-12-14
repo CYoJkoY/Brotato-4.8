@@ -1,0 +1,313 @@
+[gd_scene format=3 uid="uid://b5vchj2lq05sf"]
+
+[ext_resource type="Script" uid="uid://c3hf5463rxuff" path="res://entities/units/player/player.gd" id="1"]
+[ext_resource type="PackedScene" path="res://particles/starship_beam.tscn" id="2"]
+[ext_resource type="AudioStream" uid="uid://vmhr845x4n8b" path="res://items/all/00_base_game/alien_eyes/bullet_impact_water_01.wav" id="3"]
+[ext_resource type="Script" uid="uid://buq111c62gkg3" path="res://entities/units/player/weapons_container.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://mgb4up7jd8xv" path="res://entities/units/player/potato.png" id="5"]
+[ext_resource type="PackedScene" uid="uid://b8vr2j71rw1ki" path="res://entities/units/player/leg_r.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://cj0ln0fsynysi" path="res://entities/units/player/leg_l.tscn" id="7"]
+[ext_resource type="AudioStream" uid="uid://b2gefpnxrxeoy" path="res://entities/units/player/hp_regen_sounds/Potion_Grab_02.ogg" id="8"]
+[ext_resource type="AudioStream" uid="uid://cyi63jw1pia8t" path="res://entities/units/unit/hurt_sounds/bullet_impact_body_flesh_08.wav" id="9"]
+[ext_resource type="Script" uid="uid://d3yms777hcpnq" path="res://entities/units/movement_behaviors/player_movement_behavior.gd" id="10"]
+[ext_resource type="PackedScene" path="res://entities/units/unit/unit.tscn" id="11"]
+[ext_resource type="AudioStream" uid="uid://c7u3tolhs1ds0" path="res://entities/units/player/step_sounds/Step 4.mp3" id="12"]
+[ext_resource type="AudioStream" uid="uid://ugxirpywkqyw" path="res://entities/units/unit/hurt_sounds/bullet_impact_body_flesh_06.wav" id="13"]
+[ext_resource type="AudioStream" uid="uid://di2ipa3hs2iqp" path="res://entities/units/player/step_sounds/Step 1.mp3" id="14"]
+[ext_resource type="AudioStream" uid="uid://d2bnfwcjvgu7b" path="res://entities/units/player/step_sounds/Step 2.mp3" id="15"]
+[ext_resource type="AudioStream" uid="uid://bofkknhcrnwh0" path="res://entities/units/unit/hurt_sounds/bullet_impact_body_flesh_07.wav" id="16"]
+[ext_resource type="PackedScene" path="res://particles/running_smoke.tscn" id="17"]
+[ext_resource type="AudioStream" uid="uid://blnp0knl5hmj3" path="res://entities/units/player/step_sounds/Step 6.mp3" id="18"]
+[ext_resource type="AudioStream" uid="uid://cu8u3j4ygs0jf" path="res://entities/units/player/step_sounds/Step 3.mp3" id="19"]
+[ext_resource type="AudioStream" uid="uid://8my6ch2df2rl" path="res://entities/units/player/hp_regen_sounds/Potion_Grab_01.ogg" id="20"]
+[ext_resource type="AudioStream" uid="uid://dlc1mqaufan88" path="res://entities/units/unit/hurt_sounds/bullet_impact_body_flesh_05.wav" id="21"]
+[ext_resource type="AudioStream" uid="uid://q35el3tkcqyn" path="res://entities/units/player/step_sounds/Step 5.mp3" id="22"]
+[ext_resource type="Resource" path="res://entities/units/player/player_stats.tres" id="23"]
+[ext_resource type="Script" uid="uid://c5cbnhv0705d" path="res://entities/units/player/item_attract_area.gd" id="24"]
+[ext_resource type="PackedScene" path="res://entities/units/player/parachute/parachute.tscn" id="25"]
+[ext_resource type="Texture2D" uid="uid://dwl861fdvvicy" path="res://entities/units/player/highlight.png" id="26"]
+[ext_resource type="AudioStream" uid="uid://dcrbow386mug7" path="res://items/all/00_base_game/alien_eyes/bullet_impact_water_02.wav" id="27"]
+[ext_resource type="Texture2D" uid="uid://bbbqj1qkogsma" path="res://particles/sprites/particle_32.png" id="29"]
+[ext_resource type="Script" uid="uid://fb5xhxccd7qv" path="res://particles/running_smoke.gd" id="30"]
+[ext_resource type="AudioStream" uid="uid://eernrgvq6y4q" path="res://entities/units/player/step_sounds/Swim 1.mp3" id="31"]
+[ext_resource type="AudioStream" uid="uid://c4etuiq87bt63" path="res://entities/units/player/step_sounds/Swim 4.mp3" id="32"]
+[ext_resource type="AudioStream" uid="uid://dsa3dl8mc2od4" path="res://entities/units/player/step_sounds/Swim 2.mp3" id="33"]
+[ext_resource type="AudioStream" uid="uid://3q3p0sr3vyam" path="res://entities/units/player/step_sounds/Swim 3.mp3" id="34"]
+[ext_resource type="Shader" uid="uid://bwibfb5clqjev" path="res://resources/shaders/outline.gdshader" id="35"]
+[ext_resource type="PackedScene" uid="uid://c31lx7jk14he8" path="res://entities/units/pet/jellyshield/jellyshield.tscn" id="39"]
+
+[sub_resource type="PhysicsMaterial" id="6"]
+friction = 0.0
+
+[sub_resource type="ShaderMaterial" id="7"]
+shader = ExtResource("35")
+shader_parameter/width = 3.0
+shader_parameter/alpha = 1.0
+shader_parameter/desaturation = 0.0
+shader_parameter/texture_size = Vector2(0, 0)
+shader_parameter/outline_color_0 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_1 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_2 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_3 = Color(0, 0, 0, 0)
+
+[sub_resource type="Curve" id="16"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.390909), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="17"]
+offsets = PackedFloat32Array(0.495522, 1)
+colors = PackedColorArray(1, 1, 1, 0.505882, 1, 1, 1, 0)
+
+[sub_resource type="CircleShape2D" id="19"]
+radius = 24.0
+
+[sub_resource type="CircleShape2D" id="10"]
+radius = 21.0
+
+[sub_resource type="CircleShape2D" id="8"]
+resource_local_to_scene = true
+radius = 150.0
+
+[sub_resource type="CircleShape2D" id="20"]
+resource_local_to_scene = true
+radius = 32.0
+
+[node name="Player" unique_id=1830501702 instance=ExtResource("11")]
+collision_layer = 2
+collision_mask = 130
+physics_material_override = SubResource("6")
+script = ExtResource("1")
+hp_regen_sounds = Array[Resource]([ExtResource("20"), ExtResource("8")])
+step_sounds = Array[AudioStream]([ExtResource("14"), ExtResource("15"), ExtResource("19"), ExtResource("12"), ExtResource("22"), ExtResource("18")])
+swim_sounds = Array[AudioStream]([ExtResource("31"), ExtResource("33"), ExtResource("34"), ExtResource("32")])
+alien_sounds = Array[Resource]([ExtResource("3"), ExtResource("27")])
+starship_beam_scene = ExtResource("2")
+parachute_scene = ExtResource("25")
+jellyshield_scene = ExtResource("39")
+color_petrol = Color(0.537255, 0.607843, 0.768627, 1)
+color_acid = Color(1.2, 1.5, 0.2, 1)
+hurt_sounds = Array[Resource]([ExtResource("21"), ExtResource("13"), ExtResource("16"), ExtResource("9")])
+stats = ExtResource("23")
+should_collide_with_borders = true
+flash_shield_mat = null
+aim_shape_path = NodePath("")
+flash_duration = 0.1
+shield_flash_duration = 0.05
+can_be_boosted = true
+outline_material = SubResource("7")
+
+[node name="RunningSmoke" parent="." index="0" unique_id=1764664992 instance=ExtResource("17")]
+position = Vector2(0, 0)
+emission_sphere_radius = 1.0
+
+[node name="SwimmingBubble" type="CPUParticles2D" parent="." index="1" unique_id=1135489022]
+amount = 10
+texture = ExtResource("29")
+lifetime = 0.3
+randomness = 0.35
+emission_shape = 1
+emission_sphere_radius = 20.0
+spread = 180.0
+gravity = Vector2(0, -200)
+scale_amount_curve = SubResource("16")
+color = Color(0.807843, 0.945098, 1, 1)
+color_ramp = SubResource("17")
+script = ExtResource("30")
+take_background_color = false
+
+[node name="Animation" parent="." index="2" unique_id=13954443]
+position = Vector2(0, -24)
+
+[node name="Shadow" type="Sprite2D" parent="Animation" index="0" unique_id=546228939]
+modulate = Color(0, 0, 0, 0.392157)
+show_behind_parent = true
+position = Vector2(0, 38)
+scale = Vector2(1, -0.3)
+texture = ExtResource("5")
+
+[node name="Highlight" type="Sprite2D" parent="Animation" index="1" unique_id=1279663728]
+visible = false
+modulate = Color(0.447059, 1, 0.94902, 1)
+show_behind_parent = true
+position = Vector2(0, 36)
+texture = ExtResource("26")
+
+[node name="Sprite2D" parent="Animation" index="2" unique_id=2072580014]
+texture = ExtResource("5")
+
+[node name="Legs" type="Node2D" parent="Animation" index="3" unique_id=694433753]
+show_behind_parent = true
+
+[node name="LegL" parent="Animation/Legs" index="0" unique_id=344263046 instance=ExtResource("7")]
+unique_name_in_owner = true
+show_behind_parent = true
+position = Vector2(15, 18)
+
+[node name="LegR" parent="Animation/Legs" index="1" unique_id=1112051393 instance=ExtResource("6")]
+unique_name_in_owner = true
+show_behind_parent = true
+position = Vector2(-16, 18)
+
+[node name="Collision" parent="." index="3" unique_id=886401514]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(0, -12)
+shape = SubResource("19")
+
+[node name="Hurtbox" parent="." index="4"]
+modulate = Color(0.968627, 0, 1, 1)
+position = Vector2(0, -25)
+collision_mask = 20
+
+[node name="Collision" parent="Hurtbox" index="0"]
+position = Vector2(0, 13)
+shape = SubResource("10")
+
+[node name="Weapons" type="Node2D" parent="." index="5" unique_id=1034837262]
+position = Vector2(0, -24)
+script = ExtResource("4")
+
+[node name="One" type="Node2D" parent="Weapons" index="0" unique_id=269074580]
+visible = false
+
+[node name="Attach1" type="Marker2D" parent="Weapons/One" index="0" unique_id=494154053]
+visible = false
+position = Vector2(0, 30)
+
+[node name="Two" type="Node2D" parent="Weapons" index="1" unique_id=2070588696]
+visible = false
+
+[node name="Attach1" type="Marker2D" parent="Weapons/Two" index="0" unique_id=204472760]
+position = Vector2(40, 20)
+
+[node name="Attach2" type="Marker2D" parent="Weapons/Two" index="1" unique_id=942398480]
+position = Vector2(-40, 20)
+
+[node name="Three" type="Node2D" parent="Weapons" index="2" unique_id=764057525]
+visible = false
+
+[node name="Attach1" type="Marker2D" parent="Weapons/Three" index="0" unique_id=982881653]
+position = Vector2(40, 20)
+
+[node name="Attach2" type="Marker2D" parent="Weapons/Three" index="1" unique_id=359630101]
+position = Vector2(-40, 20)
+
+[node name="Attach3" type="Marker2D" parent="Weapons/Three" index="2" unique_id=296912545]
+position = Vector2(0, -45)
+
+[node name="Four" type="Node2D" parent="Weapons" index="3" unique_id=1434638828]
+visible = false
+
+[node name="Attach1" type="Marker2D" parent="Weapons/Four" index="0" unique_id=2095287435]
+position = Vector2(40, 35)
+
+[node name="Attach2" type="Marker2D" parent="Weapons/Four" index="1" unique_id=1825066916]
+position = Vector2(-40, 35)
+
+[node name="Attach3" type="Marker2D" parent="Weapons/Four" index="2" unique_id=1809747825]
+position = Vector2(-40, -30)
+
+[node name="Attach4" type="Marker2D" parent="Weapons/Four" index="3" unique_id=754914645]
+position = Vector2(40, -30)
+
+[node name="Five" type="Node2D" parent="Weapons" index="4" unique_id=2027989138]
+visible = false
+
+[node name="Attach1" type="Marker2D" parent="Weapons/Five" index="0" unique_id=1077116250]
+position = Vector2(35, 35)
+
+[node name="Attach2" type="Marker2D" parent="Weapons/Five" index="1" unique_id=2069866816]
+position = Vector2(-35, 35)
+
+[node name="Attach3" type="Marker2D" parent="Weapons/Five" index="2" unique_id=1394326820]
+position = Vector2(-55, -20)
+
+[node name="Attach4" type="Marker2D" parent="Weapons/Five" index="3" unique_id=1322540324]
+position = Vector2(55, -20)
+
+[node name="Attach5" type="Marker2D" parent="Weapons/Five" index="4" unique_id=459624469]
+position = Vector2(0, -55)
+
+[node name="Six" type="Node2D" parent="Weapons" index="5" unique_id=1195274678]
+
+[node name="Attach1" type="Marker2D" parent="Weapons/Six" index="0" unique_id=223297342]
+position = Vector2(35, 45)
+
+[node name="Attach2" type="Marker2D" parent="Weapons/Six" index="1" unique_id=1951738240]
+position = Vector2(-35, 45)
+
+[node name="Attach3" type="Marker2D" parent="Weapons/Six" index="2" unique_id=1324741539]
+position = Vector2(-60, 0)
+
+[node name="Attach4" type="Marker2D" parent="Weapons/Six" index="3" unique_id=478948402]
+position = Vector2(60, 0)
+
+[node name="Attach5" type="Marker2D" parent="Weapons/Six" index="4" unique_id=894337423]
+position = Vector2(-35, -45)
+
+[node name="Attach6" type="Marker2D" parent="Weapons/Six" index="5" unique_id=142008595]
+position = Vector2(35, -45)
+
+[node name="LifeBarTransform" type="RemoteTransform2D" parent="." index="10" unique_id=229154653]
+update_rotation = false
+update_scale = false
+
+[node name="ItemAttractArea" type="Area2D" parent="." index="11" unique_id=819978894]
+visible = false
+collision_layer = 0
+collision_mask = 96
+monitorable = false
+script = ExtResource("24")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ItemAttractArea" index="0" unique_id=1230811284]
+shape = SubResource("8")
+
+[node name="ItemPickupArea" type="Area2D" parent="." index="12" unique_id=1593947594]
+visible = false
+collision_layer = 0
+collision_mask = 96
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ItemPickupArea" index="0" unique_id=1951615842]
+position = Vector2(0, -24)
+shape = SubResource("20")
+
+[node name="MovementBehavior" type="Node2D" parent="." index="13" unique_id=28397290]
+script = ExtResource("10")
+
+[node name="AudioListener2D" type="AudioListener2D" parent="." index="14" unique_id=177489497]
+current = true
+
+[node name="LoseHealthTimer" type="Timer" parent="." index="15" unique_id=1260985330]
+
+[node name="OneSecondTimer" type="Timer" parent="." index="16" unique_id=42378535]
+
+[node name="LifestealTimer" type="Timer" parent="." index="17" unique_id=1097085007]
+wait_time = 0.1
+one_shot = true
+
+[node name="InvincibilityTimer" type="Timer" parent="." index="18" unique_id=278681787]
+one_shot = true
+
+[node name="NotMovingTimer" type="Timer" parent="." index="19" unique_id=1945635683]
+
+[node name="MovingTimer" type="Timer" parent="." index="20" unique_id=240869646]
+
+[node name="BoostTimer" type="Timer" parent="." index="21" unique_id=1254277766]
+wait_time = 5.0
+one_shot = true
+
+[node name="ShiftTimer" type="Timer" parent="." index="22" unique_id=2083587580]
+wait_time = 3.0
+one_shot = true
+
+[connection signal="area_entered" from="ItemAttractArea" to="." method="_on_ItemAttractArea_area_entered"]
+[connection signal="area_entered" from="ItemPickupArea" to="." method="_on_ItemPickupArea_area_entered"]
+[connection signal="timeout" from="LoseHealthTimer" to="." method="_on_LoseHealthTimer_timeout"]
+[connection signal="timeout" from="OneSecondTimer" to="." method="_on_OneSecondTimer_timeout"]
+[connection signal="timeout" from="InvincibilityTimer" to="." method="_on_InvincibilityTimer_timeout"]
+[connection signal="timeout" from="NotMovingTimer" to="." method="_on_NotMovingTimer_timeout"]
+[connection signal="timeout" from="MovingTimer" to="." method="_on_MovingTimer_timeout"]
+[connection signal="timeout" from="BoostTimer" to="." method="_on_BoostTimer_timeout"]
+[connection signal="timeout" from="ShiftTimer" to="." method="_on_ShiftTimer_timeout"]
+
+[editable path="Hurtbox"]

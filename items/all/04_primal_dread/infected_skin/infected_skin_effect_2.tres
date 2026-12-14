@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="SpinesOnHitEffect" format=3 uid="uid://cwahv3vshdoe"]
+
+[ext_resource type="Script" uid="uid://dvfns34cmmsgl" path="res://effects/items/spines_on_hit_effect.gd" id="1"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/infected_skin/infected_skin_stats.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+weapon_stats = ExtResource("2")
+key = "spines_on_hit"
+text_key = "effect_spines_on_hit"
+value = 8

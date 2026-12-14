@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://canb62oohwpx3"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Resource" path="res://weapons/ranged/laser_gun/4/laser_gun_4_stats.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://dhqrsn3mayylx" path="res://weapons/ranged/laser_gun/laser_gun.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://ultkiyv3jhgn" path="res://weapons/ranged/laser_gun/laser_gun_icon.png" id="4"]
+[ext_resource type="Resource" uid="uid://cinetkny2wrv1" path="res://items/sets/gun/gun_set_data.tres" id="5"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_laser_gun"
+type = 1
+sets = Array[Resource]([ExtResource("5")])
+scene = ExtResource("3")
+stats = ExtResource("2")
+my_id = "weapon_laser_gun_4"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "WEAPON_LASER_GUN"
+tier = 3
+value = 122

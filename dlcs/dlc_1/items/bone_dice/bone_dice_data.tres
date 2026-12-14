@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://clhbhrt8mw05e"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dwrfu7aoyk0xo" path="res://dlcs/dlc_1/items/bone_dice/bone_dice_icon.png" id="2"]
+[ext_resource type="Resource" uid="uid://df46epdt0tq34" path="res://dlcs/dlc_1/items/bone_dice/effects/bone_dice_effect_0.tres" id="3"]
+[ext_resource type="Resource" uid="uid://bteyghb5jalp6" path="res://dlcs/dlc_1/items/bone_dice/effects/bone_dice_effect_1.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 2
+tags = Array[String](["stat_percent_damage"])
+my_id = "item_bone_dice"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_BONE_DICE"
+tier = 1
+value = 30
+effects = Array[Resource]([ExtResource("3"), ExtResource("4")])
+tracking_text = "STATS_GAINED"

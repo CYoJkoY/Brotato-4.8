@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemPet" format=3 uid="uid://bb6f05oso83b4"]
+
+[ext_resource type="Resource" path="res://items/all/03_paws_n_claws/jellyshield/jellyshield.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://dn7ogk17cri1l" path="res://entities/units/pet/jellyshield/jellyshield_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://c8g1j0u8hf5xr" path="res://entities/units/pet/ItemPet.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://bm1lk4tw3022y" path="res://entities/units/pet/jellyshield/jellyshield_screen.png" id="4"]
+
+[resource]
+script = ExtResource("3")
+item_drop = ExtResource("1")
+behaviour_description = "JELLYSHIELD_BEHAVIOUR_DESCRIPTION"
+show_hp = false
+show_dammage = false
+show_knoback_resistance = false
+show_material_dropped = false
+screen_example = ExtResource("4")
+my_id = "jellyshield"
+icon = ExtResource("2")
+name = "JELLYSHIELD_NAME"

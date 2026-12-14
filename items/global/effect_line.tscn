@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bkuc7336q7jd1"]
+
+[ext_resource type="Texture2D" uid="uid://bd18j1lkwaryt" path="res://items/stats/elemental_damage.png" id="1"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="2"]
+[ext_resource type="Script" uid="uid://du3v8nccw7eqj" path="res://items/global/effect_line.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://buviixebrlll8" path="res://items/global/locked_icon.png" id="4"]
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="5"]
+
+[node name="effect_line" type="MarginContainer" unique_id=1652165372]
+offset_right = 321.0
+offset_bottom = 25.0
+mouse_filter = 2
+theme = ExtResource("2")
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_bottom = 4
+script = ExtResource("3")
+icon_locked = ExtResource("4")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=672892917]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="HBox" type="HBoxContainer" parent="VBoxContainer" unique_id=1856072841]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 7
+
+[node name="effect_icon" type="TextureRect" parent="VBoxContainer/HBox" unique_id=1568093795]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(18, 18)
+layout_mode = 2
+size_flags_vertical = 0
+mouse_filter = 2
+texture = ExtResource("1")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="text_descr" type="RichTextLabel" parent="VBoxContainer/HBox" unique_id=1920879882]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("5")
+bbcode_enabled = true
+text = "+ 33% elemental damage"
+scroll_active = false

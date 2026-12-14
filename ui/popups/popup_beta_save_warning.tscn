@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dvbv6x2h28nr4"]
+
+[ext_resource type="PackedScene" uid="uid://dtmyo0nuf7gip" path="res://ui/popups/popup_anouncement.tscn" id="1"]
+[ext_resource type="Script" uid="uid://8a780q0lsr37" path="res://ui/popups/popup_beta_save_warning.gd" id="2"]
+
+[node name="popup_beta_save_warning" unique_id=43963432 instance=ExtResource("1")]
+size = Vector2i(540, 262)
+script = ExtResource("2")
+
+[node name="title_label" parent="PanelContainer/MarginContainer/VBoxContainer" parent_id_path=PackedInt32Array(982239672) index="0" unique_id=782392924]
+text = "POPUP_BETA_SAVE_TITLE"
+
+[node name="rich_text_description" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer" parent_id_path=PackedInt32Array(14869446) index="0" unique_id=1759941203]
+text = "POPUP_BETA_SAVE_DESCRIPTION"

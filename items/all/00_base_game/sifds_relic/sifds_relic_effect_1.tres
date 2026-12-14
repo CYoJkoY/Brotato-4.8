@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://bvumsjdjhixxt"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "instant_gold_attracting"
+text_key = "EFFECT_INSTANT_GOLD_ATTRACTING"
+value = 100

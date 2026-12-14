@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://dbs42ex24plgk"]
+
+[ext_resource type="Resource" path="res://dlcs/dlc_1/characters/romantic/romantic_data.tres" id="1"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://d3ec4bp1lub1u" path="res://dlcs/dlc_1/items/mirror/mirror_icon.png" id="3"]
+
+[resource]
+script = ExtResource("2")
+description = "CHAL_UNCORRUPTED_DESC"
+reward_type = 6
+reward = ExtResource("1")
+stat = "stat_curse"
+my_id = "chal_uncorrupted"
+icon = ExtResource("3")
+name = "CHAL_UNCORRUPTED"
+value = 0

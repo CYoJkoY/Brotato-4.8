@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ItemPet" format=3 uid="uid://eyx5oovogq3t"]
+
+[ext_resource type="Script" uid="uid://c8g1j0u8hf5xr" path="res://entities/units/pet/ItemPet.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bcjl53qio5m7o" path="res://items/all/00_base_game/wandering_bot/wandering_bot_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/wandering_bot/wandering_bot_data.tres" id="3"]
+[ext_resource type="Resource" path="res://entities/structures/turret/wandering_bot/wandering_bot_stats.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://2py7u6mxvio" path="res://entities/structures/turret/wandering_bot/wandering_bot_screen.png" id="5"]
+
+[resource]
+script = ExtResource("1")
+item_drop = ExtResource("3")
+stats = ExtResource("4")
+behaviour_description = "WANDERING_BOT_BEHAVIOUR_DESCRIPTION"
+show_hp = false
+show_dammage = false
+show_speed = false
+show_knoback_resistance = false
+show_material_dropped = false
+screen_example = ExtResource("5")
+my_id = "wanderingbot"
+icon = ExtResource("2")
+name = "ITEM_WANDERING_BOT"

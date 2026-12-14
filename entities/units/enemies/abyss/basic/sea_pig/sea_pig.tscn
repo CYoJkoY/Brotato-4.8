@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bvk038smd3s75"]
+
+[ext_resource type="Texture2D" uid="uid://bejaytivmbfb1" path="res://entities/units/enemies/abyss/basic/sea_pig/sea_pig.png" id="1"]
+[ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/sea_pig/sea_pig_stats.tres" id="3"]
+[ext_resource type="Script" uid="uid://h1i150iyy4n3" path="res://entities/units/movement_behaviors/patrol_edges_of_map_movement_behavior.gd" id="4"]
+[ext_resource type="Script" uid="uid://c5sr1ei6ag6sx" path="res://entities/units/enemies/abyss/basic/sea_pig/sea_pig.gd" id="5"]
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 28.0
+
+[sub_resource type="CircleShape2D" id="3"]
+radius = 46.0
+
+[sub_resource type="CircleShape2D" id="4"]
+radius = 28.0
+
+[node name="Enemy" unique_id=1349789199 instance=ExtResource("2")]
+script = ExtResource("5")
+enemy_id = "sea_pig"
+can_be_cursed = false
+can_be_charmed = false
+stats = ExtResource("3")
+can_be_boosted = false
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+position = Vector2(-4, -24)
+texture = ExtResource("1")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+position = Vector2(0, -5)
+shape = SubResource("2")
+
+[node name="Collision" parent="Hurtbox" index="0"]
+position = Vector2(0, -8)
+shape = SubResource("3")
+
+[node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(37693228) index="0"]
+position = Vector2(0, -5)
+shape = SubResource("4")
+
+[node name="MovementBehavior" parent="." index="6" unique_id=1369972738]
+script = ExtResource("4")
+edge_distance = 150
+edge_randomization = 0
+max_target_distance = 100
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bbsfup87xfh0p"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/small_magazine/small_magazine_effect_3.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/small_magazine/small_magazine_effect_2.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/small_magazine/small_magazine_effect_1.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://jl2qx5cdhh1v" path="res://items/all/00_base_game/small_magazine/small_magazine_icon.png" id="5"]
+
+[resource]
+script = ExtResource("1")
+tags = Array[String](["stat_ranged_damage", "stat_attack_speed"])
+my_id = "item_small_magazine"
+unlocked_by_default = true
+icon = ExtResource("5")
+name = "ITEM_SMALL_MAGAZINE"
+tier = 1
+value = 60
+effects = Array[Resource]([ExtResource("4"), ExtResource("3"), ExtResource("2")])

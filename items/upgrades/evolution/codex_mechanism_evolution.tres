@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://c5wyxwjftvveg"]
+
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://hvl7ax5enbxl" path="res://items/stats/evolution.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://b1igpdn0rwhiu" path="res://items/upgrades/evolution/evolution_screen_0.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://cng7g4m4n6q5d" path="res://items/upgrades/evolution/evolution_screen_1.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://o63josc6q3hv" path="res://items/upgrades/evolution/evolution_screen_2.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://doblrqli68tsu" path="res://items/upgrades/evolution/evolution_screen_3.png" id="6"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+name = "STAT_EVOLUTION"
+subtitle = "PRIMARY"
+all_texts = Array[String](["MECHANISM_STAT_EVOLUTION_DESC0", "MECHANISM_STAT_EVOLUTION_DESC1", "MECHANISM_STAT_EVOLUTION_DESC2", "MECHANISM_STAT_EVOLUTION_DESC3", "MECHANISM_STAT_EVOLUTION_DESC4"])
+all_images = Array[Texture2D]([ExtResource("6"), ExtResource("3"), ExtResource("4"), ExtResource("5")])

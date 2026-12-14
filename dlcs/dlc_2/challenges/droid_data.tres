@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://dv5ab3j6640ed"]
+
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/failsafe_core/failsafe_core.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://vi2f1tg46kay" path="res://items/characters/droid/droid_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_CHARACTER_DESC"
+reward = ExtResource("1")
+my_id = "chal_droid"
+icon = ExtResource("2")
+name = "CHARACTER_DROID"

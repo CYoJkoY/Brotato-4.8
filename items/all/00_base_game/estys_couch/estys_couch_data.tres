@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://1rvri3rjvqc"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/estys_couch/estys_couch_effect_3.tres" id="1"]
+[ext_resource type="Resource" uid="uid://bien6gtqo370y" path="res://items/all/00_base_game/estys_couch/estys_couch_effect_1.tres" id="2"]
+[ext_resource type="Resource" uid="uid://b1f4snp3acjl4" path="res://items/all/00_base_game/estys_couch/estys_couch_appearance.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/estys_couch/estys_couch_effect_2.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://cvdapo5pntmr6" path="res://items/all/00_base_game/estys_couch/estys_couch_icon.png" id="5"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="6"]
+
+[resource]
+script = ExtResource("6")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_hp_regeneration", "stat_max_hp"])
+my_id = "item_estys_couch"
+unlocked_by_default = true
+icon = ExtResource("5")
+name = "ITEM_ESTYS_COUCH"
+tier = 3
+value = 100
+effects = Array[Resource]([ExtResource("4"), ExtResource("2"), ExtResource("1")])

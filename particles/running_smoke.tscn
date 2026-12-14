@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://1pi703xh3pwn"]
+
+[ext_resource type="Script" uid="uid://fb5xhxccd7qv" path="res://particles/running_smoke.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://cknw4ml7y8was" path="res://particles/sprites/particle_3.png" id="6"]
+
+[sub_resource type="Curve" id="2"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[node name="RunningSmoke" type="CPUParticles2D" unique_id=1918211984]
+position = Vector2(0, 24)
+amount = 6
+texture = ExtResource("6")
+lifetime = 0.75
+randomness = 0.35
+emission_shape = 2
+emission_sphere_radius = 1.0
+spread = 180.0
+gravity = Vector2(0, 0)
+scale_amount_curve = SubResource("2")
+color = Color(0.709804, 0.67451, 0.615686, 1)
+script = ExtResource("2")

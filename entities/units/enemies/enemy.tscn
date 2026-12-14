@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://cwbbvoe3smsa7"]
+
+[ext_resource type="PackedScene" path="res://overlap/hitbox.tscn" id="2"]
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="3"]
+[ext_resource type="Script" uid="uid://c0efjgx5ybmch" path="res://entities/units/enemies/attack_behaviors/attack_behavior.gd" id="4"]
+[ext_resource type="Script" uid="uid://doencye070d8k" path="res://entities/units/enemies/enemy.gd" id="5"]
+[ext_resource type="Script" uid="uid://blod4u5yjdjn6" path="res://entities/units/movement_behaviors/follow_target_movement_behavior.gd" id="6"]
+[ext_resource type="Texture2D" uid="uid://ceuail3yj5bnr" path="res://entities/units/enemies/crash_zone/basic/baby_alien/baby_alien.png" id="7"]
+[ext_resource type="PackedScene" path="res://entities/units/unit/unit.tscn" id="8"]
+
+[sub_resource type="Resource" id="7"]
+script = ExtResource("3")
+health = 3
+health_increase_each_wave = 2.0
+speed = 250
+speed_randomization = 50
+damage_increase_each_wave = 0.6
+
+[sub_resource type="CircleShape2D" id="4"]
+radius = 40.0
+
+[sub_resource type="CircleShape2D" id="5"]
+radius = 32.0
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 16.0312
+
+[node name="Enemy" unique_id=1484776904 instance=ExtResource("8")]
+collision_layer = 4
+collision_mask = 132
+script = ExtResource("5")
+enemy_id = ""
+is_loot = false
+is_flying = false
+can_be_cursed = true
+can_be_charmed = true
+to_be_removed_in_priority = false
+evolution_meca = null
+evolution_mutant = null
+_is_mutant = false
+_is_meca = false
+_is_charmed = false
+stats = SubResource("7")
+should_collide_with_borders = true
+flash_shield_mat = null
+aim_shape_path = NodePath("")
+flash_duration = 0.1
+shield_flash_duration = 0.05
+can_be_boosted = true
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+texture = ExtResource("7")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+position = Vector2(0, -3)
+shape = SubResource("4")
+
+[node name="Hurtbox" parent="." index="2"]
+position = Vector2(0, -16)
+collision_mask = 1032
+
+[node name="Collision" parent="Hurtbox" index="0"]
+position = Vector2(0, 7)
+shape = SubResource("5")
+
+[node name="Hitbox" parent="." index="3" unique_id=37693228 instance=ExtResource("2")]
+collision_layer = 4
+
+[node name="Collision" parent="Hitbox" index="0"]
+shape = SubResource("2")
+
+[node name="MovementBehavior" type="Node2D" parent="." index="6" unique_id=1369972738]
+script = ExtResource("6")
+
+[node name="AttackBehavior" type="Node2D" parent="." index="7" unique_id=1548665345]
+script = ExtResource("4")
+
+[connection signal="body_entered" from="Hitbox" to="." method="_on_Hitbox_body_entered"]
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

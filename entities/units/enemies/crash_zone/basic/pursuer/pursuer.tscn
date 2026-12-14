@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://d1f4vn5xsahrt"]
+
+[ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://1nfpefkrwi87" path="res://entities/units/enemies/crash_zone/basic/pursuer/pursuer.png" id="2"]
+[ext_resource type="Script" uid="uid://bwnbe8r4mih8c" path="res://entities/units/enemies/crash_zone/basic/pursuer/pursuer.gd" id="3"]
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/basic/pursuer/pursuer_stats.tres" id="4"]
+[ext_resource type="AudioStream" uid="uid://bpco6ua15b3wg" path="res://entities/units/enemies/crash_zone/basic/pursuer/sci-fi_code_fail_13.wav" id="5"]
+
+[sub_resource type="CircleShape2D" id="5"]
+radius = 14.0357
+
+[sub_resource type="CircleShape2D" id="4"]
+radius = 64.3817
+
+[sub_resource type="CircleShape2D" id="6"]
+radius = 26.0
+
+[node name="Enemy" unique_id=1407997983 instance=ExtResource("1")]
+script = ExtResource("3")
+boost_sound = ExtResource("5")
+boost_cooldown = 1.0
+max_boosts = 10
+speed_on_boost = 45
+damage_on_boost = 0
+size_on_boost = 0.0
+change_movement_behavior_after_x_boosts = -1
+bonus_speed_on_change_movement_behavior = 0
+reset_nb_times_boosted_on_hit = true
+enemy_id = "pursuer"
+stats = ExtResource("4")
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+texture = ExtResource("2")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+position = Vector2(-1, 2)
+shape = SubResource("5")
+
+[node name="Collision" parent="Hurtbox" index="0"]
+shape = SubResource("4")
+
+[node name="Hitbox" parent="." index="3" unique_id=37693228]
+position = Vector2(0, -2)
+
+[node name="Collision" parent="Hitbox" index="0"]
+position = Vector2(-1, -6)
+shape = SubResource("6")
+
+[node name="BoostTimer" type="Timer" parent="." index="10" unique_id=1044132816]
+autostart = true
+
+[connection signal="timeout" from="BoostTimer" to="." method="_on_BoostTimer_timeout"]
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

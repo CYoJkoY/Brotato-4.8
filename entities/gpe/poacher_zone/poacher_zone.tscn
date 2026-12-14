@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://dteif8uw8c831"]
+
+[ext_resource type="Shader" path="res://visual_effects/shader_noise_displacement_and_replace_color.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://d6krd8v40ys6" path="res://entities/gpe/poacher_zone/poacher_zone.png" id="2"]
+[ext_resource type="Script" uid="uid://csnl8ehg0jvgb" path="res://entities/gpe/poacher_zone/poacher_zone.gd" id="9"]
+[ext_resource type="Shader" path="res://visual_effects/shader_noise_displacement.tres" id="10"]
+
+[sub_resource type="ShaderMaterial" id="1"]
+shader = ExtResource("1")
+shader_parameter/color_A = Color(0, 0, 0, 1)
+shader_parameter/color_B = Color(1, 1, 1, 1)
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[sub_resource type="ShaderMaterial" id="5"]
+shader = ExtResource("10")
+shader_parameter/wave_speed = 1.0
+shader_parameter/wave_size = 1.0
+shader_parameter/wave_strenght = 0.1
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 350.0
+
+[node name="poacher_zone" type="Area2D" unique_id=562064057]
+collision_layer = 4096
+collision_mask = 5
+script = ExtResource("9")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=927575069]
+unique_name_in_owner = true
+material = SubResource("1")
+texture = ExtResource("2")
+
+[node name="outline_sprite" type="Sprite2D" parent="Sprite2D" unique_id=1027404528]
+unique_name_in_owner = true
+visible = false
+modulate = Color(0.376471, 0.176471, 0.0784314, 1)
+material = SubResource("5")
+texture = ExtResource("2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1133158795]
+visible = false
+scale = Vector2(1.05, 0.886)
+shape = SubResource("2")
+
+[node name="LifetimeTimer" type="Timer" parent="." unique_id=1635386665]
+unique_name_in_owner = true
+one_shot = true
+
+[node name="DespawnTimer" type="Timer" parent="." unique_id=355185643]
+unique_name_in_owner = true
+one_shot = true
+
+[connection signal="timeout" from="LifetimeTimer" to="." method="_on_LifetimeTimer_timeout"]
+[connection signal="timeout" from="DespawnTimer" to="." method="_on_DespawnTimer_timeout"]

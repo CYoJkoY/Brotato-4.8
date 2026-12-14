@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemAppearanceData" format=3 uid="uid://e1e3neh18ya6"]
+
+[ext_resource type="Texture2D" uid="uid://bc6l0f2ycfond" path="res://items/all/00_base_game/snowball/appearances/snowball_app_0.png" id="1"]
+[ext_resource type="Script" uid="uid://uud3k6ym61f1" path="res://items/global/item_appearance_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+sprite = ExtResource("1")
+position = 4
+depth = 1000.0

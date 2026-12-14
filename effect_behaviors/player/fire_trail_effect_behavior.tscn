@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cc4imnbrd3pu4"]
+
+[ext_resource type="Script" uid="uid://b5ypaa6al5r83" path="res://effect_behaviors/player/fire_trail_effect_behavior.gd" id="1"]
+
+[node name="FireTrailEffectBehavior" type="Node2D" unique_id=44386400]
+script = ExtResource("1")
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=1849455448]
+unique_name_in_owner = true
+wait_time = 0.25
+
+[connection signal="timeout" from="SpawnTimer" to="." method="_on_SpawnTimer_timeout"]

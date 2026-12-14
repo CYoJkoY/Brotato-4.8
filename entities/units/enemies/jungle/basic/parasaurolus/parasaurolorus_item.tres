@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://0pcomudhdskq"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/parasaurolus/parasaurolorus_stats.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://d3cxb2ftvmlvr" path="res://entities/units/enemies/jungle/basic/parasaurolus/parasaurolorus_icon.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("2")
+behaviour_description = "PARASAUROLOPHUS_BEHAVIOUR_DESCRIPTION"
+my_id = "parasaurolorus"
+icon = ExtResource("3")
+name = "PARASAUROLOPHUS_NAME"

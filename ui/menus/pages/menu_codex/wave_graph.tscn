@@ -1,0 +1,192 @@
+[gd_scene format=3 uid="uid://ch88k3w8tgdgr"]
+
+[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://bmgutj2x12tch" path="res://items/stats/max_hp.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://63refgon85kf" path="res://ui/menus/pages/menu_codex/grid_graph.png" id="3"]
+[ext_resource type="Script" uid="uid://turtxnpwl6i4" path="res://ui/menus/pages/menu_codex/wave_graph.gd" id="4"]
+
+[sub_resource type="StyleBoxFlat" id="7"]
+bg_color = Color(0.188235, 0.188235, 0.188235, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+
+[node name="wave_graph" type="HBoxContainer" unique_id=1274661205]
+offset_top = 295.0
+offset_right = 624.0
+offset_bottom = 464.0
+script = ExtResource("4")
+
+[node name="left_column" type="VBoxContainer" parent="." unique_id=858401926]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="left_column" unique_id=292401349]
+layout_mode = 2
+
+[node name="base_stat_label" type="Label" parent="left_column/HBoxContainer" unique_id=1919895717]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("1")
+text = "HP :"
+vertical_alignment = 1
+
+[node name="base_stat_label_number" type="Label" parent="left_column/HBoxContainer" unique_id=1942878919]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("1")
+text = "12"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="base_stat_texture" type="TextureRect" parent="left_column/HBoxContainer" unique_id=1317834291]
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="left_column" unique_id=1947519155]
+layout_mode = 2
+
+[node name="adding_stat_label" type="Label" parent="left_column/HBoxContainer2" unique_id=1178168380]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("1")
+text = "+ HP/wave"
+vertical_alignment = 1
+
+[node name="adding_stat_label_number" type="Label" parent="left_column/HBoxContainer2" unique_id=1508178182]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("1")
+text = "10"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="adding_stat_texture" type="TextureRect" parent="left_column/HBoxContainer2" unique_id=1663401339]
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="VSeparator" type="Control" parent="." unique_id=2051859858]
+custom_minimum_size = Vector2(5, 0)
+layout_mode = 2
+
+[node name="right_graph" type="GridContainer" parent="." unique_id=160213137]
+layout_mode = 2
+columns = 2
+
+[node name="top_left" type="Control" parent="right_graph" unique_id=109618414]
+layout_mode = 2
+
+[node name="wave_label" type="Label" parent="right_graph/top_left" unique_id=2116366380]
+layout_mode = 0
+offset_left = 30.0
+offset_right = 385.0
+offset_bottom = 25.0
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("1")
+text = "wave"
+
+[node name="top_container" type="HBoxContainer" parent="right_graph" unique_id=387301780]
+layout_mode = 2
+
+[node name="wave_05_label" type="Label" parent="right_graph/top_container" unique_id=822284229]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("1")
+text = "5"
+horizontal_alignment = 2
+
+[node name="wave_10_label" type="Label" parent="right_graph/top_container" unique_id=840070989]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("1")
+text = "10"
+horizontal_alignment = 2
+
+[node name="wave_15_label" type="Label" parent="right_graph/top_container" unique_id=363709370]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("1")
+text = "15"
+horizontal_alignment = 2
+
+[node name="wave_20_label" type="Label" parent="right_graph/top_container" unique_id=626616604]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("1")
+text = "20"
+horizontal_alignment = 2
+
+[node name="left_container" type="VBoxContainer" parent="right_graph" unique_id=1658694904]
+custom_minimum_size = Vector2(57, 0)
+layout_mode = 2
+
+[node name="scale_3" type="Label" parent="right_graph/left_container" unique_id=1225551634]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 7
+theme_override_fonts/font = ExtResource("1")
+text = "320"
+horizontal_alignment = 2
+
+[node name="scale_2" type="Label" parent="right_graph/left_container" unique_id=1019275670]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 7
+theme_override_fonts/font = ExtResource("1")
+text = "160"
+horizontal_alignment = 2
+
+[node name="scale_1" type="Label" parent="right_graph/left_container" unique_id=1861669334]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 7
+theme_override_fonts/font = ExtResource("1")
+text = "40"
+horizontal_alignment = 2
+
+[node name="scale_0" type="Label" parent="right_graph/left_container" unique_id=1520013371]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 7
+theme_override_fonts/font = ExtResource("1")
+text = "10"
+horizontal_alignment = 2
+
+[node name="GraphContainer" type="PanelContainer" parent="right_graph" unique_id=6006141]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(380, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("7")
+
+[node name="polygon" type="Polygon2D" parent="right_graph/GraphContainer" unique_id=1684929108]
+unique_name_in_owner = true
+color = Color(0.290196, 0.854902, 0.364706, 0.533333)
+polygon = PackedVector2Array(0, 140, 19, 123, 38, 107, 57, 95, 76, 86, 95, 76, 114, 68, 133, 62, 152, 55, 171, 55, 190, 55, 209, 55, 228, 55, 247, 55, 266, 55, 285, 55, 304, 55, 323, 55, 343, 55, 361, 55, 380, 55, 380, 140, 0, 140)
+
+[node name="grid_texture" type="TextureRect" parent="right_graph/GraphContainer" unique_id=935571494]
+modulate = Color(1, 1, 1, 0.203922)
+layout_mode = 2
+texture = ExtResource("3")
+expand_mode = 1

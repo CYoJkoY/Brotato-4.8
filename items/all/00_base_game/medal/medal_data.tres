@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://coxvq1g2vcvqq"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/medal/medal_effect_3.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/medal/medal_effect_4.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/medal/medal_effect_1.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/medal/medal_effect_2.tres" id="5"]
+[ext_resource type="Resource" uid="uid://dnkin6x38jjts" path="res://items/all/00_base_game/medal/medal_appearance.tres" id="6"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/medal/medal_effect_5.tres" id="7"]
+[ext_resource type="Texture2D" uid="uid://2r8rcenn76jv" path="res://items/all/00_base_game/medal/medal_icon.png" id="8"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("6")])
+tags = Array[String](["stat_max_hp", "stat_percent_damage", "stat_armor", "stat_speed"])
+my_id = "item_medal"
+unlocked_by_default = true
+icon = ExtResource("8")
+name = "ITEM_MEDAL"
+tier = 1
+value = 55
+effects = Array[Resource]([ExtResource("4"), ExtResource("5"), ExtResource("2"), ExtResource("3"), ExtResource("7")])

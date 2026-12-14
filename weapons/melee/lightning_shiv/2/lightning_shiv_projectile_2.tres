@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://dc8s1gmrq10dn"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://s480l5ns1703" path="res://projectiles/bullet_lightning/lightning_projectile.tscn" id="2"]
+[ext_resource type="AudioStream" uid="uid://ghlrrlfntixm" path="res://weapons/ranged/taser/taser.wav" id="3"]
+
+[resource]
+script = ExtResource("1")
+bounce = 1
+bounce_dmg_reduction = 0.0
+projectile_scene = ExtResource("2")
+damage = 6
+crit_chance = 0.06
+crit_damage = 2.0
+max_range = 9999
+effect_scale = 0.1
+scaling_stats = Array[Array]([["stat_elemental_damage", 0.8]])
+shooting_sounds = Array[Resource]([ExtResource("3")])

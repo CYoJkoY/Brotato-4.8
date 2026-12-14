@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bh8gti0lo27uv"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cmc5oust6dncf" path="res://items/all/04_primal_dread/exothermic_reaction/exothermic_reaction_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/exothermic_reaction/exothermic_reaction_effect_0.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/exothermic_reaction/exothermic_reaction_appearance.tres" id="5"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 3
+item_appearances = Array[Resource]([ExtResource("5")])
+tags = Array[String](["stat_evolution", "explosive"])
+my_id = "item_exothermic_reaction"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_EXOTHERMIC_REACTION"
+tier = 2
+value = 80
+effects = Array[Resource]([ExtResource("3")])
+tracking_text = "DAMAGE_DEALT"
+required_dlc_stat = "evolution"

@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://d1fkvnq6kclkn"]
+
+[ext_resource type="PackedScene" uid="uid://djcpy773gvrhp" path="res://entities/structures/structure.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://hva8ubwvd8kg" path="res://entities/structures/turret/tyler/tyler.png" id="2"]
+[ext_resource type="Script" uid="uid://billka6moy8te" path="res://entities/structures/turret/turret.gd" id="3"]
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 136.0
+
+[node name="Tyler" unique_id=394245610 instance=ExtResource("1")]
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("3")
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+position = Vector2(0, -16)
+texture = ExtResource("2")
+
+[node name="Muzzle" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="1" unique_id=1276350911]
+position = Vector2(0, -32)
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+visible = false
+position = Vector2(0, -8)
+
+[node name="Range" type="Area2D" parent="." index="3" unique_id=1995123297]
+collision_layer = 0
+collision_mask = 4
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Range" index="0" unique_id=2104469724]
+rotation = 1.5708
+shape = SubResource("1")
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_AnimationPlayer_animation_finished"]
+[connection signal="body_entered" from="Range" to="." method="_on_Range_body_entered"]
+[connection signal="body_exited" from="Range" to="." method="_on_Range_body_exited"]

@@ -1,0 +1,1460 @@
+[gd_scene format=3 uid="uid://bjxkfqitsmom6"]
+
+[ext_resource type="Script" uid="uid://6566y628prjs" path="res://ui/menus/pages/menu_profile.gd" id="1"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="2"]
+[ext_resource type="Script" uid="uid://d7mml4q2ujix" path="res://ui/menus/global/my_menu_button.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://5gsx6utxe0eh" path="res://ui/menus/global/arrow_left_border.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://d3l7s7qy2l6ro" path="res://ui/menus/pages/menu_profil/profil_menu_base.png" id="5"]
+[ext_resource type="Theme" uid="uid://btmm1raubf5ft" path="res://resources/themes/tab_buttons_physic.tres" id="6"]
+[ext_resource type="Shader" uid="uid://qaxuu44s52sm" path="res://ui/menus/pages/menu_codex/cathode_filterr.tres" id="7"]
+[ext_resource type="Theme" uid="uid://dkpxqsfulpdys" path="res://resources/themes/buttons_physic.tres" id="8"]
+[ext_resource type="Texture2D" uid="uid://h1wowhhkhonk" path="res://ui/menus/pages/menu_profil/profil_unlockall_icon.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://c5ci3fmeomran" path="res://ui/menus/pages/menu_profil/profil_copy_icon.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://cihrvyej5f8f3" path="res://ui/menus/pages/menu_profil/profil_delete_icon.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://c7b7d5doe5drw" path="res://ui/menus/pages/menu_profil/menu_profil_run_on0000.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://dhdg4ggdoeber" path="res://ui/menus/pages/menu_profil/menu_profil_run_nosave0000.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://m6q3m5jo87g4" path="res://ui/menus/pages/menu_profil/menu_profil_run_on0006.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://b7ipwhq0vtfal" path="res://ui/menus/pages/menu_profil/menu_profil_run_on0008.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://2dducq3b251v" path="res://ui/menus/pages/menu_profil/menu_profil_run_nosave0002.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://d3e81wkiaoulp" path="res://ui/menus/pages/menu_profil/menu_profil_run_on0010.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://dv7vwtmbw4blr" path="res://ui/menus/pages/menu_profil/menu_profil_run_on0004.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://bpwo2mnb77oys" path="res://ui/menus/pages/menu_profil/menu_profil_run_off0001.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://fvpoyt6s0bca" path="res://ui/menus/pages/menu_profil/menu_profil_run_nosave0003.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://8208ewslr8sn" path="res://ui/menus/pages/menu_profil/menu_profil_run_nosave0001.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://cr5622i14htsj" path="res://ui/menus/pages/menu_profil/menu_profil_run_on0002.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://dr83gmy8mvsee" path="res://ui/menus/pages/menu_profil/menu_profil_run_off0000.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://gxu7qjcuoyg1" path="res://ui/menus/pages/menu_profil/profil_menu_support.png" id="24"]
+[ext_resource type="Theme" path="res://ui/menus/pages/menu_profil/floppy_disk.tres" id="25"]
+[ext_resource type="Texture2D" uid="uid://dhlg1k4n2irdu" path="res://ui/menus/pages/menu_profil/profil_menu_back.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://jwescjs6ksit" path="res://ui/menus/pages/menu_profil/profil_menu_electric_wire_0_front.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://lreiuilrj7vl" path="res://ui/menus/pages/menu_profil/profil_menu_electric_wire_0_back.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://dvd4tbtfgn6xo" path="res://ui/menus/pages/menu_profil/profil_menu_electric_wire_1_front.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://w76e64pagmjr" path="res://ui/menus/pages/menu_profil/profil_menu_electric_wire_1_back.png" id="30"]
+[ext_resource type="AudioStream" uid="uid://d23i44s363314" path="res://ui/menus/pages/menu_profil/snd_open_profil_menu.wav" id="31"]
+[ext_resource type="AudioStream" uid="uid://dt6bym5hk4r8v" path="res://ui/menus/pages/menu_profil/snd_switch_save.wav" id="32"]
+[ext_resource type="AudioStream" uid="uid://j6ceqrofc0i6" path="res://ui/menus/pages/menu_profil/snd_close_profil_menu.wav" id="33"]
+[ext_resource type="AudioStream" uid="uid://cb6jb8ijvwmxm" path="res://ui/menus/pages/menu_profil/snd_switch_save_display.wav" id="34"]
+[ext_resource type="Texture2D" uid="uid://bf5fkxl8ldpys" path="res://ui/menus/pages/menu_profil/profil_selected.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://3cwfhr08jtgk" path="res://ui/menus/global/key_xbox_rb.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://6excqt1yu1u4" path="res://ui/menus/global/key_xbox_lb.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://bnep2qoisxfqv" path="res://ui/icons/misc/buffer_unlockall.png" id="38"]
+[ext_resource type="Script" uid="uid://cvgjhntodeqt7" path="res://ui/hud/ui_input_icon.gd" id="39"]
+
+[sub_resource type="StyleBoxFlat" id="1"]
+bg_color = Color(0.2, 0.2, 0.2, 0.815686)
+
+[sub_resource type="Animation" id="3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HasRunAnimation:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("12")]
+}
+
+[sub_resource type="Animation" id="5"]
+resource_name = "run_nosave"
+length = 0.8
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HasRunAnimation:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("13"), ExtResource("21"), ExtResource("16"), ExtResource("20")]
+}
+
+[sub_resource type="Animation" id="6"]
+resource_name = "run_off"
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HasRunAnimation:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("23"), ExtResource("19")]
+}
+
+[sub_resource type="Animation" id="4"]
+resource_name = "run_on"
+length = 0.6
+loop_mode = 1
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HasRunAnimation:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("12"), ExtResource("22"), ExtResource("18"), ExtResource("14"), ExtResource("15"), ExtResource("17")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ngygi"]
+_data = {
+&"RESET": SubResource("3"),
+&"run_nosave": SubResource("5"),
+&"run_off": SubResource("6"),
+&"run_on": SubResource("4")
+}
+
+[sub_resource type="ShaderMaterial" id="2"]
+shader = ExtResource("7")
+shader_parameter/strenght = 0.012
+shader_parameter/uv_size = 19.654
+shader_parameter/speed = 3.0
+
+[sub_resource type="Animation" id="7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MainPanel:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.0, 70)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MainPanel:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("support_texture:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("support_texture:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.0, 0.0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("MainPanel:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("MainPanel/electric_wire_1_back:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("MainPanel/electric_wire_1:rotation")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.08908614287784578]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("MainPanel/electric_wire_0:rotation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.08908614287784578]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("MainPanel/electric_wire_0_back:rotation")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.08908614287784578]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("MainPanel/HBoxContainer:size")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(882, 372)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("MainPanel/HBoxContainer:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(519, -29)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Cache:modulate")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("MainPanel/Stats_VBox/label_profil_id/profil_is_selected:modulate")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="9"]
+resource_name = "end"
+length = 0.32
+step = 0.005
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MainPanel:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0.04, 0.06, 0.12, 0.16, 0.26),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0.0, 70), Vector2(-23, 109), Vector2(-80, 154), Vector2(-89, 254), Vector2(0.0, 1085)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MainPanel:scale")
+tracks/1/interp = 2
+tracks/1/loop_wrap = false
+tracks/1/keys = {
+"times": PackedFloat32Array(0.04, 0.06, 0.16, 0.26),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.015, 0.915), Vector2(0.978, 1.075), Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("support_texture:scale")
+tracks/2/interp = 2
+tracks/2/loop_wrap = false
+tracks/2/keys = {
+"times": PackedFloat32Array(0.2, 0.32),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("support_texture:position")
+tracks/3/interp = 2
+tracks/3/loop_wrap = false
+tracks/3/keys = {
+"times": PackedFloat32Array(0.04, 0.06, 0.12, 0.16, 0.2, 0.32),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0.0, 70), Vector2(0.0, 2), Vector2(0.0, -1), Vector2(0.0, 25.8101), Vector2(0.0, 0.0), Vector2(0.0, 1085)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("MainPanel:rotation")
+tracks/4/interp = 2
+tracks/4/loop_wrap = false
+tracks/4/keys = {
+"times": PackedFloat32Array(0.04, 0.16, 0.32),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, -0.16755160819145562, 0.06457718232379019]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("MainPanel/HBoxContainer:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.06, 0.1, 0.16, 0.32),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(519, -29), Vector2(519, -29), Vector2(519, -100), Vector2(519, -500), Vector2(519, -29)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("MainPanel/electric_wire_0_back:rotation")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.08, 0.32),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.009283982250010996, 0.18151424220741028, 0.18151424220741028]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("MainPanel/electric_wire_0:rotation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.014966460135239175]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("MainPanel/electric_wire_1_back:rotation")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.08, 0.32),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [-0.03315183100993149, 0.18151424220741028, 0.18151424220741028]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("MainPanel/electric_wire_1:rotation")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 0.08),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [-0.08908614287784578, 0.18151424220741028]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Cache:modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0.2, 0.32),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0.0)]
+}
+tracks/11/type = "audio"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("AudioStreamPlayer")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("33")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/11/use_blend = true
+
+[sub_resource type="Animation" id="10"]
+resource_name = "idle"
+loop_mode = 1
+step = 0.25
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MainPanel:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0.0, 70), Vector2(0.0, 70)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MainPanel:scale")
+tracks/1/interp = 2
+tracks/1/loop_wrap = false
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("support_texture:scale")
+tracks/2/interp = 2
+tracks/2/loop_wrap = false
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("support_texture:position")
+tracks/3/interp = 2
+tracks/3/loop_wrap = false
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0.0, 70), Vector2(0.0, 70)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("MainPanel:rotation")
+tracks/4/interp = 2
+tracks/4/loop_wrap = false
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 0.0]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("MainPanel/electric_wire_0_back:rotation")
+tracks/5/interp = 2
+tracks/5/loop_wrap = false
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.055261836507120854, 0.0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("MainPanel/electric_wire_0:rotation")
+tracks/6/interp = 2
+tracks/6/loop_wrap = false
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, -0.08908614287784578, 0.0]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("MainPanel/electric_wire_1_back:rotation")
+tracks/7/interp = 2
+tracks/7/loop_wrap = false
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.6, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [-0.030234513165222972, -0.03315183100993149, 0.0, -0.027582310833892384]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("MainPanel/electric_wire_1:rotation")
+tracks/8/interp = 2
+tracks/8/loop_wrap = false
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.6, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [-0.08124647294373763, -0.08908614287784578, 0.0, -0.07411959547614398]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Cache:modulate")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("MainPanel/Stats_VBox/label_profil_id/profil_is_selected:modulate")
+tracks/10/interp = 0
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0.0)]
+}
+
+[sub_resource type="Animation" id="8"]
+resource_name = "start"
+length = 0.4
+step = 0.005
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MainPanel:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0.04, 0.16, 0.22, 0.32, 0.34),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0.0, 1085), Vector2(-89, 254), Vector2(-80, 154), Vector2(-23, 109), Vector2(0.0, 70)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MainPanel:scale")
+tracks/1/interp = 2
+tracks/1/loop_wrap = false
+tracks/1/keys = {
+"times": PackedFloat32Array(0.04, 0.16, 0.32, 0.34),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.978, 1.075), Vector2(1.015, 0.915), Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("support_texture:scale")
+tracks/2/interp = 2
+tracks/2/loop_wrap = false
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.12),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("support_texture:position")
+tracks/3/interp = 2
+tracks/3/loop_wrap = false
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.12, 0.16, 0.22, 0.32, 0.34),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0.0, 1085), Vector2(0.0, 0.0), Vector2(0.0, 25.8101), Vector2(0.0, -1), Vector2(0.0, 2), Vector2(0.0, 70)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("MainPanel:rotation")
+tracks/4/interp = 2
+tracks/4/loop_wrap = false
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.16, 0.34),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.06457718232379019, -0.16755160819145562, 0.0]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("MainPanel/HBoxContainer:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.16, 0.32, 0.38),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(519, -29), Vector2(519, -100), Vector2(519, -29)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("MainPanel/electric_wire_0_back:rotation")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.24, 0.38),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.18151424220741028, 0.18151424220741028, 0.009283982250010996]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("MainPanel/electric_wire_0:rotation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0.38),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.014966460135239175]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("MainPanel/electric_wire_1_back:rotation")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.24, 0.38),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.18151424220741028, 0.18151424220741028, -0.03315183100993149]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("MainPanel/electric_wire_1:rotation")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0.24, 0.38),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.18151424220741028, -0.08908614287784578]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Cache:modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0.0), Color(1, 1, 1, 1)]
+}
+tracks/11/type = "audio"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("AudioStreamPlayer")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("31")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/11/use_blend = true
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_advm3"]
+_data = {
+&"RESET": SubResource("7"),
+&"end": SubResource("9"),
+&"idle": SubResource("10"),
+&"start": SubResource("8")
+}
+
+[sub_resource type="AnimationNodeAnimation" id="11"]
+animation = &"end"
+
+[sub_resource type="AnimationNodeAnimation" id="12"]
+animation = &"idle"
+
+[sub_resource type="AnimationNodeAnimation" id="13"]
+animation = &"start"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="14"]
+advance_condition = &"finish"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="15"]
+switch_mode = 2
+
+[sub_resource type="AnimationNodeStateMachine" id="16"]
+states/end/node = SubResource("11")
+states/end/position = Vector2(549, 43)
+states/idle/node = SubResource("12")
+states/idle/position = Vector2(390, 163)
+states/start/node = SubResource("13")
+states/start/position = Vector2(157, 67)
+transitions = ["idle", "end", SubResource("14"), "start", "idle", SubResource("15")]
+graph_offset = Vector2(-105, -102)
+
+[node name="menu_profile" type="Control" unique_id=328467771]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("2")
+script = ExtResource("1")
+snd_switch_save = ExtResource("32")
+snd_switch_save_display = ExtResource("34")
+
+[node name="Cache" type="Panel" parent="." unique_id=633046650]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_styles/panel = SubResource("1")
+
+[node name="Back_Button" type="Button" parent="." unique_id=931771300]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 32.0
+offset_top = 32.0
+offset_right = 334.0
+offset_bottom = 97.0
+focus_neighbor_right = NodePath("../MainPanel/Button_VBox/Select")
+text = "MENU_BACK"
+icon = ExtResource("4")
+script = ExtResource("3")
+
+[node name="support_texture" type="TextureRect" parent="." unique_id=803988621]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -960.0
+offset_top = -1080.0
+offset_right = 960.0
+mouse_filter = 2
+texture = ExtResource("24")
+
+[node name="MainPanel" type="TextureRect" parent="." unique_id=953499287]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -960.0
+offset_top = -1010.0
+offset_right = 960.0
+offset_bottom = 70.0
+mouse_filter = 2
+texture = ExtResource("5")
+
+[node name="text_back" type="TextureRect" parent="MainPanel" unique_id=141438370]
+show_behind_parent = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -478.0
+offset_top = -386.0
+offset_right = 478.0
+offset_bottom = -300.0
+mouse_filter = 2
+texture = ExtResource("26")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainPanel" unique_id=156431924]
+show_behind_parent = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -441.0
+offset_top = -569.0
+offset_right = 441.0
+offset_bottom = -197.0
+size_flags_horizontal = 5
+size_flags_vertical = 5
+theme = ExtResource("6")
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="margin_save1" type="MarginContainer" parent="MainPanel/HBoxContainer" unique_id=1816234254]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ProfileButton1" type="Button" parent="MainPanel/HBoxContainer/margin_save1" unique_id=1362174303]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 0
+theme = ExtResource("25")
+toggle_mode = true
+script = ExtResource("3")
+
+[node name="Label" type="Label" parent="MainPanel/HBoxContainer/margin_save1/ProfileButton1" unique_id=1533310020]
+layout_mode = 0
+anchor_right = 1.0
+offset_left = 27.0
+offset_top = 25.0
+offset_right = -29.0
+offset_bottom = 145.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "PROFILE_1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="margin_save2" type="MarginContainer" parent="MainPanel/HBoxContainer" unique_id=680102182]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ProfileButton2" type="Button" parent="MainPanel/HBoxContainer/margin_save2" unique_id=610074533]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 0
+theme = ExtResource("25")
+toggle_mode = true
+script = ExtResource("3")
+
+[node name="Label" type="Label" parent="MainPanel/HBoxContainer/margin_save2/ProfileButton2" unique_id=1727715443]
+layout_mode = 0
+anchor_right = 1.0
+offset_left = 27.0
+offset_top = 25.0
+offset_right = -29.0
+offset_bottom = 145.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "PROFILE_2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="margin_save3" type="MarginContainer" parent="MainPanel/HBoxContainer" unique_id=150150738]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("25")
+
+[node name="ProfileButton3" type="Button" parent="MainPanel/HBoxContainer/margin_save3" unique_id=1735260881]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 0
+toggle_mode = true
+script = ExtResource("3")
+
+[node name="Label" type="Label" parent="MainPanel/HBoxContainer/margin_save3/ProfileButton3" unique_id=694278220]
+layout_mode = 0
+anchor_right = 1.0
+offset_left = 27.0
+offset_top = 25.0
+offset_right = -30.0
+offset_bottom = 145.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "PROFILE_3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MainPanel" unique_id=661727124]
+show_behind_parent = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -454.0
+offset_top = -311.0
+offset_right = 450.0
+offset_bottom = -238.0
+
+[node name="profil_0_selected" type="ColorRect" parent="MainPanel/HBoxContainer2" unique_id=839912659]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.341176, 0.72549, 0.447059, 1)
+
+[node name="profil_1_selected" type="ColorRect" parent="MainPanel/HBoxContainer2" unique_id=979305058]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.113725, 0.113725, 0.113725, 1)
+
+[node name="profil_2_selected" type="ColorRect" parent="MainPanel/HBoxContainer2" unique_id=412487176]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.113725, 0.113725, 0.113725, 1)
+
+[node name="Stats_VBox" type="VBoxContainer" parent="MainPanel" unique_id=226234525]
+modulate = Color(0.74902, 1, 0.752941, 1)
+layout_mode = 0
+offset_left = 436.0
+offset_top = 366.0
+offset_right = 1009.0
+offset_bottom = 803.0
+alignment = 1
+
+[node name="label_profil_id" type="Label" parent="MainPanel/Stats_VBox" unique_id=1061475201]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "PROFIL"
+horizontal_alignment = 1
+
+[node name="profil_is_selected" type="TextureRect" parent="MainPanel/Stats_VBox/label_profil_id" unique_id=654869071]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -56.0
+offset_top = -21.5
+offset_right = -11.0
+offset_bottom = 23.5
+texture = ExtResource("35")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="HSeparator" type="HSeparator" parent="MainPanel/Stats_VBox" unique_id=1070068911]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainPanel/Stats_VBox" unique_id=1521179135]
+layout_mode = 2
+
+[node name="Stats" type="Label" parent="MainPanel/Stats_VBox/HBoxContainer" unique_id=1164847104]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "RUN_WON"
+
+[node name="RunWonCount" type="Label" parent="MainPanel/Stats_VBox/HBoxContainer" unique_id=1131348927]
+unique_name_in_owner = true
+layout_mode = 2
+text = "150"
+horizontal_alignment = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MainPanel/Stats_VBox" unique_id=1691563361]
+layout_mode = 2
+
+[node name="Stats" type="Label" parent="MainPanel/Stats_VBox/HBoxContainer2" unique_id=471644570]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "CHAR_STATS"
+
+[node name="CharactersUnlockedCount" type="Label" parent="MainPanel/Stats_VBox/HBoxContainer2" unique_id=151453007]
+unique_name_in_owner = true
+layout_mode = 2
+text = "150"
+horizontal_alignment = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="MainPanel/Stats_VBox" unique_id=1928080012]
+layout_mode = 2
+
+[node name="Stats" type="Label" parent="MainPanel/Stats_VBox/HBoxContainer3" unique_id=1676283592]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "PROG_STATS"
+
+[node name="ChallengesUnlockedCount" type="Label" parent="MainPanel/Stats_VBox/HBoxContainer3" unique_id=2012724820]
+unique_name_in_owner = true
+layout_mode = 2
+text = "150"
+horizontal_alignment = 2
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="MainPanel/Stats_VBox" unique_id=2050880871]
+layout_mode = 2
+
+[node name="Stats" type="Label" parent="MainPanel/Stats_VBox/HBoxContainer4" unique_id=1799881645]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "HAS_RUN"
+
+[node name="HasRunValue" type="Label" parent="MainPanel/Stats_VBox/HBoxContainer4" unique_id=202949809]
+unique_name_in_owner = true
+layout_mode = 2
+text = "YES"
+horizontal_alignment = 2
+
+[node name="HasRunAnimation" type="TextureRect" parent="MainPanel/Stats_VBox" unique_id=436729094]
+layout_mode = 2
+texture = ExtResource("12")
+stretch_mode = 4
+
+[node name="unlockall_icon" type="TextureRect" parent="MainPanel/Stats_VBox/HasRunAnimation" unique_id=798586708]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 159.5
+offset_top = -30.0
+offset_right = 259.5
+offset_bottom = 70.0
+rotation = 13.2
+pivot_offset = Vector2(50, 50)
+mouse_filter = 2
+texture = ExtResource("38")
+expand_mode = 1
+
+[node name="Animation_Brotato" type="AnimationPlayer" parent="MainPanel/Stats_VBox" unique_id=1245961307]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_ngygi")
+
+[node name="ColorRect" type="ColorRect" parent="MainPanel" unique_id=2092153268]
+show_behind_parent = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -562.0
+offset_top = -243.0
+offset_right = 87.0
+offset_bottom = 306.0
+mouse_filter = 2
+color = Color(0.137255, 0.188235, 0.121569, 1)
+
+[node name="Flash" type="ColorRect" parent="MainPanel" unique_id=1053813531]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
+show_behind_parent = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -562.0
+offset_top = -243.0
+offset_right = 87.0
+offset_bottom = 306.0
+mouse_filter = 2
+color = Color(0.74902, 1, 0.752941, 1)
+
+[node name="CathodicFilter" type="ColorRect" parent="MainPanel" unique_id=919264621]
+modulate = Color(0.458824, 1, 0.517647, 1)
+material = SubResource("2")
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -559.0
+offset_top = -244.0
+offset_right = 88.0
+offset_bottom = 306.0
+mouse_filter = 2
+
+[node name="Button_VBox" type="VBoxContainer" parent="MainPanel" unique_id=1584933506]
+layout_mode = 0
+offset_left = 1080.0
+offset_top = 330.0
+offset_right = 1546.0
+offset_bottom = 791.0
+theme = ExtResource("8")
+alignment = 1
+
+[node name="Select" type="Button" parent="MainPanel/Button_VBox" unique_id=1734154492]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+focus_neighbor_left = NodePath("../../../Back_Button")
+text = "PROFILE_SELECT"
+script = ExtResource("3")
+
+[node name="HSeparator" type="HSeparator" parent="MainPanel/Button_VBox" unique_id=118018527]
+layout_mode = 2
+
+[node name="UnlockAll" type="Button" parent="MainPanel/Button_VBox" unique_id=1977764353]
+unique_name_in_owner = true
+layout_mode = 2
+text = "PROFILE_UNLOCK_ALL"
+icon = ExtResource("9")
+expand_icon = true
+script = ExtResource("3")
+
+[node name="Reset" type="Button" parent="MainPanel/Button_VBox" unique_id=309705804]
+unique_name_in_owner = true
+modulate = Color(1, 0.643137, 0.643137, 1)
+layout_mode = 2
+text = "PROFILE_RESET"
+icon = ExtResource("11")
+expand_icon = true
+script = ExtResource("3")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainPanel/Button_VBox" unique_id=1484662047]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="Copy1" type="Button" parent="MainPanel/Button_VBox/HBoxContainer" unique_id=356525896]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "COPY1"
+icon = ExtResource("10")
+expand_icon = true
+script = ExtResource("3")
+
+[node name="Copy2" type="Button" parent="MainPanel/Button_VBox/HBoxContainer" unique_id=1395824102]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "COPY2"
+icon = ExtResource("10")
+expand_icon = true
+script = ExtResource("3")
+
+[node name="electric_wire_0_back" type="TextureRect" parent="MainPanel" unique_id=1653192212]
+show_behind_parent = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 472.0
+offset_top = 10.9999
+offset_right = 769.0
+offset_bottom = 453.0
+rotation = -5.10426
+pivot_offset = Vector2(97, 281)
+mouse_filter = 2
+texture = ExtResource("28")
+
+[node name="electric_wire_0" type="TextureRect" parent="MainPanel" unique_id=814724144]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 472.0
+offset_top = 10.9999
+offset_right = 769.0
+offset_bottom = 453.0
+rotation = -5.10426
+pivot_offset = Vector2(97, 281)
+mouse_filter = 2
+texture = ExtResource("27")
+
+[node name="electric_wire_1_back" type="TextureRect" parent="MainPanel" unique_id=204437574]
+show_behind_parent = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 472.0
+offset_top = 10.9999
+offset_right = 769.0
+offset_bottom = 453.0
+pivot_offset = Vector2(21, 276)
+mouse_filter = 2
+texture = ExtResource("30")
+
+[node name="electric_wire_1" type="TextureRect" parent="MainPanel" unique_id=317340800]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 472.0
+offset_top = 10.9999
+offset_right = 769.0
+offset_bottom = 453.0
+rotation = -5.10426
+pivot_offset = Vector2(21, 276)
+mouse_filter = 2
+texture = ExtResource("29")
+
+[node name="lb_texture" type="TextureRect" parent="MainPanel" unique_id=1364233144]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0.776471)
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -549.0
+offset_top = -475.0
+offset_right = -459.0
+offset_bottom = -412.0
+texture = ExtResource("37")
+script = ExtResource("39")
+input_string = "ltrigger"
+
+[node name="rb_texture" type="TextureRect" parent="MainPanel" unique_id=7823611]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0.776471)
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 460.0
+offset_top = -474.0
+offset_right = 550.0
+offset_bottom = -411.0
+texture = ExtResource("36")
+script = ExtResource("39")
+input_string = "rtrigger"
+
+[node name="ResetPopUpPanel" type="Popup" parent="." unique_id=1321983660]
+unique_name_in_owner = true
+
+[node name="ResetPopUpPanel" type="Panel" parent="ResetPopUpPanel" unique_id=336675532]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_styles/panel = SubResource("1")
+
+[node name="ResetPopUpPanel" type="PanelContainer" parent="ResetPopUpPanel/ResetPopUpPanel" unique_id=670354784]
+layout_mode = 0
+anchor_left = 0.3
+anchor_top = 0.3
+anchor_right = 0.7
+anchor_bottom = 0.6
+theme = ExtResource("8")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ResetPopUpPanel/ResetPopUpPanel/ResetPopUpPanel" unique_id=635495636]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="ResetPopUpPanel/ResetPopUpPanel/ResetPopUpPanel/VBoxContainer" unique_id=1173887107]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_bottom = 0
+
+[node name="Label" type="Label" parent="ResetPopUpPanel/ResetPopUpPanel/ResetPopUpPanel/VBoxContainer/MarginContainer" unique_id=2017411523]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "PROFILE_RESET_QUOTE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarginContainer3" type="MarginContainer" parent="ResetPopUpPanel/ResetPopUpPanel/ResetPopUpPanel/VBoxContainer" unique_id=1274352560]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ResetPopUpPanel/ResetPopUpPanel/ResetPopUpPanel/VBoxContainer/MarginContainer3" unique_id=4158252]
+layout_mode = 2
+alignment = 1
+
+[node name="ResetConfirmButton" type="Button" parent="ResetPopUpPanel/ResetPopUpPanel/ResetPopUpPanel/VBoxContainer/MarginContainer3/HBoxContainer" unique_id=544226928]
+layout_mode = 2
+text = "CONFIRM"
+script = ExtResource("3")
+
+[node name="ResetCancelButton" type="Button" parent="ResetPopUpPanel/ResetPopUpPanel/ResetPopUpPanel/VBoxContainer/MarginContainer3/HBoxContainer" unique_id=1400467621]
+unique_name_in_owner = true
+layout_mode = 2
+text = "CANCEL"
+script = ExtResource("3")
+
+[node name="UnlockAllPopUpPanel" type="Popup" parent="." unique_id=1507043237]
+unique_name_in_owner = true
+
+[node name="UnlockAllPopUpPanel" type="Panel" parent="UnlockAllPopUpPanel" unique_id=325535498]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_styles/panel = SubResource("1")
+
+[node name="UnlockAllPopUpPanel" type="PanelContainer" parent="UnlockAllPopUpPanel/UnlockAllPopUpPanel" unique_id=468813863]
+layout_mode = 0
+anchor_left = 0.3
+anchor_top = 0.3
+anchor_right = 0.7
+anchor_bottom = 0.6
+theme = ExtResource("8")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UnlockAllPopUpPanel/UnlockAllPopUpPanel/UnlockAllPopUpPanel" unique_id=1111384203]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="UnlockAllPopUpPanel/UnlockAllPopUpPanel/UnlockAllPopUpPanel/VBoxContainer" unique_id=233714291]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_bottom = 0
+
+[node name="Label" type="Label" parent="UnlockAllPopUpPanel/UnlockAllPopUpPanel/UnlockAllPopUpPanel/VBoxContainer/MarginContainer" unique_id=340290834]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "PROFILE_UNLOCK_QUOTE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarginContainer3" type="MarginContainer" parent="UnlockAllPopUpPanel/UnlockAllPopUpPanel/UnlockAllPopUpPanel/VBoxContainer" unique_id=1805398160]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UnlockAllPopUpPanel/UnlockAllPopUpPanel/UnlockAllPopUpPanel/VBoxContainer/MarginContainer3" unique_id=930421412]
+layout_mode = 2
+alignment = 1
+
+[node name="UnlockConfirmButton" type="Button" parent="UnlockAllPopUpPanel/UnlockAllPopUpPanel/UnlockAllPopUpPanel/VBoxContainer/MarginContainer3/HBoxContainer" unique_id=1097078309]
+layout_mode = 2
+text = "CONFIRM"
+script = ExtResource("3")
+
+[node name="UnlockCancelButton" type="Button" parent="UnlockAllPopUpPanel/UnlockAllPopUpPanel/UnlockAllPopUpPanel/VBoxContainer/MarginContainer3/HBoxContainer" unique_id=1765932167]
+unique_name_in_owner = true
+layout_mode = 2
+text = "CANCEL"
+script = ExtResource("3")
+
+[node name="CopyPopUpPanel" type="Popup" parent="." unique_id=1833513248]
+unique_name_in_owner = true
+
+[node name="UnlockAllPopUpPanel" type="Panel" parent="CopyPopUpPanel" unique_id=1340878918]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_styles/panel = SubResource("1")
+
+[node name="CopyPopUpPanel" type="PanelContainer" parent="CopyPopUpPanel/UnlockAllPopUpPanel" unique_id=205923436]
+layout_mode = 0
+anchor_left = 0.3
+anchor_top = 0.3
+anchor_right = 0.7
+anchor_bottom = 0.6
+theme = ExtResource("8")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CopyPopUpPanel/UnlockAllPopUpPanel/CopyPopUpPanel" unique_id=87958281]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CopyPopUpPanel/UnlockAllPopUpPanel/CopyPopUpPanel/VBoxContainer" unique_id=480909755]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_bottom = 0
+
+[node name="CopyLabel" type="Label" parent="CopyPopUpPanel/UnlockAllPopUpPanel/CopyPopUpPanel/VBoxContainer/MarginContainer" unique_id=1235986291]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "PROFILE_COPY_QUOTE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarginContainer3" type="MarginContainer" parent="CopyPopUpPanel/UnlockAllPopUpPanel/CopyPopUpPanel/VBoxContainer" unique_id=1682771871]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CopyPopUpPanel/UnlockAllPopUpPanel/CopyPopUpPanel/VBoxContainer/MarginContainer3" unique_id=866654975]
+layout_mode = 2
+alignment = 1
+
+[node name="CopyConfirmButton" type="Button" parent="CopyPopUpPanel/UnlockAllPopUpPanel/CopyPopUpPanel/VBoxContainer/MarginContainer3/HBoxContainer" unique_id=374536629]
+layout_mode = 2
+text = "CONFIRM"
+script = ExtResource("3")
+
+[node name="CopyCancelButton" type="Button" parent="CopyPopUpPanel/UnlockAllPopUpPanel/CopyPopUpPanel/VBoxContainer/MarginContainer3/HBoxContainer" unique_id=877962185]
+unique_name_in_owner = true
+layout_mode = 2
+text = "CANCEL"
+script = ExtResource("3")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=615970717]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_advm3")
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=1856851003]
+unique_name_in_owner = true
+root_node = NodePath("%AnimationTree/..")
+tree_root = SubResource("16")
+anim_player = NodePath("../AnimationPlayer")
+parameters/conditions/finish = false
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=144516574]
+unique_name_in_owner = true
+volume_db = 1.0
+bus = &"Sound"
+
+[connection signal="pressed" from="Back_Button" to="." method="_on_Back_Button_pressed"]
+[connection signal="toggled" from="MainPanel/HBoxContainer/margin_save1/ProfileButton1" to="." method="_on_ProfileButton1_toggled"]
+[connection signal="toggled" from="MainPanel/HBoxContainer/margin_save2/ProfileButton2" to="." method="_on_ProfileButton2_toggled"]
+[connection signal="toggled" from="MainPanel/HBoxContainer/margin_save3/ProfileButton3" to="." method="_on_ProfileButton3_toggled"]
+[connection signal="pressed" from="MainPanel/Button_VBox/Select" to="." method="_on_Select_pressed"]
+[connection signal="pressed" from="MainPanel/Button_VBox/UnlockAll" to="." method="_on_UnlockAll_pressed"]
+[connection signal="pressed" from="MainPanel/Button_VBox/Reset" to="." method="_on_Reset_pressed"]
+[connection signal="pressed" from="MainPanel/Button_VBox/HBoxContainer/Copy1" to="." method="_on_Copy1_pressed"]
+[connection signal="pressed" from="MainPanel/Button_VBox/HBoxContainer/Copy2" to="." method="_on_Copy2_pressed"]
+[connection signal="pressed" from="ResetPopUpPanel/ResetPopUpPanel/ResetPopUpPanel/VBoxContainer/MarginContainer3/HBoxContainer/ResetConfirmButton" to="." method="_on_ResetConfirmButton_pressed"]
+[connection signal="pressed" from="ResetPopUpPanel/ResetPopUpPanel/ResetPopUpPanel/VBoxContainer/MarginContainer3/HBoxContainer/ResetCancelButton" to="." method="_on_ResetCancelButton_pressed"]
+[connection signal="pressed" from="UnlockAllPopUpPanel/UnlockAllPopUpPanel/UnlockAllPopUpPanel/VBoxContainer/MarginContainer3/HBoxContainer/UnlockConfirmButton" to="." method="_on_UnlockConfirmButton_pressed"]
+[connection signal="pressed" from="UnlockAllPopUpPanel/UnlockAllPopUpPanel/UnlockAllPopUpPanel/VBoxContainer/MarginContainer3/HBoxContainer/UnlockCancelButton" to="." method="_on_UnlockCancelButton_pressed"]
+[connection signal="pressed" from="CopyPopUpPanel/UnlockAllPopUpPanel/CopyPopUpPanel/VBoxContainer/MarginContainer3/HBoxContainer/CopyConfirmButton" to="." method="_on_CopyConfirmButton_pressed"]
+[connection signal="pressed" from="CopyPopUpPanel/UnlockAllPopUpPanel/CopyPopUpPanel/VBoxContainer/MarginContainer3/HBoxContainer/CopyCancelButton" to="." method="_on_CopyCancelButton_pressed"]

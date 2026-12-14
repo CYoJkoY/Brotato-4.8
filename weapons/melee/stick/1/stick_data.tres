@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://5n1op57belvt"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Resource" path="res://weapons/melee/stick/2/stick_2_data.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://dveqly7bg6xu4" path="res://weapons/melee/stick/stick.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://c3q7yywwedyvx" path="res://weapons/melee/stick/stick_icon.png" id="4"]
+[ext_resource type="Resource" path="res://weapons/melee/stick/1/stick_stats.tres" id="5"]
+[ext_resource type="Resource" uid="uid://b4iscpeep4i6t" path="res://weapons/melee/stick/1/stick_effect_1.tres" id="6"]
+[ext_resource type="Resource" uid="uid://bs4qyycdo5bm4" path="res://items/sets/primitive/primitive_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_stick"
+sets = Array[Resource]([ExtResource("7")])
+scene = ExtResource("3")
+stats = ExtResource("5")
+upgrades_into = ExtResource("2")
+my_id = "weapon_stick_1"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "WEAPON_STICK"
+value = 10
+effects = Array[Resource]([ExtResource("6")])

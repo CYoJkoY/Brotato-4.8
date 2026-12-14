@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://7qoi60ur1r5a"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ckivobq1vicss" path="res://dlcs/dlc_1/items/starfish/starfish_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/starfish/effects/starfish_effect_0.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/starfish/appearances/starfish_app_0.tres" id="4"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/starfish/effects/starfish_effect_0b.tres" id="5"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/starfish/effects/starfish_effect_1.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 3
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["stat_harvesting"])
+my_id = "item_starfish"
+icon = ExtResource("2")
+name = "ITEM_STARFISH"
+tier = 2
+value = 75
+effects = Array[Resource]([ExtResource("3"), ExtResource("5"), ExtResource("6")])

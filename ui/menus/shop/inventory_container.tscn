@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://dq6a4o3x83ou"]
+
+[ext_resource type="Script" uid="uid://b473lkr6wswe8" path="res://ui/menus/shop/inventory_container.gd" id="1"]
+[ext_resource type="Theme" uid="uid://q86shq7ae06q" path="res://resources/themes/verysmall_option_button_theme.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://d313qtgr0f7r4" path="res://ui/menus/shop/inventory.tscn" id="3"]
+[ext_resource type="Script" uid="uid://dygfpdey6xf36" path="res://ui/menus/pages/sort_inventory_button.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://dr08xe0udb8wn" path="res://resources/themes/separator/separator_horizontal_white_small.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://dc75s2nubicdx" path="res://ui/menus/global/inverse_order_icon.png" id="6"]
+[ext_resource type="Script" uid="uid://d7mml4q2ujix" path="res://ui/menus/global/my_menu_button.gd" id="7"]
+
+[sub_resource type="StyleBoxTexture" id="55"]
+texture = ExtResource("5")
+region_rect = Rect2(0, 0, 128, 8)
+modulate_color = Color(1, 1, 1, 0.0313726)
+
+[node name="InventoryContainer" type="VBoxContainer" unique_id=776327510]
+offset_right = 116.0
+offset_bottom = 261.0
+theme_override_constants/separation = 25
+script = ExtResource("1")
+display_locked_icon = false
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=824269070]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HBoxContainer" unique_id=520119812]
+unique_name_in_owner = true
+layout_mode = 2
+text = "LABEL"
+
+[node name="HSeparator" type="HSeparator" parent="HBoxContainer" unique_id=297115188]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/separator = SubResource("55")
+
+[node name="Sort_Inventory_button" type="OptionButton" parent="HBoxContainer" unique_id=1704433122]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("2")
+script = ExtResource("4")
+inventory_to_sort_path = NodePath("../../ScrollSizeContainer/ScrollContainer/Elements")
+reverse_order_button_path = NodePath("../button_reverse_order")
+by_default = 7
+sort_by_tier = true
+sort_by_name = true
+sort_by_when_got_it = true
+
+[node name="button_reverse_order" type="Button" parent="HBoxContainer" unique_id=2082528789]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(45, 45)
+layout_mode = 2
+theme = ExtResource("2")
+toggle_mode = true
+icon = ExtResource("6")
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("7")
+
+[node name="ScrollSizeContainer" type="Control" parent="." unique_id=1864837622]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(116, 211)
+clip_contents = true
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ScrollContainer" type="ScrollContainer" parent="ScrollSizeContainer" unique_id=1179801166]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 211)
+layout_mode = 0
+anchor_right = 1.0
+follow_focus = true
+
+[node name="Elements" parent="ScrollSizeContainer/ScrollContainer" unique_id=974062596 instance=ExtResource("3")]
+unique_name_in_owner = true
+layout_mode = 2
+columns = 1
+
+[connection signal="elements_changed" from="ScrollSizeContainer/ScrollContainer/Elements" to="." method="_on_Elements_elements_changed"]

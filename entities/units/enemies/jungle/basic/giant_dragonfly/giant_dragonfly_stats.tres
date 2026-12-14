@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://bms2bxups8vga"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dy1dt0k0mhrps" path="res://entities/units/enemies/jungle/basic/giant_dragonfly/giant_dragonfly_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 4
+health_increase_each_wave = 2.0
+speed = 200
+speed_randomization = 100
+damage_increase_each_wave = 0.85

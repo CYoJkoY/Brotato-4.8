@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ConsumableData" format=3 uid="uid://foafdr1ix3nm"]
+
+[ext_resource type="Script" uid="uid://cqeypk3vqfddh" path="res://items/consumables/consumable_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b38yw0a2uyr3v" path="res://items/consumables/legendary_item_box/legendary_item_box.png" id="2"]
+[ext_resource type="AudioStream" uid="uid://tbcht2cqc6qq" path="res://items/consumables/item_box/item_box_pickup.wav" id="3"]
+[ext_resource type="Resource" path="res://items/consumables/legendary_item_box/legendary_item_box_effect.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+to_be_processed_at_end_of_wave = true
+pickup_sounds = Array[Resource]([ExtResource("3")])
+my_id = "consumable_legendary_item_box"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "CONSUMABLE_ITEM_BOX"
+tier = 3
+effects = Array[Resource]([ExtResource("4")])
+unlock_codex_descr_after_get_it = 5

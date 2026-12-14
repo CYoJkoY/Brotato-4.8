@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://de22p88s4q04l"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bjxf7cruvopx2" path="res://entities/units/enemies/jungle/basic/enigmacursor/enigmacursor_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 3
+health_increase_each_wave = 4.0
+speed = 130
+damage_increase_each_wave = 0.75
+knockback_resistance = 0.25

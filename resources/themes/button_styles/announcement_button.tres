@@ -1,0 +1,7 @@
+[gd_resource type="StyleBoxTexture" format=3 uid="uid://dcb7bilu01s21"]
+
+[ext_resource type="Texture2D" uid="uid://dpobuf2il0x0d" path="res://resources/themes/button_styles/annonucement_button.png" id="1"]
+
+[resource]
+texture = ExtResource("1")
+region_rect = Rect2(0, 0, 25, 20)

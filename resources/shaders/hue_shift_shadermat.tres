@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dt5b01ys2evb7"]
+
+[ext_resource type="Shader" uid="uid://cwutoikbmi8n5" path="res://resources/shaders/hue_shift.gdshader" id="1"]
+
+[resource]
+resource_local_to_scene = true
+shader = ExtResource("1")
+shader_parameter/hue = 0.0
+shader_parameter/alpha = 0.0
+shader_parameter/desaturation = 0.0

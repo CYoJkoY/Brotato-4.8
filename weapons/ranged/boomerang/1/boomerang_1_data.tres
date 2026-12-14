@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://ci0jsq7rcm8jd"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://hhj8akqt4swe" path="res://weapons/ranged/boomerang/boomerang_icon.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://b0u13k7m4p3mv" path="res://weapons/ranged/boomerang/boomerang.tscn" id="3"]
+[ext_resource type="Resource" path="res://weapons/ranged/boomerang/1/boomerang_1_stats.tres" id="4"]
+[ext_resource type="Resource" uid="uid://bs4qyycdo5bm4" path="res://items/sets/primitive/primitive_set_data.tres" id="5"]
+[ext_resource type="Resource" uid="uid://b1shlai8kfkew" path="res://weapons/ranged/boomerang/boomerang_effect.tres" id="6"]
+[ext_resource type="Resource" path="res://weapons/ranged/boomerang/2/boomerang_2_data.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_boomerang"
+type = 1
+sets = Array[Resource]([ExtResource("5")])
+scene = ExtResource("3")
+stats = ExtResource("4")
+upgrades_into = ExtResource("7")
+my_id = "weapon_boomerang_1"
+icon = ExtResource("2")
+name = "WEAPON_BOOMERANG"
+value = 14
+effects = Array[Resource]([ExtResource("6")])

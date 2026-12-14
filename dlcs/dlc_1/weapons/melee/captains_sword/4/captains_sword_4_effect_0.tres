@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="WeaponGainStatForEveryStatEffect" format=3 uid="uid://ccjxu1ru6a46d"]
+
+[ext_resource type="Script" uid="uid://dkde2dyrppu6l" path="res://effects/weapons/weapon_gain_stat_for_every_stat_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+increased_stat_name = "damage"
+nb_stat_scaled = 1
+stat_scaled = "free_weapon_slots"
+perm_stats_only = false
+key = "stat_damage"
+text_key = "EFFECT_WEAPON_DAMAGE_FOR_FREE_WEAPON_SLOTS"
+value = 50

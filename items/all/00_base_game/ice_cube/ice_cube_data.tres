@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://sd5y6wqcmpeo"]
+
+[ext_resource type="Texture2D" uid="uid://b4k17ij2enojx" path="res://items/all/00_base_game/ice_cube/ice_cube_icon.png" id="1"]
+[ext_resource type="Resource" uid="uid://cy1x7tvted3pd" path="res://items/all/00_base_game/ice_cube/effects/ice_cube_effect_0.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/ice_cube/appearances/ice_cube_app_0.tres" id="3"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="4"]
+
+[resource]
+script = ExtResource("4")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_elemental_damage"])
+my_id = "item_ice_cube"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_ICE_CUBE"
+tier = 1
+value = 50
+effects = Array[Resource]([ExtResource("2")])

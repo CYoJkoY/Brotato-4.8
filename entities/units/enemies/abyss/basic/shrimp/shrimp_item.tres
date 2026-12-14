@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://beh1oti04f78d"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cxcd8c66cypca" path="res://entities/units/enemies/abyss/basic/shrimp/shrimp_icon.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/shrimp/shrimp_stats.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("3")
+behaviour_description = "SHRIMP_BEHAVIOUR_DESCRIPTION"
+my_id = "shrimp"
+icon = ExtResource("2")
+name = "SHRIMP_NAME"

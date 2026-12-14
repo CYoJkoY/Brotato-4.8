@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://csdywtmaufps0"]
+
+[ext_resource type="Script" uid="uid://dt18kj81ahbrc" path="res://entities/units/enemies/enemy_data.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dogume7uxomng" path="res://entities/units/enemies/jungle/bosses/tyrannosaurus/tyranosaurus.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+my_id = "boss_tyranosaurus"
+zone_id = 2
+scene = ExtResource("2")
+force_single_boss = true

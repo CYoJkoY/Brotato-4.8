@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://dpa4lfxsv87ed"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Resource" path="res://weapons/melee/torch/3/torch_3_effect_1.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://ceuklptgqdgw4" path="res://weapons/melee/torch/torch.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://dky8i35gelsum" path="res://weapons/melee/torch/torch_icon.png" id="4"]
+[ext_resource type="Resource" path="res://weapons/melee/torch/3/torch_3_stats.tres" id="5"]
+[ext_resource type="Resource" path="res://weapons/melee/torch/4/torch_4_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://d2eyqiiqffa48" path="res://items/sets/fire/fire_set_data.tres" id="7"]
+[ext_resource type="Resource" uid="uid://bs4qyycdo5bm4" path="res://items/sets/primitive/primitive_set_data.tres" id="8"]
+[ext_resource type="Resource" path="res://weapons/melee/torch/3/torch_3_effect_2.tres" id="9"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_torch"
+sets = Array[Resource]([ExtResource("8"), ExtResource("7")])
+scene = ExtResource("3")
+stats = ExtResource("5")
+upgrades_into = ExtResource("6")
+my_id = "weapon_torch_3"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "WEAPON_TORCH"
+tier = 2
+value = 45
+effects = Array[Resource]([ExtResource("2"), ExtResource("9")])

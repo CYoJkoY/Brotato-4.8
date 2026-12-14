@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="TurretEffect" format=3 uid="uid://pqok5pbxwyfh"]
+
+[ext_resource type="Script" uid="uid://dyyj04i50r8xv" path="res://effects/items/turret_effect.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://cygxixbvite3y" path="res://entities/structures/turret/flame/flame_turret.tscn" id="3"]
+[ext_resource type="Resource" uid="uid://80bd787jm75f" path="res://items/all/00_base_game/turret_flame/turret_flame_burning_effect.tres" id="4"]
+[ext_resource type="Resource" uid="uid://30auqkt2d4t8" path="res://entities/structures/turret/flame/flame_turret_stats.tres" id="5"]
+
+[resource]
+script = ExtResource("2")
+shooting_animation_speed = 1.5
+is_burning = true
+scene = ExtResource("3")
+stats = ExtResource("5")
+effects = Array[Resource]([ExtResource("4")])
+tracking_key = "item_turret_flame"
+text_key = "effect_turret_flame"
+value = 1

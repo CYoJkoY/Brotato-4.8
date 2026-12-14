@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="WaveGroupData" format=3 uid="uid://bx16etjf73hoa"]
+
+[ext_resource type="Script" uid="uid://bqcw4jrsw3ww8" path="res://zones/wave_group_data.gd" id="1"]
+[ext_resource type="Script" uid="uid://bbgm0fuhok6xd" path="res://zones/wave_unit_data.gd" id="2"]
+[ext_resource type="PackedScene" path="res://entities/units/enemies/crash_zone/basic/bruiser/bruiser.tscn" id="3"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/012/d2_unit_1.tres" id="4"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+unit_scene = ExtResource("3")
+unit_scene_name = "bruiser.tscn"
+
+[resource]
+script = ExtResource("1")
+spawn_timing = 15
+repeating_interval = 8
+wave_units_data = Array[Resource]([ExtResource("4"), SubResource("1")])
+min_difficulty = 2
+max_wave = 99999

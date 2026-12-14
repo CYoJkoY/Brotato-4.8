@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://34t2gmmnsfv"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cso18bpoje2jr" path="res://items/all/00_base_game/mutation/mutation_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/mutation/mutation_effect_3.tres" id="3"]
+[ext_resource type="Resource" uid="uid://cxyrtd8co251t" path="res://items/all/00_base_game/mutation/mutation_appearance.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/mutation/mutation_effect_1.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/mutation/mutation_effect_2.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["stat_ranged_damage", "stat_elemental_damage"])
+my_id = "item_mutation"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_MUTATION"
+value = 25
+effects = Array[Resource]([ExtResource("5"), ExtResource("6"), ExtResource("3")])

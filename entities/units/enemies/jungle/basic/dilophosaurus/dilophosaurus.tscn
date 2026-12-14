@@ -1,0 +1,119 @@
+[gd_scene format=3 uid="uid://dlr10283ow6ap"]
+
+[ext_resource type="Texture2D" uid="uid://dfih23fi2d4gg" path="res://entities/units/enemies/jungle/basic/dilophosaurus/dilophosaurus_mutant.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dt0shvaeyhm71" path="res://entities/units/enemies/jungle/basic/dilophosaurus/dilophosaurus.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://c6f4avfkcd01b" path="res://entities/units/enemies/jungle/basic/dilophosaurus/dilophosaurus_meca.png" id="3"]
+[ext_resource type="PackedScene" path="res://projectiles/pillar_enemy/pillar_projectile.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://projectiles/acid_projectile/acid_projectile.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="6"]
+[ext_resource type="Script" uid="uid://nvxavefflqot" path="res://entities/units/enemies/attack_behaviors/shooting_attack_behavior.gd" id="7"]
+[ext_resource type="Script" uid="uid://pua08tv50new" path="res://entities/units/movement_behaviors/detect_evolution_attack_behavior.gd" id="8"]
+[ext_resource type="PackedScene" path="res://projectiles/slash/slash_projectile_2.tscn" id="9"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/dilophosaurus/dilophosaurus_stats.tres" id="10"]
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 36.0
+
+[sub_resource type="CircleShape2D" id="3"]
+radius = 57.0
+
+[sub_resource type="CircleShape2D" id="4"]
+radius = 32.0156
+
+[node name="Enemy4" unique_id=379142776 instance=ExtResource("6")]
+enemy_id = "dilophosaurus"
+evolution_meca = ExtResource("3")
+evolution_mutant = ExtResource("1")
+stats = ExtResource("10")
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+position = Vector2(0, -16)
+texture = ExtResource("2")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+position = Vector2(0, -12)
+shape = SubResource("2")
+
+[node name="Collision" parent="Hurtbox" index="0"]
+position = Vector2(0, -15)
+shape = SubResource("3")
+
+[node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(37693228) index="0"]
+position = Vector2(0, -8)
+shape = SubResource("4")
+
+[node name="AttackBehavior" parent="." index="7" unique_id=1548665345]
+script = ExtResource("8")
+
+[node name="AttackBehaviorMeca" type="Node2D" parent="AttackBehavior" index="0" unique_id=45454726]
+unique_name_in_owner = true
+position = Vector2(20, -30)
+script = ExtResource("7")
+projectile_scene = ExtResource("9")
+projectile_speed = 600
+speed_change_after_each_projectile = -20
+cooldown = 0.0
+initial_cooldown = 5
+max_cd_randomization = 0
+long_cooldown_every_x_shoots = 3
+long_cooldown = 150
+damage_increase_each_wave = 1.15
+min_range = 50
+attack_anim_speed = 5.0
+number_projectiles = 3
+projectile_spread = 0.1
+constant_spread = true
+scale_projectiles_with_count = true
+min_projectile_scale = 0.7
+forward_spawn_offset = 10.0
+use_transform_offset = true
+
+[node name="AttackBehaviorMutant" type="Node2D" parent="AttackBehavior" index="1" unique_id=2017216300]
+unique_name_in_owner = true
+position = Vector2(20, -30)
+script = ExtResource("7")
+projectile_scene = ExtResource("5")
+projectile_speed = 600
+speed_change_after_each_projectile = -20
+cooldown = 0.0
+initial_cooldown = 5
+max_cd_randomization = 0
+long_cooldown_every_x_shoots = 3
+long_cooldown = 150
+min_range = 50
+attack_anim_speed = 5.0
+number_projectiles = 3
+projectile_spread = 0.1
+constant_spread = true
+scale_projectiles_with_count = true
+min_projectile_scale = 0.7
+forward_spawn_offset = 10.0
+use_transform_offset = true
+
+[node name="AttackBehaviorNormal" type="Node2D" parent="AttackBehavior" index="2" unique_id=244488013]
+unique_name_in_owner = true
+position = Vector2(20, -30)
+script = ExtResource("7")
+projectile_scene = ExtResource("4")
+projectile_speed = 600
+speed_change_after_each_projectile = -20
+cooldown = 0.0
+initial_cooldown = 5
+max_cd_randomization = 0
+long_cooldown_every_x_shoots = 3
+long_cooldown = 150
+min_range = 50
+attack_anim_speed = 5.0
+number_projectiles = 3
+projectile_spread = 0.1
+constant_spread = true
+scale_projectiles_with_count = true
+min_projectile_scale = 0.7
+forward_spawn_offset = 10.0
+use_transform_offset = true
+
+[node name="BoostTimer" type="Timer" parent="." index="11" unique_id=1791917835]
+autostart = true
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

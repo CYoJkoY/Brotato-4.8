@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cp074q3jnqeww"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/turret_laser/turret_laser_effect_1.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://2qgj3y50wn1s" path="res://items/all/00_base_game/turret_laser/turret_laser_icon.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+tags = Array[String](["stat_engineering", "structure"])
+my_id = "item_turret_laser"
+unlocked_by_default = true
+icon = ExtResource("3")
+name = "ITEM_TURRET_LASER"
+tier = 2
+value = 65
+effects = Array[Resource]([ExtResource("2")])
+tracking_text = "DAMAGE_DEALT"

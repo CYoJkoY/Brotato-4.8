@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dlwaau6i5hlxq"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dojcij2okqbv6" path="res://items/all/00_base_game/plant/plant_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/plant/plant_effect_2.tres" id="3"]
+[ext_resource type="Resource" uid="uid://c8i5v4u8vi2i4" path="res://items/all/00_base_game/plant/plant_appearance.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/plant/plant_effect_1.tres" id="5"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["stat_hp_regeneration"])
+my_id = "item_plant"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_PLANT"
+value = 15
+effects = Array[Resource]([ExtResource("5"), ExtResource("3")])

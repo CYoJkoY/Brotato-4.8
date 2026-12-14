@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://biiqepva60ynf"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cclw57sslx0ap" path="res://items/all/00_base_game/vigilante_ring/vigilante_ring_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/vigilante_ring/vigilante_ring_effect_1.tres" id="3"]
+[ext_resource type="Resource" uid="uid://b2e3gkfxgyo3b" path="res://items/all/00_base_game/vigilante_ring/vigilante_ring_appearance.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["stat_percent_damage"])
+my_id = "item_vigilante_ring"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_VIGILANTE_RING"
+tier = 2
+value = 92
+effects = Array[Resource]([ExtResource("3")])
+tracking_text = "STATS_GAINED"

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bjh8sgq1nm5dp"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b1nhapkah1ld5" path="res://items/all/00_base_game/fin/fin_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/fin/fin_effect_2.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/fin/fin_effect_3.tres" id="4"]
+[ext_resource type="Resource" uid="uid://b5w43if3ewqed" path="res://items/all/00_base_game/fin/fin_appearance.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/fin/fin_effect_1.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("5")])
+tags = Array[String](["stat_speed", "stat_lifesteal"])
+my_id = "item_fin"
+icon = ExtResource("2")
+name = "ITEM_FIN"
+tier = 2
+value = 65
+effects = Array[Resource]([ExtResource("6"), ExtResource("3"), ExtResource("4")])

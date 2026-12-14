@@ -1,0 +1,52 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://dp58dbjpqe2si"]
+
+[ext_resource type="Script" uid="uid://bxquaptypwqtl" path="res://items/characters/character_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://c61ijta2jtp04" path="res://items/characters/survivor/survivor_icon.png" id="2"]
+[ext_resource type="Resource" uid="uid://wur2xg0fg5b" path="res://items/characters/survivor/survivor_appearance_skin.tres" id="3"]
+[ext_resource type="Resource" uid="uid://dj585b5krgsu0" path="res://items/characters/survivor/survivor_appearance_eyes.tres" id="4"]
+[ext_resource type="Resource" uid="uid://drxickicijd6o" path="res://items/characters/survivor/survivor_appearance_torso.tres" id="5"]
+[ext_resource type="Resource" uid="uid://dutdvcbsmo4hi" path="res://items/characters/survivor/survivor_appearance_mouth.tres" id="6"]
+[ext_resource type="Resource" path="res://weapons/melee/chopper/1/chopper_data.tres" id="7"]
+[ext_resource type="Resource" path="res://weapons/melee/hatchet/1/hatchet_data.tres" id="8"]
+[ext_resource type="Resource" uid="uid://c1068e0qnoh2r" path="res://items/characters/survivor/survivor_appearance_hat.tres" id="9"]
+[ext_resource type="Resource" path="res://weapons/melee/knife/1/knife_data.tres" id="10"]
+[ext_resource type="Resource" path="res://items/characters/survivor/survivor_effect_crate_chance.tres" id="11"]
+[ext_resource type="Resource" path="res://weapons/melee/fist/1/fist_data.tres" id="12"]
+[ext_resource type="Resource" path="res://items/characters/survivor/survivor_effect_gold_drops.tres" id="13"]
+[ext_resource type="Resource" path="res://items/characters/survivor/survivor_effect_less_hp_consumable.tres" id="14"]
+[ext_resource type="Resource" uid="uid://cphptjcu5ur7e" path="res://items/characters/survivor/survivor_effect_no_weapon_in_shop.tres" id="15"]
+[ext_resource type="Resource" path="res://items/characters/survivor/survivor_effect_crate_give_weapon.tres" id="16"]
+[ext_resource type="Resource" path="res://items/characters/survivor/survivor_effect_more_trees.tres" id="17"]
+[ext_resource type="Resource" path="res://weapons/melee/stick/1/stick_data.tres" id="19"]
+[ext_resource type="Resource" path="res://weapons/melee/fighting_stick/1/fighting_stick_data.tres" id="20"]
+[ext_resource type="Resource" path="res://weapons/melee/cactus_mace/1/cactus_mace_data.tres" id="21"]
+[ext_resource type="Resource" path="res://weapons/melee/spiky_shield/1/spiky_shield_data.tres" id="22"]
+[ext_resource type="Resource" path="res://weapons/melee/ghost_flint/1/ghost_flint_data.tres" id="23"]
+[ext_resource type="Resource" path="res://weapons/melee/wrench/1/wrench_data.tres" id="24"]
+[ext_resource type="Resource" path="res://weapons/ranged/slingshot/1/slingshot_data.tres" id="28"]
+[ext_resource type="Resource" path="res://weapons/ranged/wand/1/wand_data.tres" id="30"]
+[ext_resource type="Resource" path="res://weapons/ranged/icicle/1/icicle_data.tres" id="31"]
+[ext_resource type="Resource" uid="uid://dbant2hql1jkk" path="res://dlcs/dlc_1/weapons/melee/lute/1/lute_data.tres" id="33"]
+[ext_resource type="Resource" path="res://weapons/melee/awl/1/awl_data.tres" id="34"]
+[ext_resource type="Resource" path="res://weapons/melee/crowbar/1/crowbar_data.tres" id="35"]
+[ext_resource type="Resource" path="res://weapons/melee/whip/1/whip_data.tres" id="38"]
+[ext_resource type="Resource" path="res://weapons/ranged/blowgun/1/blowgun_data.tres" id="39"]
+[ext_resource type="Resource" path="res://weapons/ranged/molotov/1/molotov_data.tres" id="44"]
+[ext_resource type="Resource" path="res://weapons/ranged/pan_flute/1/pan_flute_data.tres" id="45"]
+[ext_resource type="Resource" path="res://items/characters/survivor/survivor_effect_extra_starting_weapon.tres" id="46"]
+[ext_resource type="Resource" path="res://weapons/melee/meat_tenderizer/1/meat_tenderizer_1_data.tres" id="47"]
+[ext_resource type="Resource" path="res://weapons/melee/flail/1/flail_1_data.tres" id="49"]
+[ext_resource type="Resource" path="res://weapons/ranged/carbon_bow/1/carbon_bow_1_data.tres" id="50"]
+[ext_resource type="Resource" path="res://items/characters/survivor/survivor_effect_max_weapons.tres" id="51"]
+[ext_resource type="Resource" path="res://weapons/melee/shovel/1/shovel_data.tres" id="52"]
+[ext_resource type="Resource" path="res://weapons/melee/sharp_tooth/1/sharp_tooth_data.tres" id="54"]
+
+[resource]
+script = ExtResource("1")
+banned_items = Array[String](["item_titanium_excess"])
+starting_weapons = Array[Resource]([ExtResource("10"), ExtResource("19"), ExtResource("12"), ExtResource("7"), ExtResource("20"), ExtResource("21"), ExtResource("8"), ExtResource("22"), ExtResource("23"), ExtResource("24"), ExtResource("28"), ExtResource("30"), ExtResource("31"), ExtResource("33"), ExtResource("34"), ExtResource("35"), ExtResource("52"), ExtResource("47"), ExtResource("38"), ExtResource("39"), ExtResource("44"), ExtResource("45"), ExtResource("49"), ExtResource("50"), ExtResource("54")])
+item_appearances = Array[Resource]([ExtResource("4"), ExtResource("9"), ExtResource("6"), ExtResource("3"), ExtResource("5")])
+my_id = "character_survivor"
+icon = ExtResource("2")
+name = "CHARACTER_SURVIVOR"
+effects = Array[Resource]([ExtResource("16"), ExtResource("15"), ExtResource("51"), ExtResource("17"), ExtResource("11"), ExtResource("13"), ExtResource("46"), ExtResource("14")])

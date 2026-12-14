@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bkp20x00gikhb"]
+
+[ext_resource type="Texture2D" uid="uid://yi6n51a1cp8k" path="res://items/all/00_base_game/grinds_magical_leaf/grinds_magical_leaf_icon.png" id="1"]
+[ext_resource type="Resource" uid="uid://6vnesa4dc7jr" path="res://items/all/00_base_game/grinds_magical_leaf/grinds_magical_leaf_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/grinds_magical_leaf/grinds_magical_leaf_effect_2.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/grinds_magical_leaf/grinds_magical_leaf_effect_1.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/grinds_magical_leaf/grinds_magical_leaf_effect_3.tres" id="5"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="6"]
+
+[resource]
+script = ExtResource("6")
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_max_hp", "stat_hp_regeneration", "stat_lifesteal"])
+my_id = "item_grinds_magical_leaf"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_GRINDS_MAGICAL_LEAF"
+tier = 3
+value = 110
+effects = Array[Resource]([ExtResource("4"), ExtResource("3"), ExtResource("5")])
+tracking_text = "STATS_GAINED"

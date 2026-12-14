@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="WeaponStats" format=3 uid="uid://o7rpux8d3ly3"]
+
+[ext_resource type="Script" uid="uid://bgqr1fma8jb1w" path="res://weapons/weapon_stats/weapon_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+damage = 10
+crit_chance = 0.0
+scaling_stats = Array[Array]([["stat_max_hp", 0.5]])

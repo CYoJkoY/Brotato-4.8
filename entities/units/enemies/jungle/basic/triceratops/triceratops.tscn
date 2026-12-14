@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://bjq6fgoo4mv7k"]
+
+[ext_resource type="Script" uid="uid://6tyepn15pqpy" path="res://entities/units/enemies/attack_behaviors/charging_attack_behavior.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://tqdl0ac3rame" path="res://entities/units/enemies/jungle/basic/triceratops/triceratops_meca.png" id="3"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/triceratops/triceratops_stats.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://do2pvpc0h852u" path="res://entities/units/enemies/jungle/basic/triceratops/triceratops.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://bm7whqg0e54jh" path="res://entities/units/enemies/jungle/basic/triceratops/triceratops_mutant.png" id="6"]
+[ext_resource type="Script" uid="uid://pua08tv50new" path="res://entities/units/movement_behaviors/detect_evolution_attack_behavior.gd" id="7"]
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 55.0
+
+[sub_resource type="CircleShape2D" id="3"]
+radius = 47.0106
+
+[sub_resource type="CircleShape2D" id="4"]
+radius = 40.0
+
+[node name="Enemy" unique_id=269690542 instance=ExtResource("2")]
+enemy_id = "triceratops"
+evolution_meca = ExtResource("3")
+evolution_mutant = ExtResource("6")
+stats = ExtResource("4")
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+position = Vector2(2, -38.1252)
+texture = ExtResource("5")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+position = Vector2(0, -36)
+shape = SubResource("2")
+
+[node name="Collision" parent="Hurtbox" index="0"]
+position = Vector2(0, -13)
+shape = SubResource("3")
+
+[node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(37693228) index="0"]
+position = Vector2(0, -20)
+shape = SubResource("4")
+
+[node name="MovementBehavior" parent="." index="6" unique_id=1369972738]
+should_target_vertically = true
+distance_to_target = 15.0
+
+[node name="AttackBehavior" parent="." index="7" unique_id=1548665345]
+script = ExtResource("7")
+
+[node name="AttackBehaviorNormal" type="Node2D" parent="AttackBehavior" index="0" unique_id=1245444996]
+script = ExtResource("1")
+max_range = 100
+range_Y = 15
+attack_anim_speed = 1.5
+charge_speed = 750.0
+target = 3
+
+[node name="AttackBehaviorMutant" type="Node2D" parent="AttackBehavior" index="1" unique_id=1719086342]
+script = ExtResource("1")
+max_range = 100
+range_Y = 15
+attack_anim_speed = 1.5
+charge_duration = 0.7
+charge_speed = 850.0
+target = 3
+
+[node name="AttackBehaviorMeca" type="Node2D" parent="AttackBehavior" index="2" unique_id=1639589497]
+script = ExtResource("1")
+max_range = 100
+range_Y = 15
+attack_anim_speed = 1.5
+charge_duration = 1.2
+charge_speed = 600.0
+target = 3
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

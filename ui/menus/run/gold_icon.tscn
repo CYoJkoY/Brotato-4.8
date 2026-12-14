@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://wemj86fu6met"]
+
+[ext_resource type="Texture2D" uid="uid://cq1jusosxiu4" path="res://items/materials/material_ui.png" id="1"]
+[ext_resource type="Script" uid="uid://b2c1nnwmaejux" path="res://ui/menus/run/gold_icon.gd" id="2"]
+
+[node name="GoldIcon" type="TextureRect" unique_id=1942949511]
+offset_right = 64.0
+offset_bottom = 64.0
+texture = ExtResource("1")
+stretch_mode = 4
+script = ExtResource("2")

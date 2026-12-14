@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ExplodingEffect" format=3 uid="uid://brsnyklh5dhfs"]
+
+[ext_resource type="PackedScene" uid="uid://ut3ocute5w" path="res://projectiles/explosion.tscn" id="1"]
+[ext_resource type="Script" uid="uid://d2xcmpttewq0p" path="res://effects/weapons/exploding_effect.gd" id="2"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="3"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("3")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("2")
+explosion_scene = ExtResource("1")
+scale = 2.0
+key = "effect_explode"
+custom_args = Array[Resource]([SubResource("1")])

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemPet" format=3 uid="uid://c1o6bi1yjlclo"]
+
+[ext_resource type="Resource" path="res://items/all/03_paws_n_claws/bot_o_mine/bot_o_mine.tres" id="1"]
+[ext_resource type="Resource" path="res://entities/units/pet/bot_o_mine/bot_o_mine_stats.tres" id="2"]
+[ext_resource type="Script" uid="uid://c8g1j0u8hf5xr" path="res://entities/units/pet/ItemPet.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://ba5xyqvt3kivs" path="res://entities/units/pet/bot_o_mine/bot_o_mine_icon.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://b2eyh2aey2nms" path="res://entities/units/pet/bot_o_mine/bot_o_mine_screen.png" id="5"]
+
+[resource]
+script = ExtResource("3")
+item_drop = ExtResource("1")
+stats = ExtResource("2")
+behaviour_description = "BOT_O_MINE_BEHAVIOUR_DESCRIPTION"
+show_hp = false
+show_dammage = false
+show_knoback_resistance = false
+show_material_dropped = false
+screen_example = ExtResource("5")
+my_id = "bot_o_mine_pet"
+icon = ExtResource("4")
+name = "BOT_O_MINE_NAME"

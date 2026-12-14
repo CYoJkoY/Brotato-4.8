@@ -1,0 +1,204 @@
+[gd_scene format=3 uid="uid://7friy65dnqm1"]
+
+[ext_resource type="PackedScene" uid="uid://cq76xj2fjfx68" path="res://entities/units/pet/pet.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://rb5ulcendlxy" path="res://entities/units/pet/doc_moth/doc_moth_head.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/pet/doc_moth/doc_moth_stats.tres" id="3"]
+[ext_resource type="Script" uid="uid://coebqmewawnvb" path="res://entities/units/movement_behaviors/patrol_around_the_map_movement_behavior.gd" id="4"]
+[ext_resource type="Script" uid="uid://b8mx0ypte403c" path="res://entities/units/pet/doc_moth/doc_moth.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://cdgyi21bceowh" path="res://entities/units/pet/doc_moth/doc_moth_body.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://5uev0q5lgdlt" path="res://entities/units/pet/doc_moth/doc_moth_wing_left_top.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://ck56awtipp5pt" path="res://entities/units/pet/doc_moth/doc_moth_wing_right_bot.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://bnyyipf8sk831" path="res://entities/units/pet/doc_moth/doc_moth_wing_right_top.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://bbtt8hwuo4170" path="res://entities/units/pet/doc_moth/doc_moth_wing_left_bot.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://dl3ol0neumqgp" path="res://particles/sprites/aura_effect.png" id="11"]
+[ext_resource type="Resource" path="res://entities/units/pet/doc_moth/doc_moth_effect_1.tres" id="12"]
+[ext_resource type="Resource" path="res://entities/units/pet/doc_moth/doc_moth_effect_2.tres" id="13"]
+[ext_resource type="Texture2D" uid="uid://codyhboqjvhcx" path="res://particles/sprites/particle_9.png" id="14"]
+[ext_resource type="AudioStream" uid="uid://ghxcnvn1g7b0" path="res://entities/units/pet/doc_moth/doc_moth_inside_enter_zone.wav" id="15"]
+[ext_resource type="AudioStream" uid="uid://ku2xehxoywn2" path="res://entities/units/pet/doc_moth/doc_moth_outside_exit_zone.wav" id="16"]
+
+[sub_resource type="ViewportTexture" id="28"]
+viewport_path = NodePath("Animation/SubViewport")
+
+[sub_resource type="Shader" id="5"]
+code = "shader_type canvas_item;
+render_mode blend_add;
+
+uniform float wave_speed = 1;
+uniform sampler2D tex_frg_4 : repeat_enable;
+uniform float wave_strenght = 0.1;
+uniform sampler2D TextureUniform;
+
+varying vec4 vertex_color;
+void vertex() { vertex_color = COLOR; }
+
+void fragment() {
+
+	vec3 n_out16p0 = vertex_color.rgb;
+
+	vec3 n_out2p0 = vec3(UV, 0.0);
+
+	vec3 n_out11p0 = vec3(UV, 0.0);
+
+	float n_out10p0 = TIME;
+
+	float n_out14p0 = wave_speed;
+
+	float n_out13p0 = n_out10p0 * n_out14p0;
+
+	vec3 n_out12p0 = n_out11p0 + vec3(n_out13p0);
+
+	vec4 tex_frg_4_read = texture(tex_frg_4, n_out12p0.xy);
+	vec3 n_out4p0 = tex_frg_4_read.rgb;
+	float n_out4p1 = tex_frg_4_read.a;
+
+	float n_out8p0 = wave_strenght;
+
+	float n_out6p0 = dot(n_out4p0, vec3(0.333333, 0.333333, 0.333333)) * n_out8p0;
+
+	float n_in9p1 = -0.50000;
+	float n_out9p0 = n_out8p0 * n_in9p1;
+
+	float n_out7p0 = n_out6p0 + n_out9p0;
+
+	vec3 n_out5p0 = n_out2p0 + vec3(n_out7p0);
+
+	vec3 n_out3p0;
+	float n_out3p1;
+	{
+		vec4 n_tex_read = texture(TextureUniform, n_out5p0.xy);
+		n_out3p0 = n_tex_read.rgb;
+		n_out3p1 = n_tex_read.a;
+	}
+
+	vec3 n_out15p0 = n_out16p0 * n_out3p0;
+
+	float n_out18p0 = vertex_color.a;
+
+	float n_out17p0 = n_out3p1 * n_out18p0;
+
+	COLOR.rgb = n_out15p0;
+	COLOR.a = n_out17p0;
+
+}"
+
+[sub_resource type="ShaderMaterial" id="6"]
+shader = SubResource("5")
+shader_parameter/wave_speed = 0.896
+shader_parameter/wave_strenght = 0.076
+shader_parameter/TextureUniform = ExtResource("11")
+
+[sub_resource type="CanvasItemMaterial" id="26"]
+blend_mode = 1
+
+[sub_resource type="Gradient" id="27"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="CircleShape2D" id="25"]
+radius = 200.0
+
+[node name="DocMoth" unique_id=130714102 instance=ExtResource("1")]
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("5")
+effects = Array[Resource]([ExtResource("12"), ExtResource("13")])
+color_player_modulation = Color(0.6, 1.6, 1.1, 1)
+hp_gained_tracking_id = "item_doc_moth"
+sound_enter_zone = ExtResource("15")
+sound_exit_zone = ExtResource("16")
+stats = ExtResource("3")
+
+[node name="SubViewport" type="SubViewport" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=1221905511]
+disable_3d = true
+transparent_bg = true
+size = Vector2i(150, 150)
+render_target_update_mode = 3
+
+[node name="offset" type="Node2D" parent="Animation/SubViewport" index="0" unique_id=1749646345]
+position = Vector2(75, 75)
+
+[node name="spbody" type="Sprite2D" parent="Animation/SubViewport/offset" index="0" unique_id=1568579680]
+texture = ExtResource("6")
+
+[node name="spwing_bot_left" type="Sprite2D" parent="Animation/SubViewport/offset/spbody" index="0" unique_id=585032096]
+show_behind_parent = true
+position = Vector2(-5, 6.9166)
+scale = Vector2(1.256, 1)
+texture = ExtResource("10")
+offset = Vector2(5, -6.9166)
+
+[node name="spwing_bot_right" type="Sprite2D" parent="Animation/SubViewport/offset/spbody" index="1" unique_id=1818763822]
+show_behind_parent = true
+position = Vector2(4, 6.9166)
+scale = Vector2(1.256, 1)
+texture = ExtResource("8")
+offset = Vector2(-4, -6.9166)
+
+[node name="spwing_top_left" type="Sprite2D" parent="Animation/SubViewport/offset/spbody" index="2" unique_id=1872446100]
+show_behind_parent = true
+position = Vector2(-5, 0.916599)
+scale = Vector2(1.256, 1)
+texture = ExtResource("7")
+offset = Vector2(5, -0.916599)
+
+[node name="spwing_top_right" type="Sprite2D" parent="Animation/SubViewport/offset/spbody" index="3" unique_id=859094511]
+show_behind_parent = true
+position = Vector2(5, 0.916599)
+scale = Vector2(1.256, 1)
+texture = ExtResource("9")
+offset = Vector2(-5, -0.916599)
+
+[node name="sp_head" type="Sprite2D" parent="Animation/SubViewport/offset/spbody" index="4" unique_id=618211185]
+position = Vector2(0, -6.0834)
+texture = ExtResource("2")
+offset = Vector2(0, 6.0834)
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="1" unique_id=2072580014]
+texture = SubResource("28")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+position = Vector2(0, 0)
+
+[node name="Hurtbox" parent="." index="2"]
+position = Vector2(0, 0)
+
+[node name="MovementBehavior" parent="." index="5" unique_id=1463225823]
+script = ExtResource("4")
+radius_factor = 0.8
+
+[node name="BurningParticles" parent="." index="8"]
+position = Vector2(0, 0)
+
+[node name="BoostZone" type="Area2D" parent="." index="10" unique_id=577127015]
+unique_name_in_owner = true
+collision_layer = 0
+collision_mask = 2
+
+[node name="aura" type="Sprite2D" parent="BoostZone" index="0" unique_id=547253833]
+modulate = Color(0.133333, 1, 0.592157, 0.352941)
+material = SubResource("6")
+position = Vector2(-0.500013, -0.499989)
+scale = Vector2(1.692, 1.692)
+texture = ExtResource("11")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="BoostZone/aura" index="0" unique_id=1382274798]
+material = SubResource("26")
+rotation = 1.81118
+scale = Vector2(0.769231, 0.769231)
+amount = 10
+texture = ExtResource("14")
+emission_shape = 1
+emission_sphere_radius = 75.48
+spread = 180.0
+gravity = Vector2(0, 0)
+color_ramp = SubResource("27")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BoostZone" index="1" unique_id=322883465]
+shape = SubResource("25")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." index="11" unique_id=126927499]
+bus = &"Sound"
+
+[connection signal="body_entered" from="BoostZone" to="." method="_on_BoostZone_body_entered"]
+[connection signal="body_exited" from="BoostZone" to="." method="_on_BoostZone_body_exited"]

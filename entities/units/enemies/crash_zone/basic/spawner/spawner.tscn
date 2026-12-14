@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://i7hkevd5f3wx"]
+
+[ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="1"]
+[ext_resource type="Script" uid="uid://orsvk1yrg08a" path="res://entities/units/movement_behaviors/follow_rand_pos_around_player_movement_behavior.gd" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/basic/spawner/spawner_stats.tres" id="3"]
+[ext_resource type="Script" uid="uid://cnn6l8u15thc2" path="res://entities/units/enemies/crash_zone/basic/spawner/spawner.gd" id="4"]
+[ext_resource type="PackedScene" uid="uid://cv0mh51tkemlq" path="res://entities/units/enemies/crash_zone/basic/junkie/junkie.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://b0tal8k1irr13" path="res://entities/units/enemies/crash_zone/basic/spawner/spawner.png" id="6"]
+
+[sub_resource type="CircleShape2D" id="4"]
+radius = 32.3883
+
+[sub_resource type="CircleShape2D" id="5"]
+radius = 48.5077
+
+[sub_resource type="CircleShape2D" id="6"]
+radius = 34.0
+
+[node name="Enemy" unique_id=28235525 instance=ExtResource("1")]
+script = ExtResource("4")
+enemy_to_spawn = ExtResource("5")
+enemy_id = "spawner"
+stats = ExtResource("3")
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+texture = ExtResource("6")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+position = Vector2(0, 0)
+shape = SubResource("4")
+
+[node name="Collision" parent="Hurtbox" index="0"]
+position = Vector2(0, 8)
+shape = SubResource("5")
+
+[node name="Hitbox" parent="." index="3" unique_id=37693228]
+position = Vector2(0, 8)
+
+[node name="Collision" parent="Hitbox" index="0"]
+position = Vector2(3, -2)
+shape = SubResource("6")
+
+[node name="MovementBehavior" parent="." index="6" unique_id=1369972738]
+script = ExtResource("2")
+range_around_player = 450
+range_randomization = 50
+allow_within = false
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

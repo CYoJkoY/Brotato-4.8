@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ExtraEnemyEffect" format=3 uid="uid://bb7mltmh2gs3r"]
+
+[ext_resource type="Resource" path="res://zones/common/bait/group_bait.tres" id="1"]
+[ext_resource type="Script" uid="uid://c1jin8bkbo6yv" path="res://effects/items/extra_enemy_effect.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+extra_group_data = ExtResource("1")
+key = "extra_enemies_next_wave"
+text_key = "effect_extra_enemies_next_wave"
+value = 1

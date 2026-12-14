@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://bluug71s53qpo"]
+
+[ext_resource type="Script" uid="uid://dt18kj81ahbrc" path="res://entities/units/enemies/enemy_data.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cxb6xt50mn2g3" path="res://entities/units/enemies/abyss/bosses/dead_whale/dead_whale.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+my_id = "boss_dead_whale"
+zone_id = 1
+scene = ExtResource("2")

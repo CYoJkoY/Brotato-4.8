@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b7oqk2g0r8y0l"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://0om52hn2ommh" path="res://items/all/00_base_game/lost_duck/lost_duck_icon.png" id="2"]
+[ext_resource type="Resource" uid="uid://dvyyxrix30ra4" path="res://items/all/00_base_game/lost_duck/lost_duck_appearance.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/lost_duck/lost_duck_effect_2.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/lost_duck/lost_duck_effect_1.tres" id="5"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_luck"])
+my_id = "item_lost_duck"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_LOST_DUCK"
+value = 25
+effects = Array[Resource]([ExtResource("5"), ExtResource("4")])

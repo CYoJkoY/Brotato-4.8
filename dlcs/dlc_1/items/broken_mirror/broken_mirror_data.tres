@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dlg7j58l3tlla"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://4utf1qt7tpt5" path="res://dlcs/dlc_1/items/broken_mirror/broken_mirror_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/broken_mirror/effects/broken_mirror_effect_0.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 0
+my_id = "item_broken_mirror"
+unlocked_by_default = true
+can_be_looted = false
+icon = ExtResource("2")
+name = "ITEM_BROKEN_MIRROR"
+tier = 2
+effects = Array[Resource]([ExtResource("3")])

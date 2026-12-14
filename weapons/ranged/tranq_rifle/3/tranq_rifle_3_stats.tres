@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://ccg0y7gn0xtoy"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://d1oe1lv0g6ppk" path="res://weapons/ranged/laser_gun/gun_silenced_sniper1_shot_04.wav" id="2"]
+[ext_resource type="PackedScene" uid="uid://dj0t4ci1fmnqb" path="res://projectiles/bullet/bullet_projectile.tscn" id="3"]
+
+[resource]
+script = ExtResource("1")
+can_bounce = false
+projectile_scene = ExtResource("3")
+cooldown = 111
+damage = 80
+crit_chance = 0.18
+crit_damage = 3.0
+max_range = 700
+knockback = 10
+scaling_stats = Array[Array]([["stat_ranged_damage", 1.8], ["stat_range", 0.2]])
+shooting_sounds = Array[Resource]([ExtResource("2")])
+sound_db_mod = -12

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://cw0xetfgj542q"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://deklfyrls8opj" path="res://weapons/melee_sounds/whoosh_swish_high_fast_03.wav" id="2"]
+[ext_resource type="AudioStream" uid="uid://bihfgpa2ag8ln" path="res://weapons/melee_sounds/whoosh_swish_high_fast_02.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://dkddlfvoxb50k" path="res://weapons/melee_sounds/whoosh_swish_high_fast_01.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://gwo6wm2b5tu8" path="res://weapons/melee_sounds/whoosh_swish_high_fast_04.wav" id="5"]
+[ext_resource type="PackedScene" uid="uid://c80tab6v56l4o" path="res://projectiles/boomerang/boomerang_projectile.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://i82y4g68ftuk" path="res://weapons/ranged/boomerang/boomerang_empty.png" id="7"]
+
+[resource]
+script = ExtResource("1")
+piercing_dmg_reduction = 0.0
+bounce_dmg_reduction = 0.0
+can_bounce = false
+projectile_speed = 900
+projectile_scene = ExtResource("6")
+cooldown = 15
+damage = 12
+crit_chance = 0.05
+crit_damage = 2.0
+max_range = 300
+scaling_stats = Array[Array]([["stat_melee_damage", 0.5], ["stat_speed", 0.75]])
+shooting_sounds = Array[Resource]([ExtResource("4"), ExtResource("3"), ExtResource("2"), ExtResource("5")])
+custom_on_cooldown_sprite = ExtResource("7")

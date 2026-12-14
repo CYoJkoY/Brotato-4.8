@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://uvy5rl3m03av"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cnbh8pqwrkeih" path="res://entities/units/enemies/jungle/elites/quetzalcoatlus/quetzalcoatlus_screen.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/elites/quetzalcoatlus/quetzalcoatlus_stats.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://387m0jbg8jr2" path="res://entities/units/enemies/jungle/elites/quetzalcoatlus/quetzalcoatlus_mutant.png" id="4"]
+
+[resource]
+script = ExtResource("1")
+is_elite = true
+stats = ExtResource("3")
+behaviour_description = "QUETZALCOATLUS_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("2")
+my_id = "quetzalcoatlus"
+icon = ExtResource("4")
+name = "QUETZALCOATLUS_NAME"
+is_mutant = true

@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://ctfxbsjma74l5"]
+
+[ext_resource type="Texture2D" uid="uid://b37wuh8qqjlvy" path="res://resources/themes/panel/outline_panel_simple.png" id="1"]
+[ext_resource type="PackedScene" path="res://ui/menus/pages/menu_codex/codex_icon_panel.tscn" id="2"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="3"]
+[ext_resource type="Script" uid="uid://c2iqljpxl0fko" path="res://ui/menus/pages/killed_by_container.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://cc4mumi1xiiqu" path="res://projectiles/bullet_hells/bullet_hell_icon.png" id="5"]
+
+[sub_resource type="StyleBoxTexture" id="3"]
+texture = ExtResource("1")
+region_rect = Rect2(0, 0, 128, 128)
+modulate_color = Color(0.290196, 0.290196, 0.290196, 1)
+
+[node name="KilledByContainer" type="VBoxContainer" unique_id=55436786]
+offset_right = 600.0
+offset_bottom = 268.0
+theme = ExtResource("3")
+script = ExtResource("4")
+bulletIcon = ExtResource("5")
+
+[node name="Label" type="Label" parent="." unique_id=302181334]
+layout_mode = 2
+text = "KILLED_BY"
+horizontal_alignment = 1
+
+[node name="enemy_label" type="Label" parent="." unique_id=115988754]
+layout_mode = 2
+text = "ENEMY_NAME"
+horizontal_alignment = 1
+
+[node name="IconPanel" parent="." unique_id=1272790019 instance=ExtResource("2")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("3")

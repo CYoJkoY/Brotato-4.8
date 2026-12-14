@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StatData" format=3 uid="uid://dtqiujcuycp8n"]
+
+[ext_resource type="Script" uid="uid://dw8fb32cvrhyk" path="res://items/upgrades/stat_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://0i5auw8y2y75" path="res://items/upgrades/health_regeneration/health_regen.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://2yae2aiykrf" path="res://items/stats/hp_regeneration.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+stat_name = "stat_hp_regeneration"
+icon = ExtResource("2")
+small_icon = ExtResource("3")
+is_primary_stat = true

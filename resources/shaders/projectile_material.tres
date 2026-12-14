@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://d2jgai6p1p1dd"]
+
+[ext_resource type="Shader" uid="uid://bt02pxqrb4hpc" path="res://resources/shaders/shader_double_color.gdshader" id="1"]
+
+[resource]
+resource_local_to_scene = true
+shader = ExtResource("1")
+shader_parameter/color_A = Color(1, 0, 0, 1)
+shader_parameter/color_B = Color(1, 1, 1, 1)

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StatData" format=3 uid="uid://d1de5n0g62kiv"]
+
+[ext_resource type="Script" uid="uid://dw8fb32cvrhyk" path="res://items/upgrades/stat_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ctc788k42rl8c" path="res://items/upgrades/range/range.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bnx77hxnuuun5" path="res://items/stats/range.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+stat_name = "stat_range"
+icon = ExtResource("2")
+small_icon = ExtResource("3")
+is_primary_stat = true

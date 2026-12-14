@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bigbvylo54xd5"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b7dkcqsovpnu0" path="res://items/all/00_base_game/baby_elephant/baby_elephant_icon.png" id="2"]
+[ext_resource type="Resource" uid="uid://sntyk6jbwnea" path="res://items/all/00_base_game/baby_elephant/baby_elephant_appearance.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/baby_elephant/baby_elephant_effect_1.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_luck", "pickup"])
+my_id = "item_baby_elephant"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_BABY_ELEPHANT"
+value = 22
+effects = Array[Resource]([ExtResource("4")])
+tracking_text = "DAMAGE_DEALT"

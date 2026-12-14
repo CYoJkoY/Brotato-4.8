@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://delvqk7ke7wa3"]
+
+[ext_resource type="Script" uid="uid://g3oqc8h65ac8" path="res://singletons/coop_service.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dg303n47dvd6q" path="res://ui/menus/global/key_ps_triangle.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dssyfpijrw2fo" path="res://ui/menus/global/key_xbox_y.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://vc4lmj6ktg6n" path="res://ui/menus/global/key_e.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://coqjkyegf3vxe" path="res://ui/menus/global/key_switch_b.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://b14cv1hsqv33" path="res://ui/menus/global/key_switch_y.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://ber66q2f7t2x2" path="res://ui/menus/global/key_space.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://bs5q7y1uo4urx" path="res://ui/menus/global/key_ps_cross.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://55u23ukpqrx0" path="res://ui/menus/global/key_xbox_a.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://dt7mfswivlchl" path="res://ui/menus/global/key_switch_x.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://d2pt0wleuhpgv" path="res://ui/menus/global/key_ps_square.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://xjivvyp2t2br" path="res://ui/menus/global/key_f.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://c5ubxa36nb1qa" path="res://ui/menus/global/key_xbox_x.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://comq8iu56hq28" path="res://ui/menus/global/key_ps_r1.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://2mxulr3hkhko" path="res://ui/menus/global/key_ps_l1.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://3cwfhr08jtgk" path="res://ui/menus/global/key_xbox_rb.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://6excqt1yu1u4" path="res://ui/menus/global/key_xbox_lb.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://nbtcr618gjs7" path="res://ui/menus/global/key_switch_positional_down.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://bejxv8kja8t6t" path="res://ui/menus/global/key_switch_positional_left.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://bqxkxs1kufyy0" path="res://ui/menus/global/key_switch_positional_right.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://frupyqiu2ukd" path="res://ui/menus/global/key_switch_positional_up.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://dm7mwepwevnhs" path="res://ui/menus/global/key_switch_l.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://bki2c0whcce4s" path="res://ui/menus/global/key_switch_r.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://c6pgso70pe843" path="res://ui/menus/global/key_switch_sl.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://c6slowk0gfoyo" path="res://ui/menus/global/key_switch_sr.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://x5alyf3xn75n" path="res://ui/menus/global/key_switch_a.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://c3tix2m2kwn1j" path="res://ui/menus/global/key_ps_circle.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://dukx5jx7r05fl" path="res://ui/menus/global/key_xbox_b.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://diimku55c2nf2" path="res://ui/menus/global/key_r.png" id="31"]
+
+[node name="CoopService" type="Node" unique_id=1769036520]
+script = ExtResource("1")
+additional_enemies_per_coop_player = 0.3
+additional_enemy_health_per_coop_player = 0.3
+additional_enemy_damage_per_coop_player = 0.08
+keyboard_ui_accept_icon = ExtResource("8")
+gamepad_xbox_ui_accept_icon = ExtResource("10")
+gamepad_playstation_ui_accept_icon = ExtResource("9")
+gamepad_switch_ui_accept_icon = ExtResource("5")
+keyboard_ui_select_icon = ExtResource("4")
+gamepad_xbox_ui_select_icon = ExtResource("15")
+gamepad_playstation_ui_select_icon = ExtResource("13")
+gamepad_switch_ui_select_icon = ExtResource("7")
+keyboard_ui_info_icon = ExtResource("14")
+gamepad_xbox_ui_info_icon = ExtResource("3")
+gamepad_playstation_ui_info_icon = ExtResource("2")
+gamepad_switch_ui_info_icon = ExtResource("12")
+gamepad_ltrigger_icon = ExtResource("19")
+gamepad_rtrigger_icon = ExtResource("18")
+keyboard_ui_coop_ban_icon = ExtResource("31")
+gamepad_xbox_ui_coop_ban_icon = ExtResource("30")
+gamepad_playstation_ui_coop_ban_icon = ExtResource("29")
+gamepad_switch_ui_coop_ban_icon = ExtResource("28")
+gamepad_switch_ltrigger_icon = ExtResource("24")
+gamepad_switch_rtrigger_icon = ExtResource("25")
+gamepad_playstation_ltrigger_icon = ExtResource("17")
+gamepad_playstation_rtrigger_icon = ExtResource("16")
+gamepad_switch_pos_down_icon = ExtResource("20")
+gamepad_switch_pos_up_icon = ExtResource("23")
+gamepad_switch_pos_right_icon = ExtResource("22")
+gamepad_switch_pos_left_icon = ExtResource("21")
+gamepad_switch_sl_icon = ExtResource("26")
+gamepad_switch_sr_icon = ExtResource("27")
+player_colors = [Color(0.7227, 0.99, 0.92763, 1), Color(0.95, 0.7277, 0.608, 1), Color(0.87451, 0.988235, 0.721569, 1), Color(0.99, 0.94842, 0.6336, 1)]

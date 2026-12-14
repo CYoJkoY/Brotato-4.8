@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://dux1artw7ppaj"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dopiirvmnqoli" path="res://entities/units/enemies/abyss/basic/viperfish/viperfish_icon.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/viperfish/viperfish_stats.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("3")
+behaviour_description = "VIPERFISH_BEHAVIOUR_DESCRIPTION"
+my_id = "viperfish"
+icon = ExtResource("2")
+name = "VIPERFISH_NAME"

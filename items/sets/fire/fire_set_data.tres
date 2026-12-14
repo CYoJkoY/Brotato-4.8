@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="SetData" format=3 uid="uid://d2eyqiiqffa48"]
+
+[ext_resource type="Script" uid="uid://chxkxc8wyshbo" path="res://items/sets/set_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/sets/fire/3/set_3_effect_1.tres" id="3"]
+[ext_resource type="Resource" path="res://items/sets/fire/6/set_6_effect_1.tres" id="8"]
+[ext_resource type="Resource" path="res://items/sets/fire/2/set_2_effect_1.tres" id="9"]
+[ext_resource type="Resource" path="res://items/sets/fire/4/set_4_effect_1.tres" id="11"]
+[ext_resource type="Resource" path="res://items/sets/fire/5/set_5_effect_1.tres" id="12"]
+
+[resource]
+script = ExtResource("1")
+my_id = "set_elemental"
+name = "WEAPON_CLASS_ELEMENTAL"
+set_bonuses = [[ExtResource("9")], [ExtResource("3")], [ExtResource("11")], [ExtResource("12")], [ExtResource("8")]]

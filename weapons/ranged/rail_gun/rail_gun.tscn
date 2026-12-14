@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://dkry56thyapti"]
+
+[ext_resource type="PackedScene" uid="uid://bb3i1y1jpxg1f" path="res://weapons/weapon.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://g4ppqx6ub5lw" path="res://weapons/ranged/rail_gun/rail_gun.png" id="2"]
+[ext_resource type="Script" uid="uid://bo008jcghahq3" path="res://weapons/ranged/rail_gun/railgun.gd" id="3"]
+[ext_resource type="Shader" uid="uid://bwibfb5clqjev" path="res://resources/shaders/outline.gdshader" id="4"]
+[ext_resource type="Texture2D" uid="uid://c6uvh4lypfouw" path="res://weapons/ranged/rail_gun/rail_gun_modulate.png" id="5"]
+[ext_resource type="Script" uid="uid://can5q3g1062ed" path="res://visual_effects/sprite_following_weapon.gd" id="6"]
+
+[sub_resource type="Gradient" id="3"]
+offsets = PackedFloat32Array(0, 0.34632, 0.714286, 1)
+colors = PackedColorArray(1, 0.445313, 0, 1, 1, 0.367188, 0.67865, 1, 0.464844, 0.548462, 1, 1, 0.504329, 0.921991, 0.990336, 1)
+
+[sub_resource type="ShaderMaterial" id="2"]
+resource_local_to_scene = true
+shader = ExtResource("4")
+shader_parameter/width = 2.0
+shader_parameter/alpha = 1.0
+shader_parameter/desaturation = 0.0
+shader_parameter/texture_size = Vector2(0, 0)
+shader_parameter/outline_color_0 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_1 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_2 = Color(0, 0, 0, 0)
+shader_parameter/outline_color_3 = Color(0, 0, 0, 0)
+
+[sub_resource type="CircleShape2D" id="1"]
+resource_local_to_scene = true
+radius = 72.4431
+
+[node name="RailGun" unique_id=1147784207 instance=ExtResource("1")]
+script = ExtResource("3")
+bullet_color_gradient = SubResource("3")
+throwned_projectile_texture = null
+throwned_projectile_hide = Array[NodePath]([])
+throwned_texture_duration = 0.5
+outline_shader_mat = SubResource("2")
+
+[node name="Sprite2D" parent="." index="0" unique_id=2142352091]
+position = Vector2(23, 1)
+texture = ExtResource("2")
+
+[node name="modulate_color_sprite" type="Sprite2D" parent="Sprite2D" index="0" unique_id=271760513]
+unique_name_in_owner = true
+texture = ExtResource("5")
+script = ExtResource("6")
+
+[node name="Muzzle" parent="Sprite2D" index="2" unique_id=1210862146]
+position = Vector2(48, -1)
+
+[node name="Attach" parent="Sprite2D" index="3" unique_id=1476680746]
+position = Vector2(1, 0)
+
+[node name="CollisionShape2D" parent="Range" parent_id_path=PackedInt32Array(988966627) index="0" unique_id=140108034]
+shape = SubResource("1")
+
+[node name="OneSecondTimer" type="Timer" parent="." index="3" unique_id=1322463788]
+
+[connection signal="timeout" from="OneSecondTimer" to="." method="_on_OneSecondTimer_timeout"]
+
+[editable path="Sprite2D/Hitbox"]

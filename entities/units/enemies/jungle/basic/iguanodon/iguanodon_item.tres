@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://mhtl6s0phsuh"]
+
+[ext_resource type="Texture2D" uid="uid://qeknnve3j31r" path="res://entities/units/enemies/jungle/basic/iguanodon/iguanodon_icon.png" id="1"]
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/iguanodon/iguanodon_stats.tres" id="3"]
+
+[resource]
+script = ExtResource("2")
+stats = ExtResource("3")
+behaviour_description = "IGUANODON_BEHAVIOUR_DESCRIPTION"
+my_id = "iguanodon"
+icon = ExtResource("1")
+name = "IGUANODON_NAME"

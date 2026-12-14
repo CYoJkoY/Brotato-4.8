@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="BonkDogEffect" format=3 uid="uid://du7858qi1n10m"]
+
+[ext_resource type="PackedScene" uid="uid://bwnmpke71fmjd" path="res://entities/units/pet/bonk_dog/bonk_dog.tscn" id="1"]
+[ext_resource type="Resource" uid="uid://bp28hth21ym4l" path="res://entities/units/pet/bonk_dog/bonk_dog_exploding_effect.tres" id="2"]
+[ext_resource type="Resource" uid="uid://cwvcw5ukd3lgd" path="res://entities/units/pet/bonk_dog/bonk_dog_weapon_stats.tres" id="3"]
+[ext_resource type="Script" uid="uid://b4mgxtxkdvdo8" path="res://effects/items/bonk_dog_effect.gd" id="4"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="5"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("5")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("4")
+weapon_stats = ExtResource("3")
+explosion_effect = ExtResource("2")
+scene = ExtResource("1")
+text_key = "EFFECT_PET_BONK_DOG"
+value = 1
+custom_args = Array[Resource]([SubResource("1")])

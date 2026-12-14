@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://bl8mioh1p27ix"]
+
+[ext_resource type="Script" uid="uid://dt18kj81ahbrc" path="res://entities/units/enemies/enemy_data.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://6x5jbepqk3dc" path="res://entities/units/enemies/crash_zone/elites/gargoyle/gargoyle.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+my_id = "elite_demon"
+scene = ExtResource("2")

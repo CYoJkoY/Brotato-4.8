@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dltdca3tflqhl"]
+
+[ext_resource type="Script" uid="uid://y4s41btxe68t" path="res://projectiles/bullet_hells/bullet_hell.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcs4uunu3xsb3" path="res://projectiles/bullet_hells/bullets_generator.gd" id="2"]
+[ext_resource type="PackedScene" path="res://projectiles/bullet_hells/bullet_hell_projectile.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://projectiles/bullet_hells/circle_of_bullets_0.tscn" id="4"]
+
+[node name="BulletHell" type="Node2D" unique_id=73080132]
+script = ExtResource("1")
+projectile_scene = ExtResource("3")
+projectile_damage = 3
+projectile_damage_increase_each_wave = 1.0
+projectile_speed = 100.0
+spawn_rate = 4.0
+
+[node name="circles" type="Node2D" parent="." unique_id=1286784681]
+script = ExtResource("2")
+anchor_position = 1
+offset_anchor_positon = Vector2(-64, -256)
+projectile_scene_override = ExtResource("4")
+duplication_constant_along = 1
+duplication_offset_position = Vector2(1200, 0)
+duplication_offset_start_cd = 1.0
+direction = Vector2(0, 1)
+position_spawn_randomness = Vector2(800, 0)
+sinusoidal_motion = Vector2(400, 0)
+sinusoidal_motion_speed = Vector2(0.7, 0)

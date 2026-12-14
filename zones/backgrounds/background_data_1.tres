@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="BackgroundData" format=3 uid="uid://cjgjigknssqdq"]
+
+[ext_resource type="Script" uid="uid://c076swqfofssb" path="res://zones/backgrounds/background_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://da0amnnrwa7g" path="res://resources/tiles/tiles_1.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://b3tq6te0n4xjp" path="res://resources/tiles/icon_1.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://duwkl4n5236s2" path="res://items/consumables/item_box/item_box.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://d2l7v1g8mynm" path="res://items/consumables/fruit/fruit.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://b38yw0a2uyr3v" path="res://items/consumables/legendary_item_box/legendary_item_box.png" id="6"]
+
+[resource]
+script = ExtResource("1")
+name = "BG_DIRT"
+icon = ExtResource("3")
+outline_color = Color(0.470588, 0.403922, 0.345098, 1)
+tiles_sprite = ExtResource("2")
+fruit_sprite = ExtResource("5")
+item_box_sprite = ExtResource("4")
+legendary_box_sprite = ExtResource("6")

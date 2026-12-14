@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://c2m1jwqduj230"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://g4fxvqgi2oax" path="res://entities/units/enemies/abyss/basic/firemane_anemone/firemane_anemone_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 15
+health_increase_each_wave = 7.0
+speed = 100
+speed_randomization = 25
+value = 2
+knockback_resistance = 0.6
+base_drop_chance = 0.02
+item_drop_chance = 0.02

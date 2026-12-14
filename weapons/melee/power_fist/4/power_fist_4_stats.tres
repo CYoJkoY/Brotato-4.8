@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="MeleeWeaponStats" format=3 uid="uid://dtwckc7vnw63m"]
+
+[ext_resource type="Script" uid="uid://demjjfnbhyj1j" path="res://weapons/weapon_stats/melee_weapon_stats.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://dkddlfvoxb50k" path="res://weapons/melee_sounds/whoosh_swish_high_fast_01.wav" id="2"]
+[ext_resource type="AudioStream" uid="uid://gwo6wm2b5tu8" path="res://weapons/melee_sounds/whoosh_swish_high_fast_04.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://deklfyrls8opj" path="res://weapons/melee_sounds/whoosh_swish_high_fast_03.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://bihfgpa2ag8ln" path="res://weapons/melee_sounds/whoosh_swish_high_fast_02.wav" id="5"]
+
+[resource]
+script = ExtResource("1")
+cooldown = 2
+damage = 80
+crit_chance = 0.01
+knockback = 15
+shooting_sounds = Array[Resource]([ExtResource("2"), ExtResource("5"), ExtResource("4"), ExtResource("3")])

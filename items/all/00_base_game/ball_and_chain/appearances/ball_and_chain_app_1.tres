@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemAppearanceData" format=3 uid="uid://l0vihj4dqnr5"]
+
+[ext_resource type="Texture2D" uid="uid://bg6mg7isg5bg" path="res://items/all/00_base_game/ball_and_chain/appearances/ball_and_chain_app_1.png" id="1"]
+[ext_resource type="Script" uid="uid://uud3k6ym61f1" path="res://items/global/item_appearance_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+sprite = ExtResource("1")
+position = 9
+display_priority = 2
+depth = -500.0

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="WaveData" format=3]
+
+[ext_resource type="Script" path="res://zones/wave_data.gd" id="1"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/008/d1_group_1b.tres" id="2"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/008/d3_group_viperfish.tres" id="3"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/008/group_1.tres" id="4"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/008/group_3.tres" id="5"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/008/d6_group_1b.tres" id="6"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/008/d5_group_1b.tres" id="7"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/008/group_2.tres" id="8"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/008/d0_group_1.tres" id="9"]
+
+[resource]
+script = ExtResource("1")
+wave_duration = 55
+groups_data = Array[Resource]([ExtResource("4"), ExtResource("8"), ExtResource("5"), ExtResource("9"), ExtResource("3"), ExtResource("2"), ExtResource("7"), ExtResource("6")])

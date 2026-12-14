@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://bf73qqoyldijj"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://cim41l2p4ulrl" path="res://items/sets/medical/medical_set_data.tres" id="2"]
+[ext_resource type="Resource" path="res://weapons/melee/meat_tenderizer/1/meat_tenderizer_1_stats.tres" id="3"]
+[ext_resource type="Resource" path="res://weapons/melee/meat_tenderizer/2/meat_tenderizer_2_data.tres" id="5"]
+[ext_resource type="Resource" uid="uid://bcvhgk08nyt5o" path="res://items/sets/blunt/blunt_set_data.tres" id="6"]
+[ext_resource type="Texture2D" uid="uid://4x208nb0otuj" path="res://weapons/melee/meat_tenderizer/meat_tenderizer_icon.png" id="7"]
+[ext_resource type="PackedScene" uid="uid://br2fany17pqph" path="res://weapons/melee/meat_tenderizer/meat_tenderizer.tscn" id="8"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_meat_tenderizer"
+sets = Array[Resource]([ExtResource("6"), ExtResource("2")])
+scene = ExtResource("8")
+stats = ExtResource("3")
+upgrades_into = ExtResource("5")
+my_id = "weapon_meat_tenderizer_1"
+unlocked_by_default = true
+icon = ExtResource("7")
+name = "WEAPON_MEAT_TENDERIZER"
+value = 20

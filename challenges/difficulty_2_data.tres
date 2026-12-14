@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://cut350bqu2p1y"]
+
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/difficulties/2/difficulty_2.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://d2l7v1g8mynm" path="res://items/consumables/fruit/fruit.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+description = "UNLOCK_DIFFICULTY_DESC"
+reward_type = 7
+reward = ExtResource("2")
+number = 2
+my_id = "unlock_difficulty_2"
+icon = ExtResource("3")
+name = "DIFFICULTY_NB"
+value = 2

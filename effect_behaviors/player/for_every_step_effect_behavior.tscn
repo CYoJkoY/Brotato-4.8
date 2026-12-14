@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bnop23x8i5xgo"]
+
+[ext_resource type="Script" uid="uid://cgcumli855yg2" path="res://effect_behaviors/player/for_every_step_effect_behavior.gd" id="1"]
+
+[node name="ForEveryStepEffectBehavior" type="Node2D" unique_id=99460970]
+script = ExtResource("1")

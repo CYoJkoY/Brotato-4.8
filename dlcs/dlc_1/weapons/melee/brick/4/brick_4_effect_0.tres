@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="NullDoubleValueEffect" format=3 uid="uid://b3cn4q1rjhogg"]
+
+[ext_resource type="Script" uid="uid://brkbfid1x8i3j" path="res://effects/weapons/null_double_value_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("1")
+value2 = 200.0
+key = "break_on_hit"
+text_key = "effect_break_on_hit"
+value = 1
+custom_args = Array[Resource]([SubResource("1")])

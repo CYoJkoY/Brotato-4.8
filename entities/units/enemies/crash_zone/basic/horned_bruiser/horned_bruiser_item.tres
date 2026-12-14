@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://cg4okat48tfc0"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cntd70ujf3l03" path="res://entities/units/enemies/crash_zone/basic/horned_bruiser/horned_bruiser_icon.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/basic/horned_bruiser/horned_bruiser_stats.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("3")
+behaviour_description = "HORNED_BRUISER_BEHAVIOUR_DESCRIPTION"
+my_id = "horned_bruiser"
+icon = ExtResource("2")
+name = "HORNED_BRUISER_NAME"

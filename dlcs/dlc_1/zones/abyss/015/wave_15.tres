@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="WaveData" format=3 uid="uid://j40qt0do6dcd"]
+
+[ext_resource type="Script" uid="uid://bicu71u5tnwqk" path="res://zones/wave_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://dj4csfc3hc188" path="res://dlcs/dlc_1/zones/abyss/015/d4_group_pufferfish_begin.tres" id="9"]
+[ext_resource type="Resource" uid="uid://dn2almqgf4yeu" path="res://dlcs/dlc_1/zones/abyss/015/d6_group_shielded_diplocaulus.tres" id="13"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/015/d6_group_infected_blobfish.tres" id="15"]
+
+[resource]
+script = ExtResource("1")
+groups_data = Array[Resource]([null, null, null, null, null, null, null, null, null, ExtResource("9"), null, ExtResource("13"), null, ExtResource("15")])

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b4j2ik8du8r2r"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cnve3k1mwxe6p" path="res://dlcs/dlc_1/items/pearl/pearl_icon.png" id="2"]
+[ext_resource type="Resource" uid="uid://berphnggkgc4i" path="res://dlcs/dlc_1/items/pearl/effects/pearl_effect_0.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/pearl/appearances/pearl_app_0.tres" id="4"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/pearl/effects/pearl_effect_1.tres" id="5"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 20
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["stat_luck"])
+my_id = "item_pearl"
+icon = ExtResource("2")
+name = "ITEM_PEARL"
+tier = 1
+value = 60
+effects = Array[Resource]([ExtResource("3"), ExtResource("5")])

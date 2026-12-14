@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://bm1mqori7884n"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://b6xcnd72ownv4" path="res://weapons/ranged/fireball/Fire 5 (DPS).mp3" id="2"]
+[ext_resource type="Texture2D" uid="uid://ca6yftbc8pkd4" path="res://weapons/ranged/fireball/fireball_reloading.png" id="7"]
+[ext_resource type="PackedScene" uid="uid://dqn14b05845iw" path="res://projectiles/fireball_projectile/fireball_projectile.tscn" id="8"]
+
+[resource]
+script = ExtResource("1")
+projectile_speed = 1500
+projectile_scene = ExtResource("8")
+cooldown = 50
+damage = 10
+accuracy = 0.95
+max_range = 450
+scaling_stats = Array[Array]([["stat_elemental_damage", 0.5]])
+shooting_sounds = Array[Resource]([ExtResource("2")])
+sound_db_mod = 0
+custom_on_cooldown_sprite = ExtResource("7")

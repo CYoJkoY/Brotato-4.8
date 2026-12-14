@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="PetEffect" format=3 uid="uid://df4tsn71oe4uu"]
+
+[ext_resource type="Script" uid="uid://mhst2od3lg82" path="res://effects/items/pet_effect.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dkmewesg6ctxd" path="res://entities/units/pet/dino_egg/dino_egg.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+scene = ExtResource("2")
+text_key = "EFFECT_DINO_EGG_2"
+value = 1

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://jj1vrnaxqt6g"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cudvnfu0wpvx8" path="res://dlcs/dlc_1/weapons/melee/sickle/sickle_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/melee/sickle/1/sickle_stats.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/melee/sickle/2/sickle_2_data.tres" id="4"]
+[ext_resource type="PackedScene" uid="uid://dw4sorue4wbwa" path="res://dlcs/dlc_1/weapons/melee/sickle/sickle.tscn" id="5"]
+[ext_resource type="Resource" uid="uid://557n0q50c2x3" path="res://dlcs/dlc_1/weapons/melee/sickle/1/sickle_effect_0.tres" id="6"]
+[ext_resource type="Resource" path="res://items/sets/support/support_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_sickle"
+sets = Array[Resource]([ExtResource("7")])
+scene = ExtResource("5")
+stats = ExtResource("3")
+upgrades_into = ExtResource("4")
+my_id = "weapon_sickle_1"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "WEAPON_SICKLE"
+value = 15
+effects = Array[Resource]([ExtResource("6")])

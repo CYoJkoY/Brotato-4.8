@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://btaye6ta8mcd3"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dt7bktr03bywp" path="res://entities/units/enemies/abyss/basic/bloated_pufferfish/bloated_pufferfish_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 6
+health_increase_each_wave = 3.0
+speed = 175
+damage_increase_each_wave = 1.25
+value = 2
+knockback_resistance = 0.7
+base_drop_chance = 0.03

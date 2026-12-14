@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="EffectBehaviorData" format=3 uid="uid://d4f5tyu5l8yr8"]
+
+[ext_resource type="PackedScene" uid="uid://bp0ldnx6uleos" path="res://effect_behaviors/enemies/charm_enemy_effect_behavior.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cjxy7xurxdd1w" path="res://items/global/effect_behavior_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+scene = ExtResource("1")

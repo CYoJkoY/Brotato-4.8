@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://e31ipby44jql"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dfwawf1gvqxvn" path="res://dlcs/dlc_1/items/lantern/lantern_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/lantern/effects/lantern_effect_0c.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/lantern/appearances/lantern_app_0.tres" id="4"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/lantern/effects/lantern_effect_1.tres" id="5"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/lantern/effects/lantern_effect_0d.tres" id="6"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/lantern/effects/lantern_effect_0b.tres" id="7"]
+[ext_resource type="Resource" uid="uid://cyebun0x3nutt" path="res://dlcs/dlc_1/items/lantern/effects/lantern_effect_2.tres" id="8"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["stat_percent_damage", "stat_range", "knockback"])
+my_id = "item_lantern"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_LANTERN"
+tier = 3
+value = 100
+effects = Array[Resource]([ExtResource("7"), ExtResource("3"), ExtResource("6"), ExtResource("5"), ExtResource("8")])

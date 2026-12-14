@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://dj7ey0e3ylwu3"]
+
+[ext_resource type="Texture2D" uid="uid://c8xm51pnknyev" path="res://items/stats/percent_damage.png" id="1"]
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://b78b8ib5w61c1" path="res://items/upgrades/percent_damage/percent_dmg_screen.png" id="3"]
+
+[resource]
+script = ExtResource("2")
+icon = ExtResource("1")
+name = "STAT_PERCENT_DAMAGE"
+subtitle = "PRIMARY"
+all_texts = Array[String](["MECHANISM_STAT_PERCENT_DAMAGE_DESC0"])
+all_images = Array[Texture2D]([ExtResource("3")])

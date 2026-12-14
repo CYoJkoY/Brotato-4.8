@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://3d0eac5ftkyf"]
+
+[ext_resource type="Resource" path="res://weapons/melee/fist/1/fist_data.tres" id="1"]
+[ext_resource type="Script" uid="uid://bxquaptypwqtl" path="res://items/characters/character_data.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://bmwvj75vi1hkl" path="res://items/characters/brawler/brawler_icon.png" id="3"]
+[ext_resource type="Resource" path="res://items/characters/brawler/brawler_eyes_appearance.tres" id="4"]
+[ext_resource type="Resource" path="res://items/characters/brawler/brawler_effect_1.tres" id="5"]
+[ext_resource type="Resource" path="res://items/characters/brawler/brawler_mouth_appearance.tres" id="6"]
+[ext_resource type="Resource" path="res://items/characters/brawler/brawler_effect_4.tres" id="7"]
+[ext_resource type="Resource" path="res://items/characters/brawler/brawler_effect_5.tres" id="8"]
+[ext_resource type="Resource" path="res://weapons/melee/claw/1/claw_data.tres" id="9"]
+[ext_resource type="Resource" path="res://items/characters/brawler/brawler_effect_2.tres" id="10"]
+[ext_resource type="Resource" path="res://items/characters/brawler/brawler_effect_3.tres" id="11"]
+[ext_resource type="Resource" path="res://weapons/melee/hand/1/hand_data.tres" id="12"]
+
+[resource]
+script = ExtResource("2")
+wanted_tags = Array[String](["stat_melee_damage"])
+banned_item_groups = Array[String](["ranged_damage"])
+starting_weapons = Array[Resource]([ExtResource("1"), ExtResource("12"), ExtResource("9")])
+item_appearances = Array[Resource]([ExtResource("4"), ExtResource("6")])
+my_id = "character_brawler"
+unlocked_by_default = true
+icon = ExtResource("3")
+name = "CHARACTER_BRAWLER"
+effects = Array[Resource]([ExtResource("5"), ExtResource("10"), ExtResource("11"), ExtResource("7"), ExtResource("8")])

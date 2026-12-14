@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bdsmncxkq74rk"]
+
+[ext_resource type="Texture2D" uid="uid://by6uy3cpsvwqf" path="res://items/all/00_base_game/garden/garden_icon.png" id="1"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/garden/garden_effect_1.tres" id="3"]
+
+[resource]
+script = ExtResource("2")
+tags = Array[String](["consumable", "structure"])
+my_id = "item_garden"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_GARDEN"
+tier = 1
+value = 50
+effects = Array[Resource]([ExtResource("3")])

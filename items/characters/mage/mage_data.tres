@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://bs0lvmk58ls1w"]
+
+[ext_resource type="Resource" path="res://weapons/melee/torch/1/torch_data.tres" id="1"]
+[ext_resource type="Script" uid="uid://bxquaptypwqtl" path="res://items/characters/character_data.gd" id="2"]
+[ext_resource type="Resource" path="res://weapons/ranged/taser/1/taser_data.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://dgd0eaqsgosdo" path="res://items/characters/mage/mage_icon.png" id="4"]
+[ext_resource type="Resource" path="res://weapons/melee/lightning_shiv/1/lightning_shiv_data.tres" id="5"]
+[ext_resource type="Resource" path="res://items/characters/mage/mage_eyes_appearance.tres" id="6"]
+[ext_resource type="Resource" path="res://items/characters/mage/mage_effect_3b.tres" id="7"]
+[ext_resource type="Resource" path="res://items/characters/mage/mage_effect_7.tres" id="8"]
+[ext_resource type="Resource" path="res://items/characters/mage/mage_mouth_appearance.tres" id="9"]
+[ext_resource type="Resource" path="res://items/characters/mage/mage_effect_8.tres" id="10"]
+[ext_resource type="Resource" path="res://items/characters/mage/mage_effect_2.tres" id="11"]
+[ext_resource type="Resource" path="res://weapons/ranged/icicle/1/icicle_data.tres" id="12"]
+[ext_resource type="Resource" path="res://items/characters/mage/mage_effect_3.tres" id="13"]
+[ext_resource type="Resource" path="res://weapons/ranged/wand/1/wand_data.tres" id="14"]
+[ext_resource type="Resource" path="res://weapons/ranged/smg/1/smg_data.tres" id="15"]
+[ext_resource type="Resource" path="res://weapons/ranged/double_barrel_shotgun/1/double_barrel_shotgun_data.tres" id="16"]
+[ext_resource type="Resource" path="res://items/characters/mage/mage_effect_9.tres" id="17"]
+[ext_resource type="Resource" path="res://weapons/melee/plank/1/plank_data.tres" id="18"]
+[ext_resource type="Resource" path="res://weapons/ranged/molotov/1/molotov_data.tres" id="19"]
+[ext_resource type="Resource" path="res://weapons/ranged/blowgun/1/blowgun_data.tres" id="25"]
+[ext_resource type="Resource" path="res://weapons/ranged/sticky_grenade/1/sticky_grenade_data.tres" id="28"]
+[ext_resource type="Resource" path="res://weapons/ranged/pan_flute/1/pan_flute_data.tres" id="30"]
+
+[resource]
+script = ExtResource("2")
+wanted_tags = Array[String](["stat_elemental_damage"])
+banned_item_groups = Array[String](["melee_damage", "ranged_damage", "melee_and_ranged_damage"])
+banned_upgrades = Array[String](["upgrade_melee_damage", "upgrade_ranged_damage"])
+banned_meca_stats = Array[String](["stat_melee_damage", "stat_ranged_damage"])
+starting_weapons = Array[Resource]([ExtResource("14"), ExtResource("1"), ExtResource("18"), ExtResource("3"), ExtResource("5"), ExtResource("12"), ExtResource("15"), ExtResource("16"), ExtResource("19"), ExtResource("25"), ExtResource("28"), ExtResource("30")])
+item_appearances = Array[Resource]([ExtResource("6"), ExtResource("9")])
+my_id = "character_mage"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "CHARACTER_MAGE"
+effects = Array[Resource]([ExtResource("11"), ExtResource("13"), ExtResource("7"), ExtResource("8"), ExtResource("10"), ExtResource("17")])

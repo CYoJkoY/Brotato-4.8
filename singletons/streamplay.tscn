@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cuuviluj0u0fd"]
+
+[ext_resource type="Script" uid="uid://da3bpn7rjg4o5" path="res://singletons/streamplay.gd" id="1"]
+
+[node name="streamplay" type="Node" unique_id=1869826951]
+script = ExtResource("1")

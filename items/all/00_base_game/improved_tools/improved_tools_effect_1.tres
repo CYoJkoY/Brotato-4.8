@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://caxmeeyyuljex"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+arg_value = 7
+
+[sub_resource type="Resource" id="2"]
+script = ExtResource("2")
+arg_index = 1
+arg_value = 6
+
+[resource]
+script = ExtResource("1")
+key = "stat_attack_speed"
+text_key = "effect_structures_cooldown_reduction"
+value = 50
+custom_key = "structures_cooldown_reduction"
+storage_method = 1
+custom_args = Array[Resource]([SubResource("1"), SubResource("2")])

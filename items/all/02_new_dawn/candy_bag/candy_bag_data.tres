@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dt4b2t5p5v5qe"]
+
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/candy_bag/candy_bag_effect_0.tres" id="1"]
+[ext_resource type="Resource" uid="uid://dhih1yu0227to" path="res://items/all/02_new_dawn/candy_bag/candy_bag_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/candy_bag/candy_bag_effect_1.tres" id="3"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://denxky08fhrg4" path="res://items/all/02_new_dawn/candy_bag/candy_bag_icon.png" id="5"]
+
+[resource]
+script = ExtResource("4")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("2")])
+my_id = "item_candy_bag"
+icon = ExtResource("5")
+name = "ITEM_CANDY_BAG"
+tier = 2
+value = 70
+effects = Array[Resource]([ExtResource("1"), ExtResource("3")])
+tracking_text = "stats_gained"

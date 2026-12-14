@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ScapegoatEffect" format=3 uid="uid://bhog1k81kd1qr"]
+
+[ext_resource type="Script" uid="uid://b4j8agixagjng" path="res://effects/items/scapegoat_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://dux0s1sw4c06m" path="res://entities/units/pet/scapegoat/scapegoat.tscn" id="3"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("1")
+revive_duration = 2.0
+scene = ExtResource("3")
+text_key = "EFFECT_PET_SCAPEGOAT"
+value = 1
+custom_args = Array[Resource]([SubResource("1")])

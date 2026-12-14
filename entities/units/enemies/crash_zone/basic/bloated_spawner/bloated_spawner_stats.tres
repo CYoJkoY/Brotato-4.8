@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://db0eexw5pu7ye"]
+
+[ext_resource type="Texture2D" uid="uid://bx07ac7s6mdnm" path="res://entities/units/enemies/crash_zone/basic/bloated_spawner/bloated_spawner_icon.png" id="1"]
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+icon = ExtResource("1")
+health = 10
+speed = 120
+damage_increase_each_wave = 0.85
+knockback_resistance = 0.7

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://mid67m654u2n"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/plastic_boots/plastic_boots_effect_0.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://cyjuirdtfb6eq" path="res://items/all/04_primal_dread/plastic_boots/plastic_boots_icon.png" id="3"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/plastic_boots/plastic_boots_effect_1.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/plastic_boots/plastic_boots_icon_appearante_right.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/plastic_boots/plastic_boots_icon_appearante_left.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("6"), ExtResource("5")])
+my_id = "item_plastic_boots"
+unlocked_by_default = true
+icon = ExtResource("3")
+name = "ITEM_PLASTIC_BOOTS"
+tier = 2
+value = 50
+effects = Array[Resource]([ExtResource("2"), ExtResource("4")])

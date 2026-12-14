@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://v4nab0s4djja"]
+
+[ext_resource type="Texture2D" uid="uid://iamx5am3jfdq" path="res://items/characters/chunky/chunky_icon.png" id="1"]
+[ext_resource type="Resource" path="res://weapons/ranged/potato_thrower/2/potato_thrower_2_data.tres" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_CHARACTER_DESC"
+reward_type = 1
+reward = ExtResource("2")
+my_id = "chal_chunky"
+icon = ExtResource("1")
+name = "CHARACTER_CHUNKY"

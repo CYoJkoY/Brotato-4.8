@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://b76ma0f5e427u"]
+
+[ext_resource type="Resource" path="res://weapons/ranged/double_barrel_shotgun/1/double_barrel_shotgun_data.tres" id="1"]
+[ext_resource type="Script" uid="uid://bxquaptypwqtl" path="res://items/characters/character_data.gd" id="2"]
+[ext_resource type="Resource" path="res://items/characters/veteran/appearances/veteran_app_back.tres" id="3"]
+[ext_resource type="Resource" path="res://weapons/ranged/smg/1/smg_data.tres" id="4"]
+[ext_resource type="Resource" path="res://weapons/ranged/rail_gun/1/rail_gun_1_data.tres" id="5"]
+[ext_resource type="Resource" path="res://items/characters/veteran/appearances/veteran_app_neck.tres" id="7"]
+[ext_resource type="Resource" path="res://weapons/ranged/molotov/1/molotov_data.tres" id="8"]
+[ext_resource type="Resource" path="res://weapons/ranged/machinegun/1/machinegun_data.tres" id="10"]
+[ext_resource type="Resource" path="res://weapons/ranged/sticky_grenade/1/sticky_grenade_data.tres" id="11"]
+[ext_resource type="Texture2D" uid="uid://du5sqh1vbugph" path="res://items/characters/veteran/veteran_icon.png" id="12"]
+[ext_resource type="Resource" path="res://items/characters/veteran/appearances/veteran_app_mouth.tres" id="13"]
+[ext_resource type="Resource" path="res://items/characters/veteran/appearances/veteran_app_aboveHead.tres" id="14"]
+[ext_resource type="Resource" path="res://items/characters/veteran/appearances/veteran_app_forehead.tres" id="15"]
+[ext_resource type="Resource" path="res://items/characters/veteran/appearances/veteran_app_eyes.tres" id="16"]
+[ext_resource type="Resource" path="res://items/characters/veteran/veteran_effect_1.tres" id="18"]
+[ext_resource type="Resource" path="res://items/characters/veteran/veteran_effect_2.tres" id="19"]
+[ext_resource type="Resource" uid="uid://3usbw6kxr1c5" path="res://items/characters/veteran/veteran_effect_damage_missing_health.tres" id="20"]
+[ext_resource type="Resource" path="res://items/characters/veteran/veteran_effect_no_cure_between_wave.tres" id="21"]
+[ext_resource type="Resource" path="res://items/characters/veteran/veteran_effect_more_horde.tres" id="22"]
+[ext_resource type="Resource" path="res://items/characters/veteran/veteran_effect_no_fruit_attracted.tres" id="23"]
+[ext_resource type="Resource" path="res://weapons/ranged/carbon_bow/1/carbon_bow_1_data.tres" id="24"]
+
+[resource]
+script = ExtResource("2")
+banned_item_groups = Array[String](["lifesteal", "lifesteal_and_hp_regeneration", "hp_regeneration"])
+banned_meca_stats = Array[String](["stat_hp_regeneration", "stat_lifesteal"])
+starting_weapons = Array[Resource]([ExtResource("1"), ExtResource("5"), ExtResource("4"), ExtResource("11"), ExtResource("8"), ExtResource("10"), ExtResource("24")])
+item_appearances = Array[Resource]([ExtResource("14"), ExtResource("3"), ExtResource("16"), ExtResource("15"), ExtResource("13"), ExtResource("7")])
+my_id = "character_veteran"
+unlocked_by_default = true
+icon = ExtResource("12")
+name = "CHARACTER_VETERAN"
+effects = Array[Resource]([ExtResource("20"), ExtResource("22"), ExtResource("21"), ExtResource("18"), ExtResource("19"), ExtResource("23")])

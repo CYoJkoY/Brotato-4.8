@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://sk74e6wupyh3"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bfbecwxil2ade" path="res://entities/units/enemies/jungle/basic/pachyrhinosaurus/pachyrhinosaurus_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 15
+health_increase_each_wave = 10.0
+speed = 275
+speed_randomization = 25
+damage_increase_each_wave = 1.1
+value = 4
+knockback_resistance = 0.7

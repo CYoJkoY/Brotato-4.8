@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://h0glcwy2j7ie"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Resource" path="res://weapons/melee/screwdriver/1/screwdriver_stats.tres" id="2"]
+[ext_resource type="Resource" path="res://weapons/melee/screwdriver/2/screwdriver_2_data.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://ble5xayadimkk" path="res://weapons/melee/screwdriver/screwdriver.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://b81s6y3fx3iuk" path="res://weapons/melee/screwdriver/screwdriver_icon.png" id="5"]
+[ext_resource type="Resource" path="res://weapons/melee/screwdriver/1/screwdriver_effect.tres" id="6"]
+[ext_resource type="Resource" uid="uid://cid2bdy5e2eib" path="res://items/sets/tool/tool_set_data.tres" id="8"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_screwdriver"
+sets = Array[Resource]([ExtResource("8")])
+scene = ExtResource("4")
+stats = ExtResource("2")
+upgrades_into = ExtResource("3")
+my_id = "weapon_screwdriver_1"
+unlocked_by_default = true
+icon = ExtResource("5")
+name = "WEAPON_SCREWDRIVER"
+value = 10
+effects = Array[Resource]([ExtResource("6")])

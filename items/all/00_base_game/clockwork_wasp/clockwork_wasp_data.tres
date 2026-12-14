@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ccjivwrb5jg76"]
+
+[ext_resource type="Texture2D" uid="uid://buq0tkrnd7ugw" path="res://items/all/00_base_game/clockwork_wasp/clockwork_wasp_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/clockwork_wasp/effects/clockwork_wasp_effect_1.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/clockwork_wasp/effects/clockwork_wasp_effect_0.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/clockwork_wasp/appearances/clockwork_wasp_app_0.tres" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+
+[resource]
+script = ExtResource("5")
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["structure", "stat_speed"])
+my_id = "item_clockwork_wasp"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_CLOCKWORK_WASP"
+tier = 1
+value = 45
+effects = Array[Resource]([ExtResource("2"), ExtResource("3")])

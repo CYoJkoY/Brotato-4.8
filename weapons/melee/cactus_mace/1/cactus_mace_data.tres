@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://1o3qrvji1h4r"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://c4llxunbbg6w4" path="res://weapons/melee/cactus_mace/cactus_mace_icon.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://b4njrxsb72gye" path="res://weapons/melee/cactus_mace/cactus_mace.tscn" id="3"]
+[ext_resource type="Resource" path="res://weapons/melee/cactus_mace/1/cactus_mace_stats.tres" id="4"]
+[ext_resource type="Resource" uid="uid://dpn0xxcyrqybj" path="res://weapons/melee/cactus_mace/1/cactus_mace_effect_1.tres" id="5"]
+[ext_resource type="Resource" path="res://weapons/melee/cactus_mace/2/cactus_mace_2_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://bs4qyycdo5bm4" path="res://items/sets/primitive/primitive_set_data.tres" id="7"]
+[ext_resource type="Resource" uid="uid://bbpbl780ujohl" path="res://items/sets/heavy/heavy_set_data.tres" id="8"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_cacti_club"
+sets = Array[Resource]([ExtResource("7"), ExtResource("8")])
+scene = ExtResource("3")
+stats = ExtResource("4")
+upgrades_into = ExtResource("6")
+my_id = "weapon_cacti_club_1"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "WEAPON_CACTI_CLUB"
+value = 20
+effects = Array[Resource]([ExtResource("5")])

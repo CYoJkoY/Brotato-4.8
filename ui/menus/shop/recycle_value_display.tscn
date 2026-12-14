@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://b2e2ldy0m81hp"]
+
+[ext_resource type="Script" uid="uid://wiupkor277bj" path="res://ui/menus/shop/recycle_value_display.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cq1jusosxiu4" path="res://items/materials/material_ui.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://ditjvtvau8onx" path="res://items/materials/meca_part_ui.png" id="3"]
+
+[node name="RecycleValueDisplay" type="HBoxContainer" unique_id=1242062628]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+theme_override_constants/separation = 6
+alignment = 1
+script = ExtResource("1")
+
+[node name="TextLabel" type="Label" parent="." unique_id=1860075246]
+layout_mode = 2
+size_flags_vertical = 6
+
+[node name="Spacer" type="Control" parent="." unique_id=1242155952]
+custom_minimum_size = Vector2(12, 0)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="MaterialsLabel" type="Label" parent="." unique_id=1338299856]
+layout_mode = 2
+size_flags_vertical = 6
+
+[node name="MaterialsIcon" type="TextureRect" parent="." unique_id=1236104916]
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MecaPartsLabel" type="Label" parent="." unique_id=2089910494]
+layout_mode = 2
+size_flags_vertical = 6
+
+[node name="MecaPartsIcon" type="TextureRect" parent="." unique_id=1292215356]
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 6

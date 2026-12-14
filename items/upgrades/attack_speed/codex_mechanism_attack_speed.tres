@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://4jf6dm66gjvy"]
+
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bdhh4s3s04e4l" path="res://items/stats/attack_speed.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bucia771q6cnp" path="res://items/upgrades/attack_speed/attack_speed_screen.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+name = "STAT_ATTACK_SPEED"
+subtitle = "PRIMARY"
+all_texts = Array[String](["MECHANISM_STAT_ATTACK_SPEED_DESC0"])
+all_images = Array[Texture2D]([ExtResource("3")])

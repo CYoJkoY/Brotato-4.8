@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://dnb7144x1ntd6"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "consumable_heal_over_time"
+text_key = "effect_consumable_heal_over_time"
+value = 4
+storage_method = 2

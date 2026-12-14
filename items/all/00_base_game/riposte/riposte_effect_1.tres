@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ChanceStatDamageEffect" format=3 uid="uid://c3ic4vq5kg77d"]
+
+[ext_resource type="Script" uid="uid://ddtmyne6tyvk1" path="res://effects/items/chance_stat_damage_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+chance = 100
+key = "stat_melee_damage"
+text_key = "EFFECT_DEAL_DMG_WHEN_DODGE"
+value = 300
+custom_key = "dmg_on_dodge"
+storage_method = 1

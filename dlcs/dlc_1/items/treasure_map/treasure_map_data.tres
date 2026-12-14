@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dplkugxbnyy2j"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b3cicgy07rng" path="res://dlcs/dlc_1/items/treasure_map/treasure_map_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/treasure_map/effects/treasure_map_effect_0.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 5
+tags = Array[String](["stat_luck"])
+my_id = "item_treasure_map"
+icon = ExtResource("2")
+name = "ITEM_TREASURE_MAP"
+tier = 1
+value = 35
+effects = Array[Resource]([ExtResource("3")])
+tracking_text = "items_found"

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c14pcmulmh0by"]
+
+[ext_resource type="Script" uid="uid://dcrag2dwludgv" path="res://singletons/run_data.gd" id="1"]
+
+[node name="RunData" type="Node" unique_id=473232701]
+script = ExtResource("1")

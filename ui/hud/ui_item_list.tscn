@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bxic3kebd7ahb"]
+
+[ext_resource type="Script" uid="uid://dbqe7v3sk3ka" path="res://ui/hud/ui_item_list.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://djw6gyi6e1788" path="res://ui/hud/ui_item_element.tscn" id="2"]
+
+[node name="UIItemList" type="HBoxContainer" unique_id=6592326]
+alignment = 2
+script = ExtResource("1")
+element_scene = ExtResource("2")

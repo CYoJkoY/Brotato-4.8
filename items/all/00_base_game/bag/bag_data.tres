@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bb3c4cw5gggvb"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/bag/bag_effect_2.tres" id="1"]
+[ext_resource type="Resource" uid="uid://yi6qmda1tsh7" path="res://items/all/00_base_game/bag/bag_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/bag/bag_effect_1.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://543v3hyt5sf3" path="res://items/all/00_base_game/bag/bag_icon.png" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+
+[resource]
+script = ExtResource("5")
+max_nb = 3
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_luck", "exploration", "economy"])
+my_id = "item_bag"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "ITEM_BAG"
+value = 15
+effects = Array[Resource]([ExtResource("3"), ExtResource("1")])
+tracking_text = "MATERIALS_GAINED"

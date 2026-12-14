@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ddu84is0krjat"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/lure/lure_effect_1.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/lure/lure_effect_2.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://brwwjnojqnbwt" path="res://items/all/00_base_game/lure/lure_icon.png" id="3"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="4"]
+
+[resource]
+script = ExtResource("4")
+tags = Array[String](["stat_hp_regeneration"])
+my_id = "item_lure"
+icon = ExtResource("3")
+name = "ITEM_LURE"
+tier = 1
+value = 34
+effects = Array[Resource]([ExtResource("1"), ExtResource("2")])

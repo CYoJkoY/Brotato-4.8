@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://x21sk00ry3q6"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/poisonous_tonic/poisonous_tonic_effect_3.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/poisonous_tonic/poisonous_tonic_effect_1.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/poisonous_tonic/poisonous_tonic_effect_4.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/poisonous_tonic/poisonous_tonic_effect_2.tres" id="4"]
+[ext_resource type="Resource" uid="uid://bwgfjt6wbui4v" path="res://items/all/00_base_game/poisonous_tonic/poisonous_tonic_appearance.tres" id="5"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="6"]
+[ext_resource type="Texture2D" uid="uid://7ulmxfamo027" path="res://items/all/00_base_game/poisonous_tonic/poisonous_tonic_icon.png" id="7"]
+
+[resource]
+script = ExtResource("6")
+item_appearances = Array[Resource]([ExtResource("5")])
+tags = Array[String](["stat_attack_speed", "stat_crit_chance", "stat_range"])
+my_id = "item_poisonous_tonic"
+unlocked_by_default = true
+icon = ExtResource("7")
+name = "ITEM_POISONOUS_TONIC"
+tier = 2
+value = 80
+effects = Array[Resource]([ExtResource("2"), ExtResource("4"), ExtResource("1"), ExtResource("3")])

@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bgkx8uydusalv"]
+
+[ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="1"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/lystrosaurus/lystrosaurus_stats.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://da2dydq6rr7jw" path="res://entities/units/enemies/jungle/basic/lystrosaurus/lystrosaurus.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://di465cup0od77" path="res://entities/units/enemies/jungle/basic/lystrosaurus/lystrosaurus_meca.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://kumqcj8eiw82" path="res://entities/units/enemies/jungle/basic/lystrosaurus/lystrosaurus_mutant.png" id="5"]
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 22.0
+
+[node name="Enemy3" unique_id=1919563346 instance=ExtResource("1")]
+enemy_id = "lystrosaurus"
+to_be_removed_in_priority = true
+evolution_meca = ExtResource("4")
+evolution_mutant = ExtResource("5")
+stats = ExtResource("2")
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+texture = ExtResource("3")
+
+[node name="Collision" parent="." index="1" unique_id=886401514]
+shape = SubResource("2")
+
+[editable path="Hurtbox"]
+[editable path="Hitbox"]

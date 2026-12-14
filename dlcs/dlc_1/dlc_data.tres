@@ -1,0 +1,77 @@
+[gd_resource type="Resource" format=3 uid="uid://c04x0bq615nco"]
+
+[ext_resource type="Script" uid="uid://c8o81e1rd4tdv" path="res://dlcs/dlc_1/dlc_1_data.gd" id="1"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/backgrounds/dlc_1_background_data_0.tres" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/resources/graphics/codex_mechanism_curse.tres" id="3"]
+[ext_resource type="AudioStream" uid="uid://jxcsqu1bodn8" path="res://dlcs/dlc_1/resources/music/Adonai - Thalassophobia.mp3" id="6"]
+[ext_resource type="AudioStream" uid="uid://dcya4jhqowpg3" path="res://dlcs/dlc_1/resources/music/Adonai - Covert Sub.mp3" id="67"]
+[ext_resource type="AudioStream" uid="uid://ctj33oki807aq" path="res://dlcs/dlc_1/resources/music/Adonai - Sonar.mp3" id="98"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/consumables/poisoned_fruit_data.tres" id="108"]
+[ext_resource type="AudioStream" uid="uid://s5ostwykgt2s" path="res://dlcs/dlc_1/resources/music/Adonai - Shipwrecked.mp3" id="113"]
+[ext_resource type="AudioStream" uid="uid://du5i64l7ax5md" path="res://dlcs/dlc_1/resources/music/Adonai - Currents.mp3" id="159"]
+[ext_resource type="AudioStream" uid="uid://bixwjufygnmt3" path="res://dlcs/dlc_1/resources/music/Adonai - Kora.mp3" id="160"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/000_in_all_zones/group_1.tres" id="162"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/title_screen_background/abyssal_terrors_title_screen_data.tres" id="163"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/backgrounds/dlc_1_background_data_2.tres" id="174"]
+[ext_resource type="Resource" path="res://zones/zone_2_abyss/backgrounds/dlc_1_background_data_1.tres" id="175"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/crab/crab_item.tres" id="176"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/blobfish/blobfish_item.tres" id="177"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/colossal_squid/colossal_squid_item.tres" id="178"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/anglerfish/anglerfish_item.tres" id="179"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/elites/giant_isopod/giant_isopod_item.tres" id="180"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/dragonfish/dragonfish_item.tres" id="181"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/elites/bat/bat_item.tres" id="182"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/bosses/dead_whale/dead_whale_item.tres" id="183"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/goblin_shark/goblin_shark_item.tres" id="184"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/hermit/hermit_item.tres" id="185"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/elites/giant/giant_item.tres" id="186"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/diplocaulus/diplocaulus_item.tres" id="187"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/iron_lung/iron_lung_item.tres" id="188"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/bosses/eel/eel_item.tres" id="189"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/elites/impaled_worm/impaled_worn_item.tres" id="190"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/evil_mob_swimmer/evil_mob_swimmer_item.tres" id="191"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/anemone/anemone_item.tres" id="192"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/elites/prisoner/prisoner_item.tres" id="193"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/plankton/plankton_item.tres" id="194"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/elites/turtle/turtle_item.tres" id="195"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/walrus/walrus_item.tres" id="196"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/elites/jellyfish/jellyfish_item.tres" id="197"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/sea_pig/sea_pig_item.tres" id="198"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/vampire_squid/vampire_squid_item.tres" id="199"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/looting_pig/looting_pig_item.tres" id="200"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/pufferfish/pufferfish_item.tres" id="201"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/narwhal/narwhal_item.tres" id="202"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/clam/clam_item.tres" id="203"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/elites/spider_crab/spider_crab_item.tres" id="204"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/elites/megalodon/megalodon_item.tres" id="205"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/stargazer/stargazer_item.tres" id="206"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/viperfish/viperfish_item.tres" id="207"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/lobster/lobster_item.tres" id="208"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/stonefish/stonefish_item.tres" id="209"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/shrimp/shrimp_item.tres" id="210"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/infected_blobfish/infected_blobfish_item.tres" id="211"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/shielded_diplocaulus/shielded_diplocaulus_item.tres" id="212"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/spiky_lung/spiky_lung_item.tres" id="213"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/firemane_anemone/firemane_anemone_item.tres" id="214"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/bloated_pufferfish/bloated_pufferfish_item.tres" id="215"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/brainy_squid/brainy_squid_item.tres" id="216"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/scaled_goblin_shark/scaled_goblin_shark_item.tres" id="217"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/scaled_stargazer/scaled_stargazer_item.tres" id="218"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/cool_walrus/cool_walrus_item.tres" id="219"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/mad_dragonfish/mad_dragonfish_item.tres" id="220"]
+
+[resource]
+script = ExtResource("1")
+base_item_curse_chance = 0.0
+max_curse_item_chance = 0.15
+poisoned_fruit = ExtResource("108")
+my_id = "abyssal_terrors"
+groups_in_all_zones = Array[Resource]([ExtResource("162")])
+backgrounds = Array[Resource]([ExtResource("2"), ExtResource("175"), ExtResource("174")])
+entities_items = Array[Resource]([ExtResource("192"), ExtResource("179"), ExtResource("182"), ExtResource("177"), ExtResource("203"), ExtResource("178"), ExtResource("176"), ExtResource("183"), ExtResource("187"), ExtResource("181"), ExtResource("189"), ExtResource("191"), ExtResource("186"), ExtResource("180"), ExtResource("184"), ExtResource("185"), ExtResource("190"), ExtResource("188"), ExtResource("197"), ExtResource("208"), ExtResource("200"), ExtResource("205"), ExtResource("202"), ExtResource("194"), ExtResource("193"), ExtResource("201"), ExtResource("198"), ExtResource("210"), ExtResource("204"), ExtResource("206"), ExtResource("209"), ExtResource("195"), ExtResource("199"), ExtResource("207"), ExtResource("196"), ExtResource("214"), ExtResource("211"), ExtResource("212"), ExtResource("220"), ExtResource("217"), ExtResource("213"), ExtResource("215"), ExtResource("218"), ExtResource("216"), ExtResource("219")])
+music_tracks = Array[Resource]([ExtResource("67"), ExtResource("159"), ExtResource("160"), ExtResource("113"), ExtResource("98"), ExtResource("6")])
+title_screen_backgrounds = Array[Resource]([ExtResource("163")])
+codex_mechanics = Array[Resource]([ExtResource("3")])
+tracked_items = {
+"item_spyglass": 0
+}

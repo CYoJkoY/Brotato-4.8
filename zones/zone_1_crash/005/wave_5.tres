@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="WaveData" format=3 uid="uid://c7c2kretdhmcj"]
+
+[ext_resource type="Script" uid="uid://bicu71u5tnwqk" path="res://zones/wave_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://bbdr1nxfw2ytr" path="res://zones/zone_1_crash/005/d1_group_1.tres" id="2"]
+[ext_resource type="Resource" uid="uid://d0bfdvo1rflog" path="res://zones/zone_1_crash/005/d2_group_1.tres" id="3"]
+[ext_resource type="Resource" uid="uid://202hcc7gawxy" path="res://zones/zone_1_crash/005/d4_group_1.tres" id="4"]
+[ext_resource type="Resource" uid="uid://c3uod78ndavom" path="res://zones/zone_1_crash/005/group_3.tres" id="5"]
+[ext_resource type="Resource" uid="uid://tncrt8kmrpds" path="res://zones/zone_1_crash/005/group_2.tres" id="6"]
+[ext_resource type="Resource" uid="uid://c8qjhgr2y5gea" path="res://zones/zone_1_crash/005/group_1.tres" id="7"]
+[ext_resource type="Resource" uid="uid://wcjktockdydu" path="res://zones/zone_1_crash/005/d6_group_1.tres" id="8"]
+
+[resource]
+script = ExtResource("1")
+wave_duration = 40
+groups_data = Array[Resource]([ExtResource("7"), ExtResource("6"), ExtResource("5"), ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("8")])

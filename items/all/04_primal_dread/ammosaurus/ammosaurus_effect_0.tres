@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="PetEffect" format=3 uid="uid://cbht4ofkgf26e"]
+
+[ext_resource type="Script" uid="uid://mhst2od3lg82" path="res://effects/items/pet_effect.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://ddjn1cjrs47n8" path="res://entities/units/pet/ammosaurus/ammosaurus.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+scene = ExtResource("2")
+text_key = "EFFECT_PET_AMMOSAURUS"
+value = 1

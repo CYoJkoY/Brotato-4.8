@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cg6rwjp6jck8p"]
+
+[ext_resource type="PackedScene" uid="uid://c7mp3hvum4bey" path="res://projectiles/player_projectile.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://bhhta6cy11mqr" path="res://projectiles/spike/spike.png" id="2"]
+[ext_resource type="Script" uid="uid://cnm5qt3cwj3mr" path="res://projectiles/delayed_player_projectile.gd" id="3"]
+
+[node name="BulletSpike" unique_id=2088766728 instance=ExtResource("1")]
+script = ExtResource("3")
+
+[node name="Sprite2D" parent="." index="0" unique_id=1267947452]
+texture = ExtResource("2")
+
+[node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(1520452848) index="0" unique_id=1139598001]
+position = Vector2(24, 0)
+
+[editable path="Hitbox"]

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://cvqm02vi0gsqx"]
+
+[ext_resource type="Resource" path="res://weapons/melee/rock/4/rock_4_effect_1.tres" id="1"]
+[ext_resource type="Resource" path="res://weapons/melee/rock/4/rock_4_stats.tres" id="2"]
+[ext_resource type="Resource" path="res://weapons/melee/rock/4/rock_4_effect_2.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://cyxf7ygsamhs5" path="res://weapons/melee/rock/rock.tscn" id="4"]
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://crsh8nqxewwb8" path="res://weapons/melee/rock/rock_icon.png" id="6"]
+[ext_resource type="Resource" uid="uid://bcvhgk08nyt5o" path="res://items/sets/blunt/blunt_set_data.tres" id="7"]
+[ext_resource type="Resource" uid="uid://bs4qyycdo5bm4" path="res://items/sets/primitive/primitive_set_data.tres" id="8"]
+
+[resource]
+script = ExtResource("5")
+weapon_id = "weapon_rock"
+sets = Array[Resource]([ExtResource("8"), ExtResource("7")])
+scene = ExtResource("4")
+stats = ExtResource("2")
+my_id = "weapon_rock_4"
+unlocked_by_default = true
+icon = ExtResource("6")
+name = "WEAPON_ROCK"
+tier = 3
+value = 91
+effects = Array[Resource]([ExtResource("3"), ExtResource("1")])

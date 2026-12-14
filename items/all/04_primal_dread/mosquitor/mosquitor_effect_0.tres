@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="MosquitorEffect" format=3 uid="uid://dfcatuanfx8sl"]
+
+[ext_resource type="Script" uid="uid://bw4al6toj80uh" path="res://effects/items/mosquitor_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcl26vi66yn7h" path="res://items/global/custom_arg.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://rax856xiq8ys" path="res://entities/units/pet/mosquitor/mosquitor.tscn" id="3"]
+[ext_resource type="Resource" uid="uid://mhc60pvqm8mp" path="res://entities/units/pet/mosquitor/mosquitor_weapon_stats.tres" id="4"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+arg_index = 1
+arg_sign = 2
+
+[resource]
+script = ExtResource("1")
+weapon_stats = ExtResource("4")
+scene = ExtResource("3")
+text_key = "EFFECT_PET_MOSQUITOR"
+value = 1
+custom_args = Array[Resource]([SubResource("1")])

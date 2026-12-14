@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c54meawotobn5"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/landmines/landmines_effect_1.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://bltrtf7v70iv7" path="res://items/all/00_base_game/landmines/landmines_icon.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+tags = Array[String](["stat_engineering", "explosive", "structure"])
+my_id = "item_landmines"
+unlocked_by_default = true
+icon = ExtResource("3")
+name = "ITEM_LANDMINES"
+value = 13
+effects = Array[Resource]([ExtResource("2")])
+tracking_text = "DAMAGE_DEALT"

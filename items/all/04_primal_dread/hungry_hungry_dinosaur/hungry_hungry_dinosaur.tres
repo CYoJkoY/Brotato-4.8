@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://br3o64kl8yrih"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cdwom1j0lf65r" path="res://items/all/04_primal_dread/hungry_hungry_dinosaur/hungry_hungry_dinosaur_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/hungry_hungry_dinosaur/hungry_hungry_dinosaur_effect_0.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+tags = Array[String](["pet"])
+my_id = "item_hungry_hungry_dinosaur"
+icon = ExtResource("2")
+name = "ITEM_HUNGRY_HUNGRY_DINOSAUR"
+tier = 2
+value = 80
+effects = Array[Resource]([ExtResource("3")])
+tracking_text = "DAMAGE_DEALT"

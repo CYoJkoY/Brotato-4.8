@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cudnfanve7tu"]
+
+[ext_resource type="Texture2D" uid="uid://c1b68mncapcfa" path="res://items/all/00_base_game/big_arms/big_arms_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/big_arms/big_arms_effect_1.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/big_arms/big_arms_effect_2.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/big_arms/big_arms_effect_4.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/big_arms/big_arms_effect_3.tres" id="5"]
+[ext_resource type="Resource" uid="uid://c67kk5mullux5" path="res://items/all/00_base_game/big_arms/big_arms_appearance.tres" id="6"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/big_arms/big_arms_effect_2b.tres" id="7"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="8"]
+
+[resource]
+script = ExtResource("8")
+item_appearances = Array[Resource]([ExtResource("6")])
+tags = Array[String](["stat_melee_damage", "stat_ranged_damage", "knockback"])
+my_id = "item_big_arms"
+icon = ExtResource("1")
+name = "ITEM_BIG_ARMS"
+tier = 3
+value = 105
+effects = Array[Resource]([ExtResource("2"), ExtResource("3"), ExtResource("7"), ExtResource("5"), ExtResource("4")])

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="StatData" format=3 uid="uid://b2xuwwv7p2g7"]
+
+[ext_resource type="Script" uid="uid://dw8fb32cvrhyk" path="res://items/upgrades/stat_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://btsne56uhmtky" path="res://items/upgrades/evolution/evolution.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://hvl7ax5enbxl" path="res://items/stats/evolution.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+stat_name = "stat_evolution"
+icon = ExtResource("2")
+small_icon = ExtResource("3")
+is_primary_stat = true
+is_dlc_stat = true
+color_override = Color(0.247059, 0.792157, 0.988235, 1)
+has_negative_color_override = true
+negative_color_override = Color(0.823529, 1, 0.368627, 1)

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="WaveGroupData" format=3 uid="uid://5g4o36bydj7e"]
+
+[ext_resource type="Script" uid="uid://bqcw4jrsw3ww8" path="res://zones/wave_group_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+repeating = -1
+spawn_dist_away_from_edges = 500
+max_wave = 99

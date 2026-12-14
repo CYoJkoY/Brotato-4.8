@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://wqlku805y8xn"]
+
+[ext_resource type="PackedScene" path="res://ui/menus/shop/inventory.tscn" id="1"]
+[ext_resource type="Script" uid="uid://b4sq3m1ntlj8u" path="res://ui/menus/run/scroll_inventory.gd" id="2"]
+
+[node name="ScrollInventory" type="ScrollContainer" unique_id=1410330526]
+offset_right = 10.0
+offset_bottom = 337.0
+size_flags_horizontal = 4
+size_flags_vertical = 3
+follow_focus = true
+script = ExtResource("2")
+
+[node name="Inventory" parent="." unique_id=651562069 instance=ExtResource("1")]
+layout_mode = 2
+columns = 15

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://bs1n13cvcj0h5"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://c1csssmytxy1p" path="res://entities/units/enemies/abyss/basic/narwhal/narwhal_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 10
+health_increase_each_wave = 8.0
+speed = 250
+speed_randomization = 50
+damage_increase_each_wave = 1.15
+value = 2
+knockback_resistance = 0.9
+base_drop_chance = 0.03
+item_drop_chance = 0.03

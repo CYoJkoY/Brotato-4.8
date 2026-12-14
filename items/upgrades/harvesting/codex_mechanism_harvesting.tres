@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://c7acmr4t8h0m0"]
+
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cp43xx8ook4ds" path="res://items/stats/harvesting.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://xh4ktnq6lif2" path="res://items/upgrades/harvesting/harvesting_screen.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+name = "STAT_HARVESTING"
+subtitle = "PRIMARY"
+all_texts = Array[String](["MECHANISM_STAT_HARVESTING_DESC0"])
+all_images = Array[Texture2D]([ExtResource("3")])

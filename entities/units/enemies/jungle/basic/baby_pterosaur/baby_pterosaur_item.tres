@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://ystm7kv70pln"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/baby_pterosaur/baby_pterosaur_stats.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://cdrrrjuu7vdrx" path="res://entities/units/enemies/jungle/basic/baby_pterosaur/baby_pterosaur_icon.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("2")
+behaviour_description = "BABY_PTEROSAUR_BEHAVIOUR_DESCRIPTION"
+my_id = "baby_pterosaur"
+icon = ExtResource("3")
+name = "BABY_PTEROSAUR_NAME"

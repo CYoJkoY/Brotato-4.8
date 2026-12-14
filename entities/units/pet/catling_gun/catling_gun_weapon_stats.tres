@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://bqnlx131jt1yq"]
+
+[ext_resource type="AudioStream" uid="uid://dwj4k4w6ho3mj" path="res://weapons/ranged/smg/gun_submachine_auto_shot_07.wav" id="1"]
+[ext_resource type="AudioStream" uid="uid://38yrgekc84oo" path="res://weapons/ranged/smg/gun_submachine_auto_shot_02.wav" id="2"]
+[ext_resource type="AudioStream" uid="uid://bo0kmp7oeracn" path="res://weapons/ranged/smg/gun_submachine_auto_shot_01.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://bg7lck3qud7r0" path="res://weapons/ranged/smg/gun_submachine_auto_shot_05.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://dbfeh4ppelpdf" path="res://weapons/ranged/smg/gun_submachine_auto_shot_08.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://ce80y6d1fyjm3" path="res://weapons/ranged/smg/gun_submachine_auto_shot_03.wav" id="6"]
+[ext_resource type="AudioStream" uid="uid://b6eklh0qvbj73" path="res://weapons/ranged/smg/gun_submachine_auto_shot_04.wav" id="7"]
+[ext_resource type="AudioStream" uid="uid://evvhdtuxlnpe" path="res://weapons/ranged/smg/gun_submachine_auto_shot_09.wav" id="8"]
+[ext_resource type="AudioStream" uid="uid://b1r0gkrkw6h0v" path="res://weapons/ranged/smg/gun_submachine_auto_shot_06.wav" id="9"]
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="10"]
+
+[resource]
+script = ExtResource("10")
+cooldown = 55
+damage = 10
+crit_chance = 0.0
+max_range = 500
+scaling_stats = Array[Array]([["stat_ranged_damage", 0.6]])
+shooting_sounds = Array[Resource]([ExtResource("3"), ExtResource("2"), ExtResource("6"), ExtResource("7"), ExtResource("4"), ExtResource("9"), ExtResource("1"), ExtResource("5"), ExtResource("8")])
+sound_db_mod = -10
+recoil = 10
+recoil_duration = 0.05

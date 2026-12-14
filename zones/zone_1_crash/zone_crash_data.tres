@@ -1,0 +1,78 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://g1hoylf27pjk"]
+
+[ext_resource type="Script" uid="uid://c6dbmgffr1w2k" path="res://zones/zone_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dah72oxii4byf" path="res://items/all/00_base_game/insanity/insanity_icon.png" id="2"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/000_all/group_1.tres" id="3"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/002/wave_2.tres" id="4"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/000_all/group_3.tres" id="5"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/000_all/group_2.tres" id="6"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/000_hordes/group_1.tres" id="7"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/009/wave_9.tres" id="8"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/012/wave_12.tres" id="9"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/004/wave_4.tres" id="10"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/006/wave_6.tres" id="11"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/007/wave_7.tres" id="12"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/001/wave_1.tres" id="13"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/008/wave_8.tres" id="14"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/010/wave_10.tres" id="15"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/018/wave_18.tres" id="16"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/014/wave_14.tres" id="17"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/003/wave_3.tres" id="18"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/005/wave_5.tres" id="19"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/016/wave_16.tres" id="20"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/017/wave_17.tres" id="21"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/015/wave_15.tres" id="22"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/020/wave_20.tres" id="23"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/011/wave_11.tres" id="27"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/000_hordes/group_4.tres" id="28"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/000_hordes/group_5.tres" id="29"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/019/wave_19.tres" id="30"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/013/wave_13.tres" id="31"]
+[ext_resource type="Resource" path="res://zones/zone_1_crash/000_loot/group_loot.tres" id="32"]
+[ext_resource type="Resource" uid="uid://b6pjafrd0riw5" path="res://entities/units/enemies/crash_zone/elites/croc/croc_data.tres" id="33"]
+[ext_resource type="PackedScene" uid="uid://crw4uq1ier38e" path="res://entities/units/enemies/crash_zone/basic/lamprey/lamprey.tscn" id="34"]
+[ext_resource type="PackedScene" uid="uid://i7hkevd5f3wx" path="res://entities/units/enemies/crash_zone/basic/spawner/spawner.tscn" id="35"]
+[ext_resource type="PackedScene" uid="uid://bw8q8o8cxa5uf" path="res://entities/units/enemies/crash_zone/basic/tentacle/tentacle.tscn" id="36"]
+[ext_resource type="PackedScene" uid="uid://d1f4vn5xsahrt" path="res://entities/units/enemies/crash_zone/basic/pursuer/pursuer.tscn" id="37"]
+[ext_resource type="PackedScene" uid="uid://c28ayapakvvwb" path="res://entities/units/enemies/crash_zone/basic/horned_bruiser/horned_bruiser.tscn" id="38"]
+[ext_resource type="PackedScene" uid="uid://bu2n5ctccbts" path="res://entities/units/enemies/crash_zone/basic/slasher_egg/slasher_egg.tscn" id="39"]
+[ext_resource type="PackedScene" uid="uid://c0a7xlqplntjk" path="res://entities/units/enemies/crash_zone/basic/fly/fly.tscn" id="40"]
+[ext_resource type="PackedScene" uid="uid://m8vmou7yjp2r" path="res://entities/units/enemies/crash_zone/basic/buffer/buffer.tscn" id="41"]
+[ext_resource type="PackedScene" uid="uid://b14ex8qkj7nf6" path="res://entities/units/enemies/crash_zone/basic/horned_charger/horned_charger.tscn" id="42"]
+[ext_resource type="Texture2D" uid="uid://c5nsmviabssgo" path="res://ui/menus/shop/crash_zone_background.png" id="43"]
+[ext_resource type="Resource" uid="uid://dq8djqqg6hq8d" path="res://zones/backgrounds/background_data_6.tres" id="44"]
+[ext_resource type="Resource" uid="uid://cjgjigknssqdq" path="res://zones/backgrounds/background_data_1.tres" id="45"]
+[ext_resource type="Resource" uid="uid://dik127ekualjs" path="res://zones/backgrounds/background_data_4.tres" id="46"]
+[ext_resource type="Resource" uid="uid://dm8kotvcuk5a0" path="res://zones/backgrounds/background_data_3.tres" id="47"]
+[ext_resource type="Resource" uid="uid://cx76msbwl341s" path="res://zones/backgrounds/background_data_5.tres" id="48"]
+[ext_resource type="Resource" uid="uid://demaiop5twnit" path="res://zones/backgrounds/background_data_2.tres" id="49"]
+[ext_resource type="Resource" uid="uid://cb0y473hdvjr1" path="res://entities/units/enemies/crash_zone/elites/colossus/colossus_data.tres" id="50"]
+[ext_resource type="PackedScene" uid="uid://bdjb3vgmyjd0q" path="res://entities/units/enemies/crash_zone/basic/horned_fly/horned_fly.tscn" id="51"]
+[ext_resource type="PackedScene" uid="uid://cxu4hujhivbgr" path="res://entities/units/enemies/crash_zone/basic/corrupted_buffer/corrupted_buffer.tscn" id="52"]
+[ext_resource type="PackedScene" uid="uid://domj1mfcfh04a" path="res://entities/units/enemies/crash_zone/basic/bloated_spawner/bloated_spawner.tscn" id="53"]
+[ext_resource type="PackedScene" uid="uid://bpg18qvfojxln" path="res://entities/units/enemies/crash_zone/basic/infected_slasher_egg/infected_slasher_egg.tscn" id="54"]
+[ext_resource type="PackedScene" uid="uid://2yg0ax1rth11" path="res://entities/units/enemies/crash_zone/basic/horned_spitter/horned_spitter.tscn" id="55"]
+[ext_resource type="Resource" uid="uid://idtkj66mlaua" path="res://entities/units/enemies/crash_zone/elites/mantis/mantis_data.tres" id="56"]
+[ext_resource type="Resource" uid="uid://bl8mioh1p27ix" path="res://entities/units/enemies/crash_zone/elites/gargoyle/gargoyle_data.tres" id="57"]
+[ext_resource type="Resource" uid="uid://chn6t1mql1xo1" path="res://entities/units/enemies/crash_zone/elites/mom/mom_data.tres" id="58"]
+[ext_resource type="Resource" uid="uid://bbja8eti6v8uq" path="res://entities/units/enemies/crash_zone/bosses/invoker/invoker_data.tres" id="59"]
+[ext_resource type="Resource" uid="uid://bcwvcwp0kceck" path="res://entities/units/enemies/crash_zone/bosses/predator/predator_data.tres" id="60"]
+[ext_resource type="Resource" uid="uid://dik6ubjmyk7a8" path="res://entities/units/enemies/crash_zone/elites/butcher/butcher_data.tres" id="61"]
+[ext_resource type="Resource" uid="uid://bd3ua4q3q5xq" path="res://entities/units/enemies/crash_zone/elites/rhino/rhino_data.tres" id="62"]
+[ext_resource type="Resource" uid="uid://c3e58tfb0cqir" path="res://entities/units/enemies/crash_zone/elites/monk/monk_data.tres" id="63"]
+
+[resource]
+script = ExtResource("1")
+unlocked_by_default = true
+name = "ZONE_CRASH_ZONE"
+icon = ExtResource("2")
+waves_data = Array[Resource]([ExtResource("13"), ExtResource("4"), ExtResource("18"), ExtResource("10"), ExtResource("19"), ExtResource("11"), ExtResource("12"), ExtResource("14"), ExtResource("8"), ExtResource("15"), ExtResource("27"), ExtResource("9"), ExtResource("31"), ExtResource("17"), ExtResource("22"), ExtResource("20"), ExtResource("21"), ExtResource("16"), ExtResource("30"), ExtResource("23")])
+loot_alien_groups = Array[Resource]([ExtResource("32")])
+groups_data_in_all_waves = Array[Resource]([ExtResource("3"), ExtResource("6"), ExtResource("5")])
+horde_groups = Array[Resource]([ExtResource("7"), ExtResource("6"), ExtResource("5"), ExtResource("28"), ExtResource("29")])
+endless_enemy_scenes = Array[Resource]([ExtResource("36"), ExtResource("34"), ExtResource("39"), ExtResource("40"), ExtResource("38"), ExtResource("42"), ExtResource("37"), ExtResource("41"), ExtResource("35")])
+endless_nightmare_enemy_scenes = Array[Resource]([ExtResource("36"), ExtResource("34"), ExtResource("54"), ExtResource("51"), ExtResource("38"), ExtResource("42"), ExtResource("37"), ExtResource("52"), ExtResource("53"), ExtResource("55")])
+bosses = Array[Resource]([ExtResource("60"), ExtResource("59")])
+elites = Array[Resource]([ExtResource("62"), ExtResource("61"), ExtResource("63"), ExtResource("33"), ExtResource("50"), ExtResource("56"), ExtResource("58"), ExtResource("57")])
+default_backgrounds = Array[Resource]([ExtResource("45"), ExtResource("49"), ExtResource("47"), ExtResource("46"), ExtResource("48"), ExtResource("44")])
+ui_background = ExtResource("43")

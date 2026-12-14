@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://ba7jokon7wc4d"]
+
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dfwawf1gvqxvn" path="res://dlcs/dlc_1/items/lantern/lantern_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/characters/diver/diver_data.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+description = "CHAL_CAUTIOUS_DESC"
+reward_type = 6
+reward = ExtResource("3")
+additional_args = [700]
+my_id = "chal_cautious"
+icon = ExtResource("2")
+name = "CHAL_CAUTIOUS"
+value = 1000

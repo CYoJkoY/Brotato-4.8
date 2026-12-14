@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://b3phapwv6wnec"]
+
+[ext_resource type="Texture2D" uid="uid://bgqtv05sjn1gs" path="res://items/characters/mutant/mutant_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/octopus/octopus_data.tres" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_CHARACTER_DESC"
+reward = ExtResource("2")
+my_id = "chal_mutant"
+icon = ExtResource("1")
+name = "CHARACTER_MUTANT"

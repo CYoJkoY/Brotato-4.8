@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="WaveUnitData" format=3 uid="uid://r7qwfve8iyb0"]
+
+[ext_resource type="Script" uid="uid://bbgm0fuhok6xd" path="res://zones/wave_unit_data.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://1g4vt0jp0qle" path="res://entities/units/enemies/abyss/basic/bloated_pufferfish/bloated_pufferfish.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+unit_scene = ExtResource("2")
+unit_scene_name = "bloated_pufferfish.tscn"
+max_number = 2

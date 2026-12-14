@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://b3anta6dbs5do"]
+
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/elites/mom/mom_stats.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://c8xg855mbgssu" path="res://entities/units/enemies/crash_zone/elites/mom/mom_icon.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cnbwbjfnittyf" path="res://entities/units/enemies/crash_zone/elites/mom/mom_screen.png" id="3"]
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="4"]
+
+[resource]
+script = ExtResource("4")
+is_elite = true
+stats = ExtResource("1")
+behaviour_description = "MON_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("3")
+my_id = "mom"
+icon = ExtResource("2")
+name = "MOM_NAME"

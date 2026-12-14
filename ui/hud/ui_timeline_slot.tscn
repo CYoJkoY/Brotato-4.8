@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://bxyc2pwjn6wgu"]
+
+[ext_resource type="Texture2D" uid="uid://codyhboqjvhcx" path="res://particles/sprites/particle_9.png" id="1"]
+[ext_resource type="Theme" uid="uid://jh4pctdivbem" path="res://resources/themes/zone_selection_button_theme.tres" id="2"]
+[ext_resource type="Script" uid="uid://d1vw2m67uwk1l" path="res://ui/hud/ui_timeline_slot.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://bxkbxq7ehcirm" path="res://ui/icons/misc/horde_icon.png" id="4"]
+
+[node name="uitimelineslot" type="VBoxContainer" unique_id=1764016271]
+custom_minimum_size = Vector2(42, 0)
+offset_right = 45.0
+offset_bottom = 149.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+script = ExtResource("3")
+
+[node name="Control" type="CenterContainer" parent="." unique_id=1085756762]
+custom_minimum_size = Vector2(45, 45)
+layout_mode = 2
+
+[node name="Control" type="Control" parent="Control" unique_id=74140582]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="point_text" type="TextureRect" parent="Control/Control" unique_id=347105334]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(45, 45)
+clip_contents = true
+layout_mode = 0
+offset_left = 9.0
+offset_top = 9.0
+offset_right = 54.0
+offset_bottom = 54.0
+texture = ExtResource("1")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="event_icon" type="TextureRect" parent="Control/Control" unique_id=1839580366]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 0
+offset_right = 64.0
+offset_bottom = 64.0
+pivot_offset = Vector2(32, 32)
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="second_event_icon" type="TextureRect" parent="Control/Control" unique_id=632315938]
+unique_name_in_owner = true
+show_behind_parent = true
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 0
+offset_top = -33.0
+offset_right = 64.0
+offset_bottom = 31.0
+pivot_offset = Vector2(32, 32)
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="label" type="Label" parent="." unique_id=1467401861]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("2")
+text = "0"
+horizontal_alignment = 1

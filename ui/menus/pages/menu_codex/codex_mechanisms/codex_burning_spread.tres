@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://dyekohlbrrwe3"]
+
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://clojty2457ggj" path="res://items/stats/empty.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://deprv0alfco1a" path="res://ui/menus/pages/menu_codex/codex_mechanisms/burning_spread.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+name = "BURNING_SPREAD"
+subtitle = "SECONDARY"
+all_texts = Array[String](["MECHANISM_STAT_BURNING_SPREAD_DESC0"])
+all_images = Array[Texture2D]([ExtResource("3")])

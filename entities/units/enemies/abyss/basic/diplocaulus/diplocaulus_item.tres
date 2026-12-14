@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://bcsgwgqjhs8xw"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dfp31uype86bv" path="res://entities/units/enemies/abyss/basic/diplocaulus/diplocaulus_icon.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/diplocaulus/diplocaulus_stats.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("3")
+behaviour_description = "DIPLOCAULUS_BEHAVIOUR_DESCRIPTION"
+my_id = "diplocaulus"
+icon = ExtResource("2")
+name = "DIPLOCAULUS_NAME"

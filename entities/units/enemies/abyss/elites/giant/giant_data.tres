@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://dt21000e2fa31"]
+
+[ext_resource type="Script" uid="uid://dt18kj81ahbrc" path="res://entities/units/enemies/enemy_data.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://d36wlagwp3rpc" path="res://entities/units/enemies/abyss/elites/giant/giant.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+my_id = "elite_giant"
+zone_id = 1
+scene = ExtResource("2")

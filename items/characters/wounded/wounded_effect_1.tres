@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://mf1ibow2ylv2"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "die_in_one_hit"
+text_key = "EFFECT_DIE_IN_ONE_HIT"
+value = 1
+custom_key = "DIE_IN_ONE_HIT"
+storage_method = 2

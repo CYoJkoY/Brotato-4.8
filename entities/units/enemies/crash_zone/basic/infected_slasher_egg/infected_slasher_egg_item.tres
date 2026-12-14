@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEnemy" format=3 uid="uid://dk2honevj88ds"]
+
+[ext_resource type="Script" uid="uid://dgh2cop7nmjh3" path="res://entities/units/enemies/ItemEnemy.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bnk1lyqsm3wdu" path="res://entities/units/enemies/crash_zone/basic/infected_slasher_egg/infected_slasher_egg_icon.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://brrg4uxrfcys1" path="res://entities/units/enemies/crash_zone/basic/infected_slasher_egg/infected_slasher_egg_screen.png" id="3"]
+[ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/basic/infected_slasher_egg/infected_slasher_egg_stats.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+stats = ExtResource("4")
+behaviour_description = "INFECTED_SLASHER_EGG_BEHAVIOUR_DESCRIPTION"
+screen_example = ExtResource("3")
+my_id = "infected_slasher_egg"
+icon = ExtResource("2")
+name = "INFECTED_SLASHER_EGG_NAME"

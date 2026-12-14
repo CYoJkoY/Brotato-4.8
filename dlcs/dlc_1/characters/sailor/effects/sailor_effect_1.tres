@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://bglcxbjg1urik"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "weapon_class_naval"
+text_key = "effect_bonus_weapon_class_damage_against_cursed_enemies"
+value = 200
+custom_key = "bonus_weapon_class_damage_against_cursed_enemies"
+storage_method = 1

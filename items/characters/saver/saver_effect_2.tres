@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="GainStatForEveryStatEffect" format=3 uid="uid://dgb36qbp6l73p"]
+
+[ext_resource type="Script" uid="uid://b8qaw2kfit81w" path="res://effects/items/gain_stat_for_every_stat_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+nb_stat_scaled = 25
+stat_scaled = "materials"
+perm_stats_only = false
+key = "stat_percent_damage"
+text_key = "EFFECT_GAIN_STAT_FOR_EVERY_STAT"
+value = 1

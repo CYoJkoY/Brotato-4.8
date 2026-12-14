@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="WeaponTypeBonusEffect" format=3 uid="uid://dpy1khaf8vgkd"]
+
+[ext_resource type="Script" uid="uid://b41o6g5rqq5x4" path="res://effects/items/weapon_type_bonus_effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+stat_displayed_name = "stat_range"
+stat_name = "max_range"
+text_key = "EFFECT_MELEE_WEAPON_BONUS"
+value = 50

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ce483so1gmdvh"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://dsm4ylndurvs6" path="res://items/all/00_base_game/glass_cannon/glass_cannon_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/glass_cannon/glass_cannon_effect_2.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/glass_cannon/glass_cannon_effect_1.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://cc4abscd0jyd6" path="res://items/all/00_base_game/glass_cannon/glass_cannon_icon.png" id="5"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_percent_damage"])
+my_id = "item_glass_cannon"
+unlocked_by_default = true
+icon = ExtResource("5")
+name = "ITEM_GLASS_CANNON"
+tier = 2
+value = 75
+effects = Array[Resource]([ExtResource("4"), ExtResource("3")])

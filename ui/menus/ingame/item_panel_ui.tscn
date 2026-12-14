@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://b61wp5y3t4wmy"]
+
+[ext_resource type="Script" uid="uid://6jwr8u1nc3kx" path="res://ui/menus/ingame/item_panel_ui.gd" id="1"]
+[ext_resource type="PackedScene" path="res://ui/menus/shop/item_description.tscn" id="2"]
+[ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://d1vfqds25bq16" path="res://ui/menus/global/big_checkmark.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://bay7ujfwn4irn" path="res://items/global/random_icon.png" id="5"]
+[ext_resource type="StyleBox" path="res://ui/hud/frames_character/frame_character_1.tres" id="6"]
+
+[sub_resource type="Animation" id="1"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="2"]
+resource_name = "idle"
+length = 1.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.6, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.902, 1.258), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6tqo3"]
+_data = {
+&"RESET": SubResource("1"),
+&"idle": SubResource("2")
+}
+
+[node name="ItemPanelUI" type="PanelContainer" unique_id=1539138177]
+custom_minimum_size = Vector2(0, 250)
+offset_left = 508.0
+offset_right = 852.0
+offset_bottom = 322.0
+size_flags_horizontal = 4
+theme = ExtResource("3")
+script = ExtResource("1")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1693593681]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 14
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=912012590]
+layout_mode = 2
+
+[node name="ItemDescription" parent="MarginContainer/VBoxContainer" unique_id=544187182 instance=ExtResource("2")]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 20
+allow_scroll_when_crowded = true
+
+[node name="Checkmark" type="TextureRect" parent="." unique_id=440013855]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4")
+
+[node name="random_icon_container" type="Control" parent="." unique_id=1735935867]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="random_icon" type="TextureRect" parent="random_icon_container" unique_id=1214274552]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -48.0
+offset_top = -48.0
+offset_right = 48.0
+offset_bottom = 48.0
+pivot_offset = Vector2(48, 48)
+texture = ExtResource("5")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="random_icon_container/random_icon" unique_id=2021935832]
+libraries/ = SubResource("AnimationLibrary_6tqo3")
+autoplay = &"idle"
+
+[node name="frame" type="Panel" parent="." unique_id=1713126395]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = ExtResource("6")

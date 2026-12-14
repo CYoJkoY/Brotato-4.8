@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://gxcvswfw4bps"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cerjyc3l26cb4" path="res://weapons/ranged/carbon_bow/carbon_bow_empty.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://bifoa4gnxoowq" path="res://weapons/ranged/carbon_bow/carbon_bow_projectile.tscn" id="3"]
+[ext_resource type="AudioStream" uid="uid://cp0i3kyr7yje8" path="res://weapons/ranged/carbon_bow/carbon_bow.wav" id="4"]
+
+[resource]
+script = ExtResource("1")
+piercing_dmg_reduction = 0.0
+projectile_scene = ExtResource("3")
+cooldown = 28
+damage = 12
+crit_chance = 0.35
+max_range = 350
+scaling_stats = Array[Array]([["stat_ranged_damage", 0.85]])
+shooting_sounds = Array[Resource]([ExtResource("4")])
+sound_db_mod = -10
+custom_on_cooldown_sprite = ExtResource("2")
+recoil = 30
+recoil_duration = 0.15

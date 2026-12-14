@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cjsjn5m3l40d"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://d0eweuccu61sn" path="res://items/all/00_base_game/torture/torture_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/torture/torture_effect_1.tres" id="3"]
+[ext_resource type="Resource" uid="uid://d36gar4ovqqua" path="res://items/all/00_base_game/torture/torture_a_appearance.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/torture/torture_effect_2.tres" id="5"]
+[ext_resource type="Resource" uid="uid://cn31bhs73vxae" path="res://items/all/00_base_game/torture/torture_b_appearance.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 1
+item_appearances = Array[Resource]([ExtResource("4"), ExtResource("6")])
+tags = Array[String](["stat_max_hp"])
+my_id = "item_torture"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_TORTURE"
+tier = 3
+value = 100
+effects = Array[Resource]([ExtResource("3"), ExtResource("5")])

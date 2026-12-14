@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://bani4h06png8"]
+
+[ext_resource type="Texture2D" uid="uid://denxky08fhrg4" path="res://items/all/02_new_dawn/candy_bag/candy_bag_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/all/02_new_dawn/candy_bag/candy_bag_data.tres" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_CANDY_BAG_DESC"
+reward = ExtResource("2")
+my_id = "chal_candy_bag"
+icon = ExtResource("1")
+name = "CHAL_CANDY_BAG"

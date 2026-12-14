@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cul0c7tea8djr"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dvb5byl68brl8" path="res://items/all/00_base_game/cog/cog_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/cog/cog_effect_1b.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/cog/cog_effect_2.tres" id="4"]
+[ext_resource type="Resource" uid="uid://ch24fp40wddvg" path="res://items/all/00_base_game/cog/cog_appearance.tres" id="5"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/cog/cog_effect_1.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("5")])
+tags = Array[String](["stat_engineering", "knockback"])
+my_id = "item_cog"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_COG"
+tier = 1
+value = 35
+effects = Array[Resource]([ExtResource("6"), ExtResource("3"), ExtResource("4")])

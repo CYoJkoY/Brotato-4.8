@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://b0hglp3vevgqx"]
+
+[ext_resource type="PackedScene" uid="uid://vqpqm7hcjmky" path="res://entities/structures/turret/turret.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://ctpunr1xsm577" path="res://entities/structures/turret/rocket/rocket_turret.png" id="2"]
+
+[node name="RocketTurret" unique_id=1054636985 instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
+texture = ExtResource("2")

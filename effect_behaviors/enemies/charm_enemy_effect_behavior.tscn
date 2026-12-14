@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bp0ldnx6uleos"]
+
+[ext_resource type="Script" uid="uid://bbcsv7412ho6s" path="res://effect_behaviors/enemies/charm_enemy_effect_behavior.gd" id="2"]
+
+[node name="CharmEnemyEffectBehavior" type="Node2D" unique_id=634004092]
+script = ExtResource("2")
+max_charm_count = 999
+damage_increase = 200
+
+[node name="CharmTimer" type="Timer" parent="." unique_id=1397335597]
+wait_time = 8.0
+one_shot = true
+
+[connection signal="timeout" from="CharmTimer" to="." method="_on_CharmTimer_timeout"]

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://fep4ctyonm4u"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ce42402v5al6t" path="res://dlcs/dlc_1/weapons/melee/captains_sword/captains_sword_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/melee/captains_sword/4/captains_sword_4_stats.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://d1oxuxfydmipt" path="res://dlcs/dlc_1/weapons/melee/captains_sword/captains_sword.tscn" id="4"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/weapons/melee/captains_sword/4/captains_sword_4_effect_0.tres" id="5"]
+[ext_resource type="Resource" path="res://items/sets/blade/blade_set_data.tres" id="6"]
+[ext_resource type="Resource" path="res://items/sets/naval/naval_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_captains_sword"
+sets = Array[Resource]([ExtResource("7"), ExtResource("6")])
+scene = ExtResource("4")
+stats = ExtResource("3")
+my_id = "weapon_captains_sword_4"
+icon = ExtResource("2")
+name = "WEAPON_CAPTAINS_SWORD"
+tier = 3
+value = 210
+effects = Array[Resource]([ExtResource("5")])
+required_dlc_stat = "curse"

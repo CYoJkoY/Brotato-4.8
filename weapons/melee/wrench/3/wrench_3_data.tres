@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://dy6q86sbsvja7"]
+
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://bxl42vb76egbg" path="res://weapons/melee/wrench/wrench.tscn" id="2"]
+[ext_resource type="Resource" path="res://weapons/melee/wrench/3/wrench_3_stats.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://o8ygl14miu1s" path="res://weapons/melee/wrench/wrench_icon.png" id="4"]
+[ext_resource type="Resource" uid="uid://bwr0qfigl5qid" path="res://items/all/00_base_game/turret_laser/turret_laser_effect_1.tres" id="5"]
+[ext_resource type="Resource" path="res://weapons/melee/wrench/4/wrench_4_data.tres" id="6"]
+[ext_resource type="Resource" uid="uid://cid2bdy5e2eib" path="res://items/sets/tool/tool_set_data.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "weapon_wrench"
+sets = Array[Resource]([ExtResource("7")])
+scene = ExtResource("2")
+stats = ExtResource("3")
+upgrades_into = ExtResource("6")
+my_id = "weapon_wrench_3"
+unlocked_by_default = true
+icon = ExtResource("4")
+name = "WEAPON_WRENCH"
+tier = 2
+value = 74
+effects = Array[Resource]([ExtResource("5")])

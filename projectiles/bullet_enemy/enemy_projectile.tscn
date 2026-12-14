@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dpl02pf1tdu7o"]
+
+[ext_resource type="PackedScene" uid="uid://d3i6i3hediua0" path="res://projectiles/projectile.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://c18wi8kjrwexc" path="res://projectiles/bullet_enemy/bullet_enemy.png" id="2"]
+[ext_resource type="Script" uid="uid://dag60pab4byqi" path="res://projectiles/bullet_enemy/enemy_projectile.gd" id="3"]
+[ext_resource type="Material" path="res://resources/shaders/projectile_outline_shadermat.tres" id="4"]
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 17.0294
+
+[node name="EnemyProjectile" unique_id=807183838 instance=ExtResource("1")]
+script = ExtResource("3")
+
+[node name="Sprite2D" parent="." index="0" unique_id=1267947452]
+material = ExtResource("4")
+position = Vector2(0, 0)
+texture = ExtResource("2")
+
+[node name="Hitbox" parent="." index="1" unique_id=1520452848]
+visible = false
+collision_layer = 16
+
+[node name="Collision" parent="Hitbox" index="0" unique_id=1139598001]
+position = Vector2(0, 0)
+shape = SubResource("1")
+
+[connection signal="hit_something" from="Hitbox" to="." method="_on_Hitbox_hit_something"]
+
+[editable path="Hitbox"]

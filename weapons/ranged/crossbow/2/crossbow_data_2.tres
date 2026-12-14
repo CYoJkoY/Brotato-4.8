@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://bqsdxx7irqil7"]
+
+[ext_resource type="Resource" path="res://weapons/ranged/crossbow/3/crossbow_data_3.tres" id="1"]
+[ext_resource type="Script" uid="uid://7vljw5kc463s" path="res://items/global/weapon_data.gd" id="2"]
+[ext_resource type="Resource" uid="uid://bdij58dbaqqu4" path="res://weapons/ranged/crossbow/2/crossbow_effect_2.tres" id="3"]
+[ext_resource type="Resource" path="res://weapons/ranged/crossbow/2/crossbow_stats_2.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://bwykkneqytnai" path="res://weapons/ranged/crossbow/crossbow_icon.png" id="5"]
+[ext_resource type="PackedScene" uid="uid://de225yvdwq781" path="res://weapons/ranged/crossbow/crossbow.tscn" id="6"]
+[ext_resource type="Resource" uid="uid://b1vac4dj6j7vi" path="res://items/sets/precise/precise_set_data.tres" id="7"]
+[ext_resource type="Resource" uid="uid://8rhj7drxfwrq" path="res://items/sets/medieval/medieval_set_data.tres" id="8"]
+
+[resource]
+script = ExtResource("2")
+weapon_id = "weapon_crossbow"
+type = 1
+sets = Array[Resource]([ExtResource("7"), ExtResource("8")])
+scene = ExtResource("6")
+stats = ExtResource("4")
+upgrades_into = ExtResource("1")
+my_id = "weapon_crossbow_2"
+unlocked_by_default = true
+icon = ExtResource("5")
+name = "WEAPON_CROSSBOW"
+tier = 1
+value = 34
+effects = Array[Resource]([ExtResource("3")])

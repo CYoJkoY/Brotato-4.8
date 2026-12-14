@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bpa1x86ceqp24"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dk7t8px2bodrn" path="res://dlcs/dlc_1/items/baby_squid/baby_squid_icon.png" id="2"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/baby_squid/effects/baby_squid_effect_0.tres" id="3"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/baby_squid/appearances/baby_squid_app_0.tres" id="4"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/items/baby_squid/effects/baby_squid_effect_0b.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("4")])
+tags = Array[String](["stat_hp_regeneration"])
+my_id = "item_baby_squid"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_BABY_SQUID"
+tier = 1
+value = 55
+effects = Array[Resource]([ExtResource("3"), ExtResource("6")])
+tracking_text = "stats_gained"

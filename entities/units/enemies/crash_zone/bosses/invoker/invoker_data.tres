@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://bbja8eti6v8uq"]
+
+[ext_resource type="PackedScene" uid="uid://0gs0wjhuvxvj" path="res://entities/units/enemies/crash_zone/bosses/invoker/invoker.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dt18kj81ahbrc" path="res://entities/units/enemies/enemy_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+my_id = "boss_wizard"
+scene = ExtResource("1")

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://oi514pb5ttc8"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" uid="uid://ckp1hft75n1u5" path="res://items/all/00_base_game/hedgehog/hedgehog_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/hedgehog/hedgehog_effect_1.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/hedgehog/hedgehog_effect_3.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/hedgehog/hedgehog_effect_2.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://cujkvbbtapiag" path="res://items/all/00_base_game/hedgehog/hedgehog_icon.png" id="6"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_melee_damage", "stat_ranged_damage"])
+my_id = "item_hedgehog"
+unlocked_by_default = true
+icon = ExtResource("6")
+name = "ITEM_HEDGEHOG"
+value = 30
+effects = Array[Resource]([ExtResource("3"), ExtResource("5"), ExtResource("4")])

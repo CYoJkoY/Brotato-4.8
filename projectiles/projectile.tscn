@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://d3i6i3hediua0"]
+
+[ext_resource type="Script" uid="uid://bss3kd02im82q" path="res://projectiles/projectile.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://dpo7pt6tjkaka" path="res://projectiles/bullet/frame0000.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://cxj7vs3iifv" path="res://overlap/hitbox.tscn" id="4"]
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 44.0
+
+[node name="Projectile" type="Node2D" unique_id=1298042614]
+script = ExtResource("2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1267947452]
+unique_name_in_owner = true
+position = Vector2(24, 0)
+texture = ExtResource("3")
+
+[node name="Hitbox" parent="." unique_id=1520452848 instance=ExtResource("4")]
+unique_name_in_owner = true
+
+[node name="Collision" parent="Hitbox" index="0" unique_id=1139598001]
+position = Vector2(23, 0)
+shape = SubResource("1")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1073737345]
+unique_name_in_owner = true
+
+[editable path="Hitbox"]

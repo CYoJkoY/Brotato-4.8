@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://j54y8meje5o1"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/peaceful_bee/peaceful_bee_effect_1.tres" id="1"]
+[ext_resource type="Resource" uid="uid://c8v3e7j1llxyk" path="res://items/all/00_base_game/peaceful_bee/peaceful_bee_appearance.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/peaceful_bee/peaceful_bee_effect_3.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/peaceful_bee/peaceful_bee_effect_2.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/peaceful_bee/peaceful_bee_effect_4.tres" id="5"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="6"]
+[ext_resource type="Texture2D" uid="uid://bbo31ui6m0hlv" path="res://items/all/00_base_game/peaceful_bee/peaceful_bee_icon.png" id="7"]
+
+[resource]
+script = ExtResource("6")
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_dodge", "stat_harvesting"])
+my_id = "item_peaceful_bee"
+unlocked_by_default = true
+icon = ExtResource("7")
+name = "ITEM_PEACEFUL_BEE"
+value = 18
+effects = Array[Resource]([ExtResource("1"), ExtResource("4"), ExtResource("3"), ExtResource("5")])

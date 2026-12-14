@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://6o2cfmo5bp1"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ctbddfl1hsgfs" path="res://weapons/ranged/chain_gun/chain_gun_reloading.png" id="2"]
+[ext_resource type="AudioStream" uid="uid://crf0o1fapepoi" path="res://weapons/ranged/minigun/gun_machinegun_auto_heavy_shot_04.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://b14j330ta2rou" path="res://weapons/ranged/minigun/gun_machinegun_auto_heavy_shot_07.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://bqe8tu418mra7" path="res://weapons/ranged/minigun/gun_machinegun_auto_heavy_shot_05.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://i52ihr3dech5" path="res://weapons/ranged/minigun/gun_machinegun_auto_heavy_shot_03.wav" id="6"]
+[ext_resource type="AudioStream" uid="uid://cse8mx6fw326c" path="res://weapons/ranged/minigun/gun_machinegun_auto_heavy_shot_06.wav" id="7"]
+[ext_resource type="AudioStream" uid="uid://cv3sqigf1n84" path="res://weapons/ranged/minigun/gun_machinegun_auto_heavy_shot_01.wav" id="8"]
+[ext_resource type="AudioStream" uid="uid://wtdwgyrl3m4h" path="res://weapons/ranged/minigun/gun_machinegun_auto_heavy_shot_08.wav" id="9"]
+[ext_resource type="AudioStream" uid="uid://b8snlcdpgykax" path="res://weapons/ranged/minigun/gun_machinegun_auto_heavy_shot_02.wav" id="10"]
+
+[resource]
+script = ExtResource("1")
+nb_projectiles = 3
+projectile_spread = 0.3
+piercing = 1
+cooldown = 2
+damage = 2
+accuracy = 0.8
+max_range = 500
+knockback = 5
+scaling_stats = Array[Array]([["stat_ranged_damage", 1.0], ["stat_engineering", 1.0]])
+shooting_sounds = Array[Resource]([ExtResource("8"), ExtResource("10"), ExtResource("6"), ExtResource("3"), ExtResource("5"), ExtResource("7"), ExtResource("4"), ExtResource("9")])
+sound_db_mod = -10
+custom_on_cooldown_sprite = ExtResource("2")
+recoil = 3
+recoil_duration = 0.02
+additional_cooldown_every_x_shots = 100
+additional_cooldown_multiplier = 60.0

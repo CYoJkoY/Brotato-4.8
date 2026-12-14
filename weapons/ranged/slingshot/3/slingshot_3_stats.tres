@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="RangedWeaponStats" format=3 uid="uid://b6bmfuguvqhym"]
+
+[ext_resource type="Script" uid="uid://cbb7miifdx8es" path="res://weapons/weapon_stats/ranged_weapon_stats.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://bk06qu4u6er0u" path="res://projectiles/bullet_slingshot/slingshot_projectile.tscn" id="2"]
+[ext_resource type="AudioStream" uid="uid://34ej03p7t6jc" path="res://weapons/melee_sounds/whoosh_swish_high_big_01.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://dlwtgw17ym0v1" path="res://weapons/melee_sounds/whoosh_swish_high_big_02.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://b17mip61p223" path="res://weapons/melee_sounds/whoosh_swish_high_big_03.wav" id="5"]
+[ext_resource type="Texture2D" uid="uid://clurpja3bd50d" path="res://weapons/ranged/slingshot/slingshot_empty.png" id="6"]
+
+[resource]
+script = ExtResource("1")
+bounce = 3
+bounce_dmg_reduction = 0.0
+projectile_speed = 2000
+projectile_scene = ExtResource("2")
+cooldown = 50
+damage = 16
+crit_damage = 2.0
+max_range = 300
+knockback = 5
+scaling_stats = Array[Array]([["stat_ranged_damage", 0.8]])
+shooting_sounds = Array[Resource]([ExtResource("3"), ExtResource("4"), ExtResource("5")])
+custom_on_cooldown_sprite = ExtResource("6")
+recoil = 40
+recoil_duration = 0.15

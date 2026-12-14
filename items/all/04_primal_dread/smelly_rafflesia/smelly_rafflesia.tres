@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dcuwxpb8ebxak"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://o6kcwe33r6ld" path="res://items/all/04_primal_dread/smelly_rafflesia/smelly_rafflesia_icon.png" id="2"]
+[ext_resource type="Resource" path="res://items/all/04_primal_dread/smelly_rafflesia/smelly_rafflesia_effect_0.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+max_nb = 4
+my_id = "item_smelly_rafflesia"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_SMELLY_RAFFLESIA"
+tier = 2
+value = 80
+effects = Array[Resource]([ExtResource("3")])

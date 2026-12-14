@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c2n5fsfhpedsy"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/sharp_bullet/sharp_bullet_effect_3.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/sharp_bullet/sharp_bullet_effect_2.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/sharp_bullet/sharp_bullet_effect_1.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/sharp_bullet/sharp_bullet_effect_4.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://rusdiqxo58ca" path="res://items/all/00_base_game/sharp_bullet/sharp_bullet_icon.png" id="5"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="6"]
+
+[resource]
+script = ExtResource("6")
+max_nb = 1
+tags = Array[String](["stat_ranged_damage"])
+my_id = "item_sharp_bullet"
+unlocked_by_default = true
+icon = ExtResource("5")
+name = "ITEM_SHARP_BULLET"
+value = 25
+effects = Array[Resource]([ExtResource("3"), ExtResource("2"), ExtResource("1"), ExtResource("4")])

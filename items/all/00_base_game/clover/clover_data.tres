@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cve4ipcdvy2vy"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/clover/clover_effect_1.tres" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/clover/clover_effect_3.tres" id="2"]
+[ext_resource type="Resource" uid="uid://derrjvvohbbe0" path="res://items/all/00_base_game/clover/clover_appearance.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/clover/clover_effect_2.tres" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://b1ujgrbrgk62d" path="res://items/all/00_base_game/clover/clover_icon.png" id="6"]
+
+[resource]
+script = ExtResource("5")
+item_appearances = Array[Resource]([ExtResource("3")])
+tags = Array[String](["stat_luck", "stat_dodge"])
+my_id = "item_clover"
+unlocked_by_default = true
+icon = ExtResource("6")
+name = "ITEM_CLOVER"
+tier = 2
+value = 65
+effects = Array[Resource]([ExtResource("1"), ExtResource("4"), ExtResource("2")])

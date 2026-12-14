@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ChallengeData" format=3 uid="uid://dudmjlvcyf7pf"]
+
+[ext_resource type="Texture2D" uid="uid://offxta3ygukk" path="res://dlcs/dlc_1/items/eyepatch/eyepatch_icon.png" id="1"]
+[ext_resource type="Resource" path="res://dlcs/dlc_1/characters/buccaneer/buccaneer_data.tres" id="2"]
+[ext_resource type="Script" uid="uid://debrxpkkag4hi" path="res://challenges/global/challenge_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+description = "CHAL_STAT_DESC"
+reward_type = 6
+reward = ExtResource("2")
+stat = "pickup_range"
+my_id = "chal_blind_greed"
+icon = ExtResource("1")
+name = "CHAL_BLIND_GREED"
+value = 100

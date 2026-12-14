@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemPet" format=3 uid="uid://dgcf3hs4va6lw"]
+
+[ext_resource type="Script" uid="uid://c8g1j0u8hf5xr" path="res://entities/units/pet/ItemPet.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ckbboqevxe8kh" path="res://entities/units/pet/bonk_dog/bonk_dog_icon.png" id="2"]
+[ext_resource type="Resource" path="res://entities/units/pet/bonk_dog/bonk_dog_stats.tres" id="3"]
+[ext_resource type="Resource" path="res://items/all/03_paws_n_claws/bonk_dog/bonk_dog.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://b6x1ombluqjld" path="res://entities/units/pet/bonk_dog/bonk_dog_screen.png" id="5"]
+
+[resource]
+script = ExtResource("1")
+item_drop = ExtResource("4")
+stats = ExtResource("3")
+behaviour_description = "BONK_DOG_BEHAVIOUR_DESCRIPTION"
+show_hp = false
+show_dammage = false
+show_knoback_resistance = false
+show_material_dropped = false
+screen_example = ExtResource("5")
+my_id = "bonk_dog"
+icon = ExtResource("2")
+name = "BONK_DOG_NAME"

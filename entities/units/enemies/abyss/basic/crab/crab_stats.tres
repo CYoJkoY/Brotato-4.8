@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://vqdlxb7tyr50"]
+
+[ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://4bhuksakxy58" path="res://entities/units/enemies/abyss/basic/crab/crab_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+health = 4
+health_increase_each_wave = 3.0
+speed = 250
+speed_randomization = 50
+damage_increase_each_wave = 0.6
+knockback_resistance = 0.5
+base_drop_chance = 0.02
+item_drop_chance = 0.02

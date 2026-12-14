@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemPet" format=3 uid="uid://bshb55fpriqs3"]
+
+[ext_resource type="Texture2D" uid="uid://b5quuhxhqoqtm" path="res://entities/units/pet/doc_moth/doc_moth_icon.png" id="1"]
+[ext_resource type="Resource" path="res://entities/units/pet/doc_moth/doc_moth_stats.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/03_paws_n_claws/doc_moth/doc_moth.tres" id="3"]
+[ext_resource type="Script" uid="uid://c8g1j0u8hf5xr" path="res://entities/units/pet/ItemPet.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://cxg8kt00lcvla" path="res://entities/units/pet/doc_moth/doc_moth_screen.png" id="5"]
+
+[resource]
+script = ExtResource("4")
+item_drop = ExtResource("3")
+stats = ExtResource("2")
+behaviour_description = "DOC_MOTH_BEHAVIOUR_DESCRIPTION"
+show_hp = false
+show_dammage = false
+show_knoback_resistance = false
+show_material_dropped = false
+screen_example = ExtResource("5")
+my_id = "doc_moth"
+icon = ExtResource("1")
+name = "DOC_MOTH_NAME"

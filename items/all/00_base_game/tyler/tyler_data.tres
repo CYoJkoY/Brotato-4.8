@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ip1oqmvceh20"]
+
+[ext_resource type="Resource" path="res://items/all/00_base_game/tyler/tyler_effect_1.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://c1guwek345qax" path="res://items/all/00_base_game/tyler/tyler_icon.png" id="2"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="3"]
+
+[resource]
+script = ExtResource("3")
+tags = Array[String](["stat_engineering", "stat_elemental_damage", "structure"])
+my_id = "item_tyler"
+unlocked_by_default = true
+icon = ExtResource("2")
+name = "ITEM_TYLER"
+tier = 1
+value = 62
+effects = Array[Resource]([ExtResource("1")])
+tracking_text = "DAMAGE_DEALT"

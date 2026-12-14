@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://d3ioxfctnqob"]
+
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/goat_skull/goat_skull_effect_2.tres" id="2"]
+[ext_resource type="Resource" uid="uid://ga1jdjpo7lj0" path="res://items/all/00_base_game/goat_skull/goat_skull_appearance_a.tres" id="3"]
+[ext_resource type="Resource" uid="uid://4obt3ximgh5d" path="res://items/all/00_base_game/goat_skull/goat_skull_appearance_b.tres" id="4"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/goat_skull/goat_skull_effect_1.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://cpkkoesvimh6q" path="res://items/all/00_base_game/goat_skull/goat_skull_icon.png" id="6"]
+
+[resource]
+script = ExtResource("1")
+item_appearances = Array[Resource]([ExtResource("3"), ExtResource("4")])
+tags = Array[String](["stat_melee_damage"])
+my_id = "item_goat_skull"
+unlocked_by_default = true
+icon = ExtResource("6")
+name = "ITEM_GOAT_SKULL"
+value = 25
+effects = Array[Resource]([ExtResource("5"), ExtResource("2")])

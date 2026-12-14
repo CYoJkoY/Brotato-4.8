@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://bnjyxr1vkqax0"]
+
+[ext_resource type="Resource" path="res://items/characters/farmer/farmer_eyes_appearance.tres" id="1"]
+[ext_resource type="Resource" path="res://items/characters/farmer/farmer_mouth_appearance.tres" id="2"]
+[ext_resource type="Script" uid="uid://bxquaptypwqtl" path="res://items/characters/character_data.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://cwbogkfh6x1e2" path="res://items/characters/farmer/farmer_icon.png" id="4"]
+[ext_resource type="Resource" path="res://items/characters/farmer/farmer_effect_3.tres" id="5"]
+[ext_resource type="Resource" path="res://items/characters/farmer/farmer_effect_1.tres" id="6"]
+[ext_resource type="Resource" path="res://items/characters/farmer/farmer_effect_2.tres" id="7"]
+[ext_resource type="Resource" path="res://items/characters/farmer/farmer_nose_appearance.tres" id="8"]
+[ext_resource type="Resource" path="res://weapons/melee/wrench/1/wrench_data.tres" id="9"]
+[ext_resource type="Resource" path="res://weapons/melee/spear/1/spear_data.tres" id="10"]
+[ext_resource type="Resource" path="res://weapons/melee/torch/1/torch_data.tres" id="11"]
+[ext_resource type="Resource" path="res://weapons/melee/stick/1/stick_data.tres" id="12"]
+[ext_resource type="Resource" path="res://weapons/ranged/double_barrel_shotgun/1/double_barrel_shotgun_data.tres" id="13"]
+[ext_resource type="Resource" path="res://weapons/melee/hand/1/hand_data.tres" id="14"]
+[ext_resource type="Resource" path="res://weapons/ranged/potato_thrower/2/potato_thrower_2_data.tres" id="15"]
+[ext_resource type="Resource" path="res://weapons/ranged/taser/1/taser_data.tres" id="16"]
+[ext_resource type="Resource" path="res://weapons/melee/screwdriver/1/screwdriver_data.tres" id="17"]
+[ext_resource type="Resource" path="res://weapons/melee/pruner/1/pruner_data.tres" id="18"]
+[ext_resource type="Resource" path="res://items/characters/farmer/farmer_effect_2b.tres" id="19"]
+[ext_resource type="Resource" path="res://weapons/ranged/wand/1/wand_data.tres" id="20"]
+[ext_resource type="Resource" path="res://weapons/melee/fighting_stick/1/fighting_stick_data.tres" id="21"]
+[ext_resource type="Resource" path="res://weapons/melee/dagger/1/dagger_data.tres" id="22"]
+[ext_resource type="Resource" path="res://weapons/ranged/slingshot/1/slingshot_data.tres" id="23"]
+[ext_resource type="Resource" uid="uid://dbant2hql1jkk" path="res://dlcs/dlc_1/weapons/melee/lute/1/lute_data.tres" id="24"]
+[ext_resource type="Resource" uid="uid://jj1vrnaxqt6g" path="res://dlcs/dlc_1/weapons/melee/sickle/1/sickle_data.tres" id="25"]
+[ext_resource type="Resource" path="res://weapons/melee/awl/1/awl_data.tres" id="26"]
+[ext_resource type="Resource" path="res://weapons/melee/crowbar/1/crowbar_data.tres" id="27"]
+[ext_resource type="Resource" path="res://items/characters/farmer/farmer_effect_start_with_garden.tres" id="29"]
+[ext_resource type="Resource" path="res://weapons/melee/whip/1/whip_data.tres" id="30"]
+[ext_resource type="Resource" path="res://weapons/ranged/pan_flute/1/pan_flute_data.tres" id="37"]
+[ext_resource type="Resource" path="res://weapons/melee/shovel/1/shovel_data.tres" id="42"]
+
+[resource]
+script = ExtResource("3")
+wanted_tags = Array[String](["stat_harvesting", "consumable"])
+starting_weapons = Array[Resource]([ExtResource("14"), ExtResource("10"), ExtResource("12"), ExtResource("11"), ExtResource("21"), ExtResource("17"), ExtResource("18"), ExtResource("22"), ExtResource("9"), ExtResource("16"), ExtResource("20"), ExtResource("13"), ExtResource("23"), ExtResource("15"), ExtResource("24"), ExtResource("25"), ExtResource("26"), ExtResource("27"), ExtResource("42"), ExtResource("30"), ExtResource("37")])
+item_appearances = Array[Resource]([ExtResource("1"), ExtResource("2"), ExtResource("8")])
+my_id = "character_farmer"
+icon = ExtResource("4")
+name = "CHARACTER_FARMER"
+effects = Array[Resource]([ExtResource("6"), ExtResource("7"), ExtResource("19"), ExtResource("5"), ExtResource("29")])

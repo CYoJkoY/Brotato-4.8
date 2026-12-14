@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Effect" format=3 uid="uid://qa5gjapiyxl6"]
+
+[ext_resource type="Script" uid="uid://c61sm5aoo2nnx" path="res://items/global/effect.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+key = "bullet_hell_event"
+text_key = "EVENT_BULLET_HELL"
+value = 1
+storage_method = 2

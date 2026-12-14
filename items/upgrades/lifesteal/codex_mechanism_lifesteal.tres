@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CodexMechanic" format=3 uid="uid://wjb16eravuht"]
+
+[ext_resource type="Script" uid="uid://cuuwg5gegl6fq" path="res://ui/menus/pages/menu_codex/codex_mechanism.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dtt3utoqvq5wj" path="res://items/stats/lifesteal.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://c33pq47ndi55j" path="res://items/upgrades/lifesteal/lifesteal_screen.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("2")
+name = "STAT_LIFESTEAL"
+subtitle = "PRIMARY"
+all_texts = Array[String](["MECHANISM_STAT_LIFE_STEAL_DESC0"])
+all_images = Array[Texture2D]([ExtResource("3")])

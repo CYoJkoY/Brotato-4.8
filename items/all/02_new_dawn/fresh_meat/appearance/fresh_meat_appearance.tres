@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemAppearanceData" format=3 uid="uid://blfou0lqih1t5"]
+
+[ext_resource type="Texture2D" uid="uid://0pkkxw4gihqp" path="res://items/all/02_new_dawn/fresh_meat/fresh_meat_appearance.png" id="1"]
+[ext_resource type="Script" uid="uid://uud3k6ym61f1" path="res://items/global/item_appearance_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+sprite = ExtResource("1")
+position = 8
+display_priority = 3

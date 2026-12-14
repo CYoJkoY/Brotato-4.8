@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MeleeWeaponStats" format=3 uid="uid://cpj21wajmwsnn"]
+
+[ext_resource type="Script" uid="uid://demjjfnbhyj1j" path="res://weapons/weapon_stats/melee_weapon_stats.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://bhxneyf1oq4lw" path="res://weapons/melee/light_saber/light_saber_0.wav" id="2"]
+[ext_resource type="AudioStream" uid="uid://c5r0s4qkv2wei" path="res://weapons/melee/light_saber/light_saber_1.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://bk8jsurfndtqd" path="res://weapons/melee/light_saber/light_saber_2.wav" id="4"]
+
+[resource]
+script = ExtResource("1")
+attack_type = 1
+cooldown = 26
+damage = 38
+crit_damage = 2.0
+knockback = 5
+scaling_stats = Array[Array]([["stat_melee_damage", 1.2]])
+shooting_sounds = Array[Resource]([ExtResource("2"), ExtResource("3"), ExtResource("4")])
+recoil_duration = 0.03

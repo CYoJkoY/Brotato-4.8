@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://deuw3uui5ghvd"]
+
+[ext_resource type="Texture2D" uid="uid://ce64r04mx30h7" path="res://items/all/00_base_game/coil/coil_icon.png" id="1"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/coil/appearances/coil_app_0.tres" id="2"]
+[ext_resource type="Resource" path="res://items/all/00_base_game/coil/effects/coil_effect_0.tres" id="3"]
+[ext_resource type="Resource" uid="uid://bcrk5arcwhmdn" path="res://items/all/00_base_game/coil/effects/coil_effect_1.tres" id="4"]
+[ext_resource type="Script" uid="uid://bb30510hiif04" path="res://items/global/item_data.gd" id="5"]
+
+[resource]
+script = ExtResource("5")
+max_nb = 3
+item_appearances = Array[Resource]([ExtResource("2")])
+tags = Array[String](["stat_percent_damage", "knockback"])
+my_id = "item_coil"
+unlocked_by_default = true
+icon = ExtResource("1")
+name = "ITEM_COIL"
+tier = 2
+value = 70
+effects = Array[Resource]([ExtResource("3"), ExtResource("4")])
