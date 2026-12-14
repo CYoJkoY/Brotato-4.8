@@ -10,7 +10,7 @@ func _initialize() -> void:
 
 func check_folder(folder: String) -> void:
 	for filename in DirAccess.get_files_at(folder):
-		if filename.get_extension() not in ["gd", "tscn", "tres", "gdshader"]:
+		if filename.get_extension().to_lower() not in ["gd", "tscn", "tres", "gdshader", "translation", "png", "wav", "mp3", "ogg", "otf", "ttf"]:
 			continue
 		var path := folder.path_join(filename)
 		var resource := load(path)

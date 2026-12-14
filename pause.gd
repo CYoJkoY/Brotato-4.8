@@ -1,6 +1,6 @@
 extends Control
 
-enum State{READY, BOOT_SPLASH, HIDE_SCENE, CHANGE_SCENE}
+enum State{READY, BOOT_SPLASH, HIDE_SCENE, PLAYING_SPLASH, CHANGE_SCENE}
 var state = State.READY
 
 var ready_for_main_menu: = false
@@ -20,6 +20,7 @@ func _process(_delta: float):
 			if ready_for_main_menu:
 				state = State.HIDE_SCENE
 		State.HIDE_SCENE:
+			state = State.PLAYING_SPLASH
 			ProgressData._apply_sounds_settings()
 			
 			$AnimationPlayer.play("start")

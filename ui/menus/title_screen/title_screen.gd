@@ -47,6 +47,7 @@ func _ready() -> void :
 
 	if ProgressData.show_main_title_beta_save_warning_popup:
 		_pop_up_beta_save_warning.show_announcement()
+	print_verbose("Title screen ready")
 
 
 func on_dlc_changed(_dlc_id: String) -> void :

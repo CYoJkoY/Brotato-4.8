@@ -35,21 +35,21 @@ jobs:
           set -eo pipefail
           godot --version
           status=0
-          timeout 360 godot --headless --import > "$RUNNER_TEMP/import-bootstrap.log" 2>&1 || status=1
           timeout 360 godot --headless --import > "$RUNNER_TEMP/import.log" 2>&1 || status=1
           timeout 180 godot --headless --script res://tools/check_resources.gd > "$RUNNER_TEMP/resources.log" 2>&1 || status=1
-          timeout 120 godot --headless --fixed-fps 60 --quit-after 360 > "$RUNNER_TEMP/start.log" 2>&1 || status=1
+          timeout 120 godot --headless --verbose --fixed-fps 60 --quit-after 360 > "$RUNNER_TEMP/start.log" 2>&1 || status=1
           for stage in import resources start; do
             log="$RUNNER_TEMP/$stage.log"
             echo "::group::$stage"
-            if grep -E 'ERROR:|SCRIPT ERROR|Segmentation fault' "$log" | grep -Ev 'ERROR: [0-9]+ (RID allocations|resources still in use)' | awk '!seen[$0]++' > "$RUNNER_TEMP/$stage.errors"; then
+            if grep -E 'ERROR:|SCRIPT ERROR|Segmentation fault' "$log" | awk '!seen[$0]++' > "$RUNNER_TEMP/$stage.errors"; then
               status=1
               head -600 "$RUNNER_TEMP/$stage.errors"
             fi
             tail -10 "$log"
             echo '::endgroup::'
           done
-          grep -q '^Checked ' "$RUNNER_TEMP/resources.log"
+          grep -E '^Checked [1-9][0-9]* resources, 0 failed' "$RUNNER_TEMP/resources.log"
+          grep -F 'Title screen ready' "$RUNNER_TEMP/start.log"
           exit "$status"
       - name: Export Windows x64
         run: |

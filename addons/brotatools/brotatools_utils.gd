@@ -1,7 +1,7 @@
+@tool
 class_name BrotatoolsUtils
 extends Node
 
-var editor_interface: EditorInterface = EditorPlugin.new().get_editor_interface()
 var console: TextEdit
 var clear_console_button: Button
 var timer: Timer
@@ -59,9 +59,10 @@ func find_sprites(content_name: String, path: String, is_weapon: bool = false) -
 
 
 func refresh_filesystem() -> void :
-	editor_interface.get_resource_filesystem().scan()
+	var filesystem := EditorInterface.get_resource_filesystem()
+	filesystem.scan()
 
-	while editor_interface.get_resource_filesystem().is_scanning():
+	while filesystem.is_scanning():
 		timer.start()
 		await timer.timeout
 
