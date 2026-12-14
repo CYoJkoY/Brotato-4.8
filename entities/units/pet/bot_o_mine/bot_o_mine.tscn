@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://3vygm5fu7qfa" path="res://entities/units/pet/bot_o_mine/bot_o_mine_antenna.png" id="12"]
 [ext_resource type="Shader" uid="uid://bwibfb5clqjev" path="res://resources/shaders/outline.gdshader" id="13"]
 [ext_resource type="Shader" uid="uid://dtl7sypaq6tk5" path="res://resources/shaders/flash.gdshader" id="14"]
+[ext_resource type="AnimationLibrary" path="res://entities/units/pet/bot_o_mine/bot_o_mine_animation_library.tres" id="animation_library_migrated"]
 
 [sub_resource type="PhysicsMaterial" id="6"]
 friction = 0.0
@@ -123,6 +124,7 @@ shape = SubResource("2")
 visible = false
 
 [node name="AnimationPlayer" parent="." index="3" unique_id=1385912510]
+libraries/ = ExtResource("animation_library_migrated")
 next/idle_pet = &"idle_pet"
 next/move = &"idle_pet"
 next/pet = &"idle_pet"

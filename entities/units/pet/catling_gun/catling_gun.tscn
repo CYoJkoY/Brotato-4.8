@@ -14,6 +14,7 @@
 [ext_resource type="AudioStream" uid="uid://34r1t8tnkh0h" path="res://entities/units/pet/catling_gun/angry_catling_gun.wav" id="15"]
 [ext_resource type="Texture2D" uid="uid://cceiu4gkj5056" path="res://entities/units/pet/hand_pet.png" id="16"]
 [ext_resource type="AudioStream" uid="uid://bc5ltqv6ltadb" path="res://entities/units/pet/catling_gun/catling_purring.wav" id="17"]
+[ext_resource type="AnimationLibrary" path="res://entities/units/pet/catling_gun/catling_gun_animation_library.tres" id="animation_library_migrated"]
 
 [sub_resource type="ViewportTexture" id="8"]
 viewport_path = NodePath("Animation/SubViewport")
@@ -139,6 +140,7 @@ visible = false
 visible = false
 
 [node name="AnimationPlayer" parent="." index="3" unique_id=1385912510]
+libraries/ = ExtResource("animation_library_migrated")
 next/idle_attack = &"idle_attack"
 next/enter_in_mad_mode = &"idle_attack"
 

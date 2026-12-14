@@ -16,6 +16,7 @@
 [ext_resource type="Texture2D" uid="uid://cceiu4gkj5056" path="res://entities/units/pet/hand_pet.png" id="16"]
 [ext_resource type="AudioStream" uid="uid://cp54yvjpioif2" path="res://entities/units/pet/scapegoat/scapegoat_pet.wav" id="17"]
 [ext_resource type="Texture2D" uid="uid://bvr4crimp05j1" path="res://ui/menus/global/triangle_down_icon.png" id="18"]
+[ext_resource type="AnimationLibrary" path="res://entities/units/pet/scapegoat/scapegoat_animation_library.tres" id="animation_library_migrated"]
 
 [sub_resource type="ViewportTexture" id="7"]
 viewport_path = NodePath("Animation/SubViewport")
@@ -123,6 +124,7 @@ position = Vector2(0, -5)
 collision_mask = 20
 
 [node name="AnimationPlayer" parent="." index="3" unique_id=1385912510]
+libraries/ = ExtResource("animation_library_migrated")
 next/dead = &"rising"
 next/move = &"move"
 next/pet = &"move"
