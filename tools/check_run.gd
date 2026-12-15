@@ -51,6 +51,22 @@ func _run() -> void:
 			push_error("No inventory grid in " + path)
 			quit(1)
 			return
+		if path == menus.character_selection_scene:
+			# 联机模式会在玩家数为 0 时清空所有已选角色，这条路径曾触发空 Timer 调用。
+			# 切换模式会重建库存元素，因此必须在取得 choice 之前完成。
+			var run_data = root.get_node("RunData")
+			var coop_button: CheckButton = current_scene.get_node("%CoopButton")
+			coop_button.button_pressed = true
+			for frame in 30:
+				await process_frame
+			if not run_data.is_coop_run:
+				push_error("Coop mode did not activate")
+			coop_button.button_pressed = false
+			for frame in 30:
+				await process_frame
+			if run_data.is_coop_run or run_data.get_player_count() != 1:
+				push_error("Coop mode did not restore solo play")
+			print("Coop mode toggled on and off")
 		var choice = null
 		for element in inventory.get_children():
 			if not element is Button or not element.is_visible_in_tree():
