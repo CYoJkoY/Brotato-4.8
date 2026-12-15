@@ -48,28 +48,18 @@ func set_shuffled_tracks() -> void :
 
 func play(volume: float = player.volume_db) -> void :
 
-	if shuffled_tracks.size() <= 0:
-
-		if has_tracks_to_add():
-			set_shuffled_tracks()
-		else:
-			player.stop()
-			return
-
-	var new_track = shuffled_tracks.pop_back()
-
-	if new_track != player.stream:
-		player.stream = new_track
-	else:
-		player.stream = shuffled_tracks.pop_back()
+	if shuffled_tracks.is_empty():
+		set_shuffled_tracks()
+	if shuffled_tracks.is_empty():
+		player.stream = null
+		return
+	if shuffled_tracks.size() > 1 and shuffled_tracks.back() == player.stream:
+		shuffled_tracks.push_front(shuffled_tracks.pop_back())
+	player.stream = shuffled_tracks.pop_back()
 
 	player.volume_db = - 20
 	player.play()
 	tween(volume)
-
-
-func has_tracks_to_add() -> bool:
-	return ProgressData.settings.legacy_tracks or ProgressData.settings.streamer_mode_tracks or ProgressData.available_dlc_ids.size() > 0
 
 
 func tween(to: float, from: float = player.volume_db, duration: float = 1) -> void :

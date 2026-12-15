@@ -9,9 +9,12 @@ var ready_for_main_menu: = false
 func _init() -> void :
 	if Utils.on_nintendo_nx_or_ounce:
 		OS_Seaven.set_joycon_support(true)
-	var _ready_error = ProgressData.connect("ready", Callable(self, "_on_progress_data_ready"))
+	if ProgressData.is_node_ready():
+		_on_progress_data_ready()
+	else:
+		ProgressData.ready.connect(_on_progress_data_ready, CONNECT_ONE_SHOT)
 
-func _process(_delta: float):
+func _process(_delta: float) -> void:
 	match state:
 		State.READY:
 			
@@ -31,7 +34,7 @@ func _process(_delta: float):
 			var _error = get_tree().change_scene_to_file("res://ui/menus/title_screen/title_screen.tscn")
 
 
-func _draw():
+func _draw() -> void:
 	
 	if state == State.READY:
 		state = State.BOOT_SPLASH

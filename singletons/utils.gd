@@ -66,6 +66,7 @@ var _primary_stat_keys: = []
 var _stat_caches: = [{}, {}, {}, {}]
 var _manual_aim_cache: = [null, null, null, null]
 var _popup: Popup
+var _quitting: bool = false
 
 var on_console: bool = false
 var on_editor: bool = false
@@ -114,6 +115,8 @@ func _init() -> void :
 
 func _ready() -> void :
 	_rng.randomize()
+	get_tree().auto_accept_quit = false
+	get_window().close_requested.connect(quit_game)
 
 	
 	
@@ -129,6 +132,27 @@ func _ready() -> void :
 		stat.generate_hashes()
 
 	reset_stat_keys()
+
+
+func quit_game() -> void:
+	if _quitting:
+		return
+	_quitting = true
+	var tree := get_tree()
+	tree.paused = true
+	SoundManager.clear_queue()
+	SoundManager2D.clear_queue()
+	var playbacks: Array[WeakRef] = []
+	var players := tree.root.find_children("*", "AudioStreamPlayer", true, false)
+	players.append_array(tree.root.find_children("*", "AudioStreamPlayer2D", true, false))
+	for player in players:
+		if player.has_stream_playback():
+			playbacks.append(weakref(player.get_stream_playback()))
+		player.stop()
+	var deadline := Time.get_ticks_msec() + 1000
+	while Time.get_ticks_msec() < deadline and playbacks.any(func(ref: WeakRef) -> bool: return ref.get_ref() != null):
+		await tree.process_frame
+	tree.quit()
 
 
 func _process(_delta: float) -> void :

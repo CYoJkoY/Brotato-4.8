@@ -32,16 +32,20 @@ jobs:
           echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
       - name: Import cursor and sprite atlases before loading autoload scenes
         run: bash tools/import_bootstrap.sh
-      - name: Import, load all resources and launch game
+      - name: Import, check scripts and resources, play through wave one
         run: |
           set -eo pipefail
           godot --version
           status=0
           timeout 360 godot --headless --import > "$RUNNER_TEMP/import.log" 2>&1 || status=1
           timeout 180 godot --headless --script res://tools/check_resources.gd > "$RUNNER_TEMP/resources.log" 2>&1 || status=1
+          timeout 180 godot --headless --script res://tools/check_scripts.gd > "$RUNNER_TEMP/scripts.log" 2>&1 || status=1
           timeout 180 godot --headless --script res://tools/check_virtual_overrides.gd > "$RUNNER_TEMP/overrides.log" 2>&1 || status=1
-          timeout 120 godot --headless --verbose --fixed-fps 60 --quit-after 360 > "$RUNNER_TEMP/start.log" 2>&1 || status=1
-          for stage in import resources overrides start; do
+          export SMOKE_SCREENSHOTS="$RUNNER_TEMP/screenshots"
+          mkdir -p "$SMOKE_SCREENSHOTS"
+          XDG_DATA_HOME="$RUNNER_TEMP/smoke-data" LIBGL_ALWAYS_SOFTWARE=1 timeout 300 xvfb-run -a -s '-screen 0 1920x1080x24' \
+            godot --audio-driver Dummy --verbose --fixed-fps 60 --quit-after 2400 --script res://tools/check_run.gd > "$RUNNER_TEMP/start.log" 2>&1 || status=1
+          for stage in import resources scripts overrides start; do
             log="$RUNNER_TEMP/$stage.log"
             echo "::group::$stage"
             if grep -E 'ERROR:|SCRIPT ERROR|Segmentation fault' "$log" | awk '!seen[$0]++' > "$RUNNER_TEMP/$stage.errors"; then
@@ -52,9 +56,18 @@ jobs:
             echo '::endgroup::'
           done
           grep -E '^Checked [1-9][0-9]* resources, 0 failed' "$RUNNER_TEMP/resources.log"
+          grep -E '^SCRIPTS CHECKED [1-9][0-9]* FAILED 0' "$RUNNER_TEMP/scripts.log"
           grep -E '^Virtual overrides checked [1-9][0-9]*, failed 0' "$RUNNER_TEMP/overrides.log"
           grep -F 'Title screen ready' "$RUNNER_TEMP/start.log"
+          grep -F 'Wave one reached shop' "$RUNNER_TEMP/start.log"
           exit "$status"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: smoke-screenshots
+          path: ${{ runner.temp }}/screenshots/
+          if-no-files-found: error
+          retention-days: 3
       - name: Export Windows x64
         run: |
           set -eo pipefail
@@ -81,6 +94,7 @@ jobs:
           path: |
             ${{ runner.temp }}/import.log
             ${{ runner.temp }}/resources.log
+            ${{ runner.temp }}/scripts.log
             ${{ runner.temp }}/overrides.log
             ${{ runner.temp }}/start.log
             ${{ runner.temp }}/export.log

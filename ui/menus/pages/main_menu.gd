@@ -358,7 +358,7 @@ func _on_CommunityButton_pressed() -> void :
 
 func _on_QuitButton_pressed() -> void :
 	if not Utils.is_on_console() or Utils.on_gdk_desktop:
-		get_tree().quit()
+		Utils.quit_game()
 
 
 func _on_NewsletterButton_pressed() -> void :

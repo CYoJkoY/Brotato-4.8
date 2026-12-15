@@ -1,0 +1,93 @@
+extends SceneTree
+
+
+func _initialize() -> void:
+	_run.call_deferred()
+
+
+func _run() -> void:
+	var menus = root.get_node("MenuData")
+	var debug = root.get_node("DebugService")
+	debug.custom_wave_duration = 2
+	var progress = root.get_node("ProgressData")
+	progress.settings.language = "zh"
+	progress.settings.fullscreen = false
+	if change_scene_to_file(ProjectSettings.get_setting("application/run/main_scene")) != OK:
+		quit(1)
+		return
+	if not await _wait_for_scene(menus.title_screen_scene):
+		return
+	var start: Button = current_scene.get_node("%MainMenu/%StartButton")
+	_check_bounds(start)
+	await _capture("title")
+	var music: AudioStreamPlayer = root.get_node("MusicManager").player
+	if not music.playing:
+		push_error("Expected music playback on the title screen")
+	var motion := InputEventMouseMotion.new()
+	motion.velocity = Vector2(1500, 0)
+	root.push_input(motion)
+	start.emit_signal("pressed")
+	for path in [menus.character_selection_scene, menus.weapon_selection_scene, menus.difficulty_selection_scene]:
+		if not await _wait_for_scene(path):
+			return
+		var inventory := current_scene.get_node("%Inventory1")
+		var choice = null
+		for element in inventory.get_children():
+			if not element.is_special and not element.is_random:
+				choice = element
+				break
+		if choice == null:
+			push_error("No selectable entry in " + path)
+			quit(1)
+			return
+		choice.grab_focus()
+		await process_frame
+		_check_bounds(choice)
+		_check_bounds(current_scene.get_node("%BackButton"))
+		await _capture(path.get_file().get_basename())
+		inventory.emit_signal("element_pressed", choice)
+	if not await _wait_for_scene(menus.game_scene):
+		return
+	var animations: AnimationPlayer = current_scene._players[0].get_node("AnimationPlayer")
+	for animation in ["RESET", "dance", "death", "idle", "landing", "move", "won"]:
+		if not animations.has_animation(animation):
+			push_error("Missing player animation " + animation)
+	for frame in 60:
+		await process_frame
+	_check_bounds(current_scene.get_node("UI/HUD/WaveContainer/CurrentWaveLabel"))
+	await _capture("wave")
+	if not await _wait_for_scene(menus.shop_scene):
+		return
+	_check_bounds(current_scene.get_node("%GoButton"))
+	_check_bounds(current_scene.get_node("%RerollButton"))
+	await _capture("shop")
+	print("Wave one reached shop")
+	root.emit_signal("close_requested")
+
+
+func _wait_for_scene(path: String) -> bool:
+	for frame in 900:
+		await process_frame
+		if current_scene != null and current_scene.scene_file_path == path:
+			print("Entered " + path)
+			for settle_frame in 8:
+				await process_frame
+			return true
+	push_error("Timed out waiting for " + path)
+	quit(1)
+	return false
+
+
+func _check_bounds(control: Control) -> void:
+	var bounds := control.get_global_rect()
+	if not control.is_visible_in_tree() or not bounds.has_area() or not root.get_visible_rect().grow(1).encloses(bounds):
+		push_error("Misplaced %s at %s in %s" % [control.get_path(), bounds, root.get_visible_rect()])
+
+
+func _capture(label: String) -> void:
+	var output := OS.get_environment("SMOKE_SCREENSHOTS")
+	if output.is_empty():
+		return
+	await RenderingServer.frame_post_draw
+	if root.get_texture().get_image().save_png(output.path_join(label + ".png")) != OK:
+		push_error("Failed to capture " + label)
