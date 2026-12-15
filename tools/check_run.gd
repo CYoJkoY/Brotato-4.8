@@ -96,6 +96,9 @@ func _run() -> void:
 		await process_frame
 	_check_bounds(current_scene.get_node("UI/HUD/WaveContainer/CurrentWaveLabel"))
 	await _capture("wave")
+	if not await _check_pause_and_upgrade(current_scene):
+		quit(1)
+		return
 	if not await _wait_for_scene(menus.shop_scene):
 		return
 	_check_bounds(current_scene.get_node("%GoButton"))
@@ -135,7 +138,9 @@ func _check_title_pages(menus: Node) -> bool:
 		_check_bounds(back)
 		_check_bounds(page_node.get_node(page[2]))
 		if label == "options":
-			_check_scroll_width(page_node.get_node("%AudioContainer").get_parent())
+			var audio_scroll: ScrollContainer = page_node.get_node("%AudioContainer").get_parent()
+			_check_scroll_width(audio_scroll)
+			_check_options_slider_values(page_node, audio_scroll)
 		elif label == "codex":
 			_check_scroll_width(page_node.get_node("%tab_challenges/VBoxContainer/HBoxContainer/ScrollContainer"))
 		await _capture(label)
@@ -149,6 +154,59 @@ func _check_title_pages(menus: Node) -> bool:
 			return false
 	print("Title pages opened and closed: options, codex, mods")
 	return true
+
+
+func _check_pause_and_upgrade(game: Node) -> bool:
+	var pause_menu = game.get_node("UI/PauseMenu")
+	pause_menu.pause(0)
+	for frame in 8:
+		await process_frame
+	if not pause_menu.is_visible_in_tree():
+		push_error("Pause menu did not open")
+		return false
+	var main_menu: Control = pause_menu.get_node("Menus/MainMenu")
+	for button_path in ["%ResumeButton", "%RestartButton", "%EndRunButton", "%CodexButton", "%OptionsButton", "%QuitButton"]:
+		_check_bounds(main_menu.get_node(button_path))
+	await _capture("pause")
+	pause_menu.unpause()
+	for frame in 8:
+		await process_frame
+	if pause_menu.is_visible_in_tree() or get_tree_paused():
+		push_error("Pause menu did not close")
+		return false
+	var upgrades_ui = game.get_node("UI/UpgradesUI")
+	var upgrade = upgrades_ui.UpgradeToProcess.new()
+	upgrade.level = 1
+	upgrade.player_index = 0
+	var upgrades_to_process := [[]]
+	var consumables_to_process := [[]]
+	upgrades_to_process[0].push_back(upgrade)
+	if not upgrades_ui.show_options(consumables_to_process, upgrades_to_process):
+		push_error("Upgrade selection did not open")
+		return false
+	for frame in 8:
+		await process_frame
+	_check_bounds(upgrades_ui)
+	await _capture("upgrade")
+	var player_container = upgrades_ui.get_node("%UpgradesUIPlayerContainer1")
+	var upgrade_ui = null
+	for child in player_container.find_children("*", "Control", true, false):
+		if child.has_signal("choose_button_pressed") and child.is_visible_in_tree():
+			upgrade_ui = child
+			break
+	if upgrade_ui == null:
+		push_error("No visible upgrade choice")
+		return false
+	upgrade_ui.get_node("%ChooseButton").emit_signal("pressed")
+	for frame in 8:
+		await process_frame
+	upgrades_ui.hide()
+	print("Pause menu and upgrade selection opened")
+	return true
+
+
+func get_tree_paused() -> bool:
+	return root.get_tree().paused
 
 
 func _wait_for_scene(path: String) -> bool:
@@ -179,6 +237,16 @@ func _check_scroll_width(scroll: ScrollContainer) -> void:
 	var content_bounds := content.get_global_rect()
 	if scroll.get_h_scroll_bar().visible or content_bounds.position.x < scroll_bounds.position.x - 1.0 or content_bounds.end.x > right_edge + 1.0:
 		push_error("Horizontally clipped %s at %s (right edge %s)" % [content.get_path(), content_bounds, right_edge])
+
+
+func _check_options_slider_values(options_page: Control, audio_scroll: ScrollContainer) -> void:
+	var right_edge := audio_scroll.get_v_scroll_bar().get_global_rect().position.x if audio_scroll.get_v_scroll_bar().visible else audio_scroll.get_global_rect().end.x
+	var sliders: VBoxContainer = options_page.get_node("%AudioContainer/VBoxContainer")
+	for slider in sliders.get_children():
+		var value: Control = slider.get_node("Value")
+		var bounds := value.get_global_rect()
+		if bounds.end.x > right_edge + 1.0:
+			push_error("Options value label overlaps the scroll bar: %s ends at %s beyond %s" % [value.get_path(), bounds.end.x, right_edge])
 
 
 func _capture(label: String) -> void:

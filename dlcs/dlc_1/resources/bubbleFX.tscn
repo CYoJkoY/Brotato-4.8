@@ -14,10 +14,17 @@ colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0)
 colors = PackedColorArray(0.78653, 0.911819, 0.945312, 1, 0.475159, 0.4924, 0.675781, 1)
 
 [node name="bubbleFX" type="CPUParticles2D" unique_id=1673774176]
+local_coords = true
 amount = 4
 texture = ExtResource("1")
 randomness = 0.69
 gravity = Vector2(0, -200)
+orbit_velocity_min = 0.0
+orbit_velocity_max = 0.5
+angle_min = 0.0
+angle_max = 720.0
+scale_amount_min = 0.25
+scale_amount_max = 0.7525
 scale_amount_curve = SubResource("14")
 color_ramp = SubResource("15")
 color_initial_ramp = SubResource("16")

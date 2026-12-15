@@ -21,6 +21,10 @@ offsets = PackedFloat32Array(0, 0.295652, 0.717391)
 colors = PackedColorArray(1, 0.84375, 0, 1, 1, 0.978333, 0.445312, 1, 1, 0.993981, 0.84592, 1)
 
 [node name="critical_particles" type="CPUParticles2D" unique_id=107854766]
+initial_velocity_min = 122.3025
+initial_velocity_max = 177.25
+scale_amount_min = 0.3
+local_coords = false
 material = SubResource("1")
 amount = 1
 texture = ExtResource("1")

@@ -5,19 +5,30 @@
 [ext_resource type="Script" uid="uid://csnl8ehg0jvgb" path="res://entities/gpe/poacher_zone/poacher_zone.gd" id="9"]
 [ext_resource type="Shader" path="res://visual_effects/shader_noise_displacement.tres" id="10"]
 
+[sub_resource type="FastNoiseLite" id="11"]
+noise_type = 0
+frequency = 0.0094697
+fractal_octaves = 3
+fractal_gain = 0.677
+
+[sub_resource type="NoiseTexture2D" id="12"]
+seamless = true
+noise = SubResource("11")
+
 [sub_resource type="ShaderMaterial" id="1"]
 shader = ExtResource("1")
-shader_parameter/color_A = Color(0, 0, 0, 1)
-shader_parameter/color_B = Color(1, 1, 1, 1)
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
-shader_parameter/wave_strenght = 0.1
+shader_parameter/color_A = Color(0.886275, 0.713726, 0.458824, 1)
+shader_parameter/color_B = Color(0.92549, 0.741176, 0.388235, 0.454902)
+shader_parameter/wave_speed = 0.319
+shader_parameter/wave_size = -0.774
+shader_parameter/wave_strenght = -0.018
+shader_parameter/texture_noise = SubResource("12")
 
 [sub_resource type="ShaderMaterial" id="5"]
 shader = ExtResource("10")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
-shader_parameter/wave_strenght = 0.1
+shader_parameter/wave_speed = 1.4
+shader_parameter/wave_size = 1.372
+shader_parameter/wave_strenght = 0.045
 
 [sub_resource type="CircleShape2D" id="2"]
 radius = 350.0

@@ -99,7 +99,7 @@ func _on_emit_fire_particle(burning_particle):
 		fire_light_instance = fire_lights_pool[0]
 		fire_lights_pool.remove_at(0)
 	else:
-		fire_light_instance = elemental_light_in_shadow_scene.instance()
+		fire_light_instance = elemental_light_in_shadow_scene.instantiate()
 		add_child(fire_light_instance)
 
 	fire_light_instance.modulate = fire_light_color
@@ -133,7 +133,7 @@ func _on_spawn_structure_or_pet(entity):
 		light_instance = structure_and_pet_lights_pool[0]
 		structure_and_pet_lights_pool.remove_at(0)
 	else:
-		light_instance = structure_and_pet_light_in_shadow_scene.instance()
+		light_instance = structure_and_pet_light_in_shadow_scene.instantiate()
 		add_child(light_instance)
 
 	light_instance.modulate = fire_light_color
@@ -166,7 +166,7 @@ func _on_spawn_explosion(entity):
 		light_instance = explosion_lights_pool[0]
 		explosion_lights_pool.remove_at(0)
 	else:
-		light_instance = structure_and_pet_light_in_shadow_scene.instance()
+		light_instance = structure_and_pet_light_in_shadow_scene.instantiate()
 		add_child(light_instance)
 
 	light_instance.modulate = fire_light_color

@@ -23,6 +23,14 @@ colors = PackedColorArray(1, 1, 1, 0, 0.414062, 0.794006, 1, 1, 0.195313, 0, 1, 
 script = ExtResource("2")
 
 [node name="CurseParticles" parent="." unique_id=980021961 instance=ExtResource("1")]
+orbit_velocity_min = 0.0
+orbit_velocity_max = 0.0
+damping_min = 48.88
+damping_max = 48.88
+scale_amount_min = 0.6
+scale_amount_max = 0.72
+anim_speed_min = 1.176
+anim_speed_max = 1.2
 material = SubResource("1")
 texture = ExtResource("3")
 emission_sphere_radius = 23.66
@@ -30,6 +38,8 @@ color = Color(1, 1, 1, 0.305882)
 color_ramp = SubResource("2")
 
 [node name="CPUParticles2D" parent="CurseParticles" index="0"]
+scale_amount_min = 0.9
+scale_amount_max = 0.989
 lifetime = 0.5
 color = Color(0.27, 0.27, 0.27, 1)
 color_initial_ramp = SubResource("3")

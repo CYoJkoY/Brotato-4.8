@@ -192,6 +192,13 @@ can_be_boosted = false
 position = Vector2(0, -20)
 
 [node name="death_particles" type="CPUParticles2D" parent="Animation" index="0" unique_id=723046313]
+initial_velocity_min = 498.0
+initial_velocity_max = 600.0
+damping_min = 200.0
+damping_max = 200.0
+angle_max = 720.0
+scale_amount_max = 4.0
+emission_rect_extents = Vector2(200, 50)
 z_index = 1025
 position = Vector2(3, 168.453)
 emitting = false

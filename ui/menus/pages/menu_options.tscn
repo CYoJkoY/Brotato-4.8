@@ -3,7 +3,7 @@
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
 [ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="2"]
 [ext_resource type="StyleBox" path="res://resources/themes/button_styles/button_hover.tres" id="3"]
-[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_40_outline.tres" id="4"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_options_40_outline.tres" id="4"]
 [ext_resource type="PackedScene" uid="uid://k8v6kvmwf7ju" path="res://ui/menus/global/slider_option.tscn" id="5"]
 [ext_resource type="PackedScene" uid="uid://c4dipyf2knb56" path="res://ui/menus/global/color_option.tscn" id="6"]
 [ext_resource type="Script" uid="uid://qd10go7vr1g8" path="res://ui/hud/ui_better_tab_container.gd" id="7"]
@@ -457,6 +457,7 @@ theme_override_constants/separation = 20
 alignment = 1
 
 [node name="Label" type="Label" parent="Buttons/HBoxContainer3/TabContainer/Audio_Container/AudioContainer/RightContainer/OnLostFocusContainer" unique_id=1302248191]
+autowrap_mode = 3
 custom_minimum_size = Vector2(350, 0)
 layout_mode = 2
 size_flags_horizontal = 3
@@ -537,6 +538,7 @@ text = "PRIMAL_DREAD_TRACKS"
 script = ExtResource("8")
 
 [node name="OldTracksWarningLabel" type="Label" parent="Buttons/HBoxContainer3/TabContainer/Audio_Container/AudioContainer" unique_id=340287590]
+autowrap_mode = 3
 unique_name_in_owner = true
 modulate = Color(1, 1, 1, 0)
 layout_mode = 2
@@ -846,6 +848,7 @@ theme_override_constants/separation = 20
 alignment = 1
 
 [node name="Label" type="Label" parent="Buttons/HBoxContainer3/TabContainer/Gameplay_Container/GameplayVBoxContainer/ScoreContainer" unique_id=241648560]
+autowrap_mode = 3
 custom_minimum_size = Vector2(350, 0)
 layout_mode = 2
 size_flags_horizontal = 3
@@ -952,6 +955,7 @@ theme_override_constants/separation = 20
 alignment = 1
 
 [node name="Label" type="Label" parent="Buttons/HBoxContainer3/TabContainer/Accessibility_Container/AccessibilityContainer/ConstantProjectileContainer" unique_id=817261815]
+autowrap_mode = 3
 custom_minimum_size = Vector2(350, 0)
 layout_mode = 2
 size_flags_horizontal = 3

@@ -79,6 +79,6 @@ func set_data(data: Resource) -> void :
 	super.set_data(data)
 
 	if data.is_cursed:
-		curse_particle_instance = curse_particles.instance()
+		curse_particle_instance = curse_particles.instantiate()
 		add_child(curse_particle_instance)
 		add_outline(Utils.CURSE_COLOR)

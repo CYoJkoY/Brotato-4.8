@@ -5,6 +5,6 @@
 [resource]
 resource_local_to_scene = true
 shader = ExtResource("1")
-shader_parameter/hue = 0.0
-shader_parameter/alpha = 0.0
-shader_parameter/desaturation = 0.0
+shader_parameter/hue = 1.0
+shader_parameter/alpha = 0.4
+shader_parameter/desaturation = 0.8

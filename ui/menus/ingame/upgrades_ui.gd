@@ -194,7 +194,7 @@ func _refresh_weapons_inventory(player_index: int, focused_weapon: WeaponData = 
 			if element.item == focused_weapon:
 				Utils.focus_player_control(element, player_index, player_container.focus_emulator)
 				break
-	elif Input.get_mouse_mode() == Input.MOUSE_MODE_HIDDEN:
+	elif Input.mouse_mode == Input.MOUSE_MODE_HIDDEN:
 		weapons_container._elements.focus_element(focused_weapon)
 
 

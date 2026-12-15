@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://ceaww6ys4oi01" path="res://entities/units/pet/scapegoat/scapegoat_head_1.png" id="11"]
 [ext_resource type="AudioStream" uid="uid://7u0lw4v04881" path="res://entities/units/pet/scapegoat/scapegoat_dying.wav" id="13"]
 [ext_resource type="Texture2D" uid="uid://bapygairuq8ph" path="res://particles/sprites/particle_26.png" id="14"]
+[ext_resource type="AudioStream" uid="uid://cu2ftw7dgpqj6" path="res://entities/units/pet/scapegoat/scapegoat_heal_loop.wav" id="15"]
 [ext_resource type="Texture2D" uid="uid://cceiu4gkj5056" path="res://entities/units/pet/hand_pet.png" id="16"]
 [ext_resource type="AudioStream" uid="uid://cp54yvjpioif2" path="res://entities/units/pet/scapegoat/scapegoat_pet.wav" id="17"]
 [ext_resource type="Texture2D" uid="uid://bvr4crimp05j1" path="res://ui/menus/global/triangle_down_icon.png" id="18"]
@@ -98,6 +99,10 @@ scale = Vector2(0.742, 2.044)
 texture = ExtResource("16")
 
 [node name="heal_particles" type="CPUParticles2D" parent="Animation" index="2" unique_id=735524557]
+initial_velocity_min = 78.01
+initial_velocity_max = 78.01
+scale_amount_min = 0.43
+scale_amount_max = 0.8575
 unique_name_in_owner = true
 emitting = false
 amount = 5
@@ -154,6 +159,7 @@ shape = SubResource("1")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." index="12" unique_id=1820048798]
 unique_name_in_owner = true
+stream = ExtResource("15")
 bus = &"Sound"
 
 [connection signal="body_entered" from="HealingTriggeringZone" to="." method="_on_HealingTriggeringZone_body_entered"]

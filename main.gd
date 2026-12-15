@@ -417,20 +417,20 @@ func _handle_manual_aim_visuals() -> void :
 		if Utils.is_manual_aim(0):
 			if Utils.is_player_using_gamepad(0):
 				_crosshair.show()
-				Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
+				Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
 				var player_pos = _players[0].global_position
 				player_pos.y -= 32
 				_crosshair.global_position = player_pos + CROSSHAIR_DIST_FROM_PLAYER_MANUAL_AIM * _players[0].gamepad_attack_vector
 			else:
 				crosshair_cursor = true
-				Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+				Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 		elif ProgressData.settings.manual_aim_on_mouse_press and ProgressData.settings.manual_aim:
-			Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+			Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 		else:
-			Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
+			Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
 
 		if ProgressData.settings.mouse_only:
-			Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+			Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 	_set_crosshair_cursor(crosshair_cursor)
 

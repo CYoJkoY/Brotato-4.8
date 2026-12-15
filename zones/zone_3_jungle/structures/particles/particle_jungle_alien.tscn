@@ -14,6 +14,13 @@ offsets = PackedFloat32Array(0, 0.993056)
 colors = PackedColorArray(0.53125, 0.99588, 1, 1, 0.400736, 0.115417, 0.476563, 1)
 
 [node name="CPUParticles2D" type="CPUParticles2D" unique_id=1916483445]
+initial_velocity_min = 18.3744
+initial_velocity_max = 25.52
+angle_max = 720.0
+scale_amount_min = 0.07
+scale_amount_max = 0.7024
+local_coords = true
+emission_rect_extents = Vector2(1920, 1080)
 material = SubResource("14")
 position = Vector2(1916, 1080)
 amount = 35

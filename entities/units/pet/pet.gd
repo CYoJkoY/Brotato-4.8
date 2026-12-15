@@ -61,7 +61,7 @@ func reset_speed_stat(percent_modifier: int = 0) -> void :
 func update_data(effect: PetEffect) -> void :
 	is_cursed = effect.is_cursed
 	if is_cursed:
-		curse_particle_instance = curse_particles.instance()
+		curse_particle_instance = curse_particles.instantiate()
 		add_child(curse_particle_instance)
 		add_outline(Utils.CURSE_COLOR)
 

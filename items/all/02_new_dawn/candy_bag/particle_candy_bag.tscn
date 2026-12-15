@@ -12,6 +12,16 @@ offsets = PackedFloat32Array(0, 0.253676, 0.525735, 0.786765)
 colors = PackedColorArray(1, 0.521569, 0.894118, 1, 1, 0.74902, 0.517647, 1, 0.639216, 0.886275, 0.392157, 1, 0.415686, 0.623529, 0.894118, 1)
 
 [node name="CPUParticles2D" type="CPUParticles2D" unique_id=1905290212]
+initial_velocity_min = 297.3544
+initial_velocity_max = 512.68
+angular_velocity_min = -279.71
+angular_velocity_max = 279.71
+damping_min = 400.0
+damping_max = 400.0
+angle_max = 720.0
+scale_amount_min = 0.6
+scale_amount_max = 0.6
+local_coords = true
 texture = ExtResource("1")
 one_shot = true
 explosiveness = 0.92

@@ -47,6 +47,6 @@ void fragment() {
 [resource]
 shader = SubResource("1")
 shader_parameter/new_color = Color(0.105882, 1, 0.176471, 1)
-shader_parameter/detection_offset = 0.88
-shader_parameter/detection_strenght = 1.0
+shader_parameter/detection_offset = -0.648
+shader_parameter/detection_strenght = 2.128
 shader_parameter/color_to_replace = Color(0.105882, 1, 0.176471, 1)

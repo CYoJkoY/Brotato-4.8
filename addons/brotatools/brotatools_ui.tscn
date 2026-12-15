@@ -87,6 +87,7 @@ icon = ExtResource("3")
 expand_icon = true
 
 [node name="Instructions" type="Label" parent="HBoxContainer/VBoxContainer4" unique_id=254753359]
+autowrap_mode = 3
 layout_mode = 2
 text = "Click 'Generate' to create skeleton data for the selected content type. For characters and items, placeholder effects will also be created that can then be edited. For weapons, placeholder stats will be created.
 

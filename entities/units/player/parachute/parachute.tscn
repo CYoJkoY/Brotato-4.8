@@ -97,6 +97,13 @@ autoplay = true
 bus = &"Sound"
 
 [node name="SwimingBubble" type="CPUParticles2D" parent="." unique_id=1731320838]
+initial_velocity_min = 20.0
+initial_velocity_max = 40.0
+angular_velocity_min = -46.0
+angular_velocity_max = 100.0
+scale_amount_min = 0.02
+scale_amount_max = 0.4806
+local_coords = false
 emitting = false
 amount = 30
 texture = ExtResource("4")

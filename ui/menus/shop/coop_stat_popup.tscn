@@ -57,6 +57,7 @@ theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "dsfdsf"
 
 [node name="Description" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=722358016]
+autowrap_mode = 3
 custom_minimum_size = Vector2(460, 0)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("4")

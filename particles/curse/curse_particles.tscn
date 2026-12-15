@@ -30,6 +30,16 @@ offsets = PackedFloat32Array(0, 0.34471, 1)
 colors = PackedColorArray(1, 1, 1, 0, 0.967957, 0.414062, 1, 1, 0.545098, 0, 1, 0)
 
 [node name="CurseParticles" type="CPUParticles2D" unique_id=1060281552]
+initial_velocity_min = 37.03
+initial_velocity_max = 37.03
+orbit_velocity_min = 0.5
+orbit_velocity_max = 0.5
+scale_amount_min = 0.5
+scale_amount_max = 0.65
+anim_speed_min = 0.94
+anim_speed_max = 1.0
+local_coords = true
+particle_flag_align_y = true
 material = SubResource("7")
 amount = 3
 texture = ExtResource("1")
@@ -46,6 +56,9 @@ color = Color(1, 1, 1, 0.403922)
 color_ramp = ExtResource("3")
 
 [node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=1033835161]
+angle_max = 720.0
+scale_amount_min = 0.7
+scale_amount_max = 0.967
 material = SubResource("8")
 amount = 2
 texture = ExtResource("2")

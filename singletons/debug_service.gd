@@ -377,7 +377,7 @@ func _toggle_screenshot_freeze() -> void :
 
 	screenshot_freeze = true
 	get_tree().paused = true
-	Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
+	Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
 
 	var scene = get_tree().current_scene
 	if not scene is Main:

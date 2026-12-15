@@ -1,4 +1,6 @@
-[gd_resource type="Shader" format=3 uid="uid://b8d7hluk08825"]
+[gd_resource type="Shader" load_steps=2 format=3 uid="uid://b8d7hluk08825"]
+
+[ext_resource type="Script" path="res://visual_effects/displacement_shader.gd" id="1"]
 
 [resource]
 code = "shader_type canvas_item;
@@ -70,3 +72,4 @@ void fragment() {
 	COLOR.a = n_out17p0;
 
 }"
+script = ExtResource("1")

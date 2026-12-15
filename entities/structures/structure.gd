@@ -52,7 +52,7 @@ func reload_data() -> void :
 
 
 func add_curse_particles() -> void :
-	curse_particle_instance = curse_particles.instance()
+	curse_particle_instance = curse_particles.instantiate()
 	_muzzle.add_child(curse_particle_instance)
 
 

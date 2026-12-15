@@ -7,9 +7,9 @@
 
 [sub_resource type="ShaderMaterial" id="1"]
 shader = ExtResource("2")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
-shader_parameter/wave_strenght = 0.1
+shader_parameter/wave_speed = 0.268
+shader_parameter/wave_size = 2.193
+shader_parameter/wave_strenght = -0.033
 
 [node name="Logo" type="Control" unique_id=1090485268]
 custom_minimum_size = Vector2(1000, 200)

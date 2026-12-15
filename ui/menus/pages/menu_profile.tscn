@@ -859,6 +859,7 @@ toggle_mode = true
 script = ExtResource("3")
 
 [node name="Label" type="Label" parent="MainPanel/HBoxContainer/margin_save1/ProfileButton1" unique_id=1533310020]
+autowrap_mode = 3
 layout_mode = 0
 anchor_right = 1.0
 offset_left = 27.0
@@ -887,6 +888,7 @@ toggle_mode = true
 script = ExtResource("3")
 
 [node name="Label" type="Label" parent="MainPanel/HBoxContainer/margin_save2/ProfileButton2" unique_id=1727715443]
+autowrap_mode = 3
 layout_mode = 0
 anchor_right = 1.0
 offset_left = 27.0
@@ -915,6 +917,7 @@ toggle_mode = true
 script = ExtResource("3")
 
 [node name="Label" type="Label" parent="MainPanel/HBoxContainer/margin_save3/ProfileButton3" unique_id=694278220]
+autowrap_mode = 3
 layout_mode = 0
 anchor_right = 1.0
 offset_left = 27.0
@@ -1297,6 +1300,7 @@ theme_override_constants/margin_top = 0
 theme_override_constants/margin_bottom = 0
 
 [node name="Label" type="Label" parent="ResetPopUpPanel/ResetPopUpPanel/ResetPopUpPanel/VBoxContainer/MarginContainer" unique_id=2017411523]
+autowrap_mode = 3
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -1349,6 +1353,7 @@ theme_override_constants/margin_top = 0
 theme_override_constants/margin_bottom = 0
 
 [node name="Label" type="Label" parent="UnlockAllPopUpPanel/UnlockAllPopUpPanel/UnlockAllPopUpPanel/VBoxContainer/MarginContainer" unique_id=340290834]
+autowrap_mode = 3
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -1401,6 +1406,7 @@ theme_override_constants/margin_top = 0
 theme_override_constants/margin_bottom = 0
 
 [node name="CopyLabel" type="Label" parent="CopyPopUpPanel/UnlockAllPopUpPanel/CopyPopUpPanel/VBoxContainer/MarginContainer" unique_id=1235986291]
+autowrap_mode = 3
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3

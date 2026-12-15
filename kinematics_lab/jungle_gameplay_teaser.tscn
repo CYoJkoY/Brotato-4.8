@@ -10440,9 +10440,11 @@ axis_stretch_horizontal = 1
 axis_stretch_vertical = 1
 
 [node name="all_elements" type="Node2D" parent="." unique_id=1907420378]
+y_sort_enabled = true
 
 [node name="trees" type="Node2D" parent="all_elements" unique_id=418637445]
 modulate = Color(0.396078, 0.431373, 0.415686, 1)
+y_sort_enabled = true
 
 [node name="tree" type="Sprite2D" parent="all_elements/trees" unique_id=255122323]
 material = SubResource("24")
@@ -10916,6 +10918,7 @@ position = Vector2(1607, 527)
 position = Vector2(978, 527)
 
 [node name="ferns" type="Node2D" parent="all_elements" unique_id=1723585765]
+y_sort_enabled = true
 
 [node name="fern" parent="all_elements/ferns" unique_id=458327908 instance=ExtResource("33")]
 material = SubResource("39")
@@ -11250,6 +11253,12 @@ position = Vector2(948, 373)
 scale = Vector2(0.399, 0.399)
 
 [node name="smoke_title" type="CPUParticles2D" parent="all_elements/Node2D" unique_id=1225657568]
+initial_velocity_max = 187.5
+angular_velocity_min = -186.0
+angular_velocity_max = 186.0
+angle_max = 720.0
+scale_amount_max = 2.0
+emission_rect_extents = Vector2(278.561, 75)
 position = Vector2(82.7063, 491.228)
 scale = Vector2(2.50627, 2.50627)
 emitting = false
@@ -11463,6 +11472,12 @@ offset = Vector2(1.8371, -325.298)
 [node name="audio_mom_foot" type="AudioStreamPlayer2D" parent="DinoMomFoot" unique_id=1157294311]
 
 [node name="brotato_splash" type="CPUParticles2D" parent="." unique_id=792272117]
+initial_velocity_min = 840.0
+initial_velocity_max = 2000.0
+damping_min = 2500.0
+damping_max = 2500.0
+angle_max = 720.0
+scale_amount_min = 0.68
 position = Vector2(911.451, 575.297)
 rotation = 3.14159
 scale = Vector2(1.00967, -0.990326)
@@ -11478,6 +11493,11 @@ color_ramp = SubResource("96")
 color_initial_ramp = SubResource("104")
 
 [node name="brotato_splash2" type="CPUParticles2D" parent="." unique_id=953508614]
+initial_velocity_max = 1500.0
+damping_min = 2500.0
+damping_max = 2500.0
+angle_max = 720.0
+scale_amount_max = 2.92
 position = Vector2(911.451, 575.297)
 rotation = 3.14159
 scale = Vector2(1.00967, -0.990326)

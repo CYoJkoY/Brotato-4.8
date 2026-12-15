@@ -132,7 +132,7 @@ func _update_size() -> void :
 		var _error = _debug_hitbox_node.connect("draw", Callable(self, "_draw_debug_hitbox"))
 
 	if _debug_hitbox_node != null:
-		_debug_hitbox_node.update()
+		_debug_hitbox_node.queue_redraw()
 
 
 func _draw_debug_hitbox() -> void :
@@ -172,7 +172,7 @@ func _physics_process(delta: float) -> void :
 		_is_shooting = false
 
 	if _debug_hitbox_node != null:
-		_debug_hitbox_node.update()
+		_debug_hitbox_node.queue_redraw()
 
 	_check_stuck(delta)
 

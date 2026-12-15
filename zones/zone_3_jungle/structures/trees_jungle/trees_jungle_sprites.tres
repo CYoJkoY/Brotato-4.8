@@ -9,12 +9,19 @@
 [ext_resource type="Texture2D" uid="uid://3ii8mcavpp75" path="res://zones/zone_3_jungle/structures/trees_jungle/tree_5.PNG" id="7"]
 [ext_resource type="Shader" path="res://visual_effects/shader_noise_displacement.tres" id="8"]
 
+[sub_resource type="Gradient" id="5"]
+
+[sub_resource type="GradientTexture2D" id="6"]
+gradient = SubResource("5")
+fill_from = Vector2(1, 0.852083)
+
 [sub_resource type="ShaderMaterial" id="1"]
 resource_local_to_scene = true
 shader = ExtResource("8")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
-shader_parameter/wave_strenght = 0.1
+shader_parameter/wave_speed = 0.693
+shader_parameter/wave_size = 2.102
+shader_parameter/wave_strenght = 0.098
+shader_parameter/Mask = SubResource("6")
 
 [resource]
 script = ExtResource("1")

@@ -268,6 +268,26 @@ theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 resize_y = false
 
+[node name="HBoxContainer" parent="BottomButtonsContainer/DismantleButton" index="0"]
+layout_mode = 0
+
+[node name="Margin" parent="BottomButtonsContainer/DismantleButton/HBoxContainer" index="0"]
+visible = false
+
+[node name="Label" parent="BottomButtonsContainer/DismantleButton/HBoxContainer" index="1"]
+theme_override_fonts/font = ExtResource("12")
+theme_override_font_sizes/font_size = 21
+
+[node name="GoldIcon" parent="BottomButtonsContainer/DismantleButton/HBoxContainer" index="2"]
+custom_minimum_size = Vector2(32, 0)
+
+[node name="DismantlePartsLabel" type="Label" parent="BottomButtonsContainer/DismantleButton/HBoxContainer" index="3"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("12")
+theme_override_font_sizes/font_size = 21
+vertical_alignment = 1
+
 [node name="ShortcutIcon" type="TextureRect" parent="BottomButtonsContainer/DismantleButton" unique_id=688224435]
 custom_minimum_size = Vector2(51, 0)
 layout_mode = 0
@@ -309,3 +329,4 @@ layout_mode = 2
 [connection signal="pressed" from="BottomButtonsContainer/DismantleButton" to="." method="_on_DismantleButton_pressed"]
 
 [editable path="PanelContainer/MarginContainer/VBoxContainer/ItemDescription"]
+[editable path="BottomButtonsContainer/DismantleButton"]

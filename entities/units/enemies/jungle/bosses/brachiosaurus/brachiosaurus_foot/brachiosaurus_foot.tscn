@@ -78,6 +78,12 @@ distance_to_target = 30.0
 anticipation_time = 0.3
 
 [node name="CPUParticles2D" type="CPUParticles2D" parent="." index="11" unique_id=473648613]
+initial_velocity_min = 820.0
+initial_velocity_max = 1000.0
+damping_min = 3040.0
+damping_max = 4000.0
+angle_max = 720.0
+scale_amount_max = 2.0
 z_index = 11
 position = Vector2(-2, 4)
 scale = Vector2(1.25, 1)

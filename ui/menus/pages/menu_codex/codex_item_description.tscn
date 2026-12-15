@@ -68,6 +68,7 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 
 [node name="Name" type="Label" parent="HBoxContainer/VBoxContainer" unique_id=1979080633]
+autowrap_mode = 3
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
@@ -186,6 +187,7 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 
 [node name="ScrollContainer" type="ScrollContainer" parent="Control" unique_id=195190315]
+horizontal_scroll_mode = 0
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 265)
 layout_mode = 2

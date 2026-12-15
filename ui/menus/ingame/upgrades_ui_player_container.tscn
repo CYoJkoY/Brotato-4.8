@@ -214,6 +214,7 @@ theme_override_constants/margin_right = 15
 theme_override_constants/margin_bottom = 15
 
 [node name="ItemDescriptionScroll" type="ScrollContainer" parent="ItemsContainer/VBoxContainer/ItemPanelContainer/MarginContainer" unique_id=1931526966]
+horizontal_scroll_mode = 0
 unique_name_in_owner = true
 layout_mode = 2
 
