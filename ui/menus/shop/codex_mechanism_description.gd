@@ -48,7 +48,7 @@ func set_mechanic(codex_mechanism: CodexMechanic, player_index: int) -> void :
 			UIService.apply_font(text, _text_theme)
 			text.bbcode_enabled = true
 			text.text = tr(codex_mechanic.all_texts[i])
-			text.fit_content_height = true
+			text.fit_content = true
 		if codex_mechanic.all_images.size() > i:
 			var image: = TextureRect.new()
 			image.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED

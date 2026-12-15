@@ -443,27 +443,29 @@ states/start/position = Vector2(85, 41)
 transitions = ["start", "idle", SubResource("16"), "idle", "finish", SubResource("21")]
 graph_offset = Vector2(-151, -78)
 
-[node name="menu_codex" type="Popup" unique_id=653316287]
-oversampling_override = 1.0
-size = Vector2i(156, 100)
-visible = true
-exclusive = true
+[node name="menu_codex" type="Control" unique_id=653316287]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 theme = ExtResource("3")
 script = ExtResource("7")
 
 [node name="Cache" type="Panel" parent="." unique_id=470740567]
+layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 theme_override_styles/panel = SubResource("1")
 
 [node name="root" type="Control" parent="." unique_id=1592796086]
-layout_mode = 3
+layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = 1764.0
-offset_bottom = 980.0
 
 [node name="HBoxContainer" type="HBoxContainer" parent="root" unique_id=1491271104]
 layout_mode = 0

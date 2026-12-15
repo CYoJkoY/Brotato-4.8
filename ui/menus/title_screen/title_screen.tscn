@@ -37,20 +37,10 @@ color = Color(0, 0, 0, 1)
 
 [node name="Menus" parent="." unique_id=190735864 instance=ExtResource("2")]
 unique_name_in_owner = true
-layout_mode = 0
-anchors_preset = 0
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_right = 1920.0
-offset_bottom = 1080.0
+layout_mode = 1
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("3")
-
-[node name="MenuOptions" parent="Menus" index="0" unique_id=1542309368]
-anchors_preset = 0
-anchor_right = 0.0
-anchor_bottom = 0.0
 
 [node name="MenuProfile" parent="Menus" unique_id=1805992743 instance=ExtResource("6")]
 visible = false
@@ -78,8 +68,9 @@ grow_vertical = 2
 
 [node name="MenuMods" parent="Menus" unique_id=1776040118 instance=ExtResource("15")]
 visible = false
-layout_mode = 0
-anchors_preset = 0
+layout_mode = 1
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="popup_mods_update_warning" parent="." unique_id=1264704703 instance=ExtResource("7")]
 unique_name_in_owner = true

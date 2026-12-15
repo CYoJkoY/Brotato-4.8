@@ -20,6 +20,9 @@ func _run() -> void:
 	var start: Button = current_scene.get_node("%MainMenu/%StartButton")
 	_check_bounds(start)
 	await _capture("title")
+	if not await _check_title_pages(current_scene.get_node("%Menus")):
+		quit(1)
+		return
 	var music: AudioStreamPlayer = root.get_node("MusicManager").player
 	if not music.playing:
 		push_error("Expected music playback on the title screen")
@@ -77,6 +80,48 @@ func _run() -> void:
 	await _capture("shop")
 	print("Wave one reached shop")
 	root.emit_signal("close_requested")
+
+
+func _check_title_pages(menus: Node) -> bool:
+	var main_menu: Control = current_scene.get_node("%MainMenu")
+	var title_pages: Array = [
+		["%OptionsButton", "MenuOptions", "%MasterSlider", "options", 8],
+		["%CodexButton", "MenuCodex", "%but_tab_challenger", "codex", 32],
+		["%ModsButton", "MenuMods", "%ModInfoContainer", "mods", 8],
+	]
+	for page in title_pages:
+		var button: Button = main_menu.get_node(page[0])
+		var page_node: Control = menus.get_node(page[1])
+		var label: String = page[3]
+		if not button.is_visible_in_tree() or button.disabled:
+			push_error("Unavailable title menu button for " + label)
+			return false
+		button.grab_focus()
+		button.emit_signal("pressed")
+		for frame in int(page[4]):
+			await process_frame
+		if not page_node.is_visible_in_tree():
+			push_error("Failed to open " + label + " page")
+			return false
+		var viewport_bounds := root.get_visible_rect()
+		var page_bounds := page_node.get_global_rect()
+		if not page_bounds.grow(1).encloses(viewport_bounds) or not viewport_bounds.grow(1).encloses(page_bounds):
+			push_error("Expected %s to fill %s, got %s" % [label, viewport_bounds, page_bounds])
+			return false
+		var back: Button = page_node.get_node("%BackButton")
+		_check_bounds(back)
+		_check_bounds(page_node.get_node(page[2]))
+		await _capture(label)
+		back.emit_signal("pressed")
+		for frame in 120:
+			await process_frame
+			if not page_node.is_visible_in_tree():
+				break
+		if page_node.is_visible_in_tree() or not main_menu.is_visible_in_tree():
+			push_error("Failed to close " + label + " page")
+			return false
+	print("Title pages opened and closed: options, codex, mods")
+	return true
 
 
 func _wait_for_scene(path: String) -> bool:
