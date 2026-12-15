@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://b4sq3m1ntlj8u" path="res://ui/menus/run/scroll_inventory.gd" id="2"]
 
 [node name="ScrollInventory" type="ScrollContainer" unique_id=1410330526]
+horizontal_scroll_mode = 0
 offset_right = 10.0
 offset_bottom = 337.0
 size_flags_horizontal = 4
