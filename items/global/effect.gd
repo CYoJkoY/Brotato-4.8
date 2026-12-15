@@ -399,7 +399,7 @@ func deserialize_and_merge(effect: Dictionary) -> void:
 			var deserialized_custom_arg = CustomArg.new()
 			deserialized_custom_arg.deserialize_and_merge(serialized_custom_arg)
 			deserialized_custom_args.push_back(deserialized_custom_arg)
-		custom_args = deserialized_custom_args
+		custom_args.assign(deserialized_custom_args)
 
 
 func _add_custom_args() -> void:

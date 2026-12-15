@@ -174,9 +174,8 @@ func deserialize_and_merge(serialized: Dictionary) -> void:
 			set.deserialize_and_merge(serialized_set)
 			deserialized_sets.push_back(set)
 
-	sets = deserialized_sets
+	sets.assign(deserialized_sets)
 
-	stats = serialized.stats
 	var deserialized_stats = WeaponStats.new()
 
 	if serialized.stats.type == "ranged":

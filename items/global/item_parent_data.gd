@@ -262,7 +262,7 @@ func deserialize_and_merge(serialized: Dictionary) -> void:
 	is_meca = serialized.is_meca if "is_meca" in serialized else false
 	is_mutant = serialized.is_mutant if "is_mutant" in serialized else false
 
-	effects = _deserialize_effect_array(serialized.effects)
+	effects.assign(_deserialize_effect_array(serialized.effects))
 	mutation_removed_effects = _deserialize_effect_array(serialized.mutation_removed_effects) if "mutation_removed_effects" in serialized else []
 
 

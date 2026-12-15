@@ -467,8 +467,9 @@ func _boost_weapon_stats_damage(stats: WeaponStats, effect_modifier: float) -> W
 	return new_stats
 
 
-func _boost_scaling_sats(scaling_stats: Array, effect_modifier: float) -> Array:
-	var new_scaling_stats = scaling_stats.duplicate(true)
+func _boost_scaling_sats(scaling_stats: Array[Array], effect_modifier: float) -> Array[Array]:
+	var new_scaling_stats: Array[Array] = []
+	new_scaling_stats.assign(scaling_stats)
 	for scaling_stat in new_scaling_stats:
 		scaling_stat[1] *= (1.0 + effect_modifier)
 	return new_scaling_stats
