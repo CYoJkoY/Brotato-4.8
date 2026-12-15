@@ -41,7 +41,7 @@ func _check_input(event: InputEvent) -> int:
 	var new_device: int
 	if event is InputEventMouse:
 		
-		if event is InputEventMouseMotion and event.speed.length() < 1000: return current_device
+		if event is InputEventMouseMotion and event.velocity.length() < 1000: return current_device
 		new_device = CoopService.PlayerType.KEYBOARD_AND_MOUSE
 		return new_device
 	
