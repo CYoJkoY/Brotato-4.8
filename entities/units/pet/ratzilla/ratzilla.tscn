@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bgku6k2p13m15"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/pet/ratzilla/ratzilla_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="PackedScene" uid="uid://cq76xj2fjfx68" path="res://entities/units/pet/pet.tscn" id="1"]
 [ext_resource type="Script" uid="uid://cvpr8yhlo743e" path="res://entities/units/pet/ratzilla/ratzilla.gd" id="2"]
 [ext_resource type="Texture2D" uid="uid://bsen1tvnk4h3t" path="res://entities/units/pet/ratzilla/sp_eyes_blink.png" id="3"]
@@ -131,6 +132,7 @@ position = Vector2(0, -5)
 shape = SubResource("11")
 
 [node name="AnimationPlayer" parent="." index="3" unique_id=1385912510]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="MovementBehavior" parent="." index="5" unique_id=1463225823]
 stop_close_to_target = true

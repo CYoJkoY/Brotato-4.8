@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://5xo3shwjb6sk"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/enemies/jungle/basic/dimetrodon/dimetrodon_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="Texture2D" uid="uid://bqhfopyh7w1ip" path="res://entities/units/enemies/jungle/basic/dimetrodon/dimetrodon.png" id="1"]
 [ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="2"]
 [ext_resource type="AudioStream" uid="uid://bdrrhsq15bp3p" path="res://entities/units/enemies/jungle/basic/dimetrodon/dimetrodon_death.wav" id="3"]
@@ -69,6 +70,9 @@ shape = SubResource("3")
 [node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(37693228) index="0"]
 position = Vector2(0, -8)
 shape = SubResource("4")
+
+[node name="AnimationPlayer" parent="." index="5"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="MovementBehavior" parent="." index="7" unique_id=1369972738]
 script = ExtResource("4")

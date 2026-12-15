@@ -5,5 +5,6 @@ extends Enemy
 
 
 func _ready() -> void :
+	super._ready()
 	_charging_shoot_projectiles_behavior.init(self)
 	register_attack_behavior(_charging_shoot_projectiles_behavior)

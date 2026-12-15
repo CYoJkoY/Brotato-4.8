@@ -13,6 +13,7 @@ func _init():
 
 
 func _ready():
+	super._ready()
 	await get_tree().process_frame
 	var main: Main = get_tree().current_scene
 	for bullet_path in list_of_bullets_path:
@@ -38,6 +39,7 @@ func on_entity_died(_entity: Entity, _args: Entity.DieArgs) -> void :
 
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	delta *= _get_time_factor()
 
 	if sinusoidal_motion.x != 0 or sinusoidal_motion.y != 0:

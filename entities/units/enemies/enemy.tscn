@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cwbbvoe3smsa7"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/enemies/enemy_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="PackedScene" path="res://overlap/hitbox.tscn" id="2"]
 [ext_resource type="Script" uid="uid://bwr26mtj03jb3" path="res://entities/units/unit/stats.gd" id="3"]
 [ext_resource type="Script" uid="uid://c0efjgx5ybmch" path="res://entities/units/enemies/attack_behaviors/attack_behavior.gd" id="4"]
@@ -68,6 +69,9 @@ collision_layer = 4
 
 [node name="Collision" parent="Hitbox" index="0"]
 shape = SubResource("2")
+
+[node name="AnimationPlayer" parent="." index="4"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="MovementBehavior" type="Node2D" parent="." index="6" unique_id=1369972738]
 script = ExtResource("6")

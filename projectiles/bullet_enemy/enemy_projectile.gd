@@ -5,6 +5,7 @@ var _has_custom_material: = false
 
 
 func _ready() -> void :
+	super._ready()
 	shoot()
 
 

@@ -51,7 +51,7 @@ func _physics_process(delta: float) -> void :
 	var time_factor: = _get_time_factor()
 
 	if time_factor != _animation_time_factor:
-		_animation_player.playback_speed *= time_factor / _animation_time_factor
+		_animation_player.speed_scale *= time_factor / _animation_time_factor
 		_animation_time_factor = time_factor
 
 	delta *= time_factor
@@ -116,7 +116,7 @@ func _return_to_pool() -> void :
 	_animation_player.stop()
 
 	if _animation_time_factor != 1.0:
-		_animation_player.playback_speed /= _animation_time_factor
+		_animation_player.speed_scale /= _animation_time_factor
 		_animation_time_factor = 1.0
 
 	killed_something_connected = false;

@@ -10,6 +10,7 @@ var shoot_projs_on_death = true
 
 
 func _ready() -> void :
+	super._ready()
 	_death_shoot_projectiles_behavior.init(self)
 	landShoot.init(self)
 	register_attack_behavior(landShoot)

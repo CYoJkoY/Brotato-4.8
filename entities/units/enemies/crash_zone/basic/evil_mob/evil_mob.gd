@@ -12,6 +12,7 @@ var gold_count: = 0
 var evolution: = 0
 
 func _ready():
+	super._ready()
 	var _error_hp_lifebar = connect("health_updated", Callable(self, "on_health_updated"))
 
 func _on_ItemAttractArea_area_entered(item: Item) -> void :

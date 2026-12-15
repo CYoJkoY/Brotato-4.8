@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://d1f4vn5xsahrt"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/enemies/shoot_variant_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="1"]
 [ext_resource type="Texture2D" uid="uid://1nfpefkrwi87" path="res://entities/units/enemies/crash_zone/basic/pursuer/pursuer.png" id="2"]
 [ext_resource type="Script" uid="uid://bwnbe8r4mih8c" path="res://entities/units/enemies/crash_zone/basic/pursuer/pursuer.gd" id="3"]
@@ -45,6 +46,9 @@ position = Vector2(0, -2)
 [node name="Collision" parent="Hitbox" index="0"]
 position = Vector2(-1, -6)
 shape = SubResource("6")
+
+[node name="AnimationPlayer" parent="." index="4"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="BoostTimer" type="Timer" parent="." index="10" unique_id=1044132816]
 autostart = true

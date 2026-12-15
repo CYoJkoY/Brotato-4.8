@@ -11,6 +11,7 @@ func shoot() -> void :
 
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	if _hitbox.is_disabled():
 		delay -= 60 * delta
 		if delay <= 0:

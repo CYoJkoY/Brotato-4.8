@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bi02eg8vpit7j"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/structures/turret/turret_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="Texture2D" uid="uid://cbndkpbgpbagq" path="res://entities/structures/turret/wandering_bot/wandering_bot.png" id="1"]
 [ext_resource type="Script" uid="uid://b7wwgdxd46lty" path="res://entities/structures/turret/wandering_bot/wandering_bot.gd" id="2"]
 [ext_resource type="PackedScene" uid="uid://djcpy773gvrhp" path="res://entities/structures/structure.tscn" id="3"]
@@ -27,6 +28,9 @@ position = Vector2(-1, -3)
 [node name="Collision" parent="." index="1" unique_id=886401514]
 visible = false
 position = Vector2(0, -8)
+
+[node name="AnimationPlayer" parent="." index="2"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="Range" type="Area2D" parent="." index="3" unique_id=2056480397]
 collision_layer = 0

@@ -8,6 +8,7 @@ var _cleaning_up: = false
 var offset = Vector2(0, 30)
 
 func _ready() -> void :
+	super._ready()
 	var _stat_add_error = RunData.connect("stat_added", Callable(self, "on_stat_added"))
 	var _stat_remove_error = RunData.connect("stat_removed", Callable(self, "on_stat_removed"))
 

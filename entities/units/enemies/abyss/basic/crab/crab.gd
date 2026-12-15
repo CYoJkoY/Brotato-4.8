@@ -12,11 +12,13 @@ func respawn() -> void :
 
 
 func _ready() -> void :
+	super._ready()
 	_charging_shoot_projectiles_behavior.init(self)
 	register_attack_behavior(_charging_shoot_projectiles_behavior)
 
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	current_projectiles_cooldown = max(0.0, current_projectiles_cooldown - 60 * delta * get_time_factor())
 
 	if _move_locked and current_projectiles_cooldown <= 0.0 and not dead:

@@ -149,7 +149,7 @@ func _setup_perf_overlay() -> void :
 		add_child(layer)
 
 		_perf_label = Label.new()
-		_perf_label.add_theme_font_override("font", load("res://resources/fonts/actual/base/font_26_outline.tres"))
+		UIService.apply_font(_perf_label, load("res://resources/fonts/actual/base/font_26_outline.tres"))
 		_perf_label.position = Vector2(20, 220)
 		layer.add_child(_perf_label)
 

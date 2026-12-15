@@ -5,15 +5,15 @@
 [ext_resource type="PackedScene" uid="uid://dam45lp6qp2hk" path="res://ui/menus/shop/button_with_icon.tscn" id="3"]
 [ext_resource type="Script" uid="uid://b1j40i5mjdl25" path="res://ui/menus/shop/shop_item.gd" id="4"]
 [ext_resource type="Theme" uid="uid://cc5bllhkg7ysn" path="res://resources/themes/panel_button_theme.tres" id="5"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_26.tres" id="6"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_26.tres" id="6"]
 [ext_resource type="Script" uid="uid://d7mml4q2ujix" path="res://ui/menus/global/my_menu_button.gd" id="7"]
 [ext_resource type="Texture2D" uid="uid://buviixebrlll8" path="res://items/global/locked_icon.png" id="8"]
 [ext_resource type="Texture2D" uid="uid://brd73j6w4xqkk" path="res://ui/icons/misc/elite_icon_small.png" id="9"]
 [ext_resource type="Texture2D" uid="uid://dukx5jx7r05fl" path="res://ui/menus/global/key_xbox_b.png" id="10"]
 [ext_resource type="Texture2D" uid="uid://c5ubxa36nb1qa" path="res://ui/menus/global/key_xbox_x.png" id="11"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="12"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="12"]
 [ext_resource type="Script" uid="uid://cvgjhntodeqt7" path="res://ui/hud/ui_input_icon.gd" id="13"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_22.tres" id="14"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_22.tres" id="14"]
 [ext_resource type="AudioStream" uid="uid://bnmnhba8igc3o" path="res://items/consumables/meca_parts/mechanize_weapon.wav" id="15"]
 
 [node name="ShopItem" type="VBoxContainer" unique_id=1032133877]
@@ -128,11 +128,17 @@ layout_mode = 2
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("14")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 
 [node name="EffectButton1" parent="PanelContainer/MarginContainer/VBoxContainer/EffectChoiceContainer/HBoxContainer" unique_id=533387437 instance=ExtResource("3")]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("14")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 
 [node name="BuyButton" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1774589570 instance=ExtResource("3")]
 unique_name_in_owner = true
@@ -154,6 +160,9 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("6")
+theme_override_font_sizes/font_size = 26
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 toggle_mode = true
 text = "MENU_STEAL"
 icon = ExtResource("9")
@@ -166,6 +175,9 @@ layout_mode = 2
 size_flags_horizontal = 7
 focus_mode = 0
 theme_override_fonts/font = ExtResource("6")
+theme_override_font_sizes/font_size = 26
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 toggle_mode = true
 text = "MENU_LOCK"
 expand_icon = true
@@ -212,6 +224,9 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("12")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "BAN_SHOP"
 expand_icon = true
 script = ExtResource("7")
@@ -244,6 +259,9 @@ visible = false
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("12")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 resize_y = false
 
 [node name="ShortcutIcon" type="TextureRect" parent="BottomButtonsContainer/DismantleButton" unique_id=688224435]

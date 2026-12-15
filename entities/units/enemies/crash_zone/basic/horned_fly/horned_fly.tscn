@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bdjb3vgmyjd0q"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/enemies/charge_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="Script" uid="uid://ww7s8c1p044y" path="res://entities/units/enemies/crash_zone/basic/horned_fly/horned_fly.gd" id="1"]
 [ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="2"]
 [ext_resource type="Script" uid="uid://cvj7gtonlrk0x" path="res://entities/units/movement_behaviors/target_rand_pos_around_player_movement_behavior.gd" id="3"]
@@ -43,6 +44,9 @@ position = Vector2(0, -1)
 [node name="Collision" parent="Hitbox" index="0"]
 position = Vector2(0, -5)
 shape = SubResource("5")
+
+[node name="AnimationPlayer" parent="." index="4"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="MovementBehavior" parent="." index="6" unique_id=1369972738]
 script = ExtResource("3")

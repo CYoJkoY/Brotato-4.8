@@ -97,7 +97,7 @@ func set_number(p_number: int) -> void :
 
 
 func set_font(font: Resource) -> void :
-	_number_label.add_theme_font_override("font", font)
+	UIService.apply_font(_number_label, font)
 
 
 func get_inventory_icon() -> Texture2D:

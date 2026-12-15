@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bjm3t2pc228pk"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/enemies/charge_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="Texture2D" uid="uid://ckgmiw2b50b26" path="res://entities/units/enemies/crash_zone/elites/butcher/butcher.png" id="1"]
 [ext_resource type="PackedScene" path="res://projectiles/slash/slash_projectile.tscn" id="2"]
 [ext_resource type="Script" uid="uid://cvj7gtonlrk0x" path="res://entities/units/movement_behaviors/target_rand_pos_around_player_movement_behavior.gd" id="3"]
@@ -38,6 +39,9 @@ shape = SubResource("3")
 [node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(37693228) index="0"]
 position = Vector2(0, -16)
 shape = SubResource("2")
+
+[node name="AnimationPlayer" parent="." index="4"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="AttackBehavior" parent="." index="7" unique_id=1548665345]
 script = ExtResource("6")

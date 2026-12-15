@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dw0rh007k5qs2"]
 
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_22.tres" id="2"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_22.tres" id="2"]
 [ext_resource type="PackedScene" uid="uid://duelvwvk83gsv" path="res://ui/menus/shop/coop_shop_hint.tscn" id="3"]
 [ext_resource type="Script" uid="uid://c5savhije8t3e" path="res://ui/menus/shop/coop_shop_steal_hint.gd" id="4"]
 [ext_resource type="Texture2D" uid="uid://brd73j6w4xqkk" path="res://ui/icons/misc/elite_icon_small.png" id="5"]
@@ -12,6 +12,9 @@ script = ExtResource("4")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "( 5%"
 vertical_alignment = 1
 
@@ -27,5 +30,8 @@ expand_mode = 1
 [node name="Label4" type="Label" parent="HBoxContainer" parent_id_path=PackedInt32Array(1144343930) index="5" unique_id=218328380]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = ")"
 vertical_alignment = 1

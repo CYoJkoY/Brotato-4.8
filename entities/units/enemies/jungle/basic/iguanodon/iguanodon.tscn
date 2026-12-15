@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://ddmls5v1lg3m7"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/enemies/dinosaur_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="1"]
 [ext_resource type="Texture2D" uid="uid://mcfiu2xr4ga4" path="res://entities/units/enemies/jungle/basic/iguanodon/iguanodon.png" id="2"]
 [ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/iguanodon/iguanodon_stats.tres" id="3"]
@@ -57,6 +58,9 @@ position = Vector2(0, 20)
 
 [node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(37693228) index="0"]
 position = Vector2(0, 10)
+
+[node name="AnimationPlayer" parent="." index="4"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="MovementBehavior" parent="." index="6" unique_id=1369972738]
 script = ExtResource("4")

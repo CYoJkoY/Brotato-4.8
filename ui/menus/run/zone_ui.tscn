@@ -5,7 +5,7 @@
 [ext_resource type="Theme" uid="uid://cc5bllhkg7ysn" path="res://resources/themes/panel_button_theme.tres" id="3"]
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="4"]
 [ext_resource type="Script" uid="uid://bfstaxxibam2w" path="res://ui/menus/run/zone_ui.gd" id="5"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_40_outline.tres" id="6"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_40_outline.tres" id="6"]
 [ext_resource type="Texture2D" uid="uid://bapygairuq8ph" path="res://particles/sprites/particle_26.png" id="7"]
 [ext_resource type="Texture2D" uid="uid://cb4v3ov4ltfak" path="res://particles/sprites/particle_2.png" id="8"]
 [ext_resource type="Texture2D" uid="uid://codyhboqjvhcx" path="res://particles/sprites/particle_9.png" id="10"]
@@ -35,6 +35,9 @@ theme_override_constants/separation = 50
 [node name="Title" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1610018031]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("6")
+theme_override_font_sizes/font_size = 40
+theme_override_constants/outline_size = 1
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "CRASH_ZONE"
 horizontal_alignment = 1
 
@@ -54,6 +57,9 @@ alignment = 1
 [node name="LabelDifficulty" type="Label" parent="MarginContainer/VBoxContainer/DifficultyContainer/DifficultySliderContainer" unique_id=1939614133]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("6")
+theme_override_font_sizes/font_size = 40
+theme_override_constants/outline_size = 1
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "DIFFICULTY"
 horizontal_alignment = 1
 
@@ -106,6 +112,9 @@ size_flags_vertical = 3
 layout_mode = 2
 theme = ExtResource("3")
 theme_override_fonts/font = ExtResource("6")
+theme_override_font_sizes/font_size = 40
+theme_override_constants/outline_size = 1
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "MENU_CHOOSE"
 script = ExtResource("1")
 

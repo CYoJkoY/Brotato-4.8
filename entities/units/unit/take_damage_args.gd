@@ -1,17 +1,16 @@
 class_name TakeDamageArgs
 extends RefCounted
 
-var from_player_index: int: get = _get_from_player_index, set = _set_from_player_index
+var from_player_index: int: get = _get_from_player_index
 func _get_from_player_index() -> int:
-	return from_player_index
-func _set_from_player_index(_v: int) -> void :
-	printerr("from_player_index is readonly")
+	return _from_player_index
 
-var hitbox: Hitbox: get = _get_hitbox, set = _set_hitbox
+var hitbox: Hitbox: get = _get_hitbox
 func _get_hitbox() -> Hitbox:
-	return hitbox
-func _set_hitbox(_v: Hitbox) -> void :
-	printerr("hitbox is readonly")
+	return _hitbox
+
+var _from_player_index: int
+var _hitbox: Hitbox
 
 var from = null
 var dodgeable: bool = true
@@ -24,8 +23,8 @@ var hide_feedback: bool = false
 
 
 func _init(_from_player_index: int, _hitbox: Hitbox = null) -> void :
-	from_player_index = _from_player_index
-	hitbox = _hitbox
+	self._from_player_index = _from_player_index
+	self._hitbox = _hitbox
 
 
 func get_effect_scale() -> float:

@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://ebm50b11axj7"]
 
 [ext_resource type="Texture2D" uid="uid://3cjxbtavp6n" path="res://items/all/00_base_game/acid/acid_icon.png" id="1"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_40_outline_thick.tres" id="2"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_26_outline.tres" id="3"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_40_outline_thick.tres" id="2"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_26_outline.tres" id="3"]
 [ext_resource type="Script" uid="uid://b6mj8wk1t7os8" path="res://ui/menus/shop/icon_panel.gd" id="4"]
 [ext_resource type="Script" uid="uid://che3g5oueyqn1" path="res://ui/menus/shop/count_label.gd" id="5"]
 [ext_resource type="Texture2D" uid="uid://f62exajrqpcq" path="res://items/global/curse_border_light.png" id="6"]
@@ -77,6 +77,9 @@ offset_bottom = -1.0
 grow_horizontal = 0
 size_flags_vertical = 8
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 26
+theme_override_constants/outline_size = 1
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 horizontal_alignment = 2
 vertical_alignment = 2
 script = ExtResource("5")
@@ -94,6 +97,9 @@ offset_right = -6.0
 grow_horizontal = 0
 size_flags_vertical = 8
 theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 40
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 horizontal_alignment = 2
 vertical_alignment = 2
 script = ExtResource("5")

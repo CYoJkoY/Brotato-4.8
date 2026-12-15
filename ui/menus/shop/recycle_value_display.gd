@@ -23,10 +23,10 @@ func update_button(text: String, materials: int, meca_parts: int) -> void :
 	_meca_parts_icon.visible = meca_parts > 0
 
 	var font: Font = button.get_theme_font("font")
-	var icon_size: = Vector2(font.get_height(), font.get_height())
+	var icon_size: = Vector2(font.get_height(button.get_theme_font_size("font_size")), font.get_height(button.get_theme_font_size("font_size")))
 
 	for label in [_text_label, _materials_label, _meca_parts_label]:
-		label.add_theme_font_override("font", font)
+		UIService.apply_font(label, font)
 
 	for icon in [_materials_icon, _meca_parts_icon]:
 		icon.custom_minimum_size = icon_size
@@ -45,13 +45,13 @@ func _update_font_color() -> void :
 	var color_name: = "font_color"
 
 	if button.disabled:
-		color_name = "font_color_disabled"
+		color_name = "font_disabled_color"
 	elif button.pressed:
-		color_name = "font_color_pressed"
+		color_name = "font_pressed_color"
 	elif button.has_focus():
-		color_name = "font_color_focus"
+		color_name = "font_focus_color"
 	elif button.is_hovered():
-		color_name = "font_color_hover"
+		color_name = "font_hover_color"
 
 	var color: Color = button.get_theme_color(color_name)
 

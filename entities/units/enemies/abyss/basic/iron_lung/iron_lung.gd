@@ -11,6 +11,7 @@ var sprite_full = preload("res://entities/units/enemies/abyss/basic/iron_lung/ir
 var _original_texture: Texture2D
 
 func _ready():
+	super._ready()
 	_original_texture = sprite.texture
 	sprite.scale.x = Utils.get_rand_element([sprite.scale.x, - sprite.scale.x])
 
@@ -19,7 +20,7 @@ func respawn() -> void :
 	super.respawn()
 	is_full = false
 	sprite.texture = _original_texture
-	_animation_player.playback_speed = 1
+	_animation_player.speed_scale = 1
 	_attack_behavior.cooldown = Utils.LARGE_NUMBER
 	_attack_behavior._current_cd = _attack_behavior.cooldown
 
@@ -34,7 +35,7 @@ func _on_DetectionZone_body_entered(body):
 	if not is_full and not dead and body is Enemy and is_instance_valid(body) and not body.dead and body.enemy_id == "stargazer":
 		is_full = true
 		sprite.texture = sprite_full
-		_animation_player.playback_speed *= 2
+		_animation_player.speed_scale *= 2
 		_attack_behavior.cooldown = 300
 		_attack_behavior._current_cd = _attack_behavior.cooldown
 		reset_health_stat(200)

@@ -3,14 +3,14 @@
 [ext_resource type="Script" uid="uid://camk1cu67ff" path="res://ui/menus/shop/entity_description.gd" id="1"]
 [ext_resource type="Texture2D" uid="uid://b4evva2xyqx0n" path="res://resources/themes/separator/separator_horizontal_white.png" id="2"]
 [ext_resource type="Texture2D" uid="uid://b37wuh8qqjlvy" path="res://resources/themes/panel/outline_panel_simple.png" id="3"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_60_outline.tres" id="4"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_60_outline.tres" id="4"]
 [ext_resource type="FontFile" uid="uid://c1qjbvueubpuj" path="res://resources/fonts/raw/NotoSansTC-Medium.otf" id="5"]
 [ext_resource type="FontFile" uid="uid://d3amx4vj2ocw7" path="res://resources/fonts/raw/Anybody-Medium.ttf" id="6"]
 [ext_resource type="FontFile" uid="uid://b66hsgpiruadx" path="res://resources/fonts/raw/NotoSansKR-Medium.otf" id="7"]
 [ext_resource type="FontFile" uid="uid://nb182flga0ay" path="res://resources/fonts/raw/NotoSansSC-Medium.otf" id="8"]
 [ext_resource type="FontFile" uid="uid://dqlb2dlr0jbtc" path="res://resources/fonts/raw/NotoSansJP-Medium.otf" id="9"]
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="10"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="11"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="11"]
 [ext_resource type="Texture2D" uid="uid://bp85hfhdfa28p" path="res://entities/units/enemies/crash_zone/basic/baby_alien/baby_alien_icon.png" id="12"]
 [ext_resource type="PackedScene" path="res://ui/menus/pages/menu_codex/wave_graph.tscn" id="13"]
 [ext_resource type="Texture2D" uid="uid://c8xm51pnknyev" path="res://items/stats/percent_damage.png" id="14"]
@@ -121,6 +121,9 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 60
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "ENTITY_NAME"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -134,6 +137,9 @@ theme_override_colors/font_pressed_color = Color(0.980392, 0.956863, 0.8, 1)
 theme_override_colors/font_hover_color = Color(0.980392, 0.956863, 0.8, 1)
 theme_override_colors/font_disabled_color = Color(0.980392, 0.956863, 0.8, 1)
 theme_override_fonts/font = SubResource("10")
+theme_override_font_sizes/font_size = 35
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_styles/normal = ExtResource("18")
 theme_override_styles/pressed = ExtResource("18")
 theme_override_styles/hover = ExtResource("18")
@@ -165,6 +171,9 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_fonts/normal_font = ExtResource("11")
+theme_override_font_sizes/normal_font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
 text = "Killed :
 Killed you :"
@@ -176,6 +185,9 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_fonts/normal_font = ExtResource("11")
+theme_override_font_sizes/normal_font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
 text = "%s
 %s"
@@ -509,6 +521,9 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 7
 theme_override_fonts/font = ExtResource("11")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "CODEX_ENEMY_SPEED"
 vertical_alignment = 2
 
@@ -522,12 +537,18 @@ layout_mode = 2
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("11")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "0"
 
 [node name="Label3" type="Label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container/VBoxContainer/legend" unique_id=668510796]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("11")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "500"
 horizontal_alignment = 1
 
@@ -535,6 +556,9 @@ horizontal_alignment = 1
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("11")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "1000"
 horizontal_alignment = 2
 
@@ -590,6 +614,9 @@ custom_minimum_size = Vector2(75, 0)
 layout_mode = 2
 size_flags_vertical = 7
 theme_override_fonts/font = ExtResource("11")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "275"
 horizontal_alignment = 2
 vertical_alignment = 2
@@ -619,6 +646,9 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 7
 theme_override_fonts/font = ExtResource("11")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "CODEX_ENEMY_KNOCKBACK_RESISTANCE"
 vertical_alignment = 2
 
@@ -673,6 +703,9 @@ custom_minimum_size = Vector2(75, 0)
 layout_mode = 2
 size_flags_vertical = 7
 theme_override_fonts/font = ExtResource("11")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "70%"
 horizontal_alignment = 2
 vertical_alignment = 2
@@ -694,6 +727,9 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 7
 theme_override_fonts/font = ExtResource("11")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "CODEX_ENEMY_COIN_DROPPED"
 vertical_alignment = 2
 
@@ -827,6 +863,9 @@ custom_minimum_size = Vector2(75, 0)
 layout_mode = 2
 size_flags_vertical = 7
 theme_override_fonts/font = ExtResource("11")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "3"
 horizontal_alignment = 2
 vertical_alignment = 2
@@ -851,6 +890,9 @@ layout_mode = 2
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = SubResource("5")
+theme_override_font_sizes/font_size = 25
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "TEST_BEHAVIOUR
 "
 
@@ -883,6 +925,9 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/normal_font = ExtResource("11")
+theme_override_font_sizes/normal_font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
 text = "Killed :
 Killed you :"
@@ -893,6 +938,9 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/normal_font = ExtResource("11")
+theme_override_font_sizes/normal_font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
 text = "%s
 %s"
@@ -910,6 +958,9 @@ layout_mode = 2
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("11")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "TEST_BEHAVIOUR
 "
 

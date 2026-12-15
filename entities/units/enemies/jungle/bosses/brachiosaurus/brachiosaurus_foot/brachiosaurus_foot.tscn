@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://c5whb86phffdt"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/enemies/jungle/bosses/brachiosaurus/brachiosaurus_foot/brachiosaurus_foot_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="Script" uid="uid://dxj7m2ugs0d2c" path="res://entities/units/enemies/jungle/bosses/brachiosaurus/brachiosaurus_foot/brachiosaurus_foot.gd" id="1"]
 [ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="3"]
 [ext_resource type="Material" path="res://resources/shaders/projectile_outline_shadermat.tres" id="4"]
@@ -63,6 +64,9 @@ position = Vector2(0, -1)
 [node name="Collision" parent="Hitbox" index="0"]
 position = Vector2(0, -50)
 shape = SubResource("5")
+
+[node name="AnimationPlayer" parent="." index="4"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="MovementBehavior" parent="." index="6" unique_id=1369972738]
 script = ExtResource("13")

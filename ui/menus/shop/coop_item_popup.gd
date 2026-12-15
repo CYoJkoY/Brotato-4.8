@@ -25,6 +25,7 @@ func _set_player_index(value: int) -> void :
 
 
 func _ready() -> void :
+	super._ready()
 	if RunData.get_player_count() == 2:
 		var h_box_container: = HBoxContainer.new()
 		var old_container: = _replaceable_box_container
@@ -35,6 +36,7 @@ func _ready() -> void :
 
 
 func _input(event: InputEvent) -> void :
+	super._input(event)
 	handle_recycle_hold_release(event)
 
 	if not _active or _focused:
@@ -51,8 +53,7 @@ func _notification(what):
 			set_process_input(true)
 		else:
 			set_process_input(is_visible_in_tree())
-
-
+	super._notification(what)
 func hide_popup(player_index: = - 1) -> void :
 	super.hide_popup(player_index)
 	_active = false

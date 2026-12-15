@@ -24,6 +24,7 @@ var nb_move_done = 0
 var death_sound = load("res://entities/units/enemies/jungle/bosses/brachiosaurus/brachiosaurus_death.wav")
 
 func _ready() -> void :
+	super._ready()
 	_charging_shoot_projectiles_behavior.init(self)
 	_shoot_on_charge_last_phase_behavior.init(self)
 	_laser_phase_behavior.init(self)
@@ -42,11 +43,12 @@ func _ready() -> void :
 		_brachiosaurus_animation_player._closed_mouth_animation_base()
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 
 	if cleaning_up or dead:
 		return
 
-	_brachiosaurus_animation_player.playback_speed = get_time_factor()
+	_brachiosaurus_animation_player.speed_scale = get_time_factor()
 
 	if _current_attack_behavior != null and first_attack_done == false:
 		first_attack_done = true
@@ -120,7 +122,7 @@ func on_state_changed(new_state: int) -> void :
 func _on_AnimationPlayer_animation_finished(anim_name: String) -> void :
 	if anim_name != "idle" and anim_name != "death_boss":
 		_animation_player.play("idle")
-		_animation_player.playback_speed = _idle_playback_speed
+		_animation_player.speed_scale = _idle_playback_speed
 
 	_current_attack_behavior.animation_finished(anim_name)
 

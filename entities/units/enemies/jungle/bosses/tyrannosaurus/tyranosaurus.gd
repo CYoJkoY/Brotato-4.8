@@ -21,6 +21,7 @@ var pivots
 var charge_sound = load("res://entities/units/enemies/jungle/bosses/tyrannosaurus/trex_breathing.wav")
 
 func _ready() -> void :
+	super._ready()
 
 	_laser_attack_behavior.init(self)
 	_shoot_on_change_phase_behavior.init(self)
@@ -41,6 +42,7 @@ func _ready() -> void :
 
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 
 	var target_pos = current_target.global_position
 	var dir_x = sign(target_pos.x - global_position.x)

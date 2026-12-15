@@ -110,6 +110,7 @@ func get_stats() -> Array:
 	return [_current_weapon_stats, _current_ranged_weapon_stats, _current_burning_data]
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	if _current_target_behavior.should_update_target():
 		_current_target_behavior.update_target()
 

@@ -5,6 +5,7 @@ var direction
 const MARGIN = 100
 
 func _physics_process(delta):
+	super._physics_process(delta)
 	rotation = Vector2(1, 0).angle_to(velocity + sinusoidal_offset)
 
 	if direction == Vector2(1, 0):

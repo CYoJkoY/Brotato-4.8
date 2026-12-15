@@ -5,6 +5,7 @@ var next_attack_type: int
 
 
 func _ready() -> void :
+	super._ready()
 	next_attack_type = stats.attack_type
 
 

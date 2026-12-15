@@ -1,0 +1,16 @@
+[gd_resource type="AnimationLibrary" format=3]
+
+[ext_resource type="Animation" path="res://entities/entity_reset.tres" id="1"]
+[ext_resource type="Animation" path="res://entities/entity_death.tres" id="2"]
+[ext_resource type="Animation" path="res://entities/entity_idle.tres" id="3"]
+[ext_resource type="Animation" path="res://entities/units/enemies/attack_behaviors/enemy_charge_prep_animation.tres" id="4"]
+[ext_resource type="Animation" path="res://entities/units/enemies/attack_behaviors/shoot_charmed.tres" id="5"]
+
+[resource]
+_data = {
+&"RESET": ExtResource("1"),
+&"death": ExtResource("2"),
+&"idle": ExtResource("3"),
+&"shoot": ExtResource("4"),
+&"shoot_charmed": ExtResource("5")
+}

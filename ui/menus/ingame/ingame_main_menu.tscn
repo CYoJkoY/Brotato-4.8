@@ -10,7 +10,7 @@
 [ext_resource type="PackedScene" path="res://ui/menus/shop/item_popup.tscn" id="8"]
 [ext_resource type="PackedScene" path="res://ui/menus/shop/stat_popup.tscn" id="9"]
 [ext_resource type="PackedScene" uid="uid://crmwdbwwjnue2" path="res://ui/menus/ingame/coop_player_selector.tscn" id="10"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_35_outline.tres" id="11"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_35_outline.tres" id="11"]
 [ext_resource type="Theme" uid="uid://q86shq7ae06q" path="res://resources/themes/verysmall_option_button_theme.tres" id="12"]
 [ext_resource type="Texture2D" uid="uid://bshxw05h57gvl" path="res://items/global/baned_item.png" id="13"]
 [ext_resource type="PackedScene" uid="uid://dimhgqessddpa" path="res://ui/hud/ui_timeline.tscn" id="14"]
@@ -441,6 +441,9 @@ offset_bottom = -7.0
 size_flags_horizontal = 7
 size_flags_vertical = 7
 theme_override_fonts/font = ExtResource("11")
+theme_override_font_sizes/font_size = 35
+theme_override_constants/outline_size = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "DIFFICULTY"
 vertical_alignment = 1
 script = ExtResource("6")

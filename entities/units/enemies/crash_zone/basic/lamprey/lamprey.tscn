@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://crw4uq1ier38e"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/enemies/charge_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="1"]
 [ext_resource type="Script" uid="uid://nvxavefflqot" path="res://entities/units/enemies/attack_behaviors/shooting_attack_behavior.gd" id="3"]
 [ext_resource type="Script" uid="uid://6tyepn15pqpy" path="res://entities/units/enemies/attack_behaviors/charging_attack_behavior.gd" id="4"]
@@ -40,6 +41,9 @@ position = Vector2(0, 9)
 [node name="Collision" parent="Hitbox" index="0"]
 position = Vector2(1, -9)
 shape = SubResource("6")
+
+[node name="AnimationPlayer" parent="." index="4"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="ChargingShootProjectilesBehavior" type="Node2D" parent="." index="6" unique_id=880648311]
 script = ExtResource("3")

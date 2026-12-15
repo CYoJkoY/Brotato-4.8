@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://b1kdjwn5jvidy"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/enemies/charge_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="PackedScene" path="res://projectiles/slash/slash_projectile_2.tscn" id="1"]
 [ext_resource type="PackedScene" path="res://projectiles/pillar_enemy/pillar_projectile.tscn" id="2"]
 [ext_resource type="Script" uid="uid://d88hhkng6y8l" path="res://entities/units/enemies/crash_zone/elites/croc/croc.gd" id="3"]
@@ -41,6 +42,9 @@ shape = SubResource("3")
 [node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(37693228) index="0"]
 position = Vector2(0, -16)
 shape = SubResource("2")
+
+[node name="AnimationPlayer" parent="." index="4"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="ChargingShootProjectilesBehavior" type="Node2D" parent="." index="7" unique_id=1424135697]
 script = ExtResource("6")

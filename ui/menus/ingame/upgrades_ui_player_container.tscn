@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" path="res://ui/menus/upgrades/upgrade_ui.tscn" id="5"]
 [ext_resource type="PackedScene" path="res://ui/menus/shop/item_description.tscn" id="6"]
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="7"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_60_outline.tres" id="8"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_60_outline.tres" id="8"]
 [ext_resource type="Texture2D" uid="uid://dukx5jx7r05fl" path="res://ui/menus/global/key_xbox_b.png" id="9"]
 [ext_resource type="Texture2D" uid="uid://bshxw05h57gvl" path="res://items/global/baned_item.png" id="10"]
 [ext_resource type="Script" uid="uid://otk41cevp5dr" path="res://ui/menus/global/CustomButton.gd" id="11"]
@@ -40,6 +40,9 @@ theme_override_constants/separation = 50
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 60
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "LEVEL_UP"
 horizontal_alignment = 1
 
@@ -188,6 +191,9 @@ alignment = 1
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 60
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "ITEM_FOUND"
 horizontal_alignment = 1
 

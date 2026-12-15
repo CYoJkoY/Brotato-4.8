@@ -77,19 +77,19 @@ func physics_process(delta: float) -> void :
 
 	if _current_cd <= 0 and range_X != - 1:
 		if _parent.global_position.distance_to(Vector2(_parent.current_target.global_position.x, _parent.global_position.y)) < range_X:
-			_parent._animation_player.playback_speed = attack_anim_speed
+			_parent._animation_player.speed_scale = attack_anim_speed
 			_parent._animation_player.play(_parent.shoot_animation_name)
 			return
 		return
 	if _current_cd <= 0 and range_Y != - 1:
 		if _parent.global_position.distance_to(Vector2(_parent.global_position.x, _parent.current_target.global_position.y)) < range_Y:
-			_parent._animation_player.playback_speed = attack_anim_speed
+			_parent._animation_player.speed_scale = attack_anim_speed
 			_parent._animation_player.play(_parent.shoot_animation_name)
 			return
 		return
 
 	if _current_cd <= 0 and Utils.is_between(_parent.global_position.distance_to(_parent.current_target.global_position), min_range, max_range):
-		_parent._animation_player.playback_speed = attack_anim_speed
+		_parent._animation_player.speed_scale = attack_anim_speed
 		_parent._animation_player.play(_parent.shoot_animation_name)
 
 
@@ -172,14 +172,14 @@ func on_unlock_move_timer_timeout() -> void :
 	_recovery_timer.start()
 func _on_recovery_timer_timeout() -> void :
 	_parent._can_move = true
-	_parent._animation_player.playback_speed = _parent._idle_playback_speed
+	_parent._animation_player.speed_scale = _parent._idle_playback_speed
 
 	emit_signal("move_unlocked")
 
 
 func animation_finished(anim_name: String) -> void :
 	if anim_name == "shoot":
-		_parent._animation_player.playback_speed *= 2
+		_parent._animation_player.speed_scale *= 2
 
 
 func get_cd() -> float:

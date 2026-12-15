@@ -4,7 +4,7 @@
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="2"]
 [ext_resource type="Texture2D" uid="uid://b4s1flhtj3a8l" path="res://ui/menus/shop/shop_background.png" id="3"]
 [ext_resource type="Script" uid="uid://d7mml4q2ujix" path="res://ui/menus/global/my_menu_button.gd" id="4"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_40_outline_thick.tres" id="5"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_40_outline_thick.tres" id="5"]
 [ext_resource type="PackedScene" path="res://ui/menus/shop/coop_inventory_container.tscn" id="6"]
 [ext_resource type="PackedScene" path="res://ui/menus/shop/coop_stat_popup.tscn" id="7"]
 [ext_resource type="PackedScene" uid="uid://c88gvdc0lbxco" path="res://ui/menus/global/popup_manager.tscn" id="8"]
@@ -78,12 +78,18 @@ alignment = 1
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 40
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "RUN_LOST"
 
 [node name="RunInfo" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=973942627]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 40
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "RUN_INFO"
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=768306304]

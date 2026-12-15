@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://cjdxoa2hdyhir" path="res://ui/menus/ingame/coop_player_label.tscn" id="5"]
 [ext_resource type="Script" uid="uid://jf8x3roub56i" path="res://ui/menus/shop/player_gear_container.gd" id="6"]
 [ext_resource type="Script" uid="uid://b2c1nnwmaejux" path="res://ui/menus/run/gold_icon.gd" id="7"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_40_outline_thick.tres" id="8"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_40_outline_thick.tres" id="8"]
 [ext_resource type="Script" uid="uid://cc2yjtjvc4wit" path="res://ui/menus/run/gold_label.gd" id="9"]
 [ext_resource type="Script" uid="uid://c5g0saehihbr6" path="res://ui/menus/shop/coop_resume.gd" id="10"]
 [ext_resource type="PackedScene" path="res://ui/menus/shop/inventory_container.tscn" id="11"]
@@ -41,6 +41,9 @@ theme_override_constants/separation = 35
 [node name="CoopPlayerLabel" parent="MarginContainer/VBoxContainer" unique_id=1464362215 instance=ExtResource("5")]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 40
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 horizontal_alignment = 1
 
 [node name="CoopJoinInstructions" parent="MarginContainer/VBoxContainer" unique_id=1103933217 instance=ExtResource("2")]
@@ -133,5 +136,8 @@ script = ExtResource("7")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 40
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "0"
 script = ExtResource("9")

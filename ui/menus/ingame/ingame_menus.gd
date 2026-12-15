@@ -7,6 +7,7 @@ extends Menus
 
 
 func _ready() -> void :
+	super._ready()
 	_main_menu.connect("quit_button_pressed", Callable(self, "on_quit_button_pressed"))
 	_main_menu.connect("end_run_button_pressed", Callable(self, "on_end_run_button_pressed"))
 	_main_menu.connect("restart_button_pressed", Callable(self, "on_restart_button_pressed"))

@@ -21,6 +21,16 @@ func _ready():
 	_on_update_color_positive()
 	_on_update_color_negative()
 
+func apply_font(control: Control, font: Font, slot: String = "font") -> void :
+	control.add_theme_font_override(slot, font)
+	var size: int = int(font.get_meta("point_size", 0))
+	if size > 0:
+		control.add_theme_font_size_override(slot + "_size", size)
+		var outline: int = int(font.get_meta("outline_size", 0))
+		if outline > 0:
+			control.add_theme_constant_override("outline_size", outline)
+			control.add_theme_color_override("font_outline_color", Color.BLACK)
+
 func _process(delta):
 	if Utils.on_nintendo_nx_or_ounce:
 		if OS_Seaven.has_controller_style_maybe_changed():

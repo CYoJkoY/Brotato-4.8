@@ -15,6 +15,7 @@ var interval_count: float = 0
 var mat_bullet: Material
 
 func _ready() -> void :
+	super._ready()
 	_one_second_timer.start()
 	_one_second_timeouts = 0
 	var error = _parent.connect("took_damage", Callable(self, "_player_took_damage"))

@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bt8ibnhkw65yh"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/enemies/charge_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="Texture2D" uid="uid://cxlhnqogdgkhh" path="res://entities/units/enemies/abyss/basic/vampire_squid/vampire_squid.png" id="1"]
 [ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="2"]
 [ext_resource type="PackedScene" path="res://projectiles/bullet_enemy/enemy_projectile.tscn" id="5"]
@@ -32,6 +33,9 @@ shape = SubResource("3")
 [node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(37693228) index="0"]
 position = Vector2(1, -6)
 shape = SubResource("4")
+
+[node name="AnimationPlayer" parent="." index="4"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="AttackBehavior" parent="." index="7" unique_id=1548665345]
 script = ExtResource("8")

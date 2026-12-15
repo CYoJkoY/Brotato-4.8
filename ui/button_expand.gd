@@ -10,6 +10,7 @@ class_name ExpandButton
 
 
 func _ready():
+	super._ready()
 	toggle_mode = true
 	connect("toggled", Callable(self, "_on_button_expand_toggled"))
 

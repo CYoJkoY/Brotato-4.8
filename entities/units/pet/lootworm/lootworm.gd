@@ -43,6 +43,7 @@ func update_data(effect: PetEffect) -> void :
 	double_chance = effect.double_chance
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	if not _is_shooting:
 		_current_cooldown = max(_current_cooldown - Utils.physics_one(delta), 0)
 

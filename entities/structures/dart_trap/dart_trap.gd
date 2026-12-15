@@ -60,7 +60,7 @@ func die(args: Entity.DieArgs = Utils.default_die_args) -> void :
 	_collision.disabled = true
 
 	cleaning_up = args.cleaning_up
-	_animation_player.playback_speed = 1
+	_animation_player.speed_scale = 1
 	dead = true
 	_animation_player.play("death")
 	emit_signal("died", self, args)

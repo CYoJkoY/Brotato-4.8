@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://b37wuh8qqjlvy" path="res://resources/themes/panel/outline_panel_simple.png" id="1"]
 [ext_resource type="Texture2D" uid="uid://c3d7hl4i1fidb" path="res://ui/menus/pages/menu_codex/codex_menu_button_pressed.png" id="2"]
 [ext_resource type="Texture2D" uid="uid://dbgotfl6a7xaf" path="res://ui/menus/pages/menu_codex/codex_menu_button.png" id="3"]
-[ext_resource type="FontFile" uid="uid://nt0alpprko0s" path="res://resources/fonts/actual/base/font_35_outline.tres" id="4"]
+[ext_resource type="FontVariation" uid="uid://nt0alpprko0s" path="res://resources/fonts/actual/base/font_35_outline.tres" id="4"]
 
 [sub_resource type="StyleBoxTexture" id="8"]
 content_margin_top = 38.0
@@ -36,6 +36,8 @@ modulate_color = Color(0.392157, 0.568627, 0.329412, 1)
 
 [resource]
 Button/fonts/font = ExtResource("4")
+Button/font_sizes/font_size = 35
+Button/constants/font_outline_size = 2
 Button/styles/disabled = SubResource("8")
 Button/styles/focus = SubResource("23")
 Button/styles/hover = SubResource("10")

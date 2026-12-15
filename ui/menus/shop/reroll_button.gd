@@ -15,6 +15,7 @@ func init(value: int, player_index: int) -> void :
 
 
 func _ready():
+	super._ready()
 	if RunData.is_coop_run:
 		var icon: = get_node_or_null("AdditionalIcon")
 		if icon != null:

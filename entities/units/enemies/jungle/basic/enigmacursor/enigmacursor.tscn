@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://dui42q7xj4hif"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/enemies/charge_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="1"]
 [ext_resource type="Script" uid="uid://nvxavefflqot" path="res://entities/units/enemies/attack_behaviors/shooting_attack_behavior.gd" id="3"]
 [ext_resource type="PackedScene" path="res://projectiles/pillar_enemy/pillar_projectile.tscn" id="4"]
@@ -46,6 +47,9 @@ position = Vector2(0, 9)
 [node name="Collision" parent="Hitbox" index="0"]
 position = Vector2(1, -9)
 shape = SubResource("6")
+
+[node name="AnimationPlayer" parent="." index="4"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="MovementBehavior" parent="." index="6" unique_id=1369972738]
 script = ExtResource("7")

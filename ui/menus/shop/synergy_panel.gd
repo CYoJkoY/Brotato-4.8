@@ -52,9 +52,9 @@ func set_data(set: SetData, player_index: int) -> void :
 
 	if RunData.is_coop_run:
 		if new_text.length() >= 300:
-			_synergy_effects.add_theme_font_override("normal_font", small_font)
+			UIService.apply_font(_synergy_effects, small_font)
 		else:
-			_synergy_effects.add_theme_font_override("normal_font", normal_font)
+			UIService.apply_font(_synergy_effects, normal_font)
 
 	_resize_to_text()
 
@@ -64,12 +64,12 @@ func _resize_to_text() -> void :
 	var font = _synergy_effects.get_theme_font("normal_font")
 	var max_width = 0
 	for line in lines:
-		var text_size = font.get_string_size(line).x
+		var text_size = font.get_string_size(line, HORIZONTAL_ALIGNMENT_LEFT, -1, _synergy_effects.get_theme_font_size("normal_font_size")).x
 		if text_size > max_width:
 			max_width = text_size
 	var style: = get_theme_stylebox("panel")
 	
 	
 	var error: = 5
-	var margin = _margin_container.get_theme_constant("offset_left") + _margin_container.get_theme_constant("offset_right") + style.get_margin(SIDE_LEFT) + style.get_margin(SIDE_RIGHT) + error
+	var margin = _margin_container.get_theme_constant("margin_left") + _margin_container.get_theme_constant("margin_right") + style.get_margin(SIDE_LEFT) + style.get_margin(SIDE_RIGHT) + error
 	custom_minimum_size.x = max_width + margin

@@ -150,6 +150,7 @@ func _get_fruits_eaten() -> int:
 
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	if _end_of_wave or dead:
 		return
 

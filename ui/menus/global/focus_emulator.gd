@@ -409,7 +409,7 @@ func _update_focus_style_for_players(control: Control) -> bool:
 			control.add_theme_stylebox_override(name, focus_stylebox)
 
 
-	var focus_color = control.get_theme_color("font_color_focus")
+	var focus_color = control.get_theme_color("font_focus_color")
 	for name in _color_theme_names():
 		control.add_theme_color_override(name, focus_color)
 
@@ -425,7 +425,7 @@ func _stylebox_theme_names() -> Array:
 
 
 func _color_theme_names() -> Array:
-	return ["font_color", "font_color_focus", "font_color_pressed"]
+	return ["font_color", "font_focus_color", "font_pressed_color"]
 
 
 func _on_connected_players_updated(connected_players: Array) -> void :

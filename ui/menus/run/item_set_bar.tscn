@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://e6lm67flrji3" path="res://ui/menus/run/item_set_bar.gd" id="1"]
 [ext_resource type="Script" uid="uid://cvgjhntodeqt7" path="res://ui/hud/ui_input_icon.gd" id="2"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_22.tres" id="3"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_22.tres" id="3"]
 
 [node name="ItemSetBar" type="Control" unique_id=43655739]
 layout_mode = 3
@@ -60,4 +60,7 @@ unique_name_in_owner = true
 visible = false
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 horizontal_alignment = 1

@@ -5,7 +5,7 @@
 [ext_resource type="Script" uid="uid://c5tsyhsi2h58c" path="res://ui/menus/upgrades/upgrade_ui.gd" id="3"]
 [ext_resource type="Theme" uid="uid://cc5bllhkg7ysn" path="res://resources/themes/panel_button_theme.tres" id="4"]
 [ext_resource type="Script" uid="uid://d7mml4q2ujix" path="res://ui/menus/global/my_menu_button.gd" id="5"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_menus.tres" id="6"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_menus.tres" id="6"]
 
 [node name="UpgradeUI" type="PanelContainer" unique_id=652909480]
 anchors_preset = 8
@@ -47,6 +47,9 @@ layout_mode = 2
 focus_neighbor_top = NodePath(".")
 theme = ExtResource("4")
 theme_override_fonts/font = ExtResource("6")
+theme_override_font_sizes/font_size = 40
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "MENU_CHOOSE"
 script = ExtResource("5")
 

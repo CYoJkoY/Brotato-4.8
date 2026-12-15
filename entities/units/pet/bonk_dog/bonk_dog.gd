@@ -91,6 +91,7 @@ func get_stats() -> Array:
 	return [_current_weapon_stats, _current_explosion_weapon_stats]
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	if not _is_shooting:
 		_current_cooldown = max(_current_cooldown - Utils.physics_one(delta), 0)
 		_current_ultime_cooldown = max(_current_ultime_cooldown - Utils.physics_one(delta), 0)

@@ -11,7 +11,7 @@ func shoot() -> void :
 	start_container.modulate.a = ProgressData.settings.projectile_opacity
 	end_container.modulate.a = ProgressData.settings.projectile_opacity
 
-	_animation_player.playback_speed = 2
+	_animation_player.speed_scale = 2
 	var sprite_w = _sprite.texture.get_width()
 	var base_scale_x = max(1.0, float(_weapon_stats.max_range) / float(sprite_w))
 	var hitbox_scale_x = max(1.0, (_weapon_stats.max_range + sprite_w * 2.0) / sprite_w)

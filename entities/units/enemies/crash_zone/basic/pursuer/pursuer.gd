@@ -26,6 +26,7 @@ var initial_data: Dictionary = {
 }
 
 func _ready():
+	super._ready()
 	_boost_timer.wait_time = boost_cooldown
 
 	if change_movement_behavior_after_x_boosts != - 1:

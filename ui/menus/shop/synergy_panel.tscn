@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://c8cp4duyydksi"]
 
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="2"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_22.tres" id="3"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="2"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_22.tres" id="3"]
 [ext_resource type="Script" uid="uid://bg6i6jb2aftwf" path="res://ui/menus/shop/synergy_panel.gd" id="4"]
 
 [node name="SynergyPanel" type="PanelContainer" unique_id=2082649874]
@@ -25,10 +25,16 @@ layout_mode = 2
 layout_mode = 2
 theme_override_colors/font_color = Color(0.917647, 0.886275, 0.690196, 1)
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "SYNERGY_NAME"
 
 [node name="SynergyEffects" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=1599452121]
 layout_mode = 2
 theme_override_fonts/normal_font = ExtResource("2")
+theme_override_font_sizes/normal_font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
 text = "dsdsfdsfdsf"

@@ -24,9 +24,9 @@ func set_data(tag: String) -> bool:
 
 	if RunData.is_coop_run:
 		if _tag_effects.text.length() >= 300:
-			_tag_effects.add_theme_font_override("normal_font", small_font)
+			UIService.apply_font(_tag_effects, small_font)
 		else:
-			_tag_effects.add_theme_font_override("normal_font", normal_font)
+			UIService.apply_font(_tag_effects, normal_font)
 
 	show()
 	return true

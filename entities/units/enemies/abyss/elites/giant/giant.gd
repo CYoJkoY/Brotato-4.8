@@ -6,6 +6,7 @@ extends Boss
 
 
 func _ready():
+	super._ready()
 	var specific_direction = Utils.get_rand_element([ - 1, 1])
 	pivot.direction = specific_direction
 	pivot2.direction = specific_direction

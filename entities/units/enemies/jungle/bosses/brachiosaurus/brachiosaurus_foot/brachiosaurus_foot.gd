@@ -25,6 +25,7 @@ var _foot_non_flash_material: ShaderMaterial = null
 @onready var landShootMeca: ShootingAttackBehavior = $AttackBehaviorMeca
 
 func _ready() -> void :
+	super._ready()
 	dino_mom = get_tree().current_scene.find_child("Brachiosaurus", true, false)
 	shoot()
 	landShootNormal.init(self)
@@ -96,7 +97,7 @@ func shoot() -> void :
 	var anim_list = _animation_player.get_animation_list()
 
 	_animation_player.play("stomp_charge")
-	_animation_player.playback_speed = 1
+	_animation_player.speed_scale = 1
 
 	_sprite_release.hide()
 
@@ -113,6 +114,7 @@ func _on_FlashTimer_timeout() -> void :
 		_sprite_foot.material = _foot_non_flash_material
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 
 	if cleaning_up or dead:
 		return
@@ -128,7 +130,7 @@ func _physics_process(delta: float) -> void :
 			stomp_end_bool = true
 			_sprite_release.hide()
 			_animation_player.play("stomp_end")
-			_animation_player.playback_speed = 1
+			_animation_player.speed_scale = 1
 		if delay_after_shot <= 0:
 			is_hidden = true
 			sprite.hide()

@@ -51,7 +51,7 @@ region_rect = Rect2(0, 0, 64, 64)
 modulate_color = Color(0.74902, 0.741176, 0.717647, 1)
 
 [resource]
-Button/colors/font_color_hover = Color(0.988235, 1, 0.862745, 1)
+Button/colors/font_hover_color = Color(0.988235, 1, 0.862745, 1)
 Button/styles/disabled = SubResource("1")
 Button/styles/focus = SubResource("2")
 Button/styles/hover = SubResource("3")

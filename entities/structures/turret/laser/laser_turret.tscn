@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bfmuj7niy8n7y"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/structures/turret/turret_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="PackedScene" uid="uid://vqpqm7hcjmky" path="res://entities/structures/turret/turret.tscn" id="1"]
 [ext_resource type="Texture2D" uid="uid://dcdueswa0kb2f" path="res://entities/structures/turret/laser/laser_turret.png" id="2"]
 
@@ -7,3 +8,6 @@
 
 [node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="0" unique_id=2072580014]
 texture = ExtResource("2")
+
+[node name="AnimationPlayer" parent="." index="2"]
+libraries/ = ExtResource("animation_library_migrated")

@@ -16,6 +16,7 @@ var _end_of_wave: bool = false
 @onready var _target_behavior: = $TargetBehavior
 
 func _ready() -> void :
+	super._ready()
 	_current_target_behavior = _target_behavior
 	_stuck_anchor_position = global_position
 	get_tree().current_scene._pause_menu._menu_options.connect("pet_highlighting_changed", Callable(self, "update_highlight"))
@@ -68,6 +69,7 @@ func update_target():
 	_current_target_behavior.update_target()
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	if _end_of_wave:
 		return
 

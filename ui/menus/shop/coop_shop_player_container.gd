@@ -54,8 +54,8 @@ func _ready():
 	_set_player_index(player_index)
 	
 	if RunData.get_player_count() == 2:
-		margin_container.add_theme_constant_override("offset_left", 75)
-		margin_container.add_theme_constant_override("offset_right", 75)
+		margin_container.add_theme_constant_override("margin_left", 75)
+		margin_container.add_theme_constant_override("margin_right", 75)
 	item_popup.set_synergies_visible(_should_show_synergies())
 	_set_focus_neighbours()
 	item_popup.connect("popup_toggled", Callable(self, "on_popup_toggled"))

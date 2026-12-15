@@ -22,6 +22,7 @@ var _resume_inventory_control_focus = null
 
 
 func _ready() -> void :
+	super._ready()
 	if player_index >= RunData.get_player_count():
 		return
 	carousel.player_index = player_index
@@ -41,8 +42,8 @@ func _ready() -> void :
 
 	
 	if RunData.get_player_count() == 2:
-		_margin_container.add_theme_constant_override("offset_left", 75)
-		_margin_container.add_theme_constant_override("offset_right", 75)
+		_margin_container.add_theme_constant_override("margin_left", 75)
+		_margin_container.add_theme_constant_override("margin_right", 75)
 
 
 func update_inventory() -> void :
