@@ -385,6 +385,7 @@ current_tab = 0
 tabs_visible = false
 
 [node name="Audio_Container" type="ScrollContainer" parent="Buttons/HBoxContainer3/TabContainer" unique_id=1461353904]
+horizontal_scroll_mode = 0
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -546,6 +547,7 @@ theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "MENU_OLD_TRACKS_INFO"
 
 [node name="Video_Container" type="ScrollContainer" parent="Buttons/HBoxContainer3/TabContainer" unique_id=1460915646]
+horizontal_scroll_mode = 0
 visible = false
 layout_mode = 2
 size_flags_horizontal = 3
@@ -676,6 +678,7 @@ text = "MENU_LIMIT_FPS"
 script = ExtResource("8")
 
 [node name="Gameplay_Container" type="ScrollContainer" parent="Buttons/HBoxContainer3/TabContainer" unique_id=1936126193]
+horizontal_scroll_mode = 0
 visible = false
 layout_mode = 2
 size_flags_vertical = 3
@@ -878,6 +881,7 @@ expand_icon = true
 script = ExtResource("8")
 
 [node name="Accessibility_Container" type="ScrollContainer" parent="Buttons/HBoxContainer3/TabContainer" unique_id=1545837433]
+horizontal_scroll_mode = 0
 unique_name_in_owner = true
 visible = false
 layout_mode = 2

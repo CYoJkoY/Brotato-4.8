@@ -24,7 +24,7 @@ offset_bottom = 296.0
 pivot_offset = Vector2(-408.24, 80)
 texture = ExtResource("1")
 expand_mode = 1
-stretch_mode = 6
+stretch_mode = 5
 
 [node name="TextureRect" type="TextureRect" parent="Control" unique_id=681490999]
 layout_mode = 0

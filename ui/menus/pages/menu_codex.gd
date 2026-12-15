@@ -1,5 +1,5 @@
 class_name MenuCodex
-extends Popup
+extends Control
 
 signal codex_closed()
 
@@ -47,7 +47,8 @@ func _pop():
 
 	focus_before_created = get_viewport().gui_get_focus_owner()
 
-	popup()
+	move_to_front()
+	show()
 	if RunData.is_coop_run:
 		Utils._popup = self
 
@@ -139,7 +140,7 @@ func _pop():
 		but.alignment = HORIZONTAL_ALIGNMENT_LEFT
 		but.expand_icon = true
 		but.toggle_mode = true
-		but.group = group_button_mechanism_descripton
+		but.button_group = group_button_mechanism_descripton
 		but.size_flags_horizontal = 3
 		but.theme = small_theme
 		UIService.apply_font(but, small_font)
@@ -156,9 +157,10 @@ func _pop():
 
 
 func _focus_control(control: Control, player: int = 0) -> void :
+	if not is_instance_valid(control) or not control.is_visible_in_tree():
+		return
 	if RunData.is_coop_run:
-		if RunData.is_coop_run:
-			Utils.focus_player_control(control, player)
+		Utils.focus_player_control(control, player)
 	else:
 		control.grab_focus()
 
@@ -274,11 +276,12 @@ func _on_BackButton_pressed() -> void :
 	emit_signal("codex_closed")
 	animation_tree.set("parameters/conditions/finish", true)
 	await get_tree().create_timer(0.4).timeout
-	_focus_control(focus_before_created)
 	hide()
 	if RunData.is_coop_run:
 		Utils._popup = null
 	animation_tree.active = false
+	if is_instance_valid(focus_before_created):
+		_focus_control(focus_before_created)
 
 
 func _update_progress_bar(progress: float) -> void :
