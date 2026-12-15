@@ -295,6 +295,7 @@ expand_indefinitely = false
 allow_scroll_when_crowded = false
 
 [node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer" unique_id=14069413]
+horizontal_scroll_mode = 0
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
