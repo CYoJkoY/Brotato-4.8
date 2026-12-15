@@ -65,7 +65,7 @@ var _stat_keys: = {}
 var _primary_stat_keys: = []
 var _stat_caches: = [{}, {}, {}, {}]
 var _manual_aim_cache: = [null, null, null, null]
-var _popup: Popup
+var _popup: Node
 var _quitting: bool = false
 
 var on_console: bool = false
@@ -739,12 +739,16 @@ func get_focus_emulator(player_index: int, root = get_scene_node()) -> FocusEmul
 	return root.get_node_or_null("FocusEmulator%s" % (player_index + 1))
 
 
-func focus_player_control(control: Control, player_index: int, focus_emulator: FocusEmulator = null) -> void :
-	if not is_instance_valid(control) or not control.is_visible_in_tree():
+func focus_player_control(control, player_index: int, focus_emulator = null) -> void :
+	# 参数保持无类型：经 call_deferred 传递时，Godot 4 对带类型参数的对象转换会失败。
+	# 必须先判有效再判类型：对已释放实例执行 `is` 会抛脚本错误。
+	if not is_instance_valid(control) or not control is Control or not control.is_visible_in_tree():
 		return
+	if not is_instance_valid(focus_emulator) or not focus_emulator is FocusEmulator:
+		focus_emulator = null
 	if focus_emulator == null:
 		focus_emulator = get_focus_emulator(player_index)
-	if RunData.is_coop_run:
+	if RunData.is_coop_run and is_instance_valid(focus_emulator):
 		focus_emulator.set_deferred("focused_control", control)
 	else:
 		control.call_deferred("grab_focus")

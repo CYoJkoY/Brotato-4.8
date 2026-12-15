@@ -30,10 +30,24 @@ func _run() -> void:
 	for path in [menus.character_selection_scene, menus.weapon_selection_scene, menus.difficulty_selection_scene]:
 		if not await _wait_for_scene(path):
 			return
-		var inventory := current_scene.get_node("%Inventory1")
+		var inventory_root: Node = current_scene.get_node("%Inventory1")
+		# 用鸭子类型检查，避免冒烟脚本在自动加载注册前编译期依赖游戏单例。
+		var inventory: Node = inventory_root
+		if not inventory.has_method("set_elements"):
+			inventory = inventory_root.find_child("Inventory", true, false)
+		if inventory == null or not inventory.has_method("set_elements"):
+			inventory = inventory_root.find_child("Elements", true, false)
+		if inventory == null or not inventory.has_method("set_elements"):
+			push_error("No inventory grid in " + path)
+			quit(1)
+			return
 		var choice = null
 		for element in inventory.get_children():
-			if not element.is_special and not element.is_random:
+			if not element is Button or not element.is_visible_in_tree():
+				continue
+			if not "is_special" in element:
+				continue
+			if element.get("is_special") == false and element.get("is_random") == false:
 				choice = element
 				break
 		if choice == null:
@@ -45,7 +59,7 @@ func _run() -> void:
 		_check_bounds(choice)
 		_check_bounds(current_scene.get_node("%BackButton"))
 		await _capture(path.get_file().get_basename())
-		inventory.emit_signal("element_pressed", choice)
+		choice.get_parent().emit_signal("element_pressed", choice)
 	if not await _wait_for_scene(menus.game_scene):
 		return
 	var animations: AnimationPlayer = current_scene._players[0].get_node("AnimationPlayer")

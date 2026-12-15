@@ -9,6 +9,12 @@
 
 [sub_resource type="StyleBoxEmpty" id="3"]
 
+[sub_resource type="StyleBoxFlat" id="light"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="dark"]
+bg_color = Color(0.14902, 0.14902, 0.14902, 1)
+
 [node name="StatContainer" type="PanelContainer" unique_id=1713931150]
 offset_right = 500.0
 offset_bottom = 30.0
@@ -41,6 +47,7 @@ theme_override_font_sizes/font_size = 22
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "STAT_HEALTH"
+alignment = 0
 flat = true
 clip_text = true
 script = ExtResource("5")
@@ -65,6 +72,9 @@ layout_mode = 2
 size_flags_horizontal = 3
 
 [node name="bar_left" type="ProgressBar" parent="VBoxContainer/dual_container/vbox_container" unique_id=1083636706]
+theme_override_styles/background = SubResource("light")
+theme_override_styles/fill = SubResource("dark")
+show_percentage = false
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
@@ -80,6 +90,9 @@ expand_mode = 1
 stretch_mode = 6
 
 [node name="bar_right" type="ProgressBar" parent="VBoxContainer/dual_container/vbox_container" unique_id=204667493]
+theme_override_styles/background = SubResource("dark")
+theme_override_styles/fill = SubResource("light")
+show_percentage = false
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3

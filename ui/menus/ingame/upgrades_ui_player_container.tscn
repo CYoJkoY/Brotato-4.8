@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://djs0emvmcyetd"]
 
+[ext_resource type="Theme" path="res://resources/themes/hold_progress.tres" id="hold"]
+
 [ext_resource type="Script" uid="uid://byqtylgyw75gr" path="res://ui/menus/ingame/upgrades_ui_player_container.gd" id="1"]
 [ext_resource type="Script" uid="uid://b1s6x0qu2ytua" path="res://ui/menus/shop/reroll_button.gd" id="2"]
 [ext_resource type="PackedScene" path="res://ui/menus/shop/button_with_icon.tscn" id="3"]
@@ -147,6 +149,8 @@ focus_neighbor_bottom = NodePath(".")
 script = ExtResource("2")
 
 [node name="progress_reroll" type="ProgressBar" parent="UpgradesContainer/HBoxContainer2/RerollButton" unique_id=1231654953]
+theme = ExtResource("hold")
+show_percentage = false
 modulate = Color(1, 0.796078, 0, 1)
 self_modulate = Color(1, 1, 1, 0.180392)
 layout_mode = 0
@@ -278,6 +282,9 @@ script = ExtResource("11")
 labels_np = Array[NodePath]([NodePath("HBoxContainer/label_banitem")])
 
 [node name="progress_ban" type="ProgressBar" parent="ItemsContainer/VBoxContainer/HBoxContainer/BanButton" unique_id=1528832264]
+theme = ExtResource("hold")
+theme_type_variation = &"BanProgress"
+show_percentage = false
 unique_name_in_owner = true
 modulate = Color(1, 0, 0, 1)
 self_modulate = Color(1, 1, 1, 0.407843)

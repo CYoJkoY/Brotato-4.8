@@ -16,8 +16,6 @@ corner_radius_bottom_right = 25
 corner_radius_bottom_left = 25
 
 [node name="popup_mods_update_warning" unique_id=217478898 instance=ExtResource("1")]
-size = Vector2i(502, 262)
-
 [node name="PanelContainer" parent="." index="1" unique_id=1477686688]
 material = ExtResource("2")
 theme_override_styles/panel = SubResource("1")

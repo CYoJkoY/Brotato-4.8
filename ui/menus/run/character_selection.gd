@@ -495,7 +495,7 @@ func _on_element_focused(element: InventoryElement, inventory_player_index: int,
 
 	if player_index == 0 and __restore_player0_element != null:
 		if __restore_player0_element.is_visible_in_tree():
-			Utils.call_deferred("focus_player_control", __restore_player0_element, player_index)
+			Callable(Utils.focus_player_control).call_deferred(__restore_player0_element, player_index)
 
 		__restore_player0_element = null
 		return
