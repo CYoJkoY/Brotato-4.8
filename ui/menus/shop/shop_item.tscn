@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://82cpqa4fx7vy"]
 
+[ext_resource type="Theme" path="res://resources/themes/hold_progress.tres" id="hold"]
+
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
 [ext_resource type="PackedScene" uid="uid://nom7wxf37wdr" path="res://ui/menus/shop/item_description.tscn" id="2"]
 [ext_resource type="PackedScene" uid="uid://dam45lp6qp2hk" path="res://ui/menus/shop/button_with_icon.tscn" id="3"]
@@ -232,6 +234,8 @@ expand_icon = true
 script = ExtResource("7")
 
 [node name="progress_ban" type="ProgressBar" parent="BottomButtonsContainer/BanButton" unique_id=2029490389]
+theme = ExtResource("hold")
+show_percentage = false
 unique_name_in_owner = true
 modulate = Color(1, 0, 0, 1)
 self_modulate = Color(1, 1, 1, 0.407843)

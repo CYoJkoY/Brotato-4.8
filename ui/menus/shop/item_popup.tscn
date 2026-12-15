@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://cckoxgst34x5e"]
 
+[ext_resource type="Theme" path="res://resources/themes/hold_progress.tres" id="hold"]
+
 [ext_resource type="PackedScene" uid="uid://b61wp5y3t4wmy" path="res://ui/menus/ingame/item_panel_ui.tscn" id="1"]
 [ext_resource type="Script" uid="uid://blt0jwoxf4dqf" path="res://ui/menus/shop/item_popup.gd" id="2"]
 [ext_resource type="PackedScene" path="res://ui/menus/shop/tags_container.tscn" id="3"]
@@ -84,6 +86,8 @@ expand_icon = true
 script = ExtResource("4")
 
 [node name="RecycleProgress" type="ProgressBar" parent="ItemPanelUI/MarginContainer/VBoxContainer/DiscardButton" unique_id=83352409]
+theme = ExtResource("hold")
+show_percentage = false
 unique_name_in_owner = true
 modulate = Color(1, 0, 0, 1)
 self_modulate = Color(1, 1, 1, 0.407843)

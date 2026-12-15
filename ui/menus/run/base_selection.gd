@@ -58,8 +58,7 @@ func _ready() -> void :
 		var my_id = last_elt.my_id_hash
 		var element: = _find_inventory_element_by_id(my_id, player_index)
 		if element != null:
-			
-			Utils.call_deferred("focus_player_control", element, player_index)
+			Callable(Utils.focus_player_control).call_deferred(element, player_index)
 			did_set_focus[player_index] = true
 	Utils.reset_last_elt_selected()
 
@@ -70,7 +69,8 @@ func _ready() -> void :
 		if inventory.get_child_count() == 0:
 			continue
 		var element = inventory.get_child(0)
-		Utils.call_deferred("focus_player_control", element, player_index)
+		if element is Control:
+			Callable(Utils.focus_player_control).call_deferred(element, player_index)
 
 
 func _input(event: InputEvent) -> void :
@@ -206,7 +206,8 @@ func _on_selections_completed_timer_timeout() -> void :
 func _clear_selected_element(player_index: int) -> void :
 	_get_panels()[player_index].selected = false
 	_has_player_selected[player_index] = false
-	_selections_completed_timer.stop()
+	if is_instance_valid(_selections_completed_timer):
+		_selections_completed_timer.stop()
 
 
 func _display_element_panel_data(element: InventoryElement, player_index: int) -> void :
@@ -459,6 +460,8 @@ func _find_inventory_element_by_id(my_id: int, player_index: int) -> InventoryEl
 	var inventories = _get_inventories()
 	var inventory = inventories[player_index % inventories.size()]
 	for child in inventory.get_children():
+		if not child is InventoryElement:
+			continue
 		if child.is_special:
 			continue
 		if child.item.my_id_hash == my_id:

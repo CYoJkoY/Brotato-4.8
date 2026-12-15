@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://duelvwvk83gsv"]
 
+[ext_resource type="Theme" path="res://resources/themes/hold_progress.tres" id="hold"]
+
 [ext_resource type="Texture2D" uid="uid://55u23ukpqrx0" path="res://ui/menus/global/key_xbox_a.png" id="1"]
 [ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_22.tres" id="2"]
 [ext_resource type="Script" uid="uid://decfudfd8ohv3" path="res://ui/menus/shop/coop_shop_hint.gd" id="3"]
@@ -11,6 +13,9 @@ theme = ExtResource("4")
 script = ExtResource("3")
 
 [node name="progress" type="ProgressBar" parent="." unique_id=1956942849]
+theme = ExtResource("hold")
+theme_type_variation = &"CompactProgress"
+show_percentage = false
 unique_name_in_owner = true
 modulate = Color(1, 0, 0, 0.407843)
 layout_mode = 2

@@ -36,6 +36,8 @@
 [ext_resource type="Script" uid="uid://oy7j6p57pq51" path="res://ui/menus/shop/meca_parts_ui.gd" id="34"]
 [ext_resource type="PackedScene" uid="uid://uwif56ufud1h" path="res://ui/menus/shop/elite_container.tscn" id="35"]
 
+[ext_resource type="Theme" path="res://resources/themes/hold_progress.tres" id="hold"]
+
 [node name="Shop" type="Control" unique_id=660154457]
 process_mode = 3
 layout_mode = 3
@@ -76,16 +78,16 @@ anchors_preset = 0
 focus_mode = 2
 
 [node name="Content" type="Control" parent="." unique_id=483739170]
-anchors_preset = 0
+layout_mode = 1
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 
 [node name="MarginContainer" type="MarginContainer" parent="Content" unique_id=789021189]
-layout_mode = 0
+layout_mode = 1
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = 459.0
-offset_bottom = 636.0
 theme_override_constants/margin_left = 25
 theme_override_constants/margin_top = 25
 theme_override_constants/margin_right = 25
@@ -165,6 +167,8 @@ layout_mode = 2
 script = ExtResource("10")
 
 [node name="progress_reroll" type="ProgressBar" parent="Content/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer/RerollButton" unique_id=534601644]
+theme = ExtResource("hold")
+show_percentage = false
 modulate = Color(1, 0.796078, 0, 1)
 self_modulate = Color(1, 1, 1, 0.180392)
 layout_mode = 0

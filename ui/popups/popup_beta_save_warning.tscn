@@ -4,7 +4,6 @@
 [ext_resource type="Script" uid="uid://8a780q0lsr37" path="res://ui/popups/popup_beta_save_warning.gd" id="2"]
 
 [node name="popup_beta_save_warning" unique_id=43963432 instance=ExtResource("1")]
-size = Vector2i(540, 262)
 script = ExtResource("2")
 
 [node name="title_label" parent="PanelContainer/MarginContainer/VBoxContainer" parent_id_path=PackedInt32Array(982239672) index="0" unique_id=782392924]

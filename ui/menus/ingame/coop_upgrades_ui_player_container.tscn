@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://b610ew8fi8f78"]
 
+[ext_resource type="Theme" path="res://resources/themes/hold_progress.tres" id="hold"]
+
 [ext_resource type="PackedScene" uid="uid://c16ukskmjbdrj" path="res://ui/menus/global/carousel.tscn" id="1"]
 [ext_resource type="PackedScene" path="res://ui/menus/upgrades/coop_upgrade_ui.tscn" id="2"]
 [ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_35_outline.tres" id="3"]
@@ -716,6 +718,9 @@ action_mode = 0
 script = ExtResource("18")
 
 [node name="progress_ban" type="ProgressBar" parent="MarginContainer/VBoxContainer/Carousel/Content/MarginContainer/VBoxContainer/ItemsContainer/HBoxContainer/BanButton" unique_id=2055100683]
+theme = ExtResource("hold")
+theme_type_variation = &"BanProgress"
+show_percentage = false
 unique_name_in_owner = true
 modulate = Color(1, 0, 0, 0.407843)
 layout_mode = 0

@@ -145,6 +145,7 @@ theme_override_font_sizes/normal_font_size = 25
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
+fit_content = true
 text = "Bought :"
 scroll_active = false
 
@@ -158,6 +159,7 @@ theme_override_font_sizes/normal_font_size = 25
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
+fit_content = true
 text = "%s"
 scroll_active = false
 
@@ -171,6 +173,7 @@ theme_override_font_sizes/normal_font_size = 21
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
+fit_content = true
 text = "BBCode blue
 qsdsqd
 qsdqsd"
@@ -210,6 +213,7 @@ theme_override_font_sizes/normal_font_size = 25
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
+fit_content = true
 text = "Bought :"
 scroll_active = false
 
@@ -222,6 +226,7 @@ theme_override_font_sizes/normal_font_size = 25
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
+fit_content = true
 text = "%s"
 scroll_active = false
 
@@ -235,6 +240,7 @@ theme_override_font_sizes/normal_font_size = 21
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
+fit_content = true
 text = "BBCode blue
 qsdsqd
 qsdqsd"

@@ -124,6 +124,8 @@ func forward_focus_settings_to_inventory() -> void :
 
 
 func _on_size_changed() -> void :
+	if not _layout_nodes_valid():
+		return
 	var capacity = _get_capacity(_scroll_size_container)
 	var capacity_x = int(capacity.x)
 	var capacity_y = int(capacity.y)
@@ -144,6 +146,8 @@ func _on_size_changed() -> void :
 
 
 func _check_resize_raw():
+	if not _layout_nodes_valid():
+		return
 	if auto_resize_by_raws:
 		var elements_height: float = _elements.get_combined_minimum_size().y
 		_scroll_size_container.custom_minimum_size.y = elements_height
@@ -152,6 +156,8 @@ func _check_resize_raw():
 
 
 func _get_capacity(control: Control = self) -> Vector2:
+	if not _layout_nodes_valid():
+		return Vector2.ZERO
 	if _element_size == Vector2.ZERO:
 		return Vector2(_elements.columns, _elements.rows)
 	var v_separation = _elements.get_theme_constant("v_separation")
@@ -172,6 +178,8 @@ func _get_capacity(control: Control = self) -> Vector2:
 
 
 func _get_scroll_size_for_row_count(count: int) -> float:
+	if not _layout_nodes_valid():
+		return 0.0
 	var v_separation = _elements.get_theme_constant("v_separation")
 
 	if auto_add_columns:
@@ -182,12 +190,26 @@ func _get_scroll_size_for_row_count(count: int) -> float:
 
 
 func _get_scroll_size_for_column_count(count: int) -> float:
+	if not _layout_nodes_valid():
+		return 0.0
 	var h_separation = _elements.get_theme_constant("h_separation")
 
 	if auto_add_columns:
 		return (_element_size.x + h_separation) * count - 1
 	else:
 		return h_separation + (_element_size.x + h_separation) * count
+
+
+func _layout_nodes_valid() -> bool:
+	if not is_inside_tree():
+		return false
+	if not is_instance_valid(_elements) or not _elements.is_inside_tree():
+		return false
+	if not is_instance_valid(_scroll_container) or not _scroll_container.is_inside_tree():
+		return false
+	if not is_instance_valid(_scroll_size_container) or not _scroll_size_container.is_inside_tree():
+		return false
+	return true
 
 
 func _get_path_relative_to_elements(path: NodePath) -> NodePath:

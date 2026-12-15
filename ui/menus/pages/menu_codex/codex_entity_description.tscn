@@ -175,6 +175,7 @@ theme_override_font_sizes/normal_font_size = 21
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
+fit_content = true
 text = "Killed :
 Killed you :"
 scroll_active = false
@@ -189,6 +190,7 @@ theme_override_font_sizes/normal_font_size = 21
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
+fit_content = true
 text = "%s
 %s"
 scroll_active = false
@@ -563,6 +565,7 @@ text = "1000"
 horizontal_alignment = 2
 
 [node name="speed_progress_bar" type="ProgressBar" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container/VBoxContainer" unique_id=1008755038]
+show_percentage = false
 unique_name_in_owner = true
 self_modulate = Color(0.894118, 0.894118, 0.894118, 1)
 custom_minimum_size = Vector2(380, 32)
@@ -653,6 +656,7 @@ text = "CODEX_ENEMY_KNOCKBACK_RESISTANCE"
 vertical_alignment = 2
 
 [node name="knoback_resistance_progressbar" type="ProgressBar" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/knoback_resistance_container" unique_id=429194390]
+show_percentage = false
 unique_name_in_owner = true
 self_modulate = Color(1, 0.878981, 0, 1)
 custom_minimum_size = Vector2(380, 32)
@@ -929,6 +933,7 @@ theme_override_font_sizes/normal_font_size = 21
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
+fit_content = true
 text = "Killed :
 Killed you :"
 scroll_active = false
@@ -942,6 +947,7 @@ theme_override_font_sizes/normal_font_size = 21
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
+fit_content = true
 text = "%s
 %s"
 scroll_active = false

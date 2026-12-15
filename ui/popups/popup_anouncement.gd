@@ -1,4 +1,4 @@
-extends Popup
+extends Control
 class_name PopupAnouncement
 
 @onready var _rich_text_description = $"%rich_text_description"
@@ -12,8 +12,7 @@ func _ready():
 
 func show_announcement(bounds: Rect2 = Rect2(0, 0, 0, 0)):
 	focus_before_created = get_viewport().gui_get_focus_owner()
-
-	super.popup()
+	show()
 	if RunData.is_coop_run:
 		Utils._popup = self
 

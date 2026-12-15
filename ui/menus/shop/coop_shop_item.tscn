@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://dof731hpf1dqh"]
 
+[ext_resource type="Theme" path="res://resources/themes/hold_progress.tres" id="hold"]
+
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
 [ext_resource type="PackedScene" path="res://ui/menus/shop/item_description.tscn" id="2"]
 [ext_resource type="PackedScene" uid="uid://wemj86fu6met" path="res://ui/menus/run/gold_icon.tscn" id="3"]
@@ -75,6 +77,9 @@ theme_override_constants/margin_right = 0
 theme_override_constants/margin_bottom = 10
 
 [node name="progress_ban" type="ProgressBar" parent="PanelContainer/BuyButton/HBoxContainer/MarginContainer" unique_id=863299346]
+theme = ExtResource("hold")
+theme_type_variation = &"CompactProgress"
+show_percentage = false
 unique_name_in_owner = true
 modulate = Color(1, 0, 0, 1)
 self_modulate = Color(1, 1, 1, 0.407843)
