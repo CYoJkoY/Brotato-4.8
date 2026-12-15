@@ -18,7 +18,7 @@ offset_top = 187.0
 offset_right = 1015.0
 offset_bottom = 487.0
 texture = ExtResource("2")
-stretch_mode = 3
+stretch_mode = 2
 
 [node name="brotato_logo" type="TextureRect" parent="." unique_id=736885463]
 layout_mode = 0
@@ -28,4 +28,4 @@ offset_right = 928.0
 offset_bottom = 239.0
 texture = ExtResource("1")
 expand_mode = 1
-stretch_mode = 6
+stretch_mode = 5

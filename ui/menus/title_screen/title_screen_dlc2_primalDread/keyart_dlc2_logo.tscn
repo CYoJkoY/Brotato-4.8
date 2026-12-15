@@ -28,7 +28,7 @@ offset_right = 702.0
 offset_bottom = 410.0
 texture = ExtResource("4")
 expand_mode = 1
-stretch_mode = 6
+stretch_mode = 5
 
 [node name="Brotato" type="TextureRect" parent="." unique_id=1975055621]
 layout_mode = 0
@@ -38,7 +38,7 @@ offset_right = 684.0
 offset_bottom = 210.0
 texture = ExtResource("1")
 expand_mode = 1
-stretch_mode = 6
+stretch_mode = 5
 
 [node name="PrimalDread" type="TextureRect" parent="." unique_id=470795570]
 layout_mode = 0
@@ -48,4 +48,4 @@ offset_right = 702.0
 offset_bottom = 410.0
 texture = ExtResource("3")
 expand_mode = 1
-stretch_mode = 6
+stretch_mode = 5

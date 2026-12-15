@@ -17,8 +17,15 @@ func _run() -> void:
 		return
 	if not await _wait_for_scene(menus.title_screen_scene):
 		return
-	var start: Button = current_scene.get_node("%MainMenu/%StartButton")
+	var main_menu: Control = current_scene.get_node("%MainMenu")
+	var start: Button = main_menu.get_node("%StartButton")
 	_check_bounds(start)
+	var start_bounds := start.get_global_rect()
+	var logo_container: Control = main_menu.get_node("%LogoContainer")
+	for artwork in logo_container.find_children("*", "TextureRect", true, false):
+		var artwork_bounds: Rect2 = artwork.get_global_rect()
+		if artwork_bounds.intersects(start_bounds):
+			push_error("Title logo overlaps the start button: %s and %s" % [artwork_bounds, start_bounds])
 	await _capture("title")
 	if not await _check_title_pages(current_scene.get_node("%Menus")):
 		quit(1)
@@ -111,6 +118,10 @@ func _check_title_pages(menus: Node) -> bool:
 		var back: Button = page_node.get_node("%BackButton")
 		_check_bounds(back)
 		_check_bounds(page_node.get_node(page[2]))
+		if label == "options":
+			_check_scroll_width(page_node.get_node("%AudioContainer").get_parent())
+		elif label == "codex":
+			_check_scroll_width(page_node.get_node("%tab_challenges/VBoxContainer/HBoxContainer/ScrollContainer"))
 		await _capture(label)
 		back.emit_signal("pressed")
 		for frame in 120:
@@ -141,6 +152,17 @@ func _check_bounds(control: Control) -> void:
 	var bounds := control.get_global_rect()
 	if not control.is_visible_in_tree() or not bounds.has_area() or not root.get_visible_rect().grow(1).encloses(bounds):
 		push_error("Misplaced %s at %s in %s" % [control.get_path(), bounds, root.get_visible_rect()])
+
+
+func _check_scroll_width(scroll: ScrollContainer) -> void:
+	_check_bounds(scroll)
+	var content: Control = scroll.get_child(0)
+	var scroll_bounds := scroll.get_global_rect()
+	var scrollbar := scroll.get_v_scroll_bar()
+	var right_edge := scrollbar.get_global_rect().position.x if scrollbar.visible else scroll_bounds.end.x
+	var content_bounds := content.get_global_rect()
+	if scroll.get_h_scroll_bar().visible or content_bounds.position.x < scroll_bounds.position.x - 1.0 or content_bounds.end.x > right_edge + 1.0:
+		push_error("Horizontally clipped %s at %s (right edge %s)" % [content.get_path(), content_bounds, right_edge])
 
 
 func _capture(label: String) -> void:

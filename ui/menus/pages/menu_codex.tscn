@@ -616,6 +616,7 @@ theme_override_constants/separation = 25
 alignment = 1
 
 [node name="ScrollContainer" type="ScrollContainer" parent="root/BetterTabContainer/TabContainer/tab_challenges/VBoxContainer/HBoxContainer" unique_id=900773317]
+horizontal_scroll_mode = 0
 layout_mode = 2
 size_flags_horizontal = 3
 focus_neighbor_left = NodePath(".")
@@ -737,6 +738,7 @@ theme_override_constants/separation = 29
 theme_override_styles/separator = SubResource("25")
 
 [node name="ScrollContainer" type="ScrollContainer" parent="root/BetterTabContainer/TabContainer/tab_items/HBoxContainer/VBoxContainer2" unique_id=333383192]
+horizontal_scroll_mode = 0
 custom_minimum_size = Vector2(720, 0)
 layout_mode = 2
 size_flags_horizontal = 3
@@ -764,6 +766,7 @@ theme_override_constants/separation = 18
 theme_override_styles/separator = SubResource("2")
 
 [node name="scroll_right_items" type="ScrollContainer" parent="root/BetterTabContainer/TabContainer/tab_items/HBoxContainer" unique_id=2050479719]
+horizontal_scroll_mode = 0
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
@@ -833,6 +836,7 @@ theme_override_constants/separation = 29
 theme_override_styles/separator = SubResource("25")
 
 [node name="ScrollContainer" type="ScrollContainer" parent="root/BetterTabContainer/TabContainer/tab_weapons/HBoxContainer/VBoxContainer2" unique_id=1075386715]
+horizontal_scroll_mode = 0
 custom_minimum_size = Vector2(590, 0)
 layout_mode = 2
 size_flags_vertical = 3
@@ -873,6 +877,7 @@ focus_next = NodePath("../../../../../../BackButton")
 focus_previous = NodePath("../VBoxContainer2/ScrollContainer")
 
 [node name="scroll_right_weapons" type="ScrollContainer" parent="root/BetterTabContainer/TabContainer/tab_weapons/HBoxContainer/VBoxContainer" unique_id=925822719]
+horizontal_scroll_mode = 0
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
@@ -1002,6 +1007,7 @@ theme_override_constants/separation = 29
 theme_override_styles/separator = SubResource("25")
 
 [node name="ScrollContainer" type="ScrollContainer" parent="root/BetterTabContainer/TabContainer/tab_entities/HBoxContainer/VBoxContainer" unique_id=1815610020]
+horizontal_scroll_mode = 0
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -1031,6 +1037,7 @@ theme_override_constants/separation = 18
 theme_override_styles/separator = SubResource("2")
 
 [node name="scroll_right_enemies" type="ScrollContainer" parent="root/BetterTabContainer/TabContainer/tab_entities/HBoxContainer" unique_id=1366164263]
+horizontal_scroll_mode = 0
 unique_name_in_owner = true
 custom_minimum_size = Vector2(750, 0)
 layout_mode = 2
@@ -1072,6 +1079,7 @@ focus_next = NodePath("../scroll_right_codex_mechanism")
 focus_previous = NodePath("../../../../../HBoxContainer")
 
 [node name="ScrollContainer" type="ScrollContainer" parent="root/BetterTabContainer/TabContainer/tab_codex_mechanism/HBoxContainer/VBoxContainer" unique_id=1264643052]
+horizontal_scroll_mode = 0
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -1121,6 +1129,7 @@ theme_override_constants/separation = 18
 theme_override_styles/separator = SubResource("2")
 
 [node name="scroll_right_codex_mechanism" type="ScrollContainer" parent="root/BetterTabContainer/TabContainer/tab_codex_mechanism/HBoxContainer" unique_id=1282278181]
+horizontal_scroll_mode = 0
 unique_name_in_owner = true
 custom_minimum_size = Vector2(750, 0)
 layout_mode = 2

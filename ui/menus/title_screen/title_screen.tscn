@@ -56,8 +56,7 @@ grow_vertical = 2
 
 [node name="MainMenu" parent="Menus" unique_id=132685260 instance=ExtResource("4")]
 unique_name_in_owner = true
-layout_mode = 0
-anchors_preset = 0
+layout_mode = 1
 offset_top = 47.0
 
 [node name="MenuCredits" parent="Menus" unique_id=1713488159 instance=ExtResource("10")]

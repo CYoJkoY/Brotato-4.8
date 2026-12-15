@@ -21,7 +21,7 @@ offset_right = -94.0
 offset_bottom = 325.0
 texture = ExtResource("1")
 expand_mode = 1
-stretch_mode = 6
+stretch_mode = 5
 
 [node name="NewDawn" type="TextureRect" parent="." unique_id=1456646212]
 layout_mode = 0
