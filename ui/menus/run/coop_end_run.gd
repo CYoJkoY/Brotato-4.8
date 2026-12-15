@@ -28,12 +28,13 @@ extends BaseEndRun
 @onready var _unlockall_icon: TextureRect = $"%unlockall_icon"
 
 func _ready() -> void :
+	super._ready()
 	var player_count: int = RunData.get_player_count()
 
 	
 	if RunData.get_player_count() == CoopService.UI_MAX_PLAYER_COUNT:
-		_margin_container.add_theme_constant_override("offset_left", 0)
-		_margin_container.add_theme_constant_override("offset_right", 0)
+		_margin_container.add_theme_constant_override("margin_left", 0)
+		_margin_container.add_theme_constant_override("margin_right", 0)
 
 	var rewards = []
 	if RunData.difficulty_unlocked != - 1:

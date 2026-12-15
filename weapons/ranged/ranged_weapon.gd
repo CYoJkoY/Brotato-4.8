@@ -9,6 +9,7 @@ extends Weapon
 
 
 func _ready() -> void :
+	super._ready()
 	var _projectile_shot = _shooting_behavior.connect("projectile_shot", Callable(self, "on_projectile_shot"))
 
 

@@ -36,10 +36,11 @@ var tier: int = 0
 var is_cursed: bool = false
 
 var player_index: int: get = _get_player_index, set = _set_player_index
+var _player_index: int = -1
 func _get_player_index() -> int:
-	return player_index
-func _set_player_index(_v: int) -> void :
-	printerr("player_index is readonly")
+	return _player_index
+func _set_player_index(value: int) -> void :
+	_player_index = value
 
 var _parent: Node
 

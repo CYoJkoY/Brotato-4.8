@@ -3,7 +3,7 @@
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
 [ext_resource type="Script" uid="uid://btg06xhvbmrmy" path="res://ui/menus/global/slider_option.gd" id="2"]
 [ext_resource type="Script" uid="uid://cm5ktlt1xuw58" path="res://ui/menus/global/my_h_slider.gd" id="3"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_menus.tres" id="4"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_menus.tres" id="4"]
 
 [node name="SliderOption" type="HBoxContainer" unique_id=2032565176]
 offset_top = 107.0
@@ -18,6 +18,9 @@ script = ExtResource("2")
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 40
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "LABEL"
 
 [node name="HSlider" type="HSlider" parent="." unique_id=156165034]
@@ -33,6 +36,9 @@ script = ExtResource("3")
 custom_minimum_size = Vector2(90, 0)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 40
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "100"
 horizontal_alignment = 2
 

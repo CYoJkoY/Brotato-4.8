@@ -34,6 +34,7 @@ func shoot() -> void :
 
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	if _state == State.FLYING:
 		_bounce_on_zone_borders()
 		_try_stick_to_touched_target()

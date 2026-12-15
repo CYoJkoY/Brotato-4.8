@@ -109,6 +109,7 @@ var petrol_puddle_count: int = 0
 @onready var _animation_node: Node = $Animation / Sprite2D
 
 func _ready() -> void :
+	super._ready()
 	match RunData.current_zone:
 		1:
 			animation_idle = "idle_swim"
@@ -222,9 +223,9 @@ func update_animation(movement: Vector2) -> void :
 			sprite.scale.x = - abs(sprite.scale.x)
 
 	if _animation_player.current_animation == animation_idle:
-		_animation_player.playback_speed = 1
+		_animation_player.speed_scale = 1
 	elif _animation_player.current_animation == animation_move:
-		_animation_player.playback_speed = get_move_speed() / stats.speed
+		_animation_player.speed_scale = get_move_speed() / stats.speed
 
 	if _animation_player.current_animation == animation_idle and movement != Vector2.ZERO:
 		_animation_player.play(animation_move)
@@ -727,7 +728,7 @@ func play_step_sound() -> void :
 
 
 func land() -> void :
-	_animation_player.playback_speed = 1
+	_animation_player.speed_scale = 1
 	_animation_player.play(animation_landing)
 
 	
@@ -770,7 +771,7 @@ func die(args: Entity.DieArgs = Utils.default_die_args) -> void :
 func won() -> void :
 	if not dead:
 		await get_tree().create_timer(0.25).timeout
-		_animation_player.playback_speed = 1
+		_animation_player.speed_scale = 1
 		_animation_player.play("won")
 		await get_tree().create_timer(1.0).timeout
 
@@ -785,7 +786,7 @@ func won() -> void :
 
 
 func dance() -> void :
-	_animation_player.playback_speed = 1
+	_animation_player.speed_scale = 1
 	_animation_player.play("dance", 0.1)
 
 
@@ -796,6 +797,7 @@ func death_animation_finished() -> void :
 
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	
 	var loop_count: = _health_regen_timer.try_loop(delta)
 	if loop_count > 0:

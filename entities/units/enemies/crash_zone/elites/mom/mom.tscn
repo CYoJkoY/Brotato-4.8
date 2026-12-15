@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://ccrvrqy22blfu"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/enemies/charge_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="PackedScene" path="res://projectiles/slash/slash_projectile_2.tscn" id="1"]
 [ext_resource type="Script" uid="uid://d0xjtuqsbhidy" path="res://entities/units/enemies/attack_behaviors/spawning_attack_behavior.gd" id="2"]
 [ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/elites/mom/mom_stats.tres" id="3"]
@@ -41,6 +42,9 @@ shape = SubResource("3")
 [node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(37693228) index="0"]
 position = Vector2(0, -32)
 shape = SubResource("2")
+
+[node name="AnimationPlayer" parent="." index="4"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="SpawningShootingBehavior" type="Node2D" parent="." index="6" unique_id=1373729776]
 unique_name_in_owner = true

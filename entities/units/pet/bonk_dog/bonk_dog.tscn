@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bwnmpke71fmjd"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/pet/bonk_dog/bonk_dog_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="PackedScene" uid="uid://cq76xj2fjfx68" path="res://entities/units/pet/pet.tscn" id="1"]
 [ext_resource type="Resource" path="res://entities/units/pet/bonk_dog/bonk_dog_stats.tres" id="2"]
 [ext_resource type="Texture2D" uid="uid://ch4v3c3l5t6ng" path="res://entities/units/pet/bonk_dog/shadow.png" id="3"]
@@ -92,6 +93,7 @@ visible = false
 visible = false
 
 [node name="AnimationPlayer" parent="." index="3" unique_id=1385912510]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="MovementBehavior" parent="." index="5" unique_id=1463225823]
 stop_close_to_target = true

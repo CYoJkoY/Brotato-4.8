@@ -39,8 +39,9 @@ jobs:
           status=0
           timeout 360 godot --headless --import > "$RUNNER_TEMP/import.log" 2>&1 || status=1
           timeout 180 godot --headless --script res://tools/check_resources.gd > "$RUNNER_TEMP/resources.log" 2>&1 || status=1
+          timeout 180 godot --headless --script res://tools/check_virtual_overrides.gd > "$RUNNER_TEMP/overrides.log" 2>&1 || status=1
           timeout 120 godot --headless --verbose --fixed-fps 60 --quit-after 360 > "$RUNNER_TEMP/start.log" 2>&1 || status=1
-          for stage in import resources start; do
+          for stage in import resources overrides start; do
             log="$RUNNER_TEMP/$stage.log"
             echo "::group::$stage"
             if grep -E 'ERROR:|SCRIPT ERROR|Segmentation fault' "$log" | awk '!seen[$0]++' > "$RUNNER_TEMP/$stage.errors"; then
@@ -51,6 +52,7 @@ jobs:
             echo '::endgroup::'
           done
           grep -E '^Checked [1-9][0-9]* resources, 0 failed' "$RUNNER_TEMP/resources.log"
+          grep -E '^Virtual overrides checked [1-9][0-9]*, failed 0' "$RUNNER_TEMP/overrides.log"
           grep -F 'Title screen ready' "$RUNNER_TEMP/start.log"
           exit "$status"
       - name: Export Windows x64
@@ -79,6 +81,7 @@ jobs:
           path: |
             ${{ runner.temp }}/import.log
             ${{ runner.temp }}/resources.log
+            ${{ runner.temp }}/overrides.log
             ${{ runner.temp }}/start.log
             ${{ runner.temp }}/export.log
           retention-days: 3

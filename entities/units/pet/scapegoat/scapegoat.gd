@@ -17,6 +17,7 @@ var _invulnerable_cooldown: float = 0.0
 var is_scapegoat: = true
 
 func _ready():
+	super._ready()
 	_animation_player.play("move")
 	heal_particles.modulate = ProgressData.settings.color_positive
 	var _error_hp_lifebar = connect("health_updated", Callable(self, "on_health_updated"))
@@ -43,6 +44,7 @@ func on_health_updated(_unit: Unit, current_val: int, max_val: int) -> void :
 		life_bar.hide()
 
 func _physics_process(delta) -> void :
+	super._physics_process(delta)
 	if _end_of_wave:
 		return
 

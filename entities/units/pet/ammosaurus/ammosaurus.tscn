@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://ddjn1cjrs47n8"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/pet/ammosaurus/ammosaurus_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="PackedScene" uid="uid://cq76xj2fjfx68" path="res://entities/units/pet/pet.tscn" id="1"]
 [ext_resource type="Script" uid="uid://cl82evejtlesy" path="res://entities/units/pet/ammosaurus/ammosaurus.gd" id="2"]
 [ext_resource type="Texture2D" uid="uid://btdefq7vygcpt" path="res://entities/units/pet/ammosaurus/ammosaurus_tail.png" id="3"]
@@ -161,6 +162,7 @@ position = Vector2(0, -19)
 shape = SubResource("11")
 
 [node name="AnimationPlayer" parent="." index="3" unique_id=1385912510]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="MovementBehavior" parent="." index="5" unique_id=1463225823]
 stop_close_to_target = true

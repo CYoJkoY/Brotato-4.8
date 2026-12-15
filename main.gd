@@ -255,7 +255,7 @@ func _ready() -> void :
 	if not RunData.is_coop_run:
 		
 		
-		_ui_things_to_process_margin_container.add_theme_constant_override("offset_right", 0)
+		_ui_things_to_process_margin_container.add_theme_constant_override("margin_right", 0)
 
 	for effect_behavior_data in EffectBehaviorService.scene_effect_behaviors:
 		var effect_behavior: SceneEffectBehavior = effect_behavior_data.scene.instantiate()

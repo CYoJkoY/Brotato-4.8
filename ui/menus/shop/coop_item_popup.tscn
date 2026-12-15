@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" path="res://ui/menus/shop/coop_shop_steal_hint.tscn" id="3"]
 [ext_resource type="Script" uid="uid://d7mml4q2ujix" path="res://ui/menus/global/my_menu_button.gd" id="4"]
 [ext_resource type="Theme" uid="uid://cc5bllhkg7ysn" path="res://resources/themes/panel_button_theme.tres" id="5"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_26.tres" id="6"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_26.tres" id="6"]
 [ext_resource type="PackedScene" path="res://ui/menus/shop/synergy_container.tscn" id="7"]
 [ext_resource type="PackedScene" path="res://ui/menus/shop/info_container.tscn" id="8"]
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="9"]
@@ -134,6 +134,9 @@ focus_neighbor_top = NodePath(".")
 focus_neighbor_right = NodePath("../EffectButton1")
 focus_neighbor_bottom = NodePath("../../CancelButton")
 theme_override_fonts/font = ExtResource("6")
+theme_override_font_sizes/font_size = 26
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 
 [node name="EffectButton1" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer/EffectChoiceContainer" unique_id=1237838402 instance=ExtResource("14")]
 unique_name_in_owner = true
@@ -143,6 +146,9 @@ focus_neighbor_top = NodePath(".")
 focus_neighbor_right = NodePath("../EffectButton0")
 focus_neighbor_bottom = NodePath("../../CancelButton")
 theme_override_fonts/font = ExtResource("6")
+theme_override_font_sizes/font_size = 26
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 
 [node name="CombineButton" type="Button" parent="ReplaceableVBoxContainer/ItemPanelUI/MarginContainer/VBoxContainer" index="2" unique_id=1579170881]
 unique_name_in_owner = true
@@ -155,6 +161,9 @@ focus_neighbor_bottom = NodePath("../DiscardButton")
 focus_mode = 0
 theme = ExtResource("5")
 theme_override_fonts/font = ExtResource("6")
+theme_override_font_sizes/font_size = 26
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "MENU_COMBINE"
 script = ExtResource("4")
 
@@ -168,6 +177,9 @@ focus_neighbor_bottom = NodePath("../CancelButton")
 focus_mode = 0
 theme = ExtResource("5")
 theme_override_fonts/font = ExtResource("6")
+theme_override_font_sizes/font_size = 26
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "MENU_RECYCLE"
 expand_icon = true
 script = ExtResource("4")
@@ -197,6 +209,9 @@ focus_neighbor_bottom = NodePath("../UpgradeButton")
 focus_mode = 0
 theme = ExtResource("5")
 theme_override_fonts/font = ExtResource("6")
+theme_override_font_sizes/font_size = 26
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "MENU_CANCEL"
 script = ExtResource("4")
 
@@ -210,6 +225,9 @@ focus_neighbor_right = NodePath(".")
 focus_neighbor_bottom = NodePath("../CombineButton")
 theme = ExtResource("5")
 theme_override_fonts/font = ExtResource("6")
+theme_override_font_sizes/font_size = 26
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "MENU_UPGRADE_MECA"
 script = ExtResource("4")
 

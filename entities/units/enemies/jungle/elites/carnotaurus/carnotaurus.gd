@@ -5,6 +5,7 @@ extends Boss
 @onready var landShoot = $LandShoot
 var _should_start_nextState = false
 func _ready() -> void :
+	super._ready()
 	landShoot.init(self)
 	register_attack_behavior(landShoot)
 func _on_CheckStateTimer_timeout() -> void :
@@ -13,6 +14,7 @@ func _on_CheckStateTimer_timeout() -> void :
 	return
 
 func _physics_process(delta):
+	super._physics_process(delta)
 	if not _current_attack_behavior is JumpAttackBehavior:
 		return
 	if _should_start_nextState and _current_attack_behavior._has_landed and _current_attack_behavior._is_jumping == false:

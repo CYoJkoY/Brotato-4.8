@@ -22,6 +22,7 @@ var deciding_timer: Timer
 
 
 func _ready():
+	super._ready()
 	initial_max_range = _attack_behavior.max_range
 	initial_charge_duration = _attack_behavior.charge_duration
 	initial_charge_speed = _attack_behavior.charge_speed
@@ -48,6 +49,7 @@ func respawn() -> void :
 
 
 func _physics_process(delta):
+	super._physics_process(delta)
 	if state != State.CHASING:
 		return
 

@@ -1569,7 +1569,7 @@ func remove_backgrounds(p_backgrounds: Array) -> void :
 	emit_signal("backgrounds_updated")
 
 
-func get_background_gradient_color() -> Resource:
+func get_background_gradient_color() -> Color:
 	return Utils.get_rand_element(background_colors)
 
 

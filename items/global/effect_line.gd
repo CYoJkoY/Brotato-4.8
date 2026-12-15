@@ -77,12 +77,13 @@ func _draw_strikethrough() -> void :
 	if font == null or max_width <= 0.0:
 		return
 
-	var line_height: float = font.get_height() + text_descr.get_theme_constant("line_separation")
-	var strike_y: float = font.get_height() / 2.0 - font.get_descent() + 2.0 + STRIKE_Y_OFFSET
+	var point_size := text_descr.get_theme_font_size("normal_font_size")
+	var line_height: float = font.get_height(point_size) + text_descr.get_theme_constant("line_separation")
+	var strike_y: float = font.get_height(point_size) / 2.0 - font.get_descent(point_size) + 2.0 + STRIKE_Y_OFFSET
 
 	var line_index: = 0
 
-	for width in _get_line_widths(text_descr.text, font, max_width):
+	for width in _get_line_widths(text_descr.text, font, point_size, max_width):
 		var rect: = ColorRect.new()
 		rect.color = Utils.MUTANT_COLOR
 		rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -92,20 +93,20 @@ func _draw_strikethrough() -> void :
 		line_index += 1
 
 
-func _get_line_widths(plain_text: String, font: Font, max_width: float) -> Array:
+func _get_line_widths(plain_text: String, font: Font, point_size: int, max_width: float) -> Array:
 	var widths: = []
 	var current: = ""
 
 	for word in plain_text.split(" ", false):
 		var candidate: String = word if current == "" else current + " " + word
 
-		if current != "" and font.get_string_size(candidate).x > max_width:
-			widths.append(font.get_string_size(current).x)
+		if current != "" and font.get_string_size(candidate, HORIZONTAL_ALIGNMENT_LEFT, -1, point_size).x > max_width:
+			widths.append(font.get_string_size(current, HORIZONTAL_ALIGNMENT_LEFT, -1, point_size).x)
 			current = word
 		else:
 			current = candidate
 
 	if current != "":
-		widths.append(font.get_string_size(current).x)
+		widths.append(font.get_string_size(current, HORIZONTAL_ALIGNMENT_LEFT, -1, point_size).x)
 
 	return widths

@@ -349,7 +349,7 @@ func on_entity_group_birth_timeout(birth: EntityBirth) -> void :
 
 
 
-func _spawn_entity_from_request(request: SpawnRequest, position: Vector2) -> CharacterBody2D:
+func _spawn_entity_from_request(request: SpawnRequest, position: Vector2) -> Entity:
 	_spawn_entity_args._init(position, request.type)
 	_spawn_entity_args.player_index = request.player_index
 	_spawn_entity_args.is_mutant = request.is_mutant
@@ -376,7 +376,7 @@ class SpawnEntityArgs:
 		is_meca = false
 
 
-func spawn_entity(scene: PackedScene, args: SpawnEntityArgs, data: Resource = null, source = null, charmed_by: int = - 1) -> CharacterBody2D:
+func spawn_entity(scene: PackedScene, args: SpawnEntityArgs, data: Resource = null, source = null, charmed_by: int = - 1) -> Entity:
 	var type = args.type
 	if type == EntityType.PLAYER:
 		DebugService.handle_player_spawn_debug_options(args.player_index)

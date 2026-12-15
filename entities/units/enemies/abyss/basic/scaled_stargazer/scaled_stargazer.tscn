@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cud8s40fmywa1"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/enemies/charge_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="Resource" path="res://entities/units/enemies/abyss/basic/scaled_stargazer/scaled_stargazer_stats.tres" id="1"]
 [ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="2"]
 [ext_resource type="Texture2D" uid="uid://c48ldt3dmfw7w" path="res://entities/units/enemies/abyss/basic/scaled_stargazer/scaled_stargazer.png" id="3"]
@@ -41,6 +42,9 @@ shape = SubResource("3")
 [node name="Collision" parent="Hitbox" parent_id_path=PackedInt32Array(37693228) index="0"]
 position = Vector2(1, -8)
 shape = SubResource("4")
+
+[node name="AnimationPlayer" parent="." index="4"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="MovementBehavior" parent="." index="6" unique_id=1369972738]
 script = ExtResource("6")

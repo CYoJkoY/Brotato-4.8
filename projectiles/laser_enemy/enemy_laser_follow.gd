@@ -16,6 +16,7 @@ var origin_position
 @onready var aura_2: Sprite2D = $aura_2
 var laser_sound = load("res://projectiles/laser_enemy/laser.wav")
 func _ready() -> void :
+	super._ready()
 	shoot()
 
 
@@ -67,6 +68,7 @@ func _get_time_factor() -> float:
 
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	delta *= _get_time_factor()
 
 	

@@ -33,7 +33,7 @@ func physics_process(delta: float) -> void :
 	_current_cd = max(_current_cd - 60 * delta, 0)
 
 	if _current_cd <= 0 and (max_nb_of_spawns == - 1 or _current_nb_of_spawns < max_nb_of_spawns):
-		_parent._animation_player.playback_speed = attack_anim_speed
+		_parent._animation_player.speed_scale = attack_anim_speed
 		_parent._animation_player.play(_parent.shoot_animation_name)
 
 

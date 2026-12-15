@@ -1,6 +1,7 @@
 class_name CoopDismantleShopHint
 extends CoopShopHint
 func _ready() -> void :
+	super._ready()
 	set_text(text)
 	_update_key_icon()
 	_progress.modulate = Color(ProgressData.settings.color_negative)
@@ -17,13 +18,13 @@ func set_text(new_text: String, shop_item: ShopItem = null) -> void :
 	if _label1.get_total_character_count() + _label2.get_total_character_count() >= 30:
 		custom_minimum_size.x = 350
 		horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_AUTO
-		_label1.add_theme_font_override("font", small_font)
-		_label2.add_theme_font_override("font", small_font)
+		UIService.apply_font(_label1, small_font)
+		UIService.apply_font(_label2, small_font)
 	else:
 		custom_minimum_size.x = 0
 		horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
-		_label1.add_theme_font_override("font", normal_font)
-		_label2.add_theme_font_override("font", normal_font)
+		UIService.apply_font(_label1, normal_font)
+		UIService.apply_font(_label2, normal_font)
 
 func update_text(shop_item: ShopItem = null) -> void :
 	set_text(text, shop_item)

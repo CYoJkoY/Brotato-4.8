@@ -23,6 +23,7 @@ var _spawn_projectile_args = WeaponServiceSpawnProjectileArgs.new()
 
 
 func _ready() -> void :
+	super._ready()
 	get_tree().current_scene._pause_menu._menu_options.connect("turret_highlighting_changed", Callable(self, "update_highlight"))
 	update_highlight()
 
@@ -37,7 +38,7 @@ func _physics_process(delta: float) -> void :
 
 	if should_shoot():
 		_is_shooting = true
-		_animation_player.playback_speed = _shooting_speed
+		_animation_player.speed_scale = _shooting_speed
 		_animation_player.play("shoot")
 
 
@@ -155,7 +156,7 @@ func _on_AnimationPlayer_animation_finished(anim_name: String) -> void :
 	if anim_name == "shoot" and not dead:
 		_is_shooting = false
 		_cooldown = _get_next_cooldown()
-		_animation_player.playback_speed = 1.0
+		_animation_player.speed_scale = 1.0
 		_animation_player.play("idle")
 
 

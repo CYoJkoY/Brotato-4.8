@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cp7lyan1a5sce"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/enemies/dinosaur_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="PackedScene" uid="uid://cwbbvoe3smsa7" path="res://entities/units/enemies/enemy.tscn" id="1"]
 [ext_resource type="Resource" path="res://entities/units/enemies/jungle/basic/pyroraptor/pyroraptor_stats.tres" id="2"]
 [ext_resource type="Texture2D" uid="uid://e1otbq7twirc" path="res://entities/units/enemies/jungle/basic/pyroraptor/pyroraptor.png" id="3"]
@@ -65,6 +66,9 @@ max_range = 500
 attack_anim_speed = 1.5
 charge_duration = 1.5
 charge_speed = 700.0
+
+[node name="AnimationPlayer" parent="." index="4"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [editable path="Hurtbox"]
 [editable path="Hitbox"]

@@ -1,6 +1,6 @@
 [gd_resource type="Theme" format=3 uid="uid://big6rexkf1kft"]
 
-[ext_resource type="FontFile" uid="uid://dkkbet2kdmw4l" path="res://resources/fonts/actual/base/font_22.tres" id="1"]
+[ext_resource type="FontVariation" uid="uid://dkkbet2kdmw4l" path="res://resources/fonts/actual/base/font_22.tres" id="1"]
 [ext_resource type="StyleBox" path="res://resources/themes/panel/announcement_panel.tres" id="2"]
 [ext_resource type="StyleBox" path="res://resources/themes/panel/announcement_panel_hover.tres" id="3"]
 [ext_resource type="StyleBox" path="res://resources/themes/button_styles/announcement_button.tres" id="4"]
@@ -30,5 +30,7 @@ Button/styles/normal = ExtResource("4")
 Button/styles/pressed = SubResource("5")
 Label/colors/font_color = Color(0, 0, 0, 1)
 Label/fonts/font = ExtResource("1")
+Label/font_sizes/font_size = 22
+Label/constants/font_outline_size = 0
 PanelContainer/styles/hover = ExtResource("3")
 PanelContainer/styles/panel = ExtResource("2")

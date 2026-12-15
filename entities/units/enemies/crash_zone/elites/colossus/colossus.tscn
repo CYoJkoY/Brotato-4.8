@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://hb1dspumav28"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/enemies/charge_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="PackedScene" path="res://projectiles/pillar_enemy/pillar_projectile.tscn" id="1"]
 [ext_resource type="Texture2D" uid="uid://35n018wyl0ud" path="res://entities/units/enemies/crash_zone/elites/colossus/colossus.png" id="2"]
 [ext_resource type="Resource" path="res://entities/units/enemies/crash_zone/elites/colossus/colossus_stats.tres" id="3"]
@@ -46,6 +47,9 @@ position = Vector2(0, -8)
 [node name="Collision" parent="Hitbox" index="0"]
 position = Vector2(0, -16)
 shape = SubResource("2")
+
+[node name="AnimationPlayer" parent="." index="4"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="AttackBehavior" parent="." index="7" unique_id=1548665345]
 script = ExtResource("6")

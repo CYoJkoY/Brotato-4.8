@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ch88k3w8tgdgr"]
 
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="1"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="1"]
 [ext_resource type="Texture2D" uid="uid://bmgutj2x12tch" path="res://items/stats/max_hp.png" id="2"]
 [ext_resource type="Texture2D" uid="uid://63refgon85kf" path="res://ui/menus/pages/menu_codex/grid_graph.png" id="3"]
 [ext_resource type="Script" uid="uid://turtxnpwl6i4" path="res://ui/menus/pages/menu_codex/wave_graph.gd" id="4"]
@@ -32,6 +32,9 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "HP :"
 vertical_alignment = 1
 
@@ -41,6 +44,9 @@ layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 3
 theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "12"
 horizontal_alignment = 2
 vertical_alignment = 1
@@ -61,6 +67,9 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "+ HP/wave"
 vertical_alignment = 1
 
@@ -70,6 +79,9 @@ layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 3
 theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "10"
 horizontal_alignment = 2
 vertical_alignment = 1
@@ -100,6 +112,9 @@ offset_right = 385.0
 offset_bottom = 25.0
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "wave"
 
 [node name="top_container" type="HBoxContainer" parent="right_graph" unique_id=387301780]
@@ -109,6 +124,9 @@ layout_mode = 2
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "5"
 horizontal_alignment = 2
 
@@ -116,6 +134,9 @@ horizontal_alignment = 2
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "10"
 horizontal_alignment = 2
 
@@ -123,6 +144,9 @@ horizontal_alignment = 2
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "15"
 horizontal_alignment = 2
 
@@ -130,6 +154,9 @@ horizontal_alignment = 2
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "20"
 horizontal_alignment = 2
 
@@ -143,6 +170,9 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 7
 theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "320"
 horizontal_alignment = 2
 
@@ -152,6 +182,9 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 7
 theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "160"
 horizontal_alignment = 2
 
@@ -161,6 +194,9 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 7
 theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "40"
 horizontal_alignment = 2
 
@@ -170,6 +206,9 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 7
 theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "10"
 horizontal_alignment = 2
 

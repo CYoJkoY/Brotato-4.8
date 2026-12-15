@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dkq1ym4gucal4" path="res://ui/hud/ui_item_element.gd" id="1"]
 [ext_resource type="Texture2D" uid="uid://duwkl4n5236s2" path="res://items/consumables/item_box/item_box.png" id="2"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_40_outline_thick.tres" id="3"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_40_outline_thick.tres" id="3"]
 
 [node name="UIItemElement" type="TextureRect" unique_id=1311780183]
 custom_minimum_size = Vector2(80, 80)
@@ -22,6 +22,9 @@ offset_left = -84.0
 offset_top = -38.0
 offset_bottom = 7.0
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 40
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 horizontal_alignment = 2
 
 [connection signal="mouse_entered" from="." to="." method="_on_UIItemElement_mouse_entered"]

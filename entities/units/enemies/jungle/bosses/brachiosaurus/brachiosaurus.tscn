@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://dl5nlbj4opbjd"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/enemies/jungle/bosses/brachiosaurus/brachiosaurus_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="PackedScene" uid="uid://ch60h7n0y06f0" path="res://entities/units/enemies/bosses/boss.tscn" id="1"]
 [ext_resource type="Texture2D" uid="uid://cpl1s2wjx78t4" path="res://entities/units/enemies/jungle/bosses/brachiosaurus/brachiosaurus_head.png" id="2"]
 [ext_resource type="PackedScene" path="res://entities/units/enemies/jungle/bosses/brachiosaurus/brachiosaurus_foot/brachiosaurus_foot.tscn" id="3"]
@@ -226,6 +227,9 @@ shape = SubResource("16")
 position = Vector2(0, 65)
 rotation = 1.5708
 shape = SubResource("4")
+
+[node name="AnimationPlayer" parent="." index="4"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="MovementBehavior" parent="." index="6" unique_id=1369972738]
 script = ExtResource("11")

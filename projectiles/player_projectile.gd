@@ -26,6 +26,7 @@ func _get_player_index() -> int:
 
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	if rotation_speed != 0:
 		rotation_degrees += 25
 

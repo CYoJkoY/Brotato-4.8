@@ -14,6 +14,7 @@ var _stat_popup4: StatPopup
 
 
 func _ready():
+	super._ready()
 	_find_nodes()
 
 	var player_count = RunData.get_player_count()

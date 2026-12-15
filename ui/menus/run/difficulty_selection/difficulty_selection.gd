@@ -11,6 +11,7 @@ var canceled = false
 
 
 func _ready() -> void :
+	super._ready()
 	RunData.menu_selection_back = false
 	_character_panel.visible = not RunData.is_coop_run
 	if _character_panel.visible:

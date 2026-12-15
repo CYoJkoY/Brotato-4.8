@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://dn6oe152p4pmb" path="res://ui/menus/run/coop_join_progress.gd" id="1"]
 [ext_resource type="Texture2D" uid="uid://du7rpflumbx02" path="res://ui/hud/ui_progress_under.png" id="2"]
 [ext_resource type="Texture2D" uid="uid://bw767vqrtbq4p" path="res://ui/hud/ui_progress_progress.png" id="3"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_22.tres" id="4"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_22.tres" id="4"]
 
 [node name="CoopJoinProgress" type="Control" unique_id=1541669018]
 custom_minimum_size = Vector2(80, 80)
@@ -33,6 +33,9 @@ layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "?"
 horizontal_alignment = 1
 vertical_alignment = 1

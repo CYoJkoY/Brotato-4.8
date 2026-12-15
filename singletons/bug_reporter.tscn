@@ -2,12 +2,12 @@
 
 [ext_resource type="Script" uid="uid://uinjbopkgif2" path="res://singletons/bug_reporter.gd" id="1"]
 [ext_resource type="PackedScene" path="res://ui/menus/global/tooltip.tscn" id="2"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_22.tres" id="3"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_22.tres" id="3"]
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="4"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_26_outline.tres" id="5"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_26_outline.tres" id="5"]
 [ext_resource type="Script" uid="uid://dtep0goveu8gj" path="res://singletons/bug_reporter_input.gd" id="6"]
 [ext_resource type="Script" uid="uid://dex0vi4yieh5i" path="res://singletons/bug_reporter_response.gd" id="7"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="8"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="8"]
 
 [sub_resource type="StyleBoxFlat" id="1"]
 bg_color = Color(0.152941, 0.160784, 0.172549, 0.960784)
@@ -84,12 +84,18 @@ tooltip_path = NodePath("../../Tooltip")
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 26
+theme_override_constants/outline_size = 1
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "BUG_REPORT_TITLE"
 
 [node name="FeedbackInput" type="TextEdit" parent="UI/Panel/InputContainer" unique_id=1961031757]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_styles/normal = SubResource("23")
 theme_override_styles/focus = SubResource("23")
 caret_blink = true
@@ -98,6 +104,9 @@ caret_blink = true
 layout_mode = 2
 size_flags_stretch_ratio = 0.0
 theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_styles/normal = SubResource("24")
 text = "BUG_REPORT_DATA"
 
@@ -105,6 +114,9 @@ text = "BUG_REPORT_DATA"
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.415686, 0.415686, 1)
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "Error submitting report"
 horizontal_alignment = 1
 
@@ -117,6 +129,9 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "MENU_SUBMIT"
 
 [node name="CancelButton" type="Button" parent="UI/Panel/InputContainer/HBoxContainer" unique_id=1273956432]
@@ -124,6 +139,9 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_styles/normal = SubResource("24")
 text = "MENU_CANCEL"
 
@@ -148,6 +166,9 @@ tooltip_path = NodePath("../../Tooltip")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.415686, 1, 0.423529, 1)
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "BUG_REPORT_SUCCESS"
 horizontal_alignment = 1
 
@@ -155,6 +176,9 @@ horizontal_alignment = 1
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_styles/normal = SubResource("24")
 text = "ID: 2024-01-05/021437-O4XL6INP"
 
@@ -162,6 +186,9 @@ text = "ID: 2024-01-05/021437-O4XL6INP"
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "MENU_RETURN_GAME"
 
 [node name="Tooltip" parent="UI" unique_id=456098987 instance=ExtResource("2")]

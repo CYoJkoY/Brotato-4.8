@@ -139,7 +139,7 @@ func start_warning() -> void :
 
 	show_warning()
 
-	_parent._animation_player.playback_speed = attack_anim_speed
+	_parent._animation_player.speed_scale = attack_anim_speed
 	_parent._animation_player.play(
 		_parent.shoot_animation_name
 	)

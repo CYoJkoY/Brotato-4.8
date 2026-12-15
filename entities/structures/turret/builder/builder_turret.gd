@@ -162,6 +162,7 @@ static func switch_turret_item(old_level: int, new_level: int, p_player_index: i
 
 
 func _ready():
+	super._ready()
 	
 	max_turret_anim_speed = 5.0
 	_initial_position = sprite.position

@@ -57,8 +57,9 @@ var _take_damage_args: = TakeDamageArgs.new(0)
 
 
 func _ready() -> void :
+	super._ready()
 	_current_attack_behavior = _attack_behavior
-	_animation_player.playback_speed = _idle_playback_speed
+	_animation_player.speed_scale = _idle_playback_speed
 	_hitbox.from = self
 	enemy_id_hash = Keys.generate_hash(enemy_id)
 	register_attack_behavior(_attack_behavior)
@@ -126,6 +127,7 @@ func respawn() -> void :
 
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	if dead:
 		return
 
@@ -163,14 +165,14 @@ func get_move_speed() -> float:
 
 
 func _apply_time_factor_to_animation(time_factor: float) -> void :
-	if _animation_player.playback_speed != _animation_time_scaled_speed:
-		_animation_base_speed = _animation_player.playback_speed
+	if _animation_player.speed_scale != _animation_time_scaled_speed:
+		_animation_base_speed = _animation_player.speed_scale
 	elif time_factor == _animation_time_factor:
 		return
 
 	_animation_time_factor = time_factor
-	_animation_player.playback_speed = _animation_base_speed * time_factor
-	_animation_time_scaled_speed = _animation_player.playback_speed
+	_animation_player.speed_scale = _animation_base_speed * time_factor
+	_animation_time_scaled_speed = _animation_player.speed_scale
 
 
 func set_hitbox_damage_modifier() -> void :
@@ -461,7 +463,7 @@ func _on_hit_something(_thing_hit: Node, _damage_dealt: int) -> void :
 func _on_AnimationPlayer_animation_finished(anim_name: String) -> void :
 	if anim_name != "idle" and anim_name != "death":
 		_animation_player.play("idle")
-		_animation_player.playback_speed = _idle_playback_speed
+		_animation_player.speed_scale = _idle_playback_speed
 
 	_current_attack_behavior.animation_finished(anim_name)
 

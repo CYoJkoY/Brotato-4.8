@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://b2gjxglsexndl"]
 
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="2"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_22.tres" id="3"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="2"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_22.tres" id="3"]
 [ext_resource type="Script" uid="uid://klq7edyhol63" path="res://ui/menus/shop/tag_panel.gd" id="4"]
 
 [node name="TagPanel" type="PanelContainer" unique_id=337058622]
@@ -26,10 +26,16 @@ layout_mode = 2
 layout_mode = 2
 theme_override_colors/font_color = Color(0.917647, 0.886275, 0.690196, 1)
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "TAG_NAME"
 
 [node name="TagEffects" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=1644004568]
 layout_mode = 2
 theme_override_fonts/normal_font = ExtResource("2")
+theme_override_font_sizes/normal_font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
 text = "dsdsfdsfdsf"

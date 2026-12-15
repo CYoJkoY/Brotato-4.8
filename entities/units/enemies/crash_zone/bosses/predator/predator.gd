@@ -4,6 +4,7 @@ extends Boss
 
 
 func _ready():
+	super._ready()
 	for child in pivot.get_children():
 		register_additional_projectile(child)
 

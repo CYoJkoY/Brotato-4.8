@@ -15,6 +15,7 @@ var _picked_elements: = []
 
 
 func _ready() -> void :
+	super._ready()
 	RunData.menu_selection_back = false;
 	_player_weapons.resize(RunData.get_player_count())
 	_picked_elements.resize(RunData.get_player_count())
@@ -94,6 +95,7 @@ func _process(_delta: float) -> void :
 
 
 func _input(event: InputEvent) -> void :
+	super._input(event)
 	if not RunData.is_coop_run:
 		return
 

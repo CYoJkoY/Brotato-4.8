@@ -5,6 +5,7 @@ class_name Looter
 @export var effect_exclamation: String # (String, FILE)
 
 func _ready():
+	super._ready()
 	_whistle_fx()
 
 func respawn():

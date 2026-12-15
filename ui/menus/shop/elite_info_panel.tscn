@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cbq4yqf1j7g7r"]
 
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_22.tres" id="2"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_22.tres" id="2"]
 [ext_resource type="Script" uid="uid://dgaspawcdtm3k" path="res://ui/menus/shop/elite_info_panel.gd" id="3"]
 
 [node name="EliteInfoPanel" type="PanelContainer" unique_id=305303128]
@@ -22,6 +22,9 @@ theme_override_constants/margin_bottom = 5
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "ELITE_APPEARING"
 horizontal_alignment = 1
 vertical_alignment = 1

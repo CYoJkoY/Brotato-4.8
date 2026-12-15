@@ -101,7 +101,7 @@ func physics_process(delta: float) -> void :
 				_parent._current_movement_behavior.get_movement()
 
 	if not _parent.is_playing_shoot_animation() and _current_cd <= 0 and _recovery_cooldown <= 0 and Utils.is_between(_parent.global_position.distance_to(_parent.current_target.global_position), min_range, max_range):
-		_parent._animation_player.playback_speed = attack_anim_speed
+		_parent._animation_player.speed_scale = attack_anim_speed
 		_parent._animation_player.play(_parent.shoot_animation_name)
 		emit_signal("shot")
 

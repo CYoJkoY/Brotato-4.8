@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" path="res://ui/menus/shop/stat_container.tscn" id="1"]
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="2"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_26.tres" id="3"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_26.tres" id="3"]
 [ext_resource type="Script" uid="uid://d7mml4q2ujix" path="res://ui/menus/global/my_menu_button.gd" id="4"]
 [ext_resource type="PackedScene" uid="uid://d0j1m41b7k81u" path="res://ui/menus/shop/secondary_stat_container.tscn" id="5"]
 [ext_resource type="Script" uid="uid://bhap6tfv05eua" path="res://ui/menus/shop/secondary_stats_container.gd" id="6"]
@@ -47,6 +47,9 @@ unique_name_in_owner = true
 custom_minimum_size = Vector2(150, 0)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 26
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "PRIMARY"
 clip_text = true
 script = ExtResource("4")
@@ -56,6 +59,9 @@ unique_name_in_owner = true
 custom_minimum_size = Vector2(180, 0)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 26
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "SECONDARY"
 clip_text = true
 script = ExtResource("4")

@@ -17,6 +17,7 @@ func shoot() -> void :
 
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	if position.x < actual_target_distance:
 		position.x += speed * RunData.current_run_accessibility_settings.speed * delta * _get_time_factor()
 

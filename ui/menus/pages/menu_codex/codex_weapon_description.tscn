@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c5h3prsh13a76"]
 
 [ext_resource type="Script" uid="uid://bg7px2qqdwjuk" path="res://ui/menus/shop/item_description.gd" id="1"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_60_outline.tres" id="2"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_60_outline.tres" id="2"]
 [ext_resource type="PackedScene" uid="uid://ebm50b11axj7" path="res://ui/menus/pages/menu_codex/codex_icon_panel.tscn" id="3"]
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="4"]
 [ext_resource type="Texture2D" uid="uid://b4evva2xyqx0n" path="res://resources/themes/separator/separator_horizontal_white.png" id="5"]
@@ -12,7 +12,7 @@
 [ext_resource type="FontFile" uid="uid://b66hsgpiruadx" path="res://resources/fonts/raw/NotoSansKR-Medium.otf" id="10"]
 [ext_resource type="FontFile" uid="uid://nb182flga0ay" path="res://resources/fonts/raw/NotoSansSC-Medium.otf" id="11"]
 [ext_resource type="PackedScene" uid="uid://bkuc7336q7jd1" path="res://items/global/effect_line.tscn" id="12"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="13"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_smallest_text.tres" id="13"]
 [ext_resource type="Texture2D" uid="uid://dxw6opqvo84mf" path="res://updates/item_sets_art/u14_paws_n_claws_icon.png" id="14"]
 
 [sub_resource type="FontFile" id="4"]
@@ -70,6 +70,9 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 60
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "WEAPONS_NAME"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -83,6 +86,9 @@ theme_override_colors/font_pressed_color = Color(0.980392, 0.956863, 0.8, 1)
 theme_override_colors/font_hover_color = Color(0.980392, 0.956863, 0.8, 1)
 theme_override_colors/font_disabled_color = Color(0.980392, 0.956863, 0.8, 1)
 theme_override_fonts/font = SubResource("4")
+theme_override_font_sizes/font_size = 35
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_styles/normal = ExtResource("6")
 theme_override_styles/pressed = ExtResource("6")
 theme_override_styles/hover = ExtResource("6")
@@ -127,6 +133,9 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_fonts/normal_font = ExtResource("13")
+theme_override_font_sizes/normal_font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
 text = "Bought :"
 scroll_active = false
@@ -137,6 +146,9 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_fonts/normal_font = ExtResource("13")
+theme_override_font_sizes/normal_font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
 text = "%s"
 scroll_active = false
@@ -152,6 +164,9 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_fonts/normal_font = ExtResource("13")
+theme_override_font_sizes/normal_font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
 text = "BBCode blue
 qsdsqd
@@ -187,6 +202,9 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/normal_font = ExtResource("13")
+theme_override_font_sizes/normal_font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
 text = "Bought :"
 scroll_active = false
@@ -196,6 +214,9 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/normal_font = ExtResource("13")
+theme_override_font_sizes/normal_font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
 text = "%s"
 scroll_active = false
@@ -210,6 +231,9 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/normal_font = ExtResource("13")
+theme_override_font_sizes/normal_font_size = 21
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
 text = "BBCode blue
 qsdsqd

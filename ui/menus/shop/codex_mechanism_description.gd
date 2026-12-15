@@ -15,7 +15,7 @@ var codex_mechanic: CodexMechanic
 @onready var _name = $"%Name"
 @onready var _subtitle = $"%Category"
 @onready var _description_container = $"%description_container"
-@onready var _text_theme: FontFile = preload("res://resources/fonts/actual/base/font_smallest_text.tres")
+@onready var _text_theme: Font = preload("res://resources/fonts/actual/base/font_smallest_text.tres")
 
 func _ready() -> void :
 	set_process_input(false)
@@ -45,7 +45,7 @@ func set_mechanic(codex_mechanism: CodexMechanic, player_index: int) -> void :
 		if codex_mechanic.all_texts.size() > i:
 			var text: = RichTextLabel.new()
 			_description_container.add_child(text)
-			text.add_theme_font_override("normal_font", _text_theme)
+			UIService.apply_font(text, _text_theme)
 			text.bbcode_enabled = true
 			text.text = tr(codex_mechanic.all_texts[i])
 			text.fit_content_height = true

@@ -210,9 +210,9 @@ func adjust_buttons_font_size() -> void :
 
 	for check_button in all_check_buttons:
 		if tr(check_button.text).length() > 30:
-			check_button.add_theme_font_override("font", small_font)
+			UIService.apply_font(check_button, small_font)
 		else:
-			check_button.add_theme_font_override("font", normal_font)
+			UIService.apply_font(check_button, normal_font)
 
 	var slider_children = accessibility_slider_container.get_children()
 
@@ -221,9 +221,9 @@ func adjust_buttons_font_size() -> void :
 			continue
 
 		if tr(child._label.text).length() > 18:
-			child._label.add_theme_font_override("font", small_slider_font)
+			UIService.apply_font(child._label, small_slider_font)
 		else:
-			child._label.add_theme_font_override("font", normal_slider_font)
+			UIService.apply_font(child._label, normal_slider_font)
 
 
 func init_values_from_progress_data() -> void :

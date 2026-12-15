@@ -16,6 +16,7 @@ func _on_hurt(hitbox: Hitbox) -> void :
 		return
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	if _is_mutant and _is_charmed == false:
 		
 		

@@ -19,6 +19,7 @@ var _value: = 0
 
 
 func _ready() -> void :
+	super._ready()
 	on_content_resized()
 	_content.connect("resized", Callable(self, "on_content_resized"))
 

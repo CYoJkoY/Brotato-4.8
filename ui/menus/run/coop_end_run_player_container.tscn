@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dxw8yd67wn10k" path="res://ui/menus/run/coop_end_run_player_container.gd" id="1"]
 [ext_resource type="PackedScene" uid="uid://c16ukskmjbdrj" path="res://ui/menus/global/carousel.tscn" id="2"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_35_outline.tres" id="3"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_35_outline.tres" id="3"]
 [ext_resource type="PackedScene" path="res://ui/menus/shop/coop_shop_hint.tscn" id="4"]
 [ext_resource type="Theme" path="res://resources/themes/small_label_theme.tres" id="5"]
 [ext_resource type="PackedScene" path="res://ui/menus/shop/stats_container.tscn" id="6"]
@@ -41,6 +41,9 @@ theme_override_constants/separation = 5
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 35
+theme_override_constants/outline_size = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "INVENTORY"
 horizontal_alignment = 1
 
@@ -48,6 +51,9 @@ horizontal_alignment = 1
 visible = false
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 35
+theme_override_constants/outline_size = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "STATS"
 horizontal_alignment = 1
 
@@ -55,6 +61,9 @@ horizontal_alignment = 1
 visible = false
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 35
+theme_override_constants/outline_size = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "STATS"
 horizontal_alignment = 1
 

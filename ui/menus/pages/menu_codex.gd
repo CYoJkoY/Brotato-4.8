@@ -142,7 +142,7 @@ func _pop():
 		but.group = group_button_mechanism_descripton
 		but.size_flags_horizontal = 3
 		but.theme = small_theme
-		but.add_theme_font_override("font", small_font)
+		UIService.apply_font(but, small_font)
 		but.set_meta("codex_mechanism", codex_mechanism)
 		but.connect("toggled", Callable(self, "_on_CodexMechanism_element_pressed"))
 

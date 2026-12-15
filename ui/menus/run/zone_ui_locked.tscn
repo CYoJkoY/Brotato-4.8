@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cfdgmag1s5ibh"]
 
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_22.tres" id="1"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_22.tres" id="1"]
 [ext_resource type="Texture2D" uid="uid://buviixebrlll8" path="res://items/global/locked_icon.png" id="2"]
 [ext_resource type="Script" uid="uid://by5k08yisw1sx" path="res://ui/menus/run/zone_ui_locked.gd" id="3"]
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="4"]
@@ -34,4 +34,7 @@ texture = ExtResource("2")
 [node name="Description" type="Label" parent="MarginContainer/VBoxContainer" unique_id=210398860]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "CHALLENGE_DESCRIPTION"

@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://c31lx7jk14he8"]
 
+[ext_resource type="AnimationLibrary" path="res://entities/units/pet/jellyshield/jellyshield_animation_library.tres" id="animation_library_migrated"]
 [ext_resource type="PackedScene" uid="uid://cjxtqs3dy05hp" path="res://entities/entity.tscn" id="1"]
 [ext_resource type="Shader" path="res://visual_effects/shader_noise_displacement.tres" id="2"]
 [ext_resource type="Script" uid="uid://c3l8vfd5y54kc" path="res://overlap/hurtbox.gd" id="3"]
@@ -54,6 +55,9 @@ texture = SubResource("5")
 
 [node name="Collision" parent="." index="1" unique_id=886401514]
 visible = false
+
+[node name="AnimationPlayer" parent="." index="2"]
+libraries/ = ExtResource("animation_library_migrated")
 
 [node name="Hurtbox" type="Area2D" parent="." index="3" unique_id=424413589]
 collision_layer = 0

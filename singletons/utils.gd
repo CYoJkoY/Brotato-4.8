@@ -49,9 +49,7 @@ const empty_hash: = 5381
 
 var default_die_args = Entity.DieArgs.new()
 
-var physics_fps: int: get = get_physics_fps, set = set_physics_fps
-func set_physics_fps(_value: int) -> void :
-	printerr("physics_fps is readonly")
+var physics_fps: int: get = get_physics_fps
 func get_physics_fps() -> int:
 	return Engine.physics_ticks_per_second
 
@@ -881,6 +879,8 @@ func is_manual_aim(player_index: int) -> bool:
 	var is_manual = _manual_aim_cache[player_index]
 	if is_manual != null:
 		return is_manual
+
+	is_manual = false
 
 	if ProgressData.settings.manual_aim_on_mouse_press or (Utils.on_console and ProgressData.settings.manual_aim):
 		

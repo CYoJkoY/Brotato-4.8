@@ -60,6 +60,7 @@ func get_stats() -> Array:
 	return [_current_weapon_stats]
 
 func _physics_process(delta) -> void :
+	super._physics_process(delta)
 	if dead: return
 
 	_left_cooldown = max(_left_cooldown - Utils.physics_one(delta), 0)

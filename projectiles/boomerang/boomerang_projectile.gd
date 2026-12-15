@@ -47,6 +47,7 @@ func _set_time_until_max_range() -> void :
 
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	if _phase == Phase.NONE:
 		if velocity != Vector2.ZERO:
 			_start_flight_from_shooter()

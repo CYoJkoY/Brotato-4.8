@@ -1,0 +1,14 @@
+[gd_resource type="AnimationLibrary" format=3]
+
+[ext_resource type="Animation" path="res://entities/entity_reset.tres" id="1"]
+[ext_resource type="Animation" path="res://entities/entity_death.tres" id="2"]
+[ext_resource type="Animation" path="res://entities/entity_idle.tres" id="3"]
+[ext_resource type="Animation" path="res://entities/structures/turret/turret_shoot_animation.tres" id="4"]
+
+[resource]
+_data = {
+&"RESET": ExtResource("1"),
+&"death": ExtResource("2"),
+&"idle": ExtResource("3"),
+&"shoot": ExtResource("4")
+}

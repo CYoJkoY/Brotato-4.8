@@ -11,6 +11,7 @@ extends BaseEndRun
 
 
 func _ready() -> void :
+	super._ready()
 	TempStats.reset()
 	LinkedStats.reset()
 

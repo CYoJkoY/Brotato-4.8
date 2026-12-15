@@ -4,6 +4,7 @@ extends Boss
 
 
 func _ready() -> void :
+	super._ready()
 	_spawning_shooting_behavior.init(self)
 	register_attack_behavior(_spawning_shooting_behavior)
 

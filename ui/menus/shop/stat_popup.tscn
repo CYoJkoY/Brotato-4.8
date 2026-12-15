@@ -3,8 +3,8 @@
 [ext_resource type="Script" uid="uid://caa52micphvgs" path="res://ui/menus/shop/stat_popup.gd" id="1"]
 [ext_resource type="Texture2D" uid="uid://snmlm46sl4fu" path="res://items/upgrades/armor/flat_dmg_reduction.png" id="2"]
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="3"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_22.tres" id="4"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_26_outline.tres" id="5"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_22.tres" id="4"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_26_outline.tres" id="5"]
 
 [sub_resource type="StyleBoxFlat" id="1"]
 bg_color = Color(0, 0, 0, 0.901961)
@@ -48,10 +48,16 @@ theme_override_constants/separation = 8
 [node name="Title" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=1556966946]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 26
+theme_override_constants/outline_size = 1
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "dsfdsf"
 
 [node name="Description" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=583833838]
 custom_minimum_size = Vector2(460, 0)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "sdfsdfdsfsdfsdsdfsdfdf fdsd fdqsf qsdf qdsfdqs fqdsf qsdf qdsf qsdf qsd"

@@ -2,12 +2,12 @@
 
 [ext_resource type="Theme" uid="uid://cior6o2gwamfx" path="res://resources/themes/base_theme.tres" id="1"]
 [ext_resource type="Script" uid="uid://bo2yje8gj0hfr" path="res://ui/menus/pages/menu_credits.gd" id="2"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_26_outline.tres" id="3"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_26_outline.tres" id="3"]
 [ext_resource type="Texture2D" uid="uid://bt67ekk2u4fx4" path="res://ui/blobfish_games_logo.png" id="4"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_26.tres" id="5"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_26.tres" id="5"]
 [ext_resource type="Texture2D" uid="uid://ejddc0px630s" path="res://ui/splash/splash_anim_evilboy_0008.png" id="6"]
 [ext_resource type="Texture2D" uid="uid://bsv0cw4eokq8j" path="res://ui/splash/splash_anim_eetitle_0006.png" id="7"]
-[ext_resource type="FontFile" path="res://resources/fonts/actual/base/font_60_outline.tres" id="8"]
+[ext_resource type="FontVariation" path="res://resources/fonts/actual/base/font_60_outline.tres" id="8"]
 [ext_resource type="Texture2D" uid="uid://5gsx6utxe0eh" path="res://ui/menus/global/arrow_left_border.png" id="9"]
 [ext_resource type="Texture2D" uid="uid://bxggvlu348n1y" path="res://ui/seaven_logo.png" id="10"]
 
@@ -49,6 +49,9 @@ size_flags_vertical = 3
 layout_mode = 2
 size_flags_vertical = 1
 theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 60
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "A game by"
 horizontal_alignment = 1
 
@@ -66,6 +69,9 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_fonts/normal_font = ExtResource("3")
+theme_override_font_sizes/normal_font_size = 26
+theme_override_constants/outline_size = 1
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
 text = "Thomas Gervraud - lots of stuff
 Kilian Diener - programming
@@ -79,6 +85,9 @@ Adrien Gervraud - playtesting"
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_fonts/normal_font = ExtResource("3")
+theme_override_font_sizes/normal_font_size = 26
+theme_override_constants/outline_size = 1
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
 text = "
 New music tracks produced by Adonai
@@ -100,6 +109,9 @@ custom_minimum_size = Vector2(0, 120)
 layout_mode = 2
 size_flags_vertical = 1
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 26
+theme_override_constants/outline_size = 1
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "...and supported since September 2025 by"
 horizontal_alignment = 1
 vertical_alignment = 2
@@ -128,6 +140,9 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_fonts/normal_font = ExtResource("3")
+theme_override_font_sizes/normal_font_size = 26
+theme_override_constants/outline_size = 1
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
 text = "Dev Team
 Adrien Chaumont - marketing, producing
@@ -159,6 +174,9 @@ custom_minimum_size = Vector2(0, 120)
 layout_mode = 2
 size_flags_vertical = 1
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 26
+theme_override_constants/outline_size = 1
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "...and consoles ports by"
 horizontal_alignment = 1
 vertical_alignment = 2
@@ -177,6 +195,9 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_fonts/normal_font = ExtResource("3")
+theme_override_font_sizes/normal_font_size = 26
+theme_override_constants/outline_size = 1
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 bbcode_enabled = true
 text = "Console ports - Seaven Studio
 Pierre Chabiland
@@ -214,6 +235,9 @@ custom_minimum_size = Vector2(250, 0)
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 26
+theme_override_constants/outline_size = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "MENU_BACK"
 icon = ExtResource("9")
 

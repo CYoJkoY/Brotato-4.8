@@ -12,6 +12,7 @@ var offset_from_parent = Vector2(0, 0)
 var laser_sound = load("res://projectiles/laser_enemy/laser.wav")
 
 func _ready() -> void :
+	super._ready()
 	shoot()
 
 func shoot() -> void :
@@ -48,6 +49,7 @@ func _get_time_factor() -> float:
 
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	delta *= _get_time_factor()
 
 	if _hitbox.from != null:

@@ -12,6 +12,7 @@ var _invulnerable_cooldown: float = 0.0
 
 
 func _ready() -> void :
+	super._ready()
 	
 	_can_move = false
 	freeze = true
@@ -37,6 +38,7 @@ func on_health_updated(_unit: Unit, current_val: int, max_val: int) -> void :
 
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	if _end_of_wave or dead:
 		return
 

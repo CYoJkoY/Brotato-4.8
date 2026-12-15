@@ -1,6 +1,6 @@
 [gd_resource type="Theme" format=3 uid="uid://q86shq7ae06q"]
 
-[ext_resource type="FontFile" uid="uid://dkkbet2kdmw4l" path="res://resources/fonts/actual/base/font_22.tres" id="1"]
+[ext_resource type="FontVariation" uid="uid://dkkbet2kdmw4l" path="res://resources/fonts/actual/base/font_22.tres" id="1"]
 [ext_resource type="Texture2D" uid="uid://bvr4crimp05j1" path="res://ui/menus/global/triangle_down_icon.png" id="2"]
 
 [sub_resource type="StyleBoxFlat" id="6"]
@@ -109,9 +109,11 @@ Button/styles/focus = SubResource("7")
 Button/styles/hover = SubResource("8")
 Button/styles/normal = SubResource("9")
 Button/styles/pressed = SubResource("10")
-OptionButton/colors/font_color_focus = Color(1, 1, 0, 1)
-OptionButton/colors/font_color_hover = Color(1, 1, 1, 1)
+OptionButton/colors/font_focus_color = Color(1, 1, 0, 1)
+OptionButton/colors/font_hover_color = Color(1, 1, 1, 1)
 OptionButton/fonts/font = ExtResource("1")
+OptionButton/font_sizes/font_size = 22
+OptionButton/constants/font_outline_size = 0
 OptionButton/icons/arrow = ExtResource("2")
 OptionButton/styles/disabled = SubResource("5")
 OptionButton/styles/focus = SubResource("4")

@@ -5,6 +5,7 @@ var elite_elements: = []
 var displays_something: = false
 
 func _ready() -> void :
+	super._ready()
 	elite_elements = get_children()
 
 	for element in elite_elements:

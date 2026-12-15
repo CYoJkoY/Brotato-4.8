@@ -387,7 +387,7 @@ func _update_upgrade_button_text() -> void :
 
 	_upgrade_button.text = Text.text("MENU_UPGRADE_MECA", [str(cost)])
 
-	for color_name in ["font_color", "font_color_hover", "font_color_focus", "font_color_pressed"]:
+	for color_name in ["font_color", "font_hover_color", "font_focus_color", "font_pressed_color"]:
 		if forced_color == null:
 			_upgrade_button.remove_theme_color_override(color_name)
 		else:

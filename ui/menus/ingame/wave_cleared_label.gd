@@ -20,7 +20,7 @@ func start(is_wave_failed: = false, is_run_lost: = false, is_run_won: = false) -
 	if is_run_lost:
 		text = "RUN_LOST"
 
-	add_theme_font_override("font", font_end_run)
+	UIService.apply_font(self, font_end_run)
 
 	DebugService.log_data("start timer...")
 

@@ -3,6 +3,7 @@ extends Inventory
 
 
 func _ready():
+	super._ready()
 	if ProgressData.is_dlc_available_and_active("abyssal_terrors") or ProgressData.is_dlc_available_and_active("primal_dread"):
 		element_size = Vector2(75, 75)
 		columns = 19

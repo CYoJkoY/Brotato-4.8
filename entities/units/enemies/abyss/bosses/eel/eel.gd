@@ -15,6 +15,7 @@ var pivots
 
 
 func _ready() -> void :
+	super._ready()
 	_charging_shoot_projectiles_behavior.init(self)
 	_shoot_on_change_phase_behavior.init(self)
 	_shoot_on_charge_last_phase_behavior.init(self)
@@ -24,6 +25,7 @@ func _ready() -> void :
 
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	current_projectiles_cooldown = max(0.0, current_projectiles_cooldown - 60 * delta * get_time_factor())
 	shoot_on_change_phase_behavior_cd = max(0.0, shoot_on_change_phase_behavior_cd - 60 * delta * get_time_factor())
 	shoot_on_charge_last_phase_behavior_cd = max(0.0, shoot_on_charge_last_phase_behavior_cd - 60 * delta * get_time_factor())

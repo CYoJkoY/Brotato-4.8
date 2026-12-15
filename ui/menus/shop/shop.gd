@@ -12,6 +12,7 @@ var focus_before_pause: Control
 
 
 func _ready() -> void :
+	super._ready()
 	_title.text = tr("MENU_SHOP") + " (" + Text.text("WAVE", [str(RunData.current_wave)]) + ")"
 
 	_stats_container.update_player_stats(0)
@@ -46,6 +47,7 @@ func _update_endless_button() -> void :
 
 
 func _input(event: InputEvent) -> void :
+	super._input(event)
 	if event.is_action_pressed("ui_up") or event.is_action_pressed("ui_down") or event.is_action_pressed("ui_left") or event.is_action_pressed("ui_right"):
 		_update_shop_items_focus_neighbours()
 	if event.is_action_pressed("ui_up") or event.is_action_pressed("ui_down"):

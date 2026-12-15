@@ -36,6 +36,8 @@ var _mode_selection_button: OptionButton
 var _random_zone_index: int = - 1
 
 func _ready() -> void :
+	super._ready()
+
 	_random_zone_index = _zone_selection_button.get_item_count()
 	if (_random_zone_index > 1):
 		_zone_selection_button.add_item(tr("RANDOM"))
@@ -158,6 +160,7 @@ func _exit_tree() -> void :
 
 
 func _input(event: InputEvent) -> void :
+	super._input(event)
 	var focus_owner = get_viewport().gui_get_focus_owner()
 
 	if RunData.is_coop_run and RunData.get_player_count() == 0 and focus_owner == null and event.is_action_pressed("ui_up"):

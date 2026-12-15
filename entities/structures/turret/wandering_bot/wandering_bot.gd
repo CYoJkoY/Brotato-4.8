@@ -16,6 +16,7 @@ func init(zone_min_pos: Vector2, zone_max_pos: Vector2, players_ref: Array = [],
 
 
 func _physics_process(delta: float) -> void :
+	super._physics_process(delta)
 	_angle += delta * rotation_speed
 	var player_position = _players[player_index].global_position
 	global_position = Vector2(player_position.x + cos(_angle) * distance, player_position.y + sin(_angle) * distance)

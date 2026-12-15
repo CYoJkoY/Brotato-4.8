@@ -56,6 +56,7 @@ func get_stats() -> Array:
 	return [_current_weapon_stats]
 
 func _physics_process(delta) -> void :
+	super._physics_process(delta)
 	_cooldown = max(_cooldown - Utils.physics_one(delta), 0)
 	_landmines_cooldown = max(_landmines_cooldown - Utils.physics_one(delta), 0)
 	_current_target = Utils.get_nearest(_targets_in_range, global_position, _current_weapon_stats.min_range)
