@@ -235,13 +235,15 @@ func _update_upcoming_waves() -> void :
 	var elite_container = _get_elite_container(0)
 	elite_container.visible = elite_container.displays_something
 	elite_info_panel.visible = (RunData.is_endless_run or next_elite_wave <= 20) and next_elite_wave >= 1 and not elite_container.visible
-	elite_info_panel.add_theme_stylebox_override("panel", null)
+	elite_info_panel.remove_theme_stylebox_override("panel")
 	if elite_info_panel.visible:
 		elite_info_panel.info_box.text = Text.text(key, [str(next_elite_wave)])
 		if next_elite_wave == next_wave:
-			var stylebox_color = elite_info_panel.get_theme_stylebox("panel").duplicate()
-			stylebox_color.border_color = Color.GRAY
-			elite_info_panel.add_theme_stylebox_override("panel", stylebox_color)
+			var base_stylebox = elite_info_panel.get_theme_stylebox("panel")
+			if base_stylebox != null:
+				var stylebox_color = base_stylebox.duplicate()
+				stylebox_color.border_color = Color.GRAY
+				elite_info_panel.add_theme_stylebox_override("panel", stylebox_color)
 
 
 func _update_endless_button() -> void :

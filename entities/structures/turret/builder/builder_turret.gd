@@ -103,8 +103,8 @@ static func apply_scaling(p_stats: WeaponStats, p_level: int) -> WeaponStats:
 	return stats_to_mimic
 
 
-static func get_new_scaling_stats(scaling_stats: Array) -> Array:
-	var new_scaling_stats = [[Keys.stat_engineering_hash, 0.0]]
+static func get_new_scaling_stats(scaling_stats: Array[Array]) -> Array[Array]:
+	var new_scaling_stats: Array[Array] = [[Keys.stat_engineering_hash, 0.0]]
 
 	for scaling_stat in scaling_stats:
 		assert (scaling_stat[0] is int)

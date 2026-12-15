@@ -21,7 +21,7 @@ func update_waves(next_wave: int) -> void :
 	displays_something = false
 	for element in elite_elements:
 		element.hide()
-		element.add_theme_stylebox_override("normal", null)
+		element.remove_theme_stylebox_override("normal")
 
 	if RunData.elites_spawn.size() <= 0: return
 
@@ -48,9 +48,11 @@ func update_waves(next_wave: int) -> void :
 		
 		
 		if wave_number == next_wave:
-			var stylebox_color = elite_elements[i].get_theme_stylebox("normal").duplicate()
-			ItemService.change_inventory_element_stylebox_from_tier(stylebox_color, Tier.DANGER_0, 0.25)
-			elite_elements[i].add_theme_stylebox_override("normal", stylebox_color)
+			var base_stylebox = elite_elements[i].get_theme_stylebox("normal")
+			if base_stylebox != null:
+				var stylebox_color = base_stylebox.duplicate()
+				ItemService.change_inventory_element_stylebox_from_tier(stylebox_color, Tier.DANGER_0, 0.25)
+				elite_elements[i].add_theme_stylebox_override("normal", stylebox_color)
 
 		elite_elements[i].show()
 		displays_something = true

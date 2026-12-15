@@ -140,7 +140,7 @@ func init_base_stats(from_stats: WeaponStats, player_index: int, args: WeaponSer
 	new_stats.can_have_positive_knockback = from_stats.can_have_positive_knockback
 	new_stats.can_have_negative_knockback = from_stats.can_have_negative_knockback
 	new_stats.effect_scale = from_stats.effect_scale
-	new_stats.scaling_stats = Utils.convert_to_hash_array(from_stats.scaling_stats)
+	new_stats.scaling_stats.assign(Utils.convert_to_hash_array(from_stats.scaling_stats))
 	new_stats.lifesteal = from_stats.lifesteal
 	new_stats.shooting_sounds = from_stats.shooting_sounds
 	new_stats.sound_db_mod = from_stats.sound_db_mod
@@ -328,7 +328,7 @@ func init_burning_data(base_burning_data: BurningData, player_index: int, is_str
 	new_burning_data.damage = base_burning_data.damage
 	new_burning_data.duration = base_burning_data.duration
 	new_burning_data.spread = base_burning_data.spread
-	new_burning_data.scaling_stats = Utils.convert_to_hash_array(base_burning_data.scaling_stats)
+	new_burning_data.scaling_stats.assign(Utils.convert_to_hash_array(base_burning_data.scaling_stats))
 	
 	new_burning_data.tracking_key = base_burning_data.tracking_key
 	new_burning_data.tracking_key_hash = Keys.generate_hash(base_burning_data.tracking_key)
@@ -346,7 +346,7 @@ func init_burning_data(base_burning_data: BurningData, player_index: int, is_str
 		
 		new_burning_data.chance = global_burning.chance
 		new_burning_data.duration = global_burning.duration
-		new_burning_data.scaling_stats = Utils.convert_to_hash_array(global_burning.scaling_stats)
+		new_burning_data.scaling_stats.assign(Utils.convert_to_hash_array(global_burning.scaling_stats))
 		new_burning_data.spread = global_burning.spread
 		new_burning_data.damage = global_burning.damage
 		new_burning_data.is_global_burn = true
@@ -654,11 +654,12 @@ func _apply_max_cooldown_effect(stats: WeaponStats, player_index: int) -> void :
 	stats.cooldown -= ceil(cooldown_above_max) as int
 
 
-func _apply_weapon_scaling_stat_effects(scaling_stats: Array, player_index: int) -> Array:
+func _apply_weapon_scaling_stat_effects(scaling_stats: Array[Array], player_index: int) -> Array[Array]:
 	var weapon_scaling_stat_effects = RunData.get_player_effect(Keys.weapon_scaling_stats_hash, player_index)
 	if weapon_scaling_stat_effects.is_empty():
 		return scaling_stats
-	var new_scaling_stats = scaling_stats.duplicate(true)
+	var new_scaling_stats: Array[Array] = []
+	new_scaling_stats.assign(scaling_stats)
 	for scaling_stat_effect in weapon_scaling_stat_effects:
 		assert (scaling_stat_effect[0] is int)
 		var scaling_stat_hash = scaling_stat_effect[0]
@@ -670,10 +671,11 @@ func _apply_weapon_scaling_stat_effects(scaling_stats: Array, player_index: int)
 			new_scaling_stats.push_back([scaling_stat_hash, scaling_stat_value])
 	return new_scaling_stats
 
-func _apply_beast_master_weapon_scaling_stat_effects(scaling_stats: Array, player_index: int) -> Array:
+func _apply_beast_master_weapon_scaling_stat_effects(scaling_stats: Array[Array], player_index: int) -> Array[Array]:
 	if RunData.get_player_effects(player_index).has(Keys.stat_beast_master_effect_hash) and RunData.get_player_effect_bool(Keys.stat_beast_master_effect_hash, player_index):
 		var damage_stats = Utils.convert_to_hash_array(["stat_melee_damage", "stat_ranged_damage", "stat_elemental_damage", "stat_engineering"])
-		var new_scaling_stats = scaling_stats.duplicate(true)
+		var new_scaling_stats: Array[Array] = []
+		new_scaling_stats.assign(scaling_stats)
 		if new_scaling_stats.size() > 0:
 			var value = new_scaling_stats[0][1]
 			for stats in new_scaling_stats:

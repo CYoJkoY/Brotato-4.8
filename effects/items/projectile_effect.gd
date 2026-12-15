@@ -32,9 +32,10 @@ func unapply(player_index: int) -> void:
 	effect[1].scaling_stats = _merge_scaling_stats(existing_proj_count, effect[1].scaling_stats, true)
 
 
-func _merge_scaling_stats(existing_proj_count: int, existing_scaling: Array, subtract := false) -> Array:
+func _merge_scaling_stats(existing_proj_count: int, existing_scaling: Array[Array], subtract := false) -> Array[Array]:
 
-	var duplicated_scaling = existing_scaling.duplicate(true)
+	var duplicated_scaling: Array[Array] = []
+	duplicated_scaling.assign(existing_scaling)
 	var new_proj_count = existing_proj_count - value if subtract else existing_proj_count + value
 	for scaling_stat in weapon_stats.scaling_stats:
 		var found = false

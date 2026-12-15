@@ -1244,8 +1244,9 @@ func _boost_evolved_weapon_stats(base_stats: WeaponStats, count: int) -> WeaponS
 	return new_stats
 
 
-func _boost_scaling_stats(scaling_stats: Array, modifier: float) -> Array:
-	var new_scaling_stats = scaling_stats.duplicate(true)
+func _boost_scaling_stats(scaling_stats: Array[Array], modifier: float) -> Array[Array]:
+	var new_scaling_stats: Array[Array] = []
+	new_scaling_stats.assign(scaling_stats)
 
 	for scaling_stat in new_scaling_stats:
 		scaling_stat[1] *= (1.0 + modifier)

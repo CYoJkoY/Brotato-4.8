@@ -35,7 +35,7 @@ func deserialize_and_merge(serialized: Dictionary) -> void:
 	super.deserialize_and_merge(serialized)
 
 	max_nb = serialized.max_nb as int
-	tags = serialized.tags
+	tags.assign(serialized.tags)
 
 	if serialized.has("replaced_by"):
 		var item = ItemService.get_element_safe(ItemService.items, serialized.replaced_by.my_id)
@@ -49,4 +49,4 @@ func deserialize_and_merge(serialized: Dictionary) -> void:
 		deserialized.deserialize_and_merge(appearance)
 		deserialized_appearances.push_back(deserialized)
 
-	item_appearances = deserialized_appearances
+	item_appearances.assign(deserialized_appearances)
