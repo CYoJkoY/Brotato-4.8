@@ -47,7 +47,7 @@ func set_data(data: Resource) -> void :
 	_shooting_speed = data.shooting_animation_speed
 	_damage_tracking_key_hash = data.tracking_key_hash if data.tracking_key_hash != Keys.empty_hash else Keys.generate_hash(data.tracking_key)
 	if data.is_cursed:
-		curse_particle_instance = curse_particles.instance()
+		curse_particle_instance = curse_particles.instantiate()
 		add_child(curse_particle_instance)
 		add_outline(Utils.CURSE_COLOR)
 

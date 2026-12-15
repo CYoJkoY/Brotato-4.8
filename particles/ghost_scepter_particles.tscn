@@ -11,6 +11,9 @@ offsets = PackedFloat32Array(0, 0.110599, 0.479263, 1)
 colors = PackedColorArray(0.0588235, 1, 0, 1, 0, 1, 0.313726, 1, 0, 1, 0.643137, 1, 0, 1, 0.807843, 1)
 
 [node name="GhostScepterParticles" type="CPUParticles2D" unique_id=442770114]
+scale_amount_min = 0.25
+scale_amount_max = 0.625
+local_coords = true
 amount = 3
 texture = ExtResource("1")
 lifetime = 0.4

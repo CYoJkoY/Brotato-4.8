@@ -5,7 +5,7 @@ staging=$(mktemp -d)
 trap 'rm -rf -- "$staging"' EXIT
 printf 'config_version=5\n' > "$staging/project.godot"
 {
-  printf '%s\n' ui/custom_cursor.png
+  printf '%s\n' ui/custom_cursor.png visual_effects/displacement_noise.png
   git grep -l '^importer="texture_atlas"' -- '*.png.import' | sed 's/\.import$//'
   git grep -h '^atlas_file=' -- '*.png.import' | sed -E 's|^atlas_file="res://([^"]+)".*|\1|'
 } | sort -u | while IFS= read -r image; do

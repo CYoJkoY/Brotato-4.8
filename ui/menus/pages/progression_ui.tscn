@@ -42,6 +42,7 @@ theme_override_constants/separation = 25
 alignment = 1
 
 [node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer/HBoxContainer" unique_id=1309482950]
+horizontal_scroll_mode = 0
 custom_minimum_size = Vector2(0, 732)
 layout_mode = 2
 size_flags_horizontal = 3

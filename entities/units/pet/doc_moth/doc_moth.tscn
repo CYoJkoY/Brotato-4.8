@@ -187,6 +187,12 @@ scale = Vector2(1.692, 1.692)
 texture = ExtResource("11")
 
 [node name="CPUParticles2D" type="CPUParticles2D" parent="BoostZone/aura" index="0" unique_id=1382274798]
+initial_velocity_min = 67.5165
+initial_velocity_max = 71.07
+orbit_velocity_min = 0.12
+orbit_velocity_max = 0.12
+scale_amount_min = 0.35
+scale_amount_max = 0.6035
 material = SubResource("26")
 rotation = 1.81118
 scale = Vector2(0.769231, 0.769231)

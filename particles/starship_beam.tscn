@@ -20,6 +20,14 @@ offsets = PackedFloat32Array(0, 0.27551, 1)
 colors = PackedColorArray(0.863176, 0.863281, 0.859909, 1, 0.164062, 0.571419, 1, 1, 0.394531, 0.945011, 1, 1)
 
 [node name="firework_won" type="CPUParticles2D" unique_id=527054218]
+initial_velocity_min = 800.0
+initial_velocity_max = 800.0
+angular_velocity_min = 182.17
+angular_velocity_max = 182.17
+angle_min = -720.0
+scale_amount_min = 3.16
+scale_amount_max = 10.0
+local_coords = true
 material = SubResource("1")
 emitting = false
 amount = 10
@@ -37,6 +45,11 @@ color_ramp = SubResource("3")
 color_initial_ramp = SubResource("4")
 
 [node name="firework_win" type="CPUParticles2D" parent="." unique_id=930733389]
+initial_velocity_min = 400.0
+initial_velocity_max = 400.0
+angular_velocity_min = 182.17
+angular_velocity_max = 182.17
+angle_min = -720.0
 material = SubResource("1")
 scale = Vector2(3, 1)
 amount = 25
@@ -51,6 +64,13 @@ color = Color(0.411765, 0.72549, 1, 1)
 color_ramp = SubResource("3")
 
 [node name="firework_win2" type="CPUParticles2D" parent="." unique_id=602205983]
+initial_velocity_min = 750.0
+initial_velocity_max = 750.0
+angular_velocity_min = 182.17
+angular_velocity_max = 182.17
+angle_min = -720.0
+scale_amount_min = 0.5
+scale_amount_max = 0.745
 material = SubResource("1")
 emitting = false
 texture = ExtResource("1")

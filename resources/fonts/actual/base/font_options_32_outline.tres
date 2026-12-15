@@ -1,0 +1,15 @@
+[gd_resource type="FontVariation" format=3]
+
+[ext_resource type="FontFile" path="res://resources/fonts/raw/Anybody-Medium.ttf" id="1"]
+[ext_resource type="FontFile" path="res://resources/fonts/raw/NotoSansSC-Medium.otf" id="2"]
+[ext_resource type="FontFile" path="res://resources/fonts/raw/NotoSansKR-Medium.otf" id="3"]
+[ext_resource type="FontFile" path="res://resources/fonts/raw/NotoSansJP-Medium.otf" id="4"]
+[ext_resource type="FontFile" path="res://resources/fonts/raw/NotoSansTC-Medium.otf" id="5"]
+
+[resource]
+base_font = ExtResource("1")
+fallbacks = Array[Font]([ExtResource("2"), ExtResource("5"), ExtResource("3"), ExtResource("4")])
+spacing_top = -11
+spacing_bottom = 0
+metadata/point_size = 32
+metadata/outline_size = 1

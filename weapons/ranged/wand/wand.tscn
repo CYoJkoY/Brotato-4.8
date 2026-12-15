@@ -38,6 +38,7 @@ texture = ExtResource("2")
 position = Vector2(40, 0)
 
 [node name="BurningParticles" parent="Sprite2D/Muzzle" index="0" unique_id=595080417 instance=ExtResource("3")]
+emission_rect_extents = Vector2(20, 1)
 position = Vector2(-2, -1)
 emission_shape = 2
 

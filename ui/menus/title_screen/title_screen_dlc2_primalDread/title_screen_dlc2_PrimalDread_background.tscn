@@ -243,14 +243,14 @@ _data = {
 
 [sub_resource type="ShaderMaterial" id="23"]
 shader = ExtResource("13")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
-shader_parameter/wave_strenght = 0.1
+shader_parameter/wave_speed = 0.772
+shader_parameter/wave_size = 2.057
+shader_parameter/wave_strenght = 0.014
 
 [sub_resource type="ShaderMaterial" id="24"]
 shader = ExtResource("13")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
+shader_parameter/wave_speed = 0.837
+shader_parameter/wave_size = 2.057
 shader_parameter/wave_strenght = 0.1
 
 [sub_resource type="Animation" id="48"]
@@ -293,20 +293,20 @@ _data = {
 
 [sub_resource type="ShaderMaterial" id="25"]
 shader = ExtResource("13")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
+shader_parameter/wave_speed = 0.837
+shader_parameter/wave_size = 2.063
 shader_parameter/wave_strenght = 0.1
 
 [sub_resource type="ShaderMaterial" id="26"]
 shader = ExtResource("13")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
+shader_parameter/wave_speed = 0.825
+shader_parameter/wave_size = 2.049
 shader_parameter/wave_strenght = 0.1
 
 [sub_resource type="ShaderMaterial" id="27"]
 shader = ExtResource("13")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
+shader_parameter/wave_speed = 0.826
+shader_parameter/wave_size = 2.057
 shader_parameter/wave_strenght = 0.1
 
 [sub_resource type="Animation" id="50"]
@@ -349,21 +349,21 @@ _data = {
 
 [sub_resource type="ShaderMaterial" id="28"]
 shader = ExtResource("13")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
+shader_parameter/wave_speed = 0.822
+shader_parameter/wave_size = 2.057
 shader_parameter/wave_strenght = 0.1
 
 [sub_resource type="ShaderMaterial" id="29"]
 shader = ExtResource("13")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
-shader_parameter/wave_strenght = 0.1
+shader_parameter/wave_speed = 0.824
+shader_parameter/wave_size = 2.057
+shader_parameter/wave_strenght = 0.075
 
 [sub_resource type="ShaderMaterial" id="30"]
 shader = ExtResource("13")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
-shader_parameter/wave_strenght = 0.1
+shader_parameter/wave_speed = 0.821
+shader_parameter/wave_size = 2.057
+shader_parameter/wave_strenght = 0.072
 
 [sub_resource type="Animation" id="52"]
 resource_name = "New Anim"
@@ -638,9 +638,9 @@ _data = {
 
 [sub_resource type="ShaderMaterial" id="47"]
 shader = ExtResource("13")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
-shader_parameter/wave_strenght = 0.1
+shader_parameter/wave_speed = 0.837
+shader_parameter/wave_size = 2.057
+shader_parameter/wave_strenght = 0.624
 
 [sub_resource type="Animation" id="31"]
 resource_name = "New Anim"
@@ -1064,6 +1064,12 @@ pivot_offset = Vector2(-399, 488)
 texture = ExtResource("23")
 
 [node name="CPUParticles2D2" type="CPUParticles2D" parent="Layer_3" unique_id=1882149810]
+initial_velocity_min = 18.3744
+initial_velocity_max = 25.52
+angle_max = 720.0
+scale_amount_min = 0.2
+scale_amount_max = 0.744
+emission_rect_extents = Vector2(1920, 1080)
 material = SubResource("14")
 position = Vector2(835.521, 507.895)
 scale = Vector2(0.988591, 1.00612)

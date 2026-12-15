@@ -10,7 +10,7 @@ func _ready() -> void :
 
 
 func _process(_delta):
-	if Input.get_mouse_mode() == Input.MOUSE_MODE_HIDDEN:
+	if Input.mouse_mode == Input.MOUSE_MODE_HIDDEN:
 		
 		return
 	var new_image = get_cursor_image()

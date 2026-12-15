@@ -8,6 +8,11 @@ _data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
 point_count = 2
 
 [node name="HealParticles" type="CPUParticles2D" unique_id=1767245958]
+initial_velocity_min = 150.0
+initial_velocity_max = 300.0
+scale_amount_min = 0.75
+scale_amount_max = 0.8125
+local_coords = true
 emitting = false
 amount = 1
 texture = ExtResource("1")

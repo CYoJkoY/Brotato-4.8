@@ -32,11 +32,11 @@ func _ready() -> void :
 
 func _input(event: InputEvent) -> void :
 	if BugReporter.visible:
-		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 		return
 
 	if DebugService.screenshot_freeze:
-		Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
+		Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
 		return
 
 	var is_gamepad_input = event is InputEventJoypadButton or Utils.is_valid_joypad_motion_event(event)
@@ -52,16 +52,16 @@ func _input(event: InputEvent) -> void :
 	
 	if RunData.is_coop_run and RunData.get_player_count() > 1:
 		if is_mouse_input:
-			Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+			Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 		elif is_gamepad_input or is_keyboard_input:
-			Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
+			Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
 		return
 
 	
 	if is_gamepad_input or is_keyboard_input:
-		Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
+		Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
 	elif is_mouse_input:
-		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 
 func disable_gamepad_movement() -> void :

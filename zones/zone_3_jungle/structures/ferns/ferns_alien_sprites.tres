@@ -9,12 +9,19 @@
 [ext_resource type="Texture2D" uid="uid://c0v6l7ce2wj7b" path="res://zones/zone_3_jungle/structures/ferns/ferns_alien_03.png" id="7"]
 [ext_resource type="Texture2D" uid="uid://drf6slir0k6fh" path="res://zones/zone_3_jungle/structures/ferns/ferns_alien_05.png" id="8"]
 
+[sub_resource type="Gradient" id="5"]
+
+[sub_resource type="GradientTexture2D" id="6"]
+gradient = SubResource("5")
+fill_from = Vector2(1, 0.852083)
+
 [sub_resource type="ShaderMaterial" id="4"]
 resource_local_to_scene = true
 shader = ExtResource("5")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
-shader_parameter/wave_strenght = 0.1
+shader_parameter/wave_speed = 0.693
+shader_parameter/wave_size = 2.102
+shader_parameter/wave_strenght = 0.092
+shader_parameter/Mask = SubResource("6")
 
 [resource]
 script = ExtResource("1")

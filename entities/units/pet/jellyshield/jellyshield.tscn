@@ -10,15 +10,15 @@
 
 [sub_resource type="ShaderMaterial" id="2"]
 shader = ExtResource("2")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
-shader_parameter/wave_strenght = 0.1
+shader_parameter/wave_speed = 0.5
+shader_parameter/wave_size = 1.636
+shader_parameter/wave_strenght = 0.431
 
 [sub_resource type="ShaderMaterial" id="3"]
 shader = ExtResource("2")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
-shader_parameter/wave_strenght = 0.1
+shader_parameter/wave_speed = 0.398
+shader_parameter/wave_size = 1.769
+shader_parameter/wave_strenght = 0.213
 
 [sub_resource type="ViewportTexture" id="5"]
 viewport_path = NodePath("Animation/SubViewport")

@@ -50,6 +50,17 @@ colors = PackedColorArray(1, 1, 1, 1, 1, 0.865723, 0.609375, 1, 1, 0.275391, 0, 
 radius = 128.0
 
 [node name="BurningParticles" type="CPUParticles2D" unique_id=837388026]
+initial_velocity_min = 9.7
+initial_velocity_max = 10.0
+angular_velocity_min = -150.0
+angular_velocity_max = -27.0
+angle_min = 1.08
+angle_max = 12.0
+scale_amount_min = 0.66
+scale_amount_max = 0.83
+anim_speed_min = 1.42
+anim_speed_max = 2.0
+local_coords = true
 material = SubResource("13")
 amount = 3
 texture = ExtResource("3")
@@ -70,6 +81,9 @@ blue_gradient = ExtResource("1")
 blue_gradient_secondary = SubResource("16")
 
 [node name="secondaryParticle" type="CPUParticles2D" parent="." unique_id=198713604]
+angle_max = 720.0
+scale_amount_min = 1.165
+scale_amount_max = 2.5
 material = SubResource("9")
 amount = 2
 texture = ExtResource("2")

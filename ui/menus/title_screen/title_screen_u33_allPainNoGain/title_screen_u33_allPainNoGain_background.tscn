@@ -17,9 +17,9 @@
 
 [sub_resource type="ShaderMaterial" id="2"]
 shader = ExtResource("13")
-shader_parameter/wave_speed = 1.0
+shader_parameter/wave_speed = 0.012
 shader_parameter/wave_size = 1.0
-shader_parameter/wave_strenght = 0.1
+shader_parameter/wave_strenght = 0.053
 
 [sub_resource type="Animation" id="3"]
 resource_name = "New Anim"
@@ -61,9 +61,9 @@ _data = {
 
 [sub_resource type="ShaderMaterial" id="5"]
 shader = ExtResource("13")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
-shader_parameter/wave_strenght = 0.1
+shader_parameter/wave_speed = 0.038
+shader_parameter/wave_size = 1.788
+shader_parameter/wave_strenght = 0.306
 
 [sub_resource type="Animation" id="6"]
 resource_name = "New Anim"
@@ -977,6 +977,13 @@ pivot_offset = Vector2(948, 193)
 texture = ExtResource("8")
 
 [node name="CPUParticles2D" type="CPUParticles2D" parent="ramp" unique_id=1099703991]
+initial_velocity_max = 51.16
+angular_velocity_min = -83.81
+angular_velocity_max = 83.81
+angle_max = 720.0
+scale_amount_min = 0.1
+scale_amount_max = 0.631
+emission_rect_extents = Vector2(960, 540)
 material = SubResource("22")
 position = Vector2(959, 536)
 amount = 16

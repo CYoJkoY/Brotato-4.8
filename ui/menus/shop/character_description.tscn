@@ -34,6 +34,7 @@ size_flags_vertical = 3
 theme_override_constants/separation = 0
 
 [node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1068796522]
+horizontal_scroll_mode = 0
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 265)
 layout_mode = 2

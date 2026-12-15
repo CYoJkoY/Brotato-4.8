@@ -44,6 +44,7 @@ text = "MOD_VERSION"
 clip_text = true
 
 [node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer" unique_id=613114757]
+horizontal_scroll_mode = 0
 custom_minimum_size = Vector2(0, 350)
 layout_mode = 2
 

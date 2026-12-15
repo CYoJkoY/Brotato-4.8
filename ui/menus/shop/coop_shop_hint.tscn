@@ -8,6 +8,8 @@
 [ext_resource type="Theme" path="res://resources/themes/actual_no_scrollbar_theme.tres" id="4"]
 
 [node name="CoopShopHint" type="ScrollContainer" unique_id=1702396744]
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 0
 size_flags_horizontal = 4
 theme = ExtResource("4")
 script = ExtResource("3")

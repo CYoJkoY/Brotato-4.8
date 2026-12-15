@@ -340,9 +340,11 @@ unique_name_in_owner = true
 
 [node name="FirePuddles" type="Node2D" parent="." unique_id=707574406]
 unique_name_in_owner = true
+y_sort_enabled = true
 
 [node name="GameplayElements" type="Node2D" parent="." unique_id=768116107]
 unique_name_in_owner = true
+y_sort_enabled = true
 
 [node name="Materials" type="Node2D" parent="." unique_id=594104305]
 unique_name_in_owner = true
@@ -355,6 +357,7 @@ unique_name_in_owner = true
 
 [node name="Entities" type="Node2D" parent="." unique_id=73385750]
 unique_name_in_owner = true
+y_sort_enabled = true
 
 [node name="PlayerProjectiles" type="Node2D" parent="." unique_id=840557973]
 unique_name_in_owner = true

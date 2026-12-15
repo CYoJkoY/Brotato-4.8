@@ -102,6 +102,13 @@ position = Vector2(0, 0)
 emission_sphere_radius = 1.0
 
 [node name="SwimmingBubble" type="CPUParticles2D" parent="." index="1" unique_id=1135489022]
+initial_velocity_min = 20.0
+initial_velocity_max = 40.0
+angular_velocity_min = -46.0
+angular_velocity_max = 100.0
+scale_amount_min = 0.02
+scale_amount_max = 0.4806
+local_coords = false
 amount = 10
 texture = ExtResource("29")
 lifetime = 0.3

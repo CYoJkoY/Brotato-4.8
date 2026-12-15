@@ -139,7 +139,7 @@ func spawn_holes() -> Array:
 					valid_pos = false
 					break
 
-		var hole_instance = hole.instance()
+		var hole_instance = hole.instantiate()
 		hole_instance.global_position = pos
 		result.append({
 			"center": pos, 
@@ -154,15 +154,15 @@ func spawn_holes_full_scene() -> void :
 	var map_size = RunData.sum_all_player_effects(Keys.map_size_hash)
 	var hole_instance
 	if map_size == 33:
-		hole_instance = holes_explorer_scene.pick_random().instance()
+		hole_instance = holes_explorer_scene.pick_random().instantiate()
 	elif map_size != 0:
-		hole_instance = holes_old_scene.pick_random().instance()
+		hole_instance = holes_old_scene.pick_random().instantiate()
 	else:
-		hole_instance = holes_scene.pick_random().instance()
+		hole_instance = holes_scene.pick_random().instantiate()
 	hole_instance.global_position = pos
 	_gpe_container.add_child(hole_instance)
 func spawn_single_hole_at_position(position: Vector2) -> void :
-	var hole_instance = hole.instance()
+	var hole_instance = hole.instantiate()
 	hole_instance.global_position = position
 	_gpe_container.add_child(hole_instance)
 

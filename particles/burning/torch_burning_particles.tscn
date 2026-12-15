@@ -34,6 +34,13 @@ offsets = PackedFloat32Array(0, 0.34471, 1)
 colors = PackedColorArray(1, 1, 1, 1, 1, 0.865723, 0.609375, 1, 1, 0.275391, 0, 1)
 
 [node name="BurningParticles" type="CPUParticles2D" unique_id=125756807]
+initial_velocity_min = 4.85
+initial_velocity_max = 5.0
+scale_amount_min = 0.55
+scale_amount_max = 0.6625
+anim_speed_min = 1.71
+anim_speed_max = 3.0
+local_coords = true
 material = SubResource("12")
 amount = 5
 texture = ExtResource("2")
@@ -51,6 +58,9 @@ script = ExtResource("3")
 direction = Vector2(1, 0)
 
 [node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=100375056]
+angle_max = 720.0
+scale_amount_min = 1.022
+scale_amount_max = 1.2
 material = SubResource("8")
 amount = 3
 texture = ExtResource("1")

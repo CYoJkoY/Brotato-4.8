@@ -845,7 +845,7 @@ func _combine_weapon(weapon_data: WeaponData, player_index: int, is_upgrade: boo
 func _focus_new_weapon_element(elements, weapon: WeaponData, player_index: int) -> void :
 	if RunData.is_coop_run:
 		Utils.focus_player_control(_get_weapon_element(elements, weapon), player_index)
-	elif Input.get_mouse_mode() == Input.MOUSE_MODE_HIDDEN:
+	elif Input.mouse_mode == Input.MOUSE_MODE_HIDDEN:
 		elements.focus_element(weapon)
 
 

@@ -27,15 +27,15 @@ size = Vector2(144, 32)
 
 [sub_resource type="ShaderMaterial" id="4"]
 shader = ExtResource("5")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
-shader_parameter/wave_strenght = 0.1
+shader_parameter/wave_speed = 0.291
+shader_parameter/wave_size = 1.42
+shader_parameter/wave_strenght = 0.174
 
 [sub_resource type="ShaderMaterial" id="5"]
 shader = ExtResource("5")
-shader_parameter/wave_speed = 1.0
-shader_parameter/wave_size = 1.0
-shader_parameter/wave_strenght = 0.1
+shader_parameter/wave_speed = 0.291
+shader_parameter/wave_size = 1.42
+shader_parameter/wave_strenght = 0.174
 
 [sub_resource type="CircleShape2D" id="2"]
 resource_local_to_scene = true

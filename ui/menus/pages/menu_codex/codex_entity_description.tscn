@@ -117,6 +117,7 @@ layout_mode = 2
 size_flags_horizontal = 3
 
 [node name="Name" type="Label" parent="HBoxContainer/VBoxContainer" unique_id=932470381]
+autowrap_mode = 3
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
@@ -221,6 +222,7 @@ layout_mode = 2
 layout_mode = 2
 
 [node name="base_stat_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/left_column/HBoxContainer" index="0"]
+autowrap_mode = 3
 layout_mode = 2
 text = "CODEX_ENEMY_HEALTH"
 vertical_alignment = 1
@@ -238,6 +240,7 @@ expand_mode = 1
 layout_mode = 2
 
 [node name="adding_stat_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_hp/left_column/HBoxContainer2" index="0"]
+autowrap_mode = 3
 layout_mode = 2
 text = "CODEX_ENEMY_HEALTH_GAIN_PER_WAVE"
 vertical_alignment = 1
@@ -319,6 +322,7 @@ layout_mode = 2
 layout_mode = 2
 
 [node name="base_stat_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/left_column/HBoxContainer" index="0"]
+autowrap_mode = 3
 layout_mode = 2
 text = "CODEX_ENEMY_DAMMAGE"
 vertical_alignment = 1
@@ -337,6 +341,7 @@ expand_mode = 1
 layout_mode = 2
 
 [node name="adding_stat_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_dammage/left_column/HBoxContainer2" index="0"]
+autowrap_mode = 3
 layout_mode = 2
 text = "CODEX_ENEMY_DAMMAGE_GAIN_PER_WAVE"
 vertical_alignment = 1
@@ -422,6 +427,7 @@ layout_mode = 2
 layout_mode = 2
 
 [node name="base_stat_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/left_column/HBoxContainer" index="0"]
+autowrap_mode = 3
 layout_mode = 2
 text = "CODEX_ENEMY_ARMOR"
 vertical_alignment = 1
@@ -440,6 +446,7 @@ expand_mode = 1
 layout_mode = 2
 
 [node name="adding_stat_label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/graph_armor/left_column/HBoxContainer2" index="0"]
+autowrap_mode = 3
 layout_mode = 2
 text = "CODEX_ENEMY_ARMOR_GAIN_PER_WAVE"
 vertical_alignment = 1
@@ -519,6 +526,7 @@ unique_name_in_owner = true
 layout_mode = 2
 
 [node name="Label" type="Label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/speed_container" unique_id=117437708]
+autowrap_mode = 3
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 7
@@ -645,6 +653,7 @@ unique_name_in_owner = true
 layout_mode = 2
 
 [node name="Label" type="Label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/knoback_resistance_container" unique_id=2017578433]
+autowrap_mode = 3
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 7
@@ -727,6 +736,7 @@ unique_name_in_owner = true
 layout_mode = 2
 
 [node name="Label" type="Label" parent="Control/VBoxContainer/info_stats_container/VBoxContainer/material_dropped_container" unique_id=1115168591]
+autowrap_mode = 3
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 7
@@ -891,6 +901,7 @@ theme_override_styles/separator = SubResource("6")
 layout_mode = 2
 
 [node name="BehaviourDesc" type="Label" parent="Control/VBoxContainer/MarginContainer" unique_id=305644376]
+autowrap_mode = 3
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = SubResource("5")
@@ -906,6 +917,7 @@ layout_mode = 2
 stretch_mode = 6
 
 [node name="ScrollContainer" type="ScrollContainer" parent="Control" unique_id=1340428963]
+horizontal_scroll_mode = 0
 unique_name_in_owner = true
 visible = false
 custom_minimum_size = Vector2(0, 265)
@@ -961,6 +973,7 @@ theme_override_styles/separator = SubResource("6")
 layout_mode = 2
 
 [node name="BehaviourDesc_scrolled" type="Label" parent="Control/ScrollContainer/VBoxContainer/MarginContainer" unique_id=240685501]
+autowrap_mode = 3
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("11")

@@ -106,7 +106,7 @@ var petrol_puddle_count: int = 0
 
 
 @onready var _life_bar_transform: = $LifeBarTransform as RemoteTransform2D
-@onready var _animation_node: Node = $Animation / Sprite2D
+@onready var _animation_node: Node = $Animation/Sprite2D
 
 func _ready() -> void :
 	super._ready()

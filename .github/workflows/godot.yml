@@ -30,7 +30,7 @@ jobs:
           unzip -q "$editor.zip"
           mv "$editor" godot
           echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
-      - name: Import cursor and sprite atlases before loading autoload scenes
+      - name: Import cursor, sprite atlases, and displacement noise before loading autoload scenes
         run: bash tools/import_bootstrap.sh
       - name: Import, check scripts and resources, play through wave one
         run: |

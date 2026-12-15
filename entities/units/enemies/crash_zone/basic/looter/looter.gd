@@ -19,13 +19,13 @@ func _whistle_fx() -> void :
 			var _main: Main = get_tree().current_scene
 
 			var fx: = load(animation_whistle)
-			var fx_instance: Node2D = fx.instance()
+			var fx_instance: Node2D = fx.instantiate()
 			_main._players[player].get_child(0).add_child(fx_instance)
 			fx_instance.position = Vector2(0, 0)
 			var _audiostream = fx_instance.get_node("AudioStreamPlayer2D")
 			_audiostream.volume_db = linear_to_db(ProgressData.settings.volume.sound)
 			var fx_exclamation: = load(effect_exclamation)
-			var fx_exclamation_instance: Node2D = fx_exclamation.instance()
+			var fx_exclamation_instance: Node2D = fx_exclamation.instantiate()
 			add_child(fx_exclamation_instance)
 			fx_exclamation_instance.position = Vector2(0, 0)
 			break

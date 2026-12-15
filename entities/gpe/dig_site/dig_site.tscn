@@ -113,6 +113,12 @@ unique_name_in_owner = true
 texture = ExtResource("4")
 
 [node name="dig_particles" type="CPUParticles2D" parent="Area3D" unique_id=1122418552]
+initial_velocity_min = 980.0
+initial_velocity_max = 1000.0
+angle_max = 720.0
+scale_amount_min = 0.25
+scale_amount_max = 0.5725
+emission_rect_extents = Vector2(50, 50)
 unique_name_in_owner = true
 emitting = false
 amount = 6
