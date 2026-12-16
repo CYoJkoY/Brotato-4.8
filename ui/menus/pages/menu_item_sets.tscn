@@ -402,7 +402,7 @@ offset_left = 42.0
 offset_top = -15.0
 offset_right = 96.0
 offset_bottom = 49.0001
-rotation = 15.7679
+rotation = 0.2752025
 pivot_offset = Vector2(31, 19)
 texture = ExtResource("20")
 
@@ -412,7 +412,7 @@ offset_left = 131.0
 offset_top = -21.0
 offset_right = 192.0
 offset_bottom = 46.0
-rotation = 13.1068
+rotation = 0.2285764
 pivot_offset = Vector2(32, 27)
 texture = ExtResource("17")
 
@@ -422,7 +422,7 @@ offset_left = 212.0
 offset_top = -24.0
 offset_right = 285.0
 offset_bottom = 50.0
-rotation = -8.22438
+rotation = -0.1435343
 pivot_offset = Vector2(40, 21)
 texture = ExtResource("15")
 
@@ -432,7 +432,7 @@ offset_left = 306.0
 offset_top = -20.0
 offset_right = 379.0
 offset_bottom = 54.0
-rotation = -8.98321
+rotation = -0.1567859
 pivot_offset = Vector2(42, 24)
 texture = ExtResource("18")
 

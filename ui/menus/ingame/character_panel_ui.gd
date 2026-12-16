@@ -40,6 +40,24 @@ func _ready():
 	_animation_player.play("idle")
 	_animation_player.advance(randf_range(0, _animation_player.get_animation("idle").length))
 	_update_bg()
+	_populate_preview_background()
+
+
+func _populate_preview_background() -> void:
+	var legacy_cells: Array[Vector3i] = [
+		Vector3i(-1, -1, 2),
+		Vector3i(-1, 0, 196609),
+		Vector3i(-1, 1, 65537),
+		Vector3i(0, -1, 196610),
+		Vector3i(0, 0, 65536),
+		Vector3i(0, 1, 196610),
+		Vector3i(1, -1, 131073),
+		Vector3i(1, 0, 196610),
+		Vector3i(1, 1, 196608),
+	]
+	for encoded_cell in legacy_cells:
+		var atlas_coords := Vector2i(encoded_cell.z & 0xffff, encoded_cell.z >> 16)
+		_tilemap.set_cell(0, Vector2i(encoded_cell.x, encoded_cell.y), 0, atlas_coords)
 
 
 func on_show_shop_item_popup(shop_item: ShopItem) -> void :
