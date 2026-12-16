@@ -45,11 +45,22 @@ func _run() -> void:
 	button_font_probe.free()
 	var main_menu: Control = current_scene.get_node("%MainMenu")
 	var start: Button = main_menu.get_node("%StartButton")
-	var mods: Button = main_menu.get_node("%ModsButton")
-	if start.alignment != HORIZONTAL_ALIGNMENT_LEFT or mods.alignment != HORIZONTAL_ALIGNMENT_RIGHT:
-		push_error("Main menu button labels are not aligned toward the outside edges")
+	var left_buttons: VBoxContainer = main_menu.get_node("MarginContainer/VBoxContainer/HBoxContainer/ButtonsLeft")
+	var right_buttons: VBoxContainer = main_menu.get_node("MarginContainer/VBoxContainer/HBoxContainer/ButtonsRight")
+	if start.alignment != HORIZONTAL_ALIGNMENT_LEFT:
+		push_error("Main menu left-column labels must be left-aligned")
 		quit(1)
 		return
+	for button in right_buttons.get_children():
+		if button is Button and button.alignment != HORIZONTAL_ALIGNMENT_RIGHT:
+			push_error("Main menu right-column labels must be right-aligned: " + button.name)
+			quit(1)
+			return
+	for button in left_buttons.get_children():
+		if button is Button and button.alignment != HORIZONTAL_ALIGNMENT_LEFT:
+			push_error("Main menu left-column labels must be left-aligned: " + button.name)
+			quit(1)
+			return
 	_check_bounds(start)
 	var start_bounds := start.get_global_rect()
 	var logo_container: Control = main_menu.get_node("%LogoContainer")
@@ -164,10 +175,10 @@ func _run() -> void:
 		quit(1)
 		return
 	var starting_position := player.global_position
-	Input.action_press("button_move_right")
+	_send_physical_key(KEY_D, true)
 	for frame in 30:
 		await physics_frame
-	Input.action_release("button_move_right")
+	_send_physical_key(KEY_D, false)
 	if player.global_position.x <= starting_position.x + 1.0:
 		push_error("Player did not move right in response to input: %s -> %s" % [starting_position, player.global_position])
 		quit(1)
@@ -206,6 +217,14 @@ func _run() -> void:
 	await _capture("shop")
 	print("Wave one reached shop")
 	root.emit_signal("close_requested")
+
+
+func _send_physical_key(key: Key, pressed: bool) -> void:
+	var event := InputEventKey.new()
+	event.physical_keycode = key
+	event.pressed = pressed
+	Input.parse_input_event(event)
+	Input.flush_buffered_events()
 
 
 func _check_legacy_font_metrics() -> bool:
@@ -254,9 +273,16 @@ func _check_title_pages(menus: Node) -> bool:
 			push_error("Expected %s to fill %s, got %s" % [label, viewport_bounds, page_bounds])
 			return false
 		var back: Button = page_node.get_node("%BackButton")
+		if back.tr(back.text) != "返回":
+			push_error("Expected the Chinese Back label on the %s page, got %s" % [label, back.tr(back.text)])
+			return false
 		_check_bounds(back)
 		_check_bounds(page_node.get_node(page[2]))
 		if label == "options":
+			var mute: CheckButton = page_node.get_node("%MuteOnFocusLostButton")
+			if mute.get_theme_icon("checked") != load("res://ui/menus/global/check_button_on.png") or mute.get_theme_icon("unchecked") != load("res://ui/menus/global/check_button_off.png"):
+				push_error("Options switch is not using the original checked and unchecked artwork")
+				return false
 			var audio_scroll: ScrollContainer = page_node.get_node("%AudioContainer").get_parent()
 			_check_scroll_width(audio_scroll)
 			_check_options_slider_values(page_node, audio_scroll)
@@ -291,12 +317,13 @@ func _check_pause_and_upgrade(game: Node) -> bool:
 	for frame in 2:
 		await process_frame
 	var confirmation: Control = pause_menu.get_node("Menus/MenuConfirm")
-	var confirm_button: Control = confirmation.get_node("Buttons/ConfirmButton")
-	var confirmation_bounds := confirm_button.get_global_rect()
+	var buttons: Control = confirmation.get_node("Buttons")
+	var confirmation_bounds := buttons.get_global_rect()
 	var viewport_center := root.get_visible_rect().get_center()
-	if not confirmation.is_visible_in_tree() or abs(confirmation_bounds.get_center().x - viewport_center.x) > 2.0 or abs(confirmation_bounds.get_center().y - viewport_center.y) > 40.0:
+	if not confirmation.is_visible_in_tree() or confirmation_bounds.get_center().distance_to(viewport_center) > 2.0:
 		push_error("Pause confirmation is not centered in the viewport: %s vs %s" % [confirmation_bounds, viewport_center])
 		return false
+	await _capture("pause_confirmation")
 	confirmation.get_node("Buttons/CancelButton").emit_signal("pressed")
 	for frame in 2:
 		await process_frame

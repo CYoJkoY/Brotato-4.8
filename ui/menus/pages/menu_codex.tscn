@@ -1102,6 +1102,7 @@ theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 toggle_mode = true
 text = "PRIMARY"
+alignment = 0
 icon = ExtResource("41")
 icon_alignment = 2
 script = ExtResource("40")

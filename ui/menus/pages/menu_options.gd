@@ -97,7 +97,7 @@ var normal_font = preload("res://resources/fonts/actual/base/font_40_outline.tre
 
 var all_slider_labels = []
 var small_slider_font = preload("res://resources/fonts/actual/base/font_35_outline.tres")
-var normal_slider_font = preload("res://resources/fonts/actual/base/font_40_outline.tres")
+var normal_slider_font = preload("res://resources/fonts/actual/base/font_menus.tres")
 
 
 func _input(event):
