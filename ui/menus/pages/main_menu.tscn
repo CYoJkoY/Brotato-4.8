@@ -59,6 +59,7 @@ focus_neighbor_left = NodePath("../../ButtonsRight/ModsButton")
 focus_neighbor_top = NodePath("../QuitButton")
 focus_neighbor_right = NodePath("../../ButtonsRight/ModsButton")
 text = "MENU_RESUME"
+alignment = 0
 expand_icon = true
 script = ExtResource("5")
 
@@ -69,6 +70,7 @@ layout_mode = 2
 focus_neighbor_left = NodePath("../../ButtonsRight/ModsButton")
 focus_neighbor_right = NodePath("../../ButtonsRight/ModsButton")
 text = "MENU_START"
+alignment = 0
 expand_icon = true
 script = ExtResource("5")
 
@@ -80,6 +82,7 @@ layout_mode = 2
 unique_name_in_owner = true
 layout_mode = 2
 text = "MENU_ITEMSET"
+alignment = 0
 script = ExtResource("5")
 
 [node name="ProfileButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/ButtonsLeft" unique_id=1403141639]
@@ -88,6 +91,7 @@ layout_mode = 2
 focus_neighbor_left = NodePath("../../ButtonsRight/ModsButton")
 focus_neighbor_right = NodePath("../../ButtonsRight/ModsButton")
 text = "MENU_PROFILE"
+alignment = 0
 expand_icon = true
 script = ExtResource("5")
 
@@ -97,6 +101,7 @@ layout_mode = 2
 focus_neighbor_left = NodePath("../../ButtonsRight/NewsletterButton")
 focus_neighbor_right = NodePath("../../ButtonsRight/NewsletterButton")
 text = "MENU_CODEX"
+alignment = 0
 expand_icon = true
 script = ExtResource("5")
 
@@ -106,6 +111,7 @@ layout_mode = 2
 focus_neighbor_left = NodePath("../../ButtonsRight/CommunityButton")
 focus_neighbor_right = NodePath("../../ButtonsRight/CommunityButton")
 text = "MENU_OPTIONS"
+alignment = 0
 expand_icon = true
 script = ExtResource("5")
 
@@ -116,6 +122,7 @@ focus_neighbor_left = NodePath("../../ButtonsRight/CreditsButton")
 focus_neighbor_right = NodePath("../../ButtonsRight/CreditsButton")
 focus_neighbor_bottom = NodePath("../StartButton")
 text = "MENU_QUIT"
+alignment = 0
 expand_icon = true
 script = ExtResource("5")
 
@@ -139,6 +146,7 @@ focus_neighbor_left = NodePath("../../ButtonsLeft/StartButton")
 focus_neighbor_top = NodePath("../CreditsButton")
 focus_neighbor_right = NodePath("../../ButtonsLeft/StartButton")
 text = "MENU_MODS"
+alignment = 2
 script = ExtResource("5")
 
 [node name="MoreGamesButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/ButtonsRight" unique_id=847469799]
@@ -149,6 +157,7 @@ focus_neighbor_left = NodePath("../../ButtonsLeft/ProfileButton")
 focus_neighbor_right = NodePath("../../ButtonsLeft/ProfileButton")
 theme = ExtResource("7")
 text = "MENU_DLC_AVAILABLE_STANDARD"
+alignment = 2
 icon_alignment = 2
 script = ExtResource("5")
 
@@ -159,6 +168,7 @@ size_flags_horizontal = 8
 focus_neighbor_left = NodePath("../../ButtonsLeft/CodexButton")
 focus_neighbor_right = NodePath("../../ButtonsLeft/CodexButton")
 text = "MENU_NEWSLETTER"
+alignment = 2
 script = ExtResource("5")
 
 [node name="CommunityButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/ButtonsRight" unique_id=1764810409]
@@ -168,6 +178,7 @@ size_flags_horizontal = 8
 focus_neighbor_left = NodePath("../../ButtonsLeft/OptionsButton")
 focus_neighbor_right = NodePath("../../ButtonsLeft/OptionsButton")
 text = "MENU_COMMUNITY"
+alignment = 2
 script = ExtResource("5")
 
 [node name="CreditsButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/ButtonsRight" unique_id=71640621]
@@ -178,6 +189,7 @@ focus_neighbor_left = NodePath("../../ButtonsLeft/QuitButton")
 focus_neighbor_right = NodePath("../../ButtonsLeft/QuitButton")
 focus_neighbor_bottom = NodePath("../ModsButton")
 text = "MENU_CREDITS"
+alignment = 2
 script = ExtResource("5")
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=799150040]

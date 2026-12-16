@@ -25,7 +25,7 @@ func get_bouncing_text(base_stats: Resource) -> String:
 	var a = get_signed_col_a(bounce, base_stats.bounce)
 	var aa = get_signed_col_a(-bounce_dmg_reduction, -base_stats.bounce_dmg_reduction)
 
-	return "\n" + Text.text("PIERCING_FORMATTED", [get_col_a() + tr("BOUNCE") + col_b, a + str(bounce) + col_b, aa + str(round(bounce_dmg_reduction * 100.0)) + col_b])
+	return "\n" + Text.text("PIERCING_FORMATTED", [get_col_a() + tr("BOUNCE") + col_b, a + str(bounce) + col_b, aa + str(roundi(bounce_dmg_reduction * 100.0)) + col_b])
 
 
 func get_piercing_text(base_stats: Resource) -> String:
@@ -34,7 +34,7 @@ func get_piercing_text(base_stats: Resource) -> String:
 	var a = get_signed_col_a(piercing, base_stats.piercing)
 	var aa = get_signed_col_a(-piercing_dmg_reduction, -base_stats.piercing_dmg_reduction)
 
-	return "\n" + Text.text("PIERCING_FORMATTED", [get_col_a() + tr("PIERCING") + col_b, a + str(piercing) + col_b, aa + str(round(piercing_dmg_reduction * 100.0)) + col_b])
+	return "\n" + Text.text("PIERCING_FORMATTED", [get_col_a() + tr("PIERCING") + col_b, a + str(piercing) + col_b, aa + str(roundi(piercing_dmg_reduction * 100.0)) + col_b])
 
 
 func get_damage_text(base_stats: Resource, player_index: int, effects: Array) -> String:

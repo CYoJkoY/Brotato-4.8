@@ -20,11 +20,11 @@ func _ready() -> void :
 
 
 func get_args(_player_index: int) -> Array:
-	return [str(round(chance * 100.0))]
+	return [str(roundi(chance * 100.0))]
 
 
 func get_args_tool() -> Array:
-	return [str(round(chance * 100.0))]
+	return [str(roundi(chance * 100.0))]
 
 
 func serialize() -> Dictionary:

@@ -92,7 +92,7 @@ func get_damage_scaling_icon_text(p_scaling_stats: Array) -> String:
 
 	var w = 15 * ProgressData.settings.font_size
 	var scaling: float = p_scaling_stats[0][1] if not p_scaling_stats.is_empty() else 1.0
-	var scaling_text = "[color=white]+%s%%[/color]" % str(round(scaling * 100.0))
+	var scaling_text = "[color=white]+%s%%[/color]" % str(roundi(scaling * 100.0))
 	return "%s[img=%sx%s]%s[/img]" % [scaling_text, w, w, scaling_icon.resource_path]
 
 

@@ -16,7 +16,7 @@ func apply(player_index: int) -> void:
 
 func unapply(player_index: int) -> void:
 	var effects = RunData.get_player_effects(player_index)
-	effects[Keys.burn_chance_hash].remove_at(burning_data)
+	effects[Keys.burn_chance_hash].remove(burning_data)
 
 
 func get_args(player_index: int) -> Array:

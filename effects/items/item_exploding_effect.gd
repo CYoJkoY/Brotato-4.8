@@ -40,12 +40,12 @@ func get_args(player_index: int) -> Array:
 	var total_damage: int = current_stats.damage + get_additional_scaling_damage(player_index)
 	var scaling_text = WeaponService.get_scaling_stats_icon_text(current_stats.scaling_stats)
 
-	return [str(round(chance * 100)), str(total_damage), scaling_text, str(value)]
+	return [str(roundi(chance * 100)), str(total_damage), scaling_text, str(value)]
 
 func get_args_tool() -> Array:
 	var scaling_text = get_scaling_stats_text_tool(stats.scaling_stats)
 
-	return [str(round(chance * 100)), str(stats.damage), scaling_text, str(value)]
+	return [str(roundi(chance * 100)), str(stats.damage), scaling_text, str(value)]
 
 func get_additional_scaling_damage(player_index) -> int:
 	var damage: = 0

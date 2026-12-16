@@ -190,7 +190,7 @@ func get_deal_dmg_on_return_text() -> String:
 func get_lifesteal_text(base_stats: Resource) -> String:
 	if lifesteal <= 0.0: return ""
 	var a = get_signed_col_a(lifesteal, base_stats.lifesteal)
-	return "\n" + Text.text("STAT_FORMATTED", [get_col_a() + tr("LIFESTEAL") + col_b, a + str(round(lifesteal * 100.0))]) + "%" + col_b
+	return "\n" + Text.text("STAT_FORMATTED", [get_col_a() + tr("LIFESTEAL") + col_b, a + str(roundi(lifesteal * 100.0))]) + "%" + col_b
 
 
 func get_accuracy_text(base_stats: Resource) -> String:

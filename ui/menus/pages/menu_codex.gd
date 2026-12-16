@@ -286,7 +286,7 @@ func _on_BackButton_pressed() -> void :
 
 func _update_progress_bar(progress: float) -> void :
 	progressbar.value = progress
-	progressbar_label.text = str(min(floor(progress * 100), 100)) + "%"
+	progressbar_label.text = str(min(floori(progress * 100), 100)) + "%"
 
 
 func _on_but_tab_challenger_pressed():

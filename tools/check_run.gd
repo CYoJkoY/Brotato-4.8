@@ -17,8 +17,26 @@ func _run() -> void:
 		return
 	if not await _wait_for_scene(menus.title_screen_scene):
 		return
+	var ui_service: Node = root.get_node("UIService")
+	if not _check_legacy_font_metrics():
+		quit(1)
+		return
+	var font_probe := Label.new()
+	ui_service.apply_font(font_probe, load("res://resources/fonts/actual/base/font_40_outline.tres"))
+	ui_service.apply_font(font_probe, load("res://resources/fonts/actual/base/font_22.tres"))
+	if font_probe.get_theme_constant("outline_size") != 0:
+		push_error("Applying a font without an outline retained the previous outline")
+		font_probe.free()
+		quit(1)
+		return
+	font_probe.free()
 	var main_menu: Control = current_scene.get_node("%MainMenu")
 	var start: Button = main_menu.get_node("%StartButton")
+	var mods: Button = main_menu.get_node("%ModsButton")
+	if start.alignment != HORIZONTAL_ALIGNMENT_LEFT or mods.alignment != HORIZONTAL_ALIGNMENT_RIGHT:
+		push_error("Main menu button labels are not aligned toward the outside edges")
+		quit(1)
+		return
 	_check_bounds(start)
 	var start_bounds := start.get_global_rect()
 	var logo_container: Control = main_menu.get_node("%LogoContainer")
@@ -94,6 +112,43 @@ func _run() -> void:
 			push_error("Missing player animation " + animation)
 	for frame in 60:
 		await process_frame
+	var player: Node2D = current_scene._players[0]
+	var wave_timer_label: Label = current_scene.get_node("UI/HUD/WaveContainer/WaveTimerLabel")
+	if not wave_timer_label.text.is_valid_int():
+		push_error("Wave timer is not displayed as an integer: " + wave_timer_label.text)
+		quit(1)
+		return
+	var starting_position := player.global_position
+	Input.action_press("button_move_right")
+	for frame in 30:
+		await physics_frame
+	Input.action_release("button_move_right")
+	if player.global_position.x <= starting_position.x + 1.0:
+		push_error("Player did not move right in response to input: %s -> %s" % [starting_position, player.global_position])
+		quit(1)
+		return
+	print("Player movement input moved from %s to %s" % [starting_position, player.global_position])
+	var effects_manager: Node = current_scene.get_node("EffectsManager")
+	var hit_effect_scene: PackedScene = effects_manager.hit_effect
+	var pool_id: int = hit_effect_scene.get_instance_id()
+	var effects_before: int = effects_manager.current_graphical_effects
+	effects_manager.play(hit_effect_scene, player.global_position, Vector2.ZERO)
+	var played_hit_effect: Node2D
+	for effect in current_scene._effects.get_children():
+		if effect.get_meta("pool_id", -1) == pool_id:
+			played_hit_effect = effect
+			break
+	if played_hit_effect == null:
+		push_error("Hit effect was not created")
+		quit(1)
+		return
+	for frame in 20:
+		await physics_frame
+	if not current_scene.is_in_pool(played_hit_effect) or effects_manager.current_graphical_effects >= effects_before + 1:
+		push_error("Hit effect did not finish and return to the pool")
+		quit(1)
+		return
+	print("Hit effect finished and returned to the pool")
 	_check_bounds(current_scene.get_node("UI/HUD/WaveContainer/CurrentWaveLabel"))
 	await _capture("wave")
 	if not await _check_pause_and_upgrade(current_scene):
@@ -106,6 +161,25 @@ func _run() -> void:
 	await _capture("shop")
 	print("Wave one reached shop")
 	root.emit_signal("close_requested")
+
+
+func _check_legacy_font_metrics() -> bool:
+	var font_directory := "res://resources/fonts/actual/base"
+	for filename in DirAccess.get_files_at(font_directory):
+		if not filename.ends_with(".tres"):
+			continue
+		var font: Font = load(font_directory.path_join(filename))
+		var point_size: int = font.get_meta("point_size", 0)
+		if point_size <= 0:
+			push_error("Missing point size metadata in " + filename)
+			return false
+		var expected_height := font.get_height(point_size)
+		var latin_height := font.get_string_size("Ag", HORIZONTAL_ALIGNMENT_LEFT, -1, point_size).y
+		var cjk_height := font.get_string_size("中文", HORIZONTAL_ALIGNMENT_LEFT, -1, point_size).y
+		if abs(latin_height - expected_height) > 1.0 or abs(cjk_height - expected_height) > 1.0:
+			push_error("Font fallback line height differs for %s: font=%s latin=%s CJK=%s" % [filename, expected_height, latin_height, cjk_height])
+			return false
+	return true
 
 
 func _check_title_pages(menus: Node) -> bool:

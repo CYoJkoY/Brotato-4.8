@@ -9,7 +9,7 @@ func _ready() -> void :
 
 func _process(_delta: float) -> void :
 	if wave_timer != null and is_instance_valid(wave_timer):
-		text = str(ceil(wave_timer.time_left))
+		text = str(ceili(wave_timer.time_left))
 
 
 func change_color(color: Color) -> void :

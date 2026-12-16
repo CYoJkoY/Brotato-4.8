@@ -76,6 +76,8 @@ radius = 32.0
 [node name="Player" unique_id=1830501702 instance=ExtResource("11")]
 collision_layer = 2
 collision_mask = 130
+freeze = true
+freeze_mode = 1
 physics_material_override = SubResource("6")
 script = ExtResource("1")
 hp_regen_sounds = Array[Resource]([ExtResource("20"), ExtResource("8")])

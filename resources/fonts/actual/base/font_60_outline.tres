@@ -5,11 +5,14 @@
 [ext_resource type="FontFile" uid="uid://b66hsgpiruadx" path="res://resources/fonts/raw/NotoSansKR-Medium.otf" id="3"]
 [ext_resource type="FontFile" uid="uid://dqlb2dlr0jbtc" path="res://resources/fonts/raw/NotoSansJP-Medium.otf" id="4"]
 [ext_resource type="FontFile" uid="uid://c1qjbvueubpuj" path="res://resources/fonts/raw/NotoSansTC-Medium.otf" id="5"]
+[ext_resource type="Script" path="res://resources/fonts/legacy_font.gd" id="legacy"]
 
 [resource]
+script = ExtResource("legacy")
 base_font = ExtResource("1")
 fallbacks = Array[Font]([ExtResource("2"), ExtResource("5"), ExtResource("3"), ExtResource("4")])
 spacing_top = 10
 spacing_bottom = 0
 metadata/point_size = 60
 metadata/outline_size = 3
+compatibility_size = 60
