@@ -1202,7 +1202,7 @@ func get_stat_description_text(stat_hash: int, value: int, player_index: int) ->
 
 	var key = "INFO_" + stat_sign + stat_name
 	if stat_hash == Keys.stat_armor_hash:
-		return Text.text(key, [str(abs(round((1.0 - RunData.get_armor_coef(value)) * 100.0)))])
+		return Text.text(key, [str(absi(roundi((1.0 - RunData.get_armor_coef(value)) * 100.0)))])
 	elif stat_hash == Keys.stat_harvesting_hash:
 		if value >= 0: key += "_LIMITED"
 		return Text.text(key, [str(abs(value)), str(RunData.get_player_effect(Keys.harvesting_growth_hash, player_index)), str(RunData.nb_of_waves), str(RunData.ENDLESS_HARVESTING_DECREASE)])

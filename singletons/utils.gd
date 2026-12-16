@@ -637,7 +637,7 @@ func get_enemy_scaling_text(
 		text = ""
 
 	if not (health == 100 and damage == 100 and speed == 100):
-		var difficulty_val = round(pow(health * damage * speed, 1 / 3.0))
+		var difficulty_val = roundi(pow(health * damage * speed, 1 / 3.0))
 	
 	
 		text += " - " + str(difficulty_val) + "%"
@@ -660,7 +660,7 @@ func get_scaling_stat_icon_text(stat_hsh: int, scaling: float = 1.0, show_plus_p
 	var color = "white" if scaling > 0.0 else "#f6617c"
 	if color_override != "":
 		color = color_override
-	var scaling_text = "[color=%s]%s%s%%[/color]" % [color, prefix, str(round(scaling * 100.0))]
+	var scaling_text = "[color=%s]%s%s%%[/color]" % [color, prefix, str(roundi(scaling * 100.0))]
 	var small_icon: Texture2D = ItemService.get_stat_small_icon(stat_hsh)
 	return "%s[img=%sx%s]%s[/img]" % [scaling_text, w, w, small_icon.resource_path]
 

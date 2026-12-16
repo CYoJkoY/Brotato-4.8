@@ -92,12 +92,12 @@ signal lock_coop_camera_changed(value)
 @onready var rb_texture: InputIcon = $"%rb_texture"
 
 var all_check_buttons = []
-var small_font = preload("res://resources/fonts/actual/base/font_options_32_outline.tres")
-var normal_font = preload("res://resources/fonts/actual/base/font_options_40_outline.tres")
+var small_font = preload("res://resources/fonts/actual/base/font_32_outline.tres")
+var normal_font = preload("res://resources/fonts/actual/base/font_40_outline.tres")
 
 var all_slider_labels = []
-var small_slider_font = preload("res://resources/fonts/actual/base/font_options_35_outline.tres")
-var normal_slider_font = preload("res://resources/fonts/actual/base/font_options_40_outline.tres")
+var small_slider_font = preload("res://resources/fonts/actual/base/font_35_outline.tres")
+var normal_slider_font = preload("res://resources/fonts/actual/base/font_40_outline.tres")
 
 
 func _input(event):
