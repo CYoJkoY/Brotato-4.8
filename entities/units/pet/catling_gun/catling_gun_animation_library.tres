@@ -122,6 +122,7 @@ tracks/3/keys = {
 [sub_resource type="Animation" id="Animation_1b731"]
 resource_name = "enter_in_mad_mode"
 length = 0.2
+step = 0.02
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -263,7 +264,7 @@ tracks/11/loop_wrap = true
 tracks/11/keys = {
 "times": PackedFloat32Array(0, 0.04),
 "transitions": PackedFloat32Array(1, 1),
-"update": 0,
+"update": 1,
 "values": [ExtResource("1_pm2d2"), ExtResource("2_s4dqb")]
 }
 tracks/12/type = "value"
@@ -342,6 +343,7 @@ tracks/3/keys = {
 [sub_resource type="Animation" id="Animation_p71fj"]
 resource_name = "idle_attack"
 length = 0.5
+step = 0.01
 loop_mode = 1
 tracks/0/type = "bezier"
 tracks/0/imported = false
@@ -528,7 +530,7 @@ tracks/15/loop_wrap = true
 tracks/15/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
-"update": 0,
+"update": 1,
 "values": [ExtResource("2_s4dqb")]
 }
 tracks/16/type = "value"
@@ -553,12 +555,13 @@ tracks/17/keys = {
 "times": PackedFloat32Array(0, 0.04, 0.08, 0.25, 0.29, 0.33, 0.5),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
 "update": 0,
-"values": [0.011961, 0.413001, 0.011961, -4.19896, -4.6, -4.19896, 0.011961]
+"values": [0.011961, 0.413001, 0.0119612, -4.19896, -4.6, -4.19896, 0.011961]
 }
 
 [sub_resource type="Animation" id="Animation_11u44"]
 resource_name = "idle_pet"
 length = 3.0
+step = 0.05
 loop_mode = 1
 tracks/0/type = "bezier"
 tracks/0/imported = false
@@ -745,7 +748,7 @@ tracks/15/loop_wrap = true
 tracks/15/keys = {
 "times": PackedFloat32Array(0, 2.25, 2.3, 2.4),
 "transitions": PackedFloat32Array(1, 1, 1, 1),
-"update": 0,
+"update": 1,
 "values": [ExtResource("3_un1nx"), ExtResource("3_un1nx"), ExtResource("1_pm2d2"), ExtResource("3_un1nx")]
 }
 tracks/16/type = "value"
@@ -776,6 +779,7 @@ tracks/17/keys = {
 [sub_resource type="Animation" id="Animation_m3fqh"]
 resource_name = "move"
 length = 2.0
+step = 0.05
 loop_mode = 1
 tracks/0/type = "bezier"
 tracks/0/imported = false
@@ -962,7 +966,7 @@ tracks/15/loop_wrap = true
 tracks/15/keys = {
 "times": PackedFloat32Array(0, 0.4, 0.45, 0.55, 1.35, 1.4, 1.5),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
-"update": 0,
+"update": 1,
 "values": [ExtResource("3_un1nx"), ExtResource("3_un1nx"), ExtResource("1_pm2d2"), ExtResource("3_un1nx"), ExtResource("3_un1nx"), ExtResource("1_pm2d2"), ExtResource("3_un1nx")]
 }
 tracks/16/type = "value"
@@ -1017,6 +1021,7 @@ tracks/19/keys = {
 [sub_resource type="Animation" id="Animation_yny7v"]
 resource_name = "pet_the_cat"
 length = 2.0
+step = 0.05
 tracks/0/type = "bezier"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -1202,7 +1207,7 @@ tracks/15/loop_wrap = true
 tracks/15/keys = {
 "times": PackedFloat32Array(0, 0.1, 0.35, 1.55),
 "transitions": PackedFloat32Array(1, 1, 1, 1),
-"update": 0,
+"update": 1,
 "values": [ExtResource("3_un1nx"), ExtResource("1_pm2d2"), ExtResource("1_pm2d2"), ExtResource("3_un1nx")]
 }
 tracks/16/type = "value"
@@ -1214,7 +1219,7 @@ tracks/16/loop_wrap = true
 tracks/16/keys = {
 "times": PackedFloat32Array(0, 0.05, 1.25),
 "transitions": PackedFloat32Array(1, 1, 1),
-"update": 0,
+"update": 1,
 "values": [false, true, false]
 }
 tracks/17/type = "value"
