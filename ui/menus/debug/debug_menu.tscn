@@ -191,6 +191,7 @@ theme_override_font_sizes/font_size = 21
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = " Give/Remove items"
+alignment = 0
 icon = ExtResource("10")
 expand_icon = true
 
@@ -203,6 +204,7 @@ theme_override_font_sizes/font_size = 21
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = " Give/Remove weapons"
+alignment = 0
 icon = ExtResource("9")
 expand_icon = true
 
@@ -215,6 +217,7 @@ theme_override_font_sizes/font_size = 21
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = " Give/Remove upgrades"
+alignment = 0
 icon = ExtResource("35")
 expand_icon = true
 
@@ -227,6 +230,7 @@ theme_override_font_sizes/font_size = 21
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = " Give/Remove stats"
+alignment = 0
 icon = ExtResource("39")
 expand_icon = true
 
@@ -241,6 +245,7 @@ max_value = 1000.0
 allow_greater = true
 suffix = "materials"
 
+alignment = 2
 [node name="TextureRect" type="TextureRect" parent="VBoxContainer/TabContainer/Players_cont/Players_cont/gold_cont" unique_id=1160874510]
 modulate = Color(0, 1, 0, 1)
 custom_minimum_size = Vector2(54, 0)
@@ -257,6 +262,7 @@ theme_override_font_sizes/font_size = 21
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = " Randomize Equipment"
+alignment = 0
 icon = ExtResource("16")
 expand_icon = true
 
@@ -656,6 +662,7 @@ theme_override_font_sizes/font_size = 21
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = " Spawn Entities"
+alignment = 0
 icon = ExtResource("36")
 expand_icon = true
 
@@ -668,6 +675,7 @@ theme_override_font_sizes/font_size = 21
 theme_override_constants/outline_size = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = " Kill All"
+alignment = 0
 icon = ExtResource("8")
 expand_icon = true
 

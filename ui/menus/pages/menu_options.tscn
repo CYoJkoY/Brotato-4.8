@@ -1162,6 +1162,7 @@ layout_mode = 2
 focus_neighbor_bottom = NodePath("../button_reset_accessibility")
 focus_next = NodePath("../button_reset_accessibility")
 text = "CHANGE_COLOR_TIER"
+alignment = 0
 icon = ExtResource("23")
 icon_alignment = 2
 script = ExtResource("22")
