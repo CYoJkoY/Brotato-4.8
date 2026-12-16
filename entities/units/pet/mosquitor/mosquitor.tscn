@@ -113,6 +113,7 @@ texture = ExtResource("11")
 offset = Vector2(20, -1.778)
 
 [node name="Sprite2D" parent="Animation" index="2" unique_id=2072580014]
+position = Vector2(1, 39.046)
 texture = SubResource("7")
 offset = Vector2(-1, -39.046)
 

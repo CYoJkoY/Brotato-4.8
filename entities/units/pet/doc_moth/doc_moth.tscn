@@ -156,6 +156,7 @@ texture = ExtResource("2")
 offset = Vector2(0, 6.0834)
 
 [node name="Sprite2D" parent="Animation" parent_id_path=PackedInt32Array(13954443) index="1" unique_id=2072580014]
+position = Vector2(0, 23.9166)
 texture = SubResource("28")
 
 [node name="Collision" parent="." index="1" unique_id=886401514]

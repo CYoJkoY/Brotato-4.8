@@ -94,8 +94,8 @@ texture = SubResource("8")
 
 [node name="HandPet" type="Sprite2D" parent="Animation" index="2" unique_id=48039230]
 visible = false
-position = Vector2(24, -100)
-scale = Vector2(0.791, 1.847)
+position = Vector2(19.8819, 15.8595)
+rotation = -0.1309
 texture = ExtResource("15")
 
 [node name="Collision" parent="." index="1" unique_id=886401514]

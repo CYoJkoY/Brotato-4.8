@@ -88,10 +88,10 @@ func _run() -> void:
 				push_error("Character preview animation node is missing")
 				quit(1)
 				return
-			var character_shadow: Node = character_animation.get_node_or_null("Shadow")
 			var preview_character: Node = character_animation.get_node_or_null("Character")
-			if character_shadow == null or preview_character == null or character_shadow.get_parent() != character_animation:
-				push_error("Character preview shadow must stay independent of the animated character transform")
+			var character_shadow: Node = preview_character.get_node_or_null("Shadow") if preview_character != null else null
+			if character_shadow == null or preview_character == null or character_shadow.get_parent() != preview_character:
+				push_error("Character preview shadow must be drawn behind the animated character")
 				quit(1)
 				return
 			var preview_tiles: TileMap = character_animation.get_parent().get_node("TileMap")
@@ -99,7 +99,19 @@ func _run() -> void:
 				push_error("Character preview background does not match the legacy tile layout")
 				quit(1)
 				return
-			if character_shadow.z_index != 0 or character_shadow.position != Vector2(0, 74.0171):
+			if not character_shadow.show_behind_parent:
+				push_error("Character preview ground shadow is not drawn behind the character")
+				quit(1)
+				return
+			var animation_player: AnimationPlayer = character_animation.get_node_or_null("AnimationPlayer")
+			var idle_animation: Animation = animation_player.get_animation("idle") if animation_player != null else null
+			var shadow_position_track := -1
+			if idle_animation != null:
+				for track_index in idle_animation.get_track_count():
+					if idle_animation.track_get_path(track_index) == NodePath("Shadow:position"):
+						shadow_position_track = track_index
+						break
+			if shadow_position_track == -1 or not idle_animation.track_is_enabled(shadow_position_track) or idle_animation.track_get_key_value(shadow_position_track, 0) != Vector2(0, 37.7334):
 				push_error("Character preview ground shadow is not rendered at its grounded position")
 				quit(1)
 				return

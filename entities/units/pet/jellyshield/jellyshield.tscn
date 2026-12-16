@@ -51,6 +51,7 @@ position = Vector2(32, 30)
 texture = ExtResource("4")
 
 [node name="Sprite2D" parent="Animation" index="1" unique_id=2072580014]
+position = Vector2(0, 9)
 texture = SubResource("5")
 
 [node name="Collision" parent="." index="1" unique_id=886401514]
