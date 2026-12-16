@@ -70,6 +70,17 @@ func _run() -> void:
 			quit(1)
 			return
 		if path == menus.character_selection_scene:
+			var character_animation: Node = current_scene.find_child("CharacterAnimation", true, false)
+			if character_animation == null:
+				push_error("Character preview animation node is missing")
+				quit(1)
+				return
+			var character_shadow: Node = character_animation.get_node_or_null("Shadow")
+			var preview_character: Node = character_animation.get_node_or_null("Character")
+			if character_shadow == null or preview_character == null or character_shadow.get_parent() != character_animation:
+				push_error("Character preview shadow must stay independent of the animated character transform")
+				quit(1)
+				return
 			# 联机模式会在玩家数为 0 时清空所有已选角色，这条路径曾触发空 Timer 调用。
 			# 切换模式会重建库存元素，因此必须在取得 choice 之前完成。
 			var run_data = root.get_node("RunData")
