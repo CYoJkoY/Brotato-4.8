@@ -119,19 +119,19 @@ tracks/2/keys = {
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("Shadow:position")
+tracks/3/path = NodePath("../Shadow:position")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(0, 37.7334)]
+"values": [Vector2(0, 74.0171)]
 }
 tracks/4/type = "value"
 tracks/4/imported = false
 tracks/4/enabled = true
-tracks/4/path = NodePath("Shadow:rotation_degrees")
+tracks/4/path = NodePath("../Shadow:rotation_degrees")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
@@ -143,7 +143,7 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("Shadow:scale")
+tracks/5/path = NodePath("../Shadow:scale")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
@@ -383,6 +383,13 @@ unique_name_in_owner = true
 root_node = NodePath("../Character")
 libraries/ = SubResource("AnimationLibrary_6nh5x")
 
+[node name="Shadow" type="Sprite2D" parent="vboxContainer/character_infos_container/left_panel_color/left_panel/CharacterContainer/CharacterVisual/CharacterAnimation" unique_id=2087975678]
+z_index = -1
+modulate = Color(0, 0, 0, 0.392157)
+position = Vector2(0, 74.0171)
+scale = Vector2(1, -0.3)
+texture = ExtResource("9")
+
 [node name="Character" type="Node2D" parent="vboxContainer/character_infos_container/left_panel_color/left_panel/CharacterContainer/CharacterVisual/CharacterAnimation" unique_id=947361254]
 unique_name_in_owner = true
 position = Vector2(0, 36.2837)
@@ -472,13 +479,6 @@ position = Vector2(-35, -45)
 
 [node name="Attach6" type="Marker2D" parent="vboxContainer/character_infos_container/left_panel_color/left_panel/CharacterContainer/CharacterVisual/CharacterAnimation/Character/Weapons/Six" unique_id=883995183]
 position = Vector2(35, -45)
-
-[node name="Shadow" type="Sprite2D" parent="vboxContainer/character_infos_container/left_panel_color/left_panel/CharacterContainer/CharacterVisual/CharacterAnimation/Character" unique_id=2087975678]
-modulate = Color(0, 0, 0, 0.392157)
-show_behind_parent = true
-position = Vector2(0, 37.7334)
-scale = Vector2(1, -0.3)
-texture = ExtResource("9")
 
 [node name="Highlight" type="Sprite2D" parent="vboxContainer/character_infos_container/left_panel_color/left_panel/CharacterContainer/CharacterVisual/CharacterAnimation/Character" unique_id=1183242623]
 visible = false
