@@ -161,7 +161,9 @@ func _exit_tree() -> void :
 
 func _input(event: InputEvent) -> void :
 	super._input(event)
-	var focus_owner = get_viewport().gui_get_focus_owner()
+	if not is_inside_tree():
+		return
+	var focus_owner = _get_focus_owner()
 
 	if RunData.is_coop_run and RunData.get_player_count() == 0 and focus_owner == null and event.is_action_pressed("ui_up"):
 		
@@ -182,6 +184,11 @@ func _go_back() -> void :
 	RunData.reload_music = false
 	var _error = get_tree().change_scene_to_file(MenuData.title_screen_scene)
 	ProgressData.end_activity(false)
+
+
+func _get_focus_owner() -> Control:
+	var viewport := get_viewport()
+	return viewport.gui_get_focus_owner() if viewport != null else null
 
 
 func _get_unlocked_elements(player_index: int) -> Array:
@@ -348,7 +355,7 @@ func _play_mode_init(mode: int, initialize: bool) -> void :
 
 		if RunData.is_coop_run:
 			
-			var focus_owner = get_viewport().gui_get_focus_owner()
+			var focus_owner = _get_focus_owner()
 
 			if focus_owner != null:
 				focus_owner.release_focus()

@@ -682,15 +682,15 @@ display_locked_icon = false
 
 [node name="MenuConfirm" parent="Menus" unique_id=1983353847 instance=ExtResource("3")]
 visible = false
-layout_mode = 0
+layout_mode = 1
 
 [node name="MenuRestart" parent="Menus" unique_id=1725553561 instance=ExtResource("6")]
 visible = false
-layout_mode = 0
+layout_mode = 1
 
 [node name="MenuEndRun" parent="Menus" unique_id=24559309 instance=ExtResource("10")]
 visible = false
-layout_mode = 0
+layout_mode = 1
 
 [node name="FocusEmulator" type="Node2D" parent="." unique_id=290913117]
 script = ExtResource("7")

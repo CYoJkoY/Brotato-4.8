@@ -22,7 +22,7 @@
 [node name="CoopItemPopup" type="VBoxContainer" unique_id=1861282065]
 offset_right = 359.0
 offset_bottom = 250.0
-rotation = -0.02388
+rotation = -0.0004168
 theme = ExtResource("9")
 script = ExtResource("2")
 

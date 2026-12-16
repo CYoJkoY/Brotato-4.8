@@ -23,6 +23,11 @@ func _run() -> void:
 		return
 	var font_probe := Label.new()
 	ui_service.apply_font(font_probe, load("res://resources/fonts/actual/base/font_40_outline.tres"))
+	if font_probe.get_theme_constant("outline_size") != 1:
+		push_error("Applying an outlined font did not enable the Label outline")
+		font_probe.free()
+		quit(1)
+		return
 	ui_service.apply_font(font_probe, load("res://resources/fonts/actual/base/font_22.tres"))
 	if font_probe.get_theme_constant("outline_size") != 0:
 		push_error("Applying a font without an outline retained the previous outline")
@@ -30,6 +35,14 @@ func _run() -> void:
 		quit(1)
 		return
 	font_probe.free()
+	var button_font_probe := Button.new()
+	ui_service.apply_font(button_font_probe, load("res://resources/fonts/actual/base/font_35_outline.tres"))
+	if button_font_probe.get_theme_constant("outline_size") != 2:
+		push_error("Applying an outlined font did not enable the Button outline")
+		button_font_probe.free()
+		quit(1)
+		return
+	button_font_probe.free()
 	var main_menu: Control = current_scene.get_node("%MainMenu")
 	var start: Button = main_menu.get_node("%StartButton")
 	var mods: Button = main_menu.get_node("%ModsButton")
@@ -79,6 +92,15 @@ func _run() -> void:
 			var preview_character: Node = character_animation.get_node_or_null("Character")
 			if character_shadow == null or preview_character == null or character_shadow.get_parent() != character_animation:
 				push_error("Character preview shadow must stay independent of the animated character transform")
+				quit(1)
+				return
+			var preview_tiles: TileMap = character_animation.get_parent().get_node("TileMap")
+			if preview_tiles.get_used_cells(0).size() != 9:
+				push_error("Character preview background does not match the legacy tile layout")
+				quit(1)
+				return
+			if character_shadow.z_index != 0 or character_shadow.position != Vector2(0, 74.0171):
+				push_error("Character preview ground shadow is not rendered at its grounded position")
 				quit(1)
 				return
 			# 联机模式会在玩家数为 0 时清空所有已选角色，这条路径曾触发空 Timer 调用。
@@ -253,6 +275,19 @@ func _check_pause_and_upgrade(game: Node) -> bool:
 	for button_path in ["%ResumeButton", "%RestartButton", "%EndRunButton", "%CodexButton", "%OptionsButton", "%QuitButton"]:
 		_check_bounds(main_menu.get_node(button_path))
 	await _capture("pause")
+	main_menu.get_node("%QuitButton").emit_signal("pressed")
+	for frame in 2:
+		await process_frame
+	var confirmation: Control = pause_menu.get_node("Menus/MenuConfirm")
+	var confirm_button: Control = confirmation.get_node("Buttons/ConfirmButton")
+	var confirmation_bounds := confirm_button.get_global_rect()
+	var viewport_center := root.get_visible_rect().get_center()
+	if not confirmation.is_visible_in_tree() or abs(confirmation_bounds.get_center().x - viewport_center.x) > 2.0 or abs(confirmation_bounds.get_center().y - viewport_center.y) > 40.0:
+		push_error("Pause confirmation is not centered in the viewport: %s vs %s" % [confirmation_bounds, viewport_center])
+		return false
+	confirmation.get_node("Buttons/CancelButton").emit_signal("pressed")
+	for frame in 2:
+		await process_frame
 	pause_menu.unpause()
 	for frame in 8:
 		await process_frame
